@@ -1,0 +1,31 @@
+{
+  "id": "diagnostic-a",
+  "kind": "diagnostic",
+  "title": "Starting diagnostic",
+  "description": "A shortened four-skill test that follows the real section order. Reading and Listening are adaptive: your first module decides whether you get the lower or upper second module. Use it to set your first study plan.",
+  "profile": "2026-01-21",
+  "estimated_minutes": 36,
+  "simulator_notes": [
+    "Modules are shortened versions of the real ones; the order, adaptivity and response windows follow the 2026 profile.",
+    "Listen and Repeat uses five sentences and the interview uses three questions to keep the diagnostic short.",
+    "Routing threshold comes from the exam profile (simulator choice)."
+  ],
+  "parts": [
+    {"section": "reading", "label": "Reading · Module 1", "module": "routing", "time_limit_s": 300,
+     "groups": ["dx-rd-cw-01", "dx-rd-dl-01"]},
+    {"section": "reading", "label": "Reading · Module 2", "module": "stage2", "time_limit_s": {"lower": 270, "upper": 300},
+     "candidates": {"lower": ["dx-rd-ac-01"], "upper": ["dx-rd-ac-02"]}},
+    {"section": "listening", "label": "Listening · Module 1", "module": "routing", "time_limit_s": 300,
+     "groups": ["dx-ls-cr-01", "dx-ls-cr-02", "dx-ls-cr-03", "dx-ls-an-01"]},
+    {"section": "listening", "label": "Listening · Module 2", "module": "stage2", "time_limit_s": {"lower": 240, "upper": 300},
+     "candidates": {"lower": ["dx-ls-cv-01"], "upper": ["dx-ls-at-01"]}},
+    {"section": "writing", "label": "Writing · Build a Sentence", "module": "linear", "time_limit_s": 150,
+     "groups": ["dx-wr-bs-01", "dx-wr-bs-02", "dx-wr-bs-03"]},
+    {"section": "writing", "label": "Writing · Write an Email", "module": "linear", "time_limit_s": 420,
+     "groups": ["dx-wr-em-01"]},
+    {"section": "speaking", "label": "Speaking · Listen and Repeat", "module": "linear", "time_limit_s": 180,
+     "groups": ["dx-sp-lr-01"]},
+    {"section": "speaking", "label": "Speaking · Take an Interview", "module": "linear", "time_limit_s": 240,
+     "groups": ["dx-sp-iv-01"]}
+  ]
+}

@@ -1,0 +1,59 @@
+[
+  {
+    "id": "sp-lr-001",
+    "task": "listen_repeat",
+    "title": "First day at the fitness center",
+    "topic": "Campus life",
+    "level": "B2",
+    "subskills": ["accurate_recall", "function_words", "phrasing"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "scenario": "You are a new student worker at the campus fitness center. Your supervisor is giving you instructions on your first day.",
+      "voice": "female",
+      "intro": "Listen to your supervisor and repeat each sentence exactly as you hear it."
+    },
+    "items": [
+      {"id": "s1", "text": "Welcome to the fitness center.", "seconds": 8},
+      {"id": "s2", "text": "Please check every student's ID at the front desk.", "seconds": 8},
+      {"id": "s3", "text": "Towels are kept in the cabinet behind the counter.", "seconds": 9},
+      {"id": "s4", "text": "If a machine is broken, put a sign on it right away.", "seconds": 10},
+      {"id": "s5", "text": "The pool closes thirty minutes earlier than the main gym.", "seconds": 10},
+      {"id": "s6", "text": "Remind students to wipe down the equipment after they use it.", "seconds": 11},
+      {"id": "s7", "text": "At the end of your shift, write any problems in the logbook so the next person knows about them.", "seconds": 12}
+    ]
+  },
+  {
+    "id": "sp-iv-001",
+    "task": "interview",
+    "title": "Technology and learning",
+    "topic": "Education",
+    "level": "B2",
+    "subskills": ["direct_answers", "elaboration", "reasoning"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "scenario": "You are taking part in a university research study about how students use technology for learning. An interviewer will ask you four questions.",
+      "voice": "male",
+      "intro": "Answer each question as fully as you can. You have 45 seconds for each answer."
+    },
+    "items": [
+      {"id": "q1", "text": "To begin, could you tell me about a website or app that you use to study, and how you use it?", "seconds": 45, "tip": "Name it, then describe a typical way you use it, with one concrete detail."},
+      {"id": "q2", "text": "What do you find most difficult about studying with a phone or a computer?", "seconds": 45, "tip": "Give one main difficulty and describe a specific situation."},
+      {"id": "q3", "text": "Some people say students learn better from printed books than from screens. What's your view?", "seconds": 45, "tip": "Take a clear position early, then give a reason and an example."},
+      {"id": "q4", "text": "Looking ahead, do you think universities should rely more on online learning? Why or why not?", "seconds": 45, "tip": "Move from your own experience to a broader view: who benefits, and who might not?"}
+    ],
+    "samples": [
+      {
+        "item_id": "q3",
+        "level": 5,
+        "text": "Honestly, I think it depends on what you're trying to do. For reading something long and complex, like a textbook chapter, I definitely learn better from paper. I can underline things, write notes in the margin, and I'm not tempted to check messages. But for quick reference or for practice, screens are better. For example, language apps give me instant feedback that a book can't. So my view is that printed books are better for deep reading, while screens work well for practice.",
+        "commentary": "A direct answer with a clear, balanced position; two reasons with specific details; a contrasting example; and a short summary. Natural connectors ('Honestly', 'But', 'So'). Fits comfortably in 45 seconds at a steady pace."
+      },
+      {
+        "item_id": "q3",
+        "level": 3,
+        "text": "I think books is better. Because when I use the screen, I am tired, my eyes are tired. And phone has many notification. So, books is better for study. But screen is also convenient, yes.",
+        "commentary": "Answers the question with a relevant reason, but ideas are short and not developed with an example. Repeated grammar errors ('books is', 'many notification') and a loose ending reduce clarity. Pauses and fragments would likely be frequent."
+      }
+    ]
+  }
+]

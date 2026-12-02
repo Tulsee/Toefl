@@ -1,0 +1,22 @@
+# Learner data (answers, recordings, database) never goes into Git
+data/
+
+# Generated audio and local model files
+content/packs/*/audio/
+models/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Web
+node_modules/
+apps/web/dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

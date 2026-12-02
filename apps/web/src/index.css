@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Section colours: one hue per skill, used consistently across the product */
+  --color-reading-50: #eff6ff;
+  --color-reading-100: #dbeafe;
+  --color-reading-200: #bfdbfe;
+  --color-reading-300: #93c5fd;
+  --color-reading-500: #3b82f6;
+  --color-reading-600: #2563eb;
+  --color-reading-700: #1d4ed8;
+
+  --color-listening-50: #f5f3ff;
+  --color-listening-100: #ede9fe;
+  --color-listening-200: #ddd6fe;
+  --color-listening-300: #c4b5fd;
+  --color-listening-500: #8b5cf6;
+  --color-listening-600: #7c3aed;
+  --color-listening-700: #6d28d9;
+
+  --color-writing-50: #fff7ed;
+  --color-writing-100: #ffedd5;
+  --color-writing-200: #fed7aa;
+  --color-writing-300: #fdba74;
+  --color-writing-500: #f97316;
+  --color-writing-600: #ea580c;
+  --color-writing-700: #c2410c;
+
+  --color-speaking-50: #ecfdf5;
+  --color-speaking-100: #d1fae5;
+  --color-speaking-200: #a7f3d0;
+  --color-speaking-300: #6ee7b7;
+  --color-speaking-500: #10b981;
+  --color-speaking-600: #059669;
+  --color-speaking-700: #047857;
+
+  --animate-eq: eq 0.9s ease-in-out infinite;
+  --animate-fade-in: fade-in 0.25s ease-out both;
+  --animate-pulse-ring: pulse-ring 1.6s ease-out infinite;
+
+  @keyframes eq {
+    0%, 100% { transform: scaleY(0.35); }
+    50% { transform: scaleY(1); }
+  }
+  @keyframes fade-in {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes pulse-ring {
+    0% { box-shadow: 0 0 0 0 rgb(225 29 72 / 0.45); }
+    100% { box-shadow: 0 0 0 14px rgb(225 29 72 / 0); }
+  }
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+  body {
+    @apply bg-slate-50 text-slate-900;
+  }
+  ::selection {
+    @apply bg-indigo-200/70;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-indigo-500;
+  }
+}
+
+/* Long-form lesson typography */
+.prose-lesson {
+  @apply text-[16.5px] leading-8 text-slate-700;
+}
+.prose-lesson h1 {
+  @apply hidden;
+}
+.prose-lesson h2 {
+  @apply mt-10 mb-3 text-xl font-semibold tracking-tight text-slate-900;
+}
+.prose-lesson h3 {
+  @apply mt-7 mb-2 text-base font-semibold text-slate-900;
+}
+.prose-lesson p {
+  @apply my-4;
+}
+.prose-lesson ul {
+  @apply my-4 list-disc space-y-1.5 pl-6 marker:text-slate-400;
+}
+.prose-lesson ol {
+  @apply my-4 list-decimal space-y-1.5 pl-6 marker:text-slate-400;
+}
+.prose-lesson strong {
+  @apply font-semibold text-slate-900;
+}
+.prose-lesson blockquote {
+  @apply my-6 rounded-xl border-l-4 border-indigo-400 bg-indigo-50/60 px-5 py-3 text-slate-700;
+}
+.prose-lesson blockquote p {
+  @apply my-1;
+}
+.prose-lesson code {
+  @apply rounded bg-slate-100 px-1.5 py-0.5 text-[0.9em] text-slate-800;
+}
+.prose-lesson table {
+  @apply my-6 w-full border-separate border-spacing-0 overflow-hidden rounded-xl text-sm ring-1 ring-slate-200;
+}
+.prose-lesson th {
+  @apply bg-slate-50 px-4 py-2.5 text-left font-semibold text-slate-900;
+}
+.prose-lesson td {
+  @apply border-t border-slate-200 px-4 py-2.5 align-top;
+}
+.prose-lesson a {
+  @apply font-medium text-indigo-600 underline decoration-indigo-300 underline-offset-2 hover:decoration-indigo-600;
+}

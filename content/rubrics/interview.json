@@ -1,0 +1,15 @@
+{
+  "id": "interview",
+  "title": "Take an Interview: practice rubric",
+  "scale": 5,
+  "how_to_judge": "Listen to your recording once without stopping. First ask: did I answer the question directly and develop it? Then judge delivery (pace, pauses, clarity) and language. If parts are hard to understand, the answer cannot score above 3. Pronunciation and intelligibility can only be judged by listening, not from a transcript.",
+  "dimensions": ["Relevance and directness", "Development", "Fluency and intelligibility", "Grammar and vocabulary"],
+  "levels": [
+    {"score": 5, "label": "Fully successful", "descriptor": "Answers directly and develops the answer with reasons or examples. Speech is clear and flows naturally with only brief pauses. Grammar and vocabulary are accurate and varied."},
+    {"score": 4, "label": "Successful", "descriptor": "A relevant, developed answer with minor gaps. Generally clear, with some hesitation. Some errors that do not affect meaning."},
+    {"score": 3, "label": "Partly successful", "descriptor": "Answers the question but with limited development. Pauses, repetition or unclear sounds sometimes make listening harder. Errors are noticeable and range is limited."},
+    {"score": 2, "label": "Limited", "descriptor": "Only partly relevant or very short. Frequent pauses or unclear speech. Errors often obscure meaning."},
+    {"score": 1, "label": "Very limited", "descriptor": "Very little relevant speech, or mostly hard to understand."},
+    {"score": 0, "label": "No response", "descriptor": "No speech, or speech unrelated to the question."}
+  ]
+}

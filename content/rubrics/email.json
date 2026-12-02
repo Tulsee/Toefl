@@ -1,0 +1,15 @@
+{
+  "id": "email",
+  "title": "Write an Email: practice rubric",
+  "scale": 5,
+  "how_to_judge": "Read the whole email first. Start with task completion: an email that misses a required point cannot score above 3, however good the language is. Then use organization, tone and language to choose between neighbouring levels. Pick the level that fits best overall; do not average the dimensions.",
+  "dimensions": ["Task completion", "Organization", "Tone and register", "Language accuracy and range"],
+  "levels": [
+    {"score": 5, "label": "Fully successful", "descriptor": "Every requirement is addressed with relevant, specific detail. Ideas are clearly organized and connected. The tone suits the reader and purpose throughout. Language is varied and precise; any errors are minor and do not distract."},
+    {"score": 4, "label": "Successful", "descriptor": "Every requirement is addressed, though one may be less developed. Organization is clear and the tone is appropriate. Some errors or imprecise word choices, but the meaning is always clear."},
+    {"score": 3, "label": "Partly successful", "descriptor": "Most requirements are addressed, or all are addressed only briefly. Organization is generally clear but may be uneven. The tone is mostly appropriate. Errors are noticeable and sometimes slow the reader down."},
+    {"score": 2, "label": "Limited", "descriptor": "Only some requirements are addressed, or the ideas are hard to follow. The tone may be wrong for the reader. Frequent errors often obscure meaning."},
+    {"score": 1, "label": "Very limited", "descriptor": "Little relevant content: very short, mostly copied from the prompt, or largely hard to understand."},
+    {"score": 0, "label": "No response", "descriptor": "Blank, not in English, or unrelated to the task."}
+  ]
+}

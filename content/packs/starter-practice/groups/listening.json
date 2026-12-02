@@ -1,0 +1,344 @@
+[
+  {
+    "id": "ls-cr-001",
+    "task": "choose_response",
+    "title": "The quiz moved",
+    "topic": "Campus life",
+    "level": "B2",
+    "subskills": ["intent"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "setting": "A student speaks to a classmate after class.",
+      "lines": [{"speaker": "Classmate", "voice": "female", "text": "I can't believe the professor moved the quiz to tomorrow."}]
+    },
+    "items": [{
+      "id": "q1",
+      "prompt": "Choose the best response.",
+      "options": [
+        {"id": "a", "text": "I know. I'd better start reviewing tonight."},
+        {"id": "b", "text": "Yes, the quiz was really easy last week."},
+        {"id": "c", "text": "She moved to a new office downstairs."},
+        {"id": "d", "text": "Tomorrow I'm moving into a new apartment."}
+      ],
+      "answer": "a",
+      "explanation": "The speaker is surprised and worried that the quiz is now sooner. The best reply shares the concern and responds to the new date.",
+      "option_notes": {
+        "b": "Talks about a past quiz, not the change.",
+        "c": "Uses 'moved' with a different meaning (changing location).",
+        "d": "Repeats 'tomorrow' and 'move' but ignores the topic."
+      },
+      "evidence": ["moved the quiz to tomorrow"],
+      "subskill": "intent"
+    }]
+  },
+  {
+    "id": "ls-cr-002",
+    "revision": 2,
+    "task": "choose_response",
+    "title": "Holding the door",
+    "topic": "Everyday situations",
+    "level": "B2",
+    "subskills": ["indirect_requests"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "setting": "In a campus office building.",
+      "lines": [{"speaker": "Staff member", "voice": "male", "text": "Would you mind holding the door for a second? My hands are full."}]
+    },
+    "items": [{
+      "id": "q1",
+      "prompt": "Choose the best response.",
+      "options": [
+        {"id": "a", "text": "Of course. I'll hold it for you."},
+        {"id": "b", "text": "Yes, I'm waiting for someone."},
+        {"id": "c", "text": "The door is on your left."},
+        {"id": "d", "text": "I don't mind if you're busy."}
+      ],
+      "answer": "a",
+      "explanation": "'Would you mind holding the door?' asks the listener to help. 'Of course. I'll hold it for you' accepts the request and makes the action clear.",
+      "option_notes": {
+        "b": "Explains why the listener is waiting and leaves the request unanswered.",
+        "c": "Gives directions instead of responding to the request.",
+        "d": "Misunderstands who is busy and what is being asked."
+      },
+      "evidence": ["Would you mind holding the door for a second?"],
+      "subskill": "indirect_requests"
+    }]
+  },
+  {
+    "id": "ls-cr-003",
+    "task": "choose_response",
+    "title": "Where to study",
+    "topic": "Campus life",
+    "level": "B2",
+    "subskills": ["conversational_function"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "setting": "Two students are planning a study session.",
+      "lines": [{"speaker": "Student", "voice": "female", "text": "Why don't we meet at the café instead of the library?"}]
+    },
+    "items": [{
+      "id": "q1",
+      "prompt": "Choose the best response.",
+      "options": [
+        {"id": "a", "text": "Sure, it's much quieter at the library."},
+        {"id": "b", "text": "Good idea. We can talk there without bothering anyone."},
+        {"id": "c", "text": "Because the library closes early."},
+        {"id": "d", "text": "I didn't meet anyone at the café."}
+      ],
+      "answer": "b",
+      "explanation": "'Why don't we…?' is a suggestion, not a real question about reasons. The best reply accepts it and gives a reason that suits a café.",
+      "option_notes": {
+        "a": "Agrees ('Sure') and then gives a reason that supports the library, which is contradictory.",
+        "c": "Treats the suggestion as a genuine 'why' question.",
+        "d": "Repeats words from the prompt without answering it."
+      },
+      "evidence": ["Why don't we meet at the café instead of the library?"],
+      "subskill": "conversational_function"
+    }]
+  },
+  {
+    "id": "ls-cr-004",
+    "task": "choose_response",
+    "title": "Feedback on an essay",
+    "topic": "Academic life",
+    "level": "C1",
+    "subskills": ["intent", "register"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "setting": "A teaching assistant speaks to a student.",
+      "lines": [{"speaker": "Teaching assistant", "voice": "male", "text": "Your essay has some strong ideas, but the conclusion feels a bit rushed."}]
+    },
+    "items": [{
+      "id": "q1",
+      "prompt": "Choose the best response.",
+      "options": [
+        {"id": "a", "text": "Thanks. I'll spend more time developing it."},
+        {"id": "b", "text": "I wrote the introduction first."},
+        {"id": "c", "text": "Yes, I was in a rush to get to class."},
+        {"id": "d", "text": "So the ideas weren't strong enough?"}
+      ],
+      "answer": "a",
+      "explanation": "The TA praises the ideas and criticizes the conclusion. A good reply accepts the advice and says how the student will improve that part.",
+      "option_notes": {
+        "b": "Not related to the feedback.",
+        "c": "Takes 'rushed' literally (being late) instead of meaning 'not developed enough'.",
+        "d": "Contradicts what the TA said: the ideas were called strong."
+      },
+      "evidence": ["the conclusion feels a bit rushed"],
+      "subskill": "intent"
+    }]
+  },
+  {
+    "id": "ls-cv-001",
+    "task": "conversation",
+    "title": "A scheduling conflict",
+    "topic": "Campus life",
+    "level": "B2",
+    "subskills": ["problem_solution", "inferred_meaning", "next_steps"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "setting": "Listen to a conversation between a student and her academic advisor.",
+      "lines": [
+        {"speaker": "Advisor", "voice": "male", "text": "Hi, Dana. Come in. You said in your email that you wanted to talk about your schedule?"},
+        {"speaker": "Dana", "voice": "female", "text": "Yes. I'm registered for Statistics 200 next term, but it meets at the same time as my lab for Marine Biology. I didn't notice until this morning."},
+        {"speaker": "Advisor", "voice": "male", "text": "Ah, that happens a lot with the new timetable. Is the lab required for your major?"},
+        {"speaker": "Dana", "voice": "female", "text": "It is, and it's only offered in the spring. Statistics has another section in the evening, but it's full."},
+        {"speaker": "Advisor", "voice": "male", "text": "Okay. Here's what I'd suggest. Put yourself on the waiting list for the evening section today. People usually drop in the first week. And send a short email to the statistics instructor explaining the conflict. Instructors can sometimes add one or two extra students."},
+        {"speaker": "Dana", "voice": "female", "text": "Should I drop the morning section now, then?"},
+        {"speaker": "Advisor", "voice": "male", "text": "No. Keep it until you have a confirmed place in the evening section. Otherwise you might end up with neither."},
+        {"speaker": "Dana", "voice": "female", "text": "That makes sense. I'll do both this afternoon."}
+      ]
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "What is the student's problem?",
+        "options": [
+          {"id": "a", "text": "Two of her classes are scheduled at the same time."},
+          {"id": "b", "text": "She failed a statistics exam."},
+          {"id": "c", "text": "Her marine biology lab was cancelled."},
+          {"id": "d", "text": "She missed the registration deadline."}
+        ],
+        "answer": "a",
+        "explanation": "Dana explains that Statistics 200 meets at the same time as her required lab.",
+        "option_notes": {"c": "The lab is still offered. It is only in the spring, which is why she cannot move it."},
+        "evidence": ["it meets at the same time as my lab for Marine Biology"],
+        "subskill": "problem_solution"
+      },
+      {
+        "id": "q2",
+        "prompt": "Why does the advisor tell the student not to drop the morning section yet?",
+        "options": [
+          {"id": "a", "text": "The morning section is easier."},
+          {"id": "b", "text": "She might lose her place in statistics entirely."},
+          {"id": "c", "text": "The lab may move to the evening."},
+          {"id": "d", "text": "Dropping a class costs money."}
+        ],
+        "answer": "b",
+        "explanation": "If she drops the morning section before getting into the evening one, she 'might end up with neither', with no statistics class at all.",
+        "option_notes": {},
+        "evidence": ["Keep it until you have a confirmed place in the evening section.", "Otherwise you might end up with neither."],
+        "subskill": "inferred_meaning"
+      },
+      {
+        "id": "q3",
+        "prompt": "What will the student probably do next?",
+        "options": [
+          {"id": "a", "text": "Change her major"},
+          {"id": "b", "text": "Join a waiting list and contact the instructor"},
+          {"id": "c", "text": "Take statistics in the summer"},
+          {"id": "d", "text": "Ask the lab instructor to move the lab"}
+        ],
+        "answer": "b",
+        "explanation": "The advisor suggests two actions (waiting list, email to the instructor) and Dana says she will do both this afternoon.",
+        "option_notes": {},
+        "evidence": ["Put yourself on the waiting list for the evening section today.", "I'll do both this afternoon."],
+        "subskill": "next_steps"
+      }
+    ]
+  },
+  {
+    "id": "ls-an-001",
+    "task": "announcement",
+    "title": "Field trip details",
+    "topic": "Academic life",
+    "level": "B2",
+    "subskills": ["logistics", "required_action", "exceptions"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "setting": "Listen to an announcement at the start of a class.",
+      "lines": [
+        {"speaker": "Professor", "voice": "female", "text": "Before we begin, a quick announcement about next week's field trip to the river research station. The bus will leave from the parking lot behind the science building at seven thirty, not at eight as it says on the syllabus."},
+        {"speaker": "Professor", "voice": "female", "text": "Please bring waterproof boots. The station can lend you gloves and sample jars, but they don't have boots in every size."},
+        {"speaker": "Professor", "voice": "female", "text": "If you have a class conflict that morning, email me by Friday and I'll arrange an alternative assignment. Oh, and lunch is provided, so you don't need to pack anything except water."}
+      ]
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "What change does the professor announce?",
+        "options": [
+          {"id": "a", "text": "The trip will take place on a different day."},
+          {"id": "b", "text": "The bus will leave earlier than planned."},
+          {"id": "c", "text": "The trip will start from the research station."},
+          {"id": "d", "text": "Students must pay for lunch."}
+        ],
+        "answer": "b",
+        "explanation": "The bus leaves at seven thirty, 'not at eight as it says on the syllabus', which is earlier than planned.",
+        "option_notes": {"d": "Lunch is provided."},
+        "evidence": ["at seven thirty, not at eight as it says on the syllabus"],
+        "subskill": "logistics"
+      },
+      {
+        "id": "q2",
+        "prompt": "What must students bring?",
+        "options": [
+          {"id": "a", "text": "Gloves"},
+          {"id": "b", "text": "Sample jars"},
+          {"id": "c", "text": "Waterproof boots"},
+          {"id": "d", "text": "Lunch"}
+        ],
+        "answer": "c",
+        "explanation": "Students are asked to bring waterproof boots because the station may not have their size.",
+        "option_notes": {"a": "The station can lend gloves.", "b": "The station can lend sample jars.", "d": "Lunch is provided."},
+        "evidence": ["Please bring waterproof boots."],
+        "subskill": "required_action"
+      },
+      {
+        "id": "q3",
+        "prompt": "What should a student with a class conflict do?",
+        "options": [
+          {"id": "a", "text": "Email the professor by Friday"},
+          {"id": "b", "text": "Take a later bus"},
+          {"id": "c", "text": "Visit the station on another day"},
+          {"id": "d", "text": "Speak to the other instructor"}
+        ],
+        "answer": "a",
+        "explanation": "The professor says to email her by Friday so she can arrange an alternative assignment.",
+        "option_notes": {},
+        "evidence": ["email me by Friday and I'll arrange an alternative assignment"],
+        "subskill": "exceptions"
+      }
+    ]
+  },
+  {
+    "id": "ls-at-001",
+    "task": "academic_talk",
+    "title": "Why leaves change color",
+    "topic": "Botany",
+    "level": "C1",
+    "subskills": ["gist", "supporting_examples", "implied_meaning"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "setting": "Listen to part of a talk in a botany class.",
+      "lines": [
+        {"speaker": "Professor", "voice": "male", "text": "Today I want to answer a question that sounds simple: why do leaves change color in autumn? Most people assume that trees produce new red and yellow pigments as the weather turns cold. That's only partly true."},
+        {"speaker": "Professor", "voice": "male", "text": "During the growing season, leaves are full of chlorophyll, the green pigment that captures light for photosynthesis. But leaves also contain yellow and orange pigments called carotenoids. We just don't see them in summer, because there's so much chlorophyll that it masks them."},
+        {"speaker": "Professor", "voice": "male", "text": "As the days get shorter in autumn, the tree stops making new chlorophyll and starts breaking down what's there, partly to recover valuable nutrients before the leaf falls. As the green fades, the carotenoids that were present all along become visible. So the yellows aren't new at all. They're revealed."},
+        {"speaker": "Professor", "voice": "male", "text": "Reds and purples are a different story. Those come from pigments called anthocyanins, which many trees actively produce in autumn. Researchers are still debating exactly why a tree would spend energy making pigments in leaves it's about to drop. One leading idea is that anthocyanins act like a sunscreen, protecting the leaf while the tree pulls nutrients out of it."}
+      ]
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "What is the talk mainly about?",
+        "options": [
+          {"id": "a", "text": "How trees prepare their roots for winter"},
+          {"id": "b", "text": "Why leaves show different colors in autumn"},
+          {"id": "c", "text": "How chlorophyll captures sunlight"},
+          {"id": "d", "text": "Why some trees keep their leaves all year"}
+        ],
+        "answer": "b",
+        "explanation": "The professor opens by stating the question of the talk and then explains yellows and reds in turn.",
+        "option_notes": {"c": "Chlorophyll is mentioned as background, not as the main topic."},
+        "evidence": ["why do leaves change color in autumn?"],
+        "subskill": "gist"
+      },
+      {
+        "id": "q2",
+        "prompt": "According to the professor, why do yellow colors appear in autumn?",
+        "options": [
+          {"id": "a", "text": "Trees produce yellow pigments when it gets cold."},
+          {"id": "b", "text": "Yellow pigments are revealed when chlorophyll breaks down."},
+          {"id": "c", "text": "Sunlight turns chlorophyll yellow."},
+          {"id": "d", "text": "Yellow pigments move into the leaves from the branches."}
+        ],
+        "answer": "b",
+        "explanation": "Carotenoids are present all summer but hidden by chlorophyll. When the chlorophyll breaks down, they become visible.",
+        "option_notes": {"a": "This is the common belief the professor corrects for yellows."},
+        "evidence": ["As the green fades, the carotenoids that were present all along become visible."],
+        "subskill": "supporting_examples"
+      },
+      {
+        "id": "q3",
+        "prompt": "What does the professor imply when he says, 'That's only partly true'?",
+        "options": [
+          {"id": "a", "text": "The common belief explains some colors but not others."},
+          {"id": "b", "text": "Trees never produce new pigments in autumn."},
+          {"id": "c", "text": "Scientists have proved the common belief completely wrong."},
+          {"id": "d", "text": "Cold weather has no effect on leaves."}
+        ],
+        "answer": "a",
+        "explanation": "Yellows are revealed rather than produced, but reds really are produced in autumn. So the belief that trees make new colors is right for reds and wrong for yellows.",
+        "option_notes": {"b": "Contradicted: trees 'actively produce' anthocyanins in autumn."},
+        "evidence": ["That's only partly true.", "Reds and purples are a different story."],
+        "subskill": "implied_meaning"
+      },
+      {
+        "id": "q4",
+        "prompt": "What explanation for anthocyanins does the professor mention?",
+        "options": [
+          {"id": "a", "text": "They attract animals that spread seeds."},
+          {"id": "b", "text": "They protect the leaf from light while nutrients are recovered."},
+          {"id": "c", "text": "They help leaves fall faster."},
+          {"id": "d", "text": "They store energy for the next spring."}
+        ],
+        "answer": "b",
+        "explanation": "The leading idea mentioned is that anthocyanins act like a sunscreen while the tree pulls nutrients out of the leaf.",
+        "option_notes": {},
+        "evidence": ["anthocyanins act like a sunscreen, protecting the leaf while the tree pulls nutrients out of it"],
+        "subskill": "supporting_examples"
+      }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "id": "starter-practice",
+  "title": "Starter practice pack",
+  "version": "0.1.0",
+  "profile": "2026-01-21",
+  "created": "2026-12-02",
+  "description": "Original practice groups covering all 12 task types. AI-assisted drafts that passed automated checks; human editorial review pending.",
+  "license": "Original content. All rights reserved by the project owner.",
+  "files": ["groups/reading.json", "groups/listening.json", "groups/writing.json", "groups/speaking.json"]
+}

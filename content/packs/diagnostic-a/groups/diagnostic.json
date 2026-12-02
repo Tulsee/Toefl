@@ -1,0 +1,600 @@
+[
+  {
+    "id": "dx-rd-cw-01",
+    "task": "complete_words",
+    "title": "How glaciers move",
+    "topic": "Earth science",
+    "level": "B2",
+    "subskills": ["word_forms", "spelling", "context_clues"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "text": "Glaciers form in places where more snow falls in winter than melts in summer. Over many years, the snow is com[pressed] into dense ice. When the ice bec[omes] thick enough, its own wei[ght] causes it to flow slowly downhill. As a gla[cier] moves, it picks up rocks and sc[rapes] the ground beneath it. This pro[cess] can carve deep valleys with ste[ep] sides. When the climate war[ms], glaciers may retreat and le[ave] behind piles of rock called mor[aines]."
+    },
+    "explanations": [
+      "Passive voice: 'is compressed' = is pressed together by the weight above.",
+      "Singular subject 'the ice' + present simple: becomes.",
+      "'Its own weight' is a fixed phrase for the force of something heavy.",
+      "'A ___ moves' needs the noun the passage is about: glacier.",
+      "Parallel with 'picks up': both verbs take -s after 'it'. Scrapes.",
+      "'This process' refers back to picking up rocks and scraping the ground.",
+      "An adjective describing valley sides: steep.",
+      "Singular subject 'the climate' + present simple: warms.",
+      "'Leave behind' = to go away and not take something with you.",
+      "Plural technical noun, defined by the phrase 'piles of rock called…': moraines."
+    ]
+  },
+  {
+    "id": "dx-rd-dl-01",
+    "task": "daily_life",
+    "title": "Room inspection email",
+    "topic": "Campus life",
+    "level": "B2",
+    "subskills": ["required_action", "detail"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "format": "email",
+      "heading": "From: Campus Housing Office | Subject: Room inspections next week",
+      "text": "Dear Resident,\n\nAnnual room inspections for Fairview Hall will take place on Tuesday, October 14, between 9:00 a.m. and 3:00 p.m. You do not need to be present. Staff will check smoke detectors, windows, and heaters, and will report any damage.\n\nPlease make sure the area around your heater is clear so it can be inspected. Rooms in which inspectors cannot reach the heater will need a second visit, which may be scheduled on short notice.\n\nIf you have a maintenance problem you would like the inspectors to look at, submit a request through the housing portal by Monday.\n\nCampus Housing Office"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "What are residents asked to do before the inspection?",
+        "options": [
+          {"id": "a", "text": "Be in their room on Tuesday"},
+          {"id": "b", "text": "Clear the space around their heater"},
+          {"id": "c", "text": "Replace the batteries in their smoke detectors"},
+          {"id": "d", "text": "Report damage to the housing office"}
+        ],
+        "answer": "b",
+        "explanation": "The email asks residents to make sure the area around the heater is clear so it can be inspected.",
+        "option_notes": {"a": "Residents 'do not need to be present'.", "d": "Staff will report damage themselves."},
+        "evidence": ["Please make sure the area around your heater is clear"],
+        "subskill": "required_action"
+      },
+      {
+        "id": "q2",
+        "prompt": "What will happen if inspectors cannot reach a heater?",
+        "options": [
+          {"id": "a", "text": "The resident will pay a fine."},
+          {"id": "b", "text": "The heater will be replaced."},
+          {"id": "c", "text": "Another inspection visit will be needed."},
+          {"id": "d", "text": "The resident will be moved to a new room."}
+        ],
+        "answer": "c",
+        "explanation": "Rooms where the heater cannot be reached 'will need a second visit'.",
+        "option_notes": {},
+        "evidence": ["will need a second visit"],
+        "subskill": "detail"
+      }
+    ]
+  },
+  {
+    "id": "dx-rd-ac-01",
+    "task": "academic_passage",
+    "title": "Why Bridges Have Gaps",
+    "topic": "Engineering",
+    "level": "B2",
+    "subskills": ["main_idea", "vocabulary", "detail"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "format": "article",
+      "heading": "Why Bridges Have Gaps",
+      "text": "If you walk across a long bridge, you may notice metal plates with teeth that fit together like the fingers of two hands. These are expansion joints, and without them many bridges would crack.\n\nMost materials expand when they are heated and contract when they cool. The change in size is small for any single piece of material, but across the length of a long steel or concrete bridge it can add up to many centimeters between a cold winter night and a hot summer afternoon. If the ends of the bridge were fixed firmly in place, this movement would create enormous stresses inside the structure.\n\nExpansion joints solve the problem by leaving deliberate gaps that open and close as the temperature changes. The interlocking plates allow cars to cross smoothly while the gap beneath them changes width. Engineers calculate the size of each joint from the length of the bridge, the materials used, and the range of temperatures expected at the site."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "What is the purpose of expansion joints?",
+        "options": [
+          {"id": "a", "text": "To allow a bridge to change length without damage"},
+          {"id": "b", "text": "To make bridges lighter"},
+          {"id": "c", "text": "To help water drain from the road"},
+          {"id": "d", "text": "To connect two different bridges"}
+        ],
+        "answer": "a",
+        "explanation": "The joints leave gaps that open and close with temperature, so the bridge can expand and contract instead of cracking.",
+        "option_notes": {},
+        "evidence": ["leaving deliberate gaps that open and close as the temperature changes", "without them many bridges would crack"],
+        "subskill": "main_idea"
+      },
+      {
+        "id": "q2",
+        "prompt": "The phrase 'add up to' in paragraph 2 is closest in meaning to",
+        "options": [
+          {"id": "a", "text": "reach a total of"},
+          {"id": "b", "text": "be divided into"},
+          {"id": "c", "text": "be removed by"},
+          {"id": "d", "text": "begin with"}
+        ],
+        "answer": "a",
+        "explanation": "Small changes across a long bridge combine to reach a total of many centimeters.",
+        "option_notes": {},
+        "evidence": ["it can add up to many centimeters"],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "Which of the following do engineers consider when deciding the size of a joint?",
+        "options": [
+          {"id": "a", "text": "The number of cars that cross each day"},
+          {"id": "b", "text": "The range of temperatures at the site"},
+          {"id": "c", "text": "The color of the steel"},
+          {"id": "d", "text": "The age of the bridge's designers"}
+        ],
+        "answer": "b",
+        "explanation": "The last sentence lists length, materials and 'the range of temperatures expected at the site'.",
+        "option_notes": {"a": "Cars are mentioned only as crossing smoothly, not as a factor in the calculation."},
+        "evidence": ["the range of temperatures expected at the site"],
+        "subskill": "detail"
+      }
+    ]
+  },
+  {
+    "id": "dx-rd-ac-02",
+    "task": "academic_passage",
+    "title": "Sleep and Memory",
+    "topic": "Psychology",
+    "level": "C1",
+    "subskills": ["detail", "rhetorical_purpose", "inference"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "format": "article",
+      "heading": "Sleep and Memory",
+      "text": "For much of the twentieth century, sleep was widely regarded as a passive state, a period in which the brain simply rested. Research over the past few decades has overturned that view. Sleep, it now appears, plays an active role in strengthening and organizing memories.\n\nOne influential line of evidence comes from experiments in which people learn a task, such as a sequence of finger movements or a list of word pairs, and are then tested after a period of either sleep or wakefulness. In many such studies, participants who slept performed better than those who remained awake for the same length of time, even though the sleepers had received no further practice.\n\nResearchers have proposed that during certain stages of sleep the brain 'replays' patterns of activity associated with recent experiences. Studies in rats, for instance, have recorded neurons in the hippocampus, a region important for forming memories, firing during sleep in sequences resembling those observed while the animals explored a maze earlier in the day. This replay is thought to help transfer information into longer-lasting storage.\n\nNot every question has been settled. Scientists continue to debate which memories benefit most and how different sleep stages contribute. Nevertheless, the findings have practical implications: students who sacrifice sleep to study late into the night may be undermining the very learning they are trying to secure."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "Which view of sleep does the author say has been 'overturned'?",
+        "options": [
+          {"id": "a", "text": "That sleep is a time when the brain is inactive"},
+          {"id": "b", "text": "That sleep helps memory"},
+          {"id": "c", "text": "That rats dream about mazes"},
+          {"id": "d", "text": "That students need less sleep than adults"}
+        ],
+        "answer": "a",
+        "explanation": "The overturned view is that sleep was 'a passive state' in which the brain 'simply rested'.",
+        "option_notes": {"b": "This is the newer view that replaced the old one."},
+        "evidence": ["sleep was widely regarded as a passive state"],
+        "subskill": "detail"
+      },
+      {
+        "id": "q2",
+        "prompt": "Why does the author mention experiments with rats in paragraph 3?",
+        "options": [
+          {"id": "a", "text": "To support the idea that the brain replays recent experiences during sleep"},
+          {"id": "b", "text": "To show that rats learn mazes faster than humans"},
+          {"id": "c", "text": "To argue that animal research is unreliable"},
+          {"id": "d", "text": "To explain why the hippocampus is damaged by lack of sleep"}
+        ],
+        "answer": "a",
+        "explanation": "The rat studies are introduced with 'for instance' as evidence for replay: neurons fire during sleep in the same sequences as during the maze.",
+        "option_notes": {"d": "Damage to the hippocampus is never mentioned."},
+        "evidence": ["firing during sleep in sequences resembling those observed while the animals explored a maze"],
+        "subskill": "rhetorical_purpose"
+      },
+      {
+        "id": "q3",
+        "prompt": "What can be inferred from paragraph 4?",
+        "options": [
+          {"id": "a", "text": "Staying up late to study may work against the goal of learning."},
+          {"id": "b", "text": "Scientists agree on how every sleep stage works."},
+          {"id": "c", "text": "Only some students benefit from sleep."},
+          {"id": "d", "text": "Sleep is more important than studying."}
+        ],
+        "answer": "a",
+        "explanation": "Sacrificing sleep 'may be undermining the very learning' students want, so late-night study can be counterproductive.",
+        "option_notes": {
+          "b": "The paragraph says scientists 'continue to debate'.",
+          "d": "The author does not rank them; the point is that losing sleep can weaken what studying achieves."
+        },
+        "evidence": ["may be undermining the very learning they are trying to secure"],
+        "subskill": "inference"
+      }
+    ]
+  },
+  {
+    "id": "dx-ls-cr-01",
+    "task": "choose_response",
+    "title": "A difficult lecture",
+    "topic": "Academic life",
+    "level": "B2",
+    "subskills": ["intent"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "setting": "Two students are leaving a lecture hall.",
+      "lines": [{"speaker": "Student", "voice": "male", "text": "That lecture went way over my head."}]
+    },
+    "items": [{
+      "id": "q1",
+      "prompt": "Choose the best response.",
+      "options": [
+        {"id": "a", "text": "Same here. Want to go over the notes together?"},
+        {"id": "b", "text": "Yes, the ceiling in that room is really high."},
+        {"id": "c", "text": "I sat in the front row, too."},
+        {"id": "d", "text": "It went on for about an hour."}
+      ],
+      "answer": "a",
+      "explanation": "'Went over my head' means it was too difficult to understand. The best reply agrees and offers help.",
+      "option_notes": {"b": "Takes 'over my head' literally.", "d": "Confuses difficulty with length."},
+      "evidence": ["That lecture went way over my head."],
+      "subskill": "intent"
+    }]
+  },
+  {
+    "id": "dx-ls-cr-02",
+    "task": "choose_response",
+    "title": "The printer",
+    "topic": "Campus life",
+    "level": "B2",
+    "subskills": ["intent", "register"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "setting": "At the information desk of a student center.",
+      "lines": [{"speaker": "Staff member", "voice": "female", "text": "I'm afraid the printer on this floor is out of order."}]
+    },
+    "items": [{
+      "id": "q1",
+      "prompt": "Choose the best response.",
+      "options": [
+        {"id": "a", "text": "Is there another one I could use?"},
+        {"id": "b", "text": "Then please put it back in order."},
+        {"id": "c", "text": "Don't be afraid. I can wait."},
+        {"id": "d", "text": "I printed it yesterday."}
+      ],
+      "answer": "a",
+      "explanation": "'Out of order' means broken, and 'I'm afraid' is a polite way to give bad news. The natural reply asks for an alternative.",
+      "option_notes": {"b": "Misreads 'out of order'.", "c": "Takes 'I'm afraid' literally."},
+      "evidence": ["the printer on this floor is out of order"],
+      "subskill": "intent"
+    }]
+  },
+  {
+    "id": "dx-ls-cr-03",
+    "task": "choose_response",
+    "title": "Narrowing a topic",
+    "topic": "Academic life",
+    "level": "C1",
+    "subskills": ["indirect_requests"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "setting": "A professor speaks to a student during office hours.",
+      "lines": [{"speaker": "Professor", "voice": "male", "text": "You might want to narrow down your topic a bit."}]
+    },
+    "items": [{
+      "id": "q1",
+      "prompt": "Choose the best response.",
+      "options": [
+        {"id": "a", "text": "Good point. Maybe I'll focus on just one city."},
+        {"id": "b", "text": "Yes, I want to make it much broader."},
+        {"id": "c", "text": "The topic was assigned last week."},
+        {"id": "d", "text": "I narrowly missed the deadline."}
+      ],
+      "answer": "a",
+      "explanation": "'You might want to…' is polite advice. Narrowing a topic means making it more specific, and the reply does exactly that.",
+      "option_notes": {"b": "Agrees and then says the opposite.", "d": "Plays on the word 'narrow' with a different meaning."},
+      "evidence": ["You might want to narrow down your topic a bit."],
+      "subskill": "indirect_requests"
+    }]
+  },
+  {
+    "id": "dx-ls-an-01",
+    "task": "announcement",
+    "title": "Late-night dining",
+    "topic": "Campus life",
+    "level": "B2",
+    "subskills": ["purpose", "required_action"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "setting": "Listen to an announcement in a university dining hall.",
+      "lines": [
+        {"speaker": "Manager", "voice": "female", "text": "Attention, students. Starting Monday, the dining hall will offer a new late-night menu from nine to eleven p.m., Sunday through Thursday. Meal plan holders can use one swipe for any late-night meal."},
+        {"speaker": "Manager", "voice": "female", "text": "Because we're trying to reduce waste, please bring your own reusable cup if you'd like coffee or tea. Disposable cups will no longer be available in the evenings. Breakfast hours are not changing."}
+      ]
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "What is the main purpose of the announcement?",
+        "options": [
+          {"id": "a", "text": "To introduce a new evening meal service"},
+          {"id": "b", "text": "To change breakfast hours"},
+          {"id": "c", "text": "To explain meal plan prices"},
+          {"id": "d", "text": "To ask students to recycle"}
+        ],
+        "answer": "a",
+        "explanation": "The announcement is mainly about the new late-night menu. The cup rule is a detail of that service.",
+        "option_notes": {"b": "Breakfast hours 'are not changing'."},
+        "evidence": ["will offer a new late-night menu"],
+        "subskill": "purpose"
+      },
+      {
+        "id": "q2",
+        "prompt": "What are students asked to do?",
+        "options": [
+          {"id": "a", "text": "Pay cash for late meals"},
+          {"id": "b", "text": "Bring their own cup for hot drinks in the evening"},
+          {"id": "c", "text": "Arrive before nine p.m."},
+          {"id": "d", "text": "Return dishes to the kitchen"}
+        ],
+        "answer": "b",
+        "explanation": "To reduce waste, students should bring a reusable cup for coffee or tea; disposable cups will not be available in the evenings.",
+        "option_notes": {"a": "Meal plan holders can use one swipe."},
+        "evidence": ["please bring your own reusable cup"],
+        "subskill": "required_action"
+      }
+    ]
+  },
+  {
+    "id": "dx-ls-cv-01",
+    "task": "conversation",
+    "title": "A checked-out book",
+    "topic": "Campus life",
+    "level": "B2",
+    "subskills": ["problem_solution", "detail"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "setting": "Listen to a conversation between a student and a librarian.",
+      "lines": [
+        {"speaker": "Student", "voice": "male", "text": "Hi, I'm trying to find a book for my history class, but the catalog says it's checked out until next month."},
+        {"speaker": "Librarian", "voice": "female", "text": "Let me look. Yes, it's on loan. But we have an electronic version too. Did you see that in the search results?"},
+        {"speaker": "Student", "voice": "male", "text": "No, I didn't. Can I read it from home?"},
+        {"speaker": "Librarian", "voice": "female", "text": "You can. Just log in with your student account. The only limit is that ten people can use it at once, so during exam weeks you might have to wait a little."},
+        {"speaker": "Student", "voice": "male", "text": "That's fine. My paper isn't due until the end of the month."},
+        {"speaker": "Librarian", "voice": "female", "text": "Then you should be in good shape. And if you'd still like the print copy, I can place a hold so you're next in line when it comes back."},
+        {"speaker": "Student", "voice": "male", "text": "Sure, let's do that too."}
+      ]
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "Why does the student go to the librarian?",
+        "options": [
+          {"id": "a", "text": "He cannot find an available copy of a book."},
+          {"id": "b", "text": "He wants to return a book late."},
+          {"id": "c", "text": "He needs help writing a paper."},
+          {"id": "d", "text": "He forgot his account password."}
+        ],
+        "answer": "a",
+        "explanation": "The book he needs is checked out until next month.",
+        "option_notes": {},
+        "evidence": ["the catalog says it's checked out until next month"],
+        "subskill": "problem_solution"
+      },
+      {
+        "id": "q2",
+        "prompt": "What does the librarian say about the electronic version?",
+        "options": [
+          {"id": "a", "text": "Only a limited number of people can use it at the same time."},
+          {"id": "b", "text": "It can only be read inside the library."},
+          {"id": "c", "text": "It costs extra to access."},
+          {"id": "d", "text": "It will be removed after exams."}
+        ],
+        "answer": "a",
+        "explanation": "Ten people can use it at once, so there may be a wait during busy weeks.",
+        "option_notes": {"b": "He can read it from home with his student account."},
+        "evidence": ["ten people can use it at once"],
+        "subskill": "detail"
+      }
+    ]
+  },
+  {
+    "id": "dx-ls-at-01",
+    "task": "academic_talk",
+    "title": "How bats hunt in the dark",
+    "topic": "Zoology",
+    "level": "C1",
+    "subskills": ["detail", "supporting_examples", "organization"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "setting": "Listen to part of a talk in a biology class.",
+      "lines": [
+        {"speaker": "Professor", "voice": "female", "text": "So, how do bats find insects in complete darkness? Many species use echolocation. A bat produces short, high-pitched calls, most of them far above the range of human hearing, and listens for the echoes that bounce back from objects around it."},
+        {"speaker": "Professor", "voice": "female", "text": "The timing of an echo tells the bat how far away an object is: the longer the delay, the more distant the target. But bats extract much more than distance. Differences in the echo arriving at each ear help the bat work out direction, and subtle changes in the echo's frequency can reveal whether an insect is moving toward or away from it."},
+        {"speaker": "Professor", "voice": "female", "text": "What I find most interesting is how bats adjust their calls during a hunt. When a bat is searching, it calls relatively slowly. As it closes in on an insect, the calls speed up dramatically, ending in what researchers call a feeding buzz, a rapid burst of calls that gives the bat constant updates in the final moments before capture."},
+        {"speaker": "Professor", "voice": "female", "text": "And this isn't a one-sided story. Some moths have evolved ears that can detect bat calls. When they hear a bat approaching, they dive or fly erratically, which makes them much harder to catch."}
+      ]
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "According to the professor, how does a bat judge the distance to an object?",
+        "options": [
+          {"id": "a", "text": "By how long the echo takes to return"},
+          {"id": "b", "text": "By how loud its own call is"},
+          {"id": "c", "text": "By the color of the object"},
+          {"id": "d", "text": "By the number of calls it makes"}
+        ],
+        "answer": "a",
+        "explanation": "The timing of the echo gives distance: the longer the delay, the farther the target.",
+        "option_notes": {},
+        "evidence": ["the longer the delay, the more distant the target"],
+        "subskill": "detail"
+      },
+      {
+        "id": "q2",
+        "prompt": "What is the purpose of the 'feeding buzz'?",
+        "options": [
+          {"id": "a", "text": "To frighten insects into flying away"},
+          {"id": "b", "text": "To get frequent updates as the bat nears its prey"},
+          {"id": "c", "text": "To communicate with other bats"},
+          {"id": "d", "text": "To save energy during a long search"}
+        ],
+        "answer": "b",
+        "explanation": "The rapid burst of calls gives the bat constant updates in the final moments before it catches the insect.",
+        "option_notes": {},
+        "evidence": ["gives the bat constant updates in the final moments before capture"],
+        "subskill": "supporting_examples"
+      },
+      {
+        "id": "q3",
+        "prompt": "Why does the professor mention moths at the end of the talk?",
+        "options": [
+          {"id": "a", "text": "To show that some prey have developed defenses against echolocation"},
+          {"id": "b", "text": "To explain why bats prefer moths to other insects"},
+          {"id": "c", "text": "To compare moth hearing with human hearing"},
+          {"id": "d", "text": "To give an example of another animal that uses echolocation"}
+        ],
+        "answer": "a",
+        "explanation": "'This isn't a one-sided story' signals the prey's side: some moths can hear bat calls and escape.",
+        "option_notes": {"d": "Moths detect bat calls; they do not echolocate."},
+        "evidence": ["Some moths have evolved ears that can detect bat calls."],
+        "subskill": "organization"
+      }
+    ]
+  },
+  {
+    "id": "dx-wr-bs-01",
+    "task": "build_sentence",
+    "title": "A final project",
+    "topic": "Academic life",
+    "level": "B2",
+    "subskills": ["word_order"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {"speaker": "Teaching assistant", "context": "Have you decided on a topic for your final project?", "respondent": "You"},
+    "items": [{
+      "id": "s1",
+      "chunks": [
+        {"id": "c1", "text": "I'm thinking"},
+        {"id": "c2", "text": "about"},
+        {"id": "c3", "text": "comparing"},
+        {"id": "c4", "text": "two local"},
+        {"id": "c5", "text": "water systems"}
+      ],
+      "answers": [["c1", "c2", "c3", "c4", "c5"]],
+      "end": ".",
+      "explanation": "'Think about' + -ing form: 'thinking about comparing'. The adjectives 'two local' come before the noun 'water systems'."
+    }]
+  },
+  {
+    "id": "dx-wr-bs-02",
+    "task": "build_sentence",
+    "title": "Missing the study group",
+    "topic": "Campus life",
+    "level": "B2",
+    "subskills": ["word_order", "clauses"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {"speaker": "Classmate", "context": "Why weren't you at the study group yesterday?", "respondent": "You"},
+    "items": [{
+      "id": "s1",
+      "chunks": [
+        {"id": "c1", "text": "I had to"},
+        {"id": "c2", "text": "stay late"},
+        {"id": "c3", "text": "at work"},
+        {"id": "c4", "text": "to finish"},
+        {"id": "c5", "text": "an order"}
+      ],
+      "answers": [["c1", "c2", "c3", "c4", "c5"], ["c1", "c2", "c4", "c5", "c3"]],
+      "end": ".",
+      "explanation": "'Had to' + base verb ('stay'), then a purpose clause 'to finish an order'. The place phrase 'at work' can come after 'stay late' or at the end."
+    }]
+  },
+  {
+    "id": "dx-wr-bs-03",
+    "task": "build_sentence",
+    "title": "At the library desk",
+    "topic": "Campus life",
+    "level": "C1",
+    "subskills": ["questions"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {"speaker": "Librarian", "context": "Can I help you find something?", "respondent": "You"},
+    "items": [{
+      "id": "s1",
+      "chunks": [
+        {"id": "c1", "text": "could you tell me"},
+        {"id": "c2", "text": "where"},
+        {"id": "c3", "text": "the history journals"},
+        {"id": "c4", "text": "are kept"}
+      ],
+      "answers": [["c1", "c2", "c3", "c4"]],
+      "end": "?",
+      "explanation": "Embedded question: after 'Could you tell me', use statement order: 'where the history journals are kept', not 'where are the history journals kept'."
+    }]
+  },
+  {
+    "id": "dx-wr-em-01",
+    "task": "email",
+    "title": "A USB drive left behind",
+    "topic": "Campus life",
+    "level": "B2",
+    "subskills": ["addressing_requirements", "clarity", "tone_register"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "scenario": "Last week you borrowed a laptop from your university's IT help desk for a class presentation. After you returned it, you realized you had left a USB drive with important files plugged into it.",
+      "recipient": "IT Help Desk",
+      "subject": "USB drive left in a borrowed laptop",
+      "requirements": [
+        "Explain what happened",
+        "Describe the USB drive so it can be identified",
+        "Ask how and when you can get it back"
+      ]
+    },
+    "samples": [
+      {
+        "level": 5,
+        "text": "Dear IT Help Desk team,\n\nI borrowed laptop number 14 from your desk last Tuesday for a presentation in my marketing class, and I returned it on Thursday afternoon. Unfortunately, I've just realized that I left my USB drive plugged into the side of the laptop.\n\nThe drive is small and silver with a blue cap, and it has a key ring attached with a tag that says 'J. Park'. It contains the files for my thesis, so it's very important to me.\n\nCould you please let me know whether someone has found it? If so, when is the best time to collect it, and will I need to bring my student ID? I'm on campus every weekday until 5 p.m.\n\nThank you very much for your help.\n\nBest regards,\nJin Park",
+        "commentary": "Every requirement is fully addressed with specific, useful detail (laptop number, dates, a precise description). The questions are clear and practical. Polite, appropriate tone; logical order; accurate and varied language."
+      },
+      {
+        "level": 3,
+        "text": "Hello,\n\nLast week I borrow a laptop for my presentation and I give it back. But my USB is still inside the laptop. It is silver. I need it because there are my files.\n\nWhen can I come to take it?\n\nThanks,\nJin",
+        "commentary": "Explains the situation and asks about collecting the drive, so the task is mostly addressed. The description ('It is silver') is too thin to identify the drive, and the request asks only 'when', not 'how'. Frequent tense errors ('borrow', 'give'), though the meaning is clear. Acceptable tone but very brief."
+      }
+    ]
+  },
+  {
+    "id": "dx-sp-lr-01",
+    "task": "listen_repeat",
+    "title": "Campus open day",
+    "topic": "Campus life",
+    "level": "B2",
+    "subskills": ["accurate_recall", "function_words"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "scenario": "You are volunteering at a campus open day. A staff member is explaining your tasks.",
+      "voice": "male",
+      "intro": "Listen and repeat each sentence exactly as you hear it."
+    },
+    "items": [
+      {"id": "s1", "text": "Thanks for helping out today.", "seconds": 8},
+      {"id": "s2", "text": "Visitors will start arriving at nine o'clock.", "seconds": 8},
+      {"id": "s3", "text": "Please give each family a map and a schedule.", "seconds": 9},
+      {"id": "s4", "text": "The campus tour leaves from the main entrance every hour.", "seconds": 10},
+      {"id": "s5", "text": "If anyone asks about scholarships, send them to the financial aid table near the library.", "seconds": 12}
+    ]
+  },
+  {
+    "id": "dx-sp-iv-01",
+    "task": "interview",
+    "title": "Managing your time",
+    "topic": "Student life",
+    "level": "B2",
+    "subskills": ["direct_answers", "reasoning", "elaboration"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "scenario": "You are speaking with a researcher who is studying how students manage their time.",
+      "voice": "female",
+      "intro": "Answer each question as fully as you can. You have 45 seconds for each answer."
+    },
+    "items": [
+      {"id": "q1", "text": "Could you describe a typical weekday for you? How do you divide your time?", "seconds": 45, "tip": "Walk through the day in order and mention one thing you would change."},
+      {"id": "q2", "text": "When you have several deadlines at once, how do you decide what to do first?", "seconds": 45, "tip": "Explain your method, then give a real example."},
+      {"id": "q3", "text": "Some universities are considering a four-day class week, with the fifth day for independent study. Do you think that's a good idea?", "seconds": 45, "tip": "State your view, give one benefit and one risk, then conclude."}
+    ],
+    "samples": [
+      {
+        "item_id": "q3",
+        "level": 5,
+        "text": "I think it could work well, but only with some support. A free weekday would give students time to work on projects in depth, or to hold a part-time job without missing classes. On the other hand, some students, especially first-years, might struggle to stay productive without a schedule. So I'd support the idea if the university also offered structured options on that day, like optional workshops or tutoring, so students who need guidance can still get it.",
+        "commentary": "A clear position with a condition; a benefit and a drawback with a specific group in mind; a concrete proposal. Logical flow with appropriate connectors."
+      },
+      {
+        "item_id": "q3",
+        "level": 3,
+        "text": "Yes, I think it is good idea. Because students are very busy, so one day more free is good. We can rest and also study. But maybe some students only sleep. I don't know.",
+        "commentary": "Takes a position and gives a basic reason, then mentions a drawback, but nothing is developed. Grammar errors ('is good idea', 'one day more free') and a weak ending ('I don't know') reduce effectiveness."
+      }
+    ]
+  }
+]

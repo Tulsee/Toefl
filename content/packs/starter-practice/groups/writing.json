@@ -1,0 +1,180 @@
+[
+  {
+    "id": "wr-bs-001",
+    "task": "build_sentence",
+    "title": "The readings",
+    "topic": "Academic life",
+    "level": "B2",
+    "subskills": ["word_order", "clauses"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {"speaker": "Professor", "context": "Did you have a chance to look at the readings for Thursday?", "respondent": "You"},
+    "items": [{
+      "id": "s1",
+      "chunks": [
+        {"id": "c1", "text": "I read"},
+        {"id": "c2", "text": "the first chapter"},
+        {"id": "c3", "text": "but didn't"},
+        {"id": "c4", "text": "finish"},
+        {"id": "c5", "text": "the article"}
+      ],
+      "answers": [["c1", "c2", "c3", "c4", "c5"]],
+      "end": ".",
+      "explanation": "Subject + past verb + object, then 'but' + a negative past verb + object. After 'didn't', the verb stays in its base form: 'didn't finish'."
+    }]
+  },
+  {
+    "id": "wr-bs-002",
+    "task": "build_sentence",
+    "title": "The cookbook",
+    "topic": "Everyday situations",
+    "level": "B2",
+    "subskills": ["word_order", "modifiers"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {"speaker": "Friend", "context": "Where did you find that cookbook?", "respondent": "You"},
+    "items": [{
+      "id": "s1",
+      "chunks": [
+        {"id": "c1", "text": "the bookstore"},
+        {"id": "c2", "text": "on Main Street"},
+        {"id": "c3", "text": "was selling"},
+        {"id": "c4", "text": "it"},
+        {"id": "c5", "text": "at a discount"}
+      ],
+      "answers": [["c1", "c2", "c3", "c4", "c5"]],
+      "end": ".",
+      "explanation": "'On Main Street' describes the bookstore, so it follows that noun directly. The object pronoun 'it' comes straight after the verb, before the phrase 'at a discount'."
+    }]
+  },
+  {
+    "id": "wr-bs-003",
+    "task": "build_sentence",
+    "title": "The career fair",
+    "topic": "Campus life",
+    "level": "B2",
+    "subskills": ["questions", "word_order"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {"speaker": "Classmate", "context": "I'm going to the career fair this afternoon.", "respondent": "You"},
+    "items": [{
+      "id": "s1",
+      "chunks": [
+        {"id": "c1", "text": "do you know"},
+        {"id": "c2", "text": "when"},
+        {"id": "c3", "text": "the bus"},
+        {"id": "c4", "text": "leaves"},
+        {"id": "c5", "text": "for the fair"}
+      ],
+      "answers": [["c1", "c2", "c3", "c4", "c5"], ["c1", "c2", "c3", "c5", "c4"]],
+      "end": "?",
+      "explanation": "Embedded question: after 'Do you know', use statement order (subject before verb): 'when the bus leaves', not 'when does the bus leave'. 'For the fair' can follow either 'leaves' or 'the bus'."
+    }]
+  },
+  {
+    "id": "wr-bs-004",
+    "task": "build_sentence",
+    "title": "A course recommendation",
+    "topic": "Academic life",
+    "level": "C1",
+    "subskills": ["clauses", "agreement"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {"speaker": "Advisor", "context": "Which course would you recommend for first-year students?", "respondent": "You"},
+    "items": [{
+      "id": "s1",
+      "chunks": [
+        {"id": "c1", "text": "the seminar"},
+        {"id": "c2", "text": "that"},
+        {"id": "c3", "text": "Professor Lin teaches"},
+        {"id": "c4", "text": "is"},
+        {"id": "c5", "text": "a great introduction"}
+      ],
+      "answers": [["c1", "c2", "c3", "c4", "c5"]],
+      "end": ".",
+      "explanation": "The relative clause 'that Professor Lin teaches' follows and describes 'the seminar'. The main verb 'is' comes after the whole subject, and it is singular to agree with 'seminar'."
+    }]
+  },
+  {
+    "id": "wr-bs-005",
+    "task": "build_sentence",
+    "title": "The presentation",
+    "topic": "Academic life",
+    "level": "B2",
+    "subskills": ["modifiers", "clauses"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {"speaker": "Roommate", "context": "How was the presentation?", "respondent": "You"},
+    "items": [{
+      "id": "s1",
+      "chunks": [
+        {"id": "c1", "text": "it went"},
+        {"id": "c2", "text": "much better"},
+        {"id": "c3", "text": "than"},
+        {"id": "c4", "text": "I had"},
+        {"id": "c5", "text": "expected"}
+      ],
+      "answers": [["c1", "c2", "c3", "c4", "c5"]],
+      "end": ".",
+      "explanation": "'Much' strengthens the comparative 'better', followed by 'than'. The past perfect 'I had expected' shows the expectation came before the presentation."
+    }]
+  },
+  {
+    "id": "wr-em-001",
+    "task": "email",
+    "title": "Photography club trip",
+    "topic": "Campus life",
+    "level": "B2",
+    "subskills": ["addressing_requirements", "tone_register", "organization"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "scenario": "You recently joined a university photography club. The club's organizer, Ms. Rivera, sent an email saying that next month's field trip to the coast will cost $40 per person. You would like to go, but you have concerns about the cost.",
+      "recipient": "Ms. Rivera",
+      "subject": "Question about the photography field trip",
+      "requirements": [
+        "Express your interest in the field trip",
+        "Explain why the cost is a problem for you",
+        "Suggest a way to make the trip more affordable"
+      ]
+    },
+    "samples": [
+      {
+        "level": 5,
+        "text": "Dear Ms. Rivera,\n\nThank you for organizing next month's field trip. As a new member, I'm really looking forward to it. Photographing the coast at sunrise is exactly the kind of practice I joined the club for.\n\nHowever, the $40 fee is difficult for me this month. I've just paid for my textbooks, and I work only a few hours a week, so I'm not sure I can manage the full cost right now.\n\nWould it be possible to share transportation instead of renting a bus? Several members have cars, and if four of us traveled together and split the cost of fuel, the price per person would probably fall to around $10. Alternatively, the club could let members pay in two installments.\n\nI'd be happy to help organize a carpool list if that would be useful. Thank you for considering this.\n\nBest regards,\nJordan",
+        "commentary": "Covers all three requirements clearly and in order. The reason for the concern is specific (textbooks, limited work hours) and the suggestion is practical, with an estimate and an alternative. The tone is polite and suits an organizer. Varied, accurate language ('Would it be possible…', 'Alternatively', 'if that would be useful') with no errors that affect meaning."
+      },
+      {
+        "level": 3,
+        "text": "Dear Ms. Rivera,\n\nI want to go to the field trip. It sounds very fun and I like photography very much.\n\nBut $40 is too expensive for me because I am a student and I don't have much money. Many students has same problem I think.\n\nMaybe we can do something cheaper. Thank you.\n\nJordan",
+        "commentary": "Shows interest and explains the cost problem, but the suggestion is vague ('something cheaper') and contains no actual idea, so the third requirement is only partly met. The reason is general rather than personal. Simple sentences with some errors ('Many students has same problem'). The tone is acceptable but the ending is abrupt."
+      }
+    ]
+  },
+  {
+    "id": "wr-ad-001",
+    "task": "academic_discussion",
+    "title": "Courses outside your major",
+    "topic": "Education policy",
+    "level": "C1",
+    "subskills": ["clear_position", "relevant_support", "engaging_with_others"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "course": "Education Policy",
+      "professor": {
+        "name": "Dr. Alvarez",
+        "text": "Many universities require students to take courses outside their major. For example, engineering students might have to take a literature or history course. Supporters say this produces well-rounded graduates. Critics argue that it wastes time and money that students could spend building expertise in their field. Should universities require courses outside a student's major? Why or why not?"
+      },
+      "posts": [
+        {"name": "Kenji", "text": "I think these requirements are valuable. In my first year I took a psychology course even though I'm a computer science major, and it completely changed how I think about designing apps for real people. Employers want people who can see problems from different angles."},
+        {"name": "Amara", "text": "I understand the idea, but I disagree. Tuition is expensive, and every required course outside my major delays graduation or pushes out an advanced course in my field. Students who want breadth can choose it themselves. It shouldn't be forced."}
+      ]
+    },
+    "samples": [
+      {
+        "level": 5,
+        "text": "I see merit in both posts, but I'd argue for a middle path: universities should require breadth, but in a flexible form. Amara is right that time and tuition are limited, so requiring several unrelated courses can feel like a tax on students. However, leaving breadth entirely optional means many students will never discover connections like the one Kenji describes, simply because they don't know what they are missing. A better design would require two or three courses outside the major but let students choose them from areas that relate to their career goals. For instance, an engineering student might take ethics or technical writing. That way the requirement builds the kind of flexible thinking employers value without significantly delaying graduation. In short, the question isn't whether to require breadth, but how to make it relevant.",
+        "commentary": "Takes a clear, nuanced position and engages with both classmates by name. The reasoning is developed: it accepts Amara's cost argument, explains why optional breadth fails, and proposes a concrete alternative with an example. Cohesive (However, That way, In short), with precise, varied vocabulary and no meaningful errors."
+      },
+      {
+        "level": 3,
+        "text": "I agree with Kenji. Courses outside major are good because students can learn many different things. For example, I took a music class and it was very interesting and I made new friends. Also, companies like people who know many things. Amara says it is expensive but I think learning is more important than money. So universities should require these courses.",
+        "commentary": "States a position with some support, but the example (an interesting class, new friends) is only loosely connected to the argument. Amara's point is dismissed without a reason. Simple, repetitive language ('many things', 'very interesting') and minor errors ('outside major'). Relevant but underdeveloped."
+      }
+    ]
+  }
+]

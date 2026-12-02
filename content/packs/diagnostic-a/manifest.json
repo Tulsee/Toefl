@@ -1,0 +1,10 @@
+{
+  "id": "diagnostic-a",
+  "title": "Diagnostic form A",
+  "version": "0.1.0",
+  "profile": "2026-01-21",
+  "created": "2026-12-02",
+  "description": "Reserved groups for the starting diagnostic. Never used in drills. AI-assisted drafts that passed automated checks; human editorial review pending before use as a benchmark.",
+  "license": "Original content. All rights reserved by the project owner.",
+  "files": ["groups/diagnostic.json"]
+}

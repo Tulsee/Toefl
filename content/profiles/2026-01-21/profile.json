@@ -1,0 +1,121 @@
+{
+  "id": "2026-01-21",
+  "name": "TOEFL iBT format effective 21 January 2026",
+  "effective_date": "2026-01-21",
+  "verified": "2026-12-02",
+  "sources": [
+    {"title": "ETS test content (after January 2026)", "url": "https://www.ets.org/toefl/test-takers/ibt/about/content.html?version=after-jan-2026"},
+    {"title": "ETS TOEFL iBT test specifications 2026", "url": "https://www.ets.org/pdfs/toefl/toefl-ibt-test-specifications-2026.pdf"},
+    {"title": "ETS TOEFL iBT test overview", "url": "https://www.ets.org/pdfs/toefl/toefl-ibt-test-overview.pdf"},
+    {"title": "ETS understanding scores", "url": "https://www.ets.org/toefl/test-takers/ibt/scores/understand-scores.htm.html"}
+  ],
+  "section_order": ["reading", "listening", "writing", "speaking"],
+  "sections": {
+    "reading": {"name": "Reading", "max_items": 50, "max_minutes": 30, "adaptive": true,
+                "summary": "Short texts and academic passages. Two-stage adaptive."},
+    "listening": {"name": "Listening", "max_items": 47, "max_minutes": 29, "adaptive": true,
+                  "summary": "Conversations, announcements and talks. Two-stage adaptive."},
+    "writing": {"name": "Writing", "max_items": 12, "max_minutes": 23, "adaptive": false,
+                "summary": "10 sentence-building items, one email and one academic discussion."},
+    "speaking": {"name": "Speaking", "max_items": 11, "max_minutes": 8, "adaptive": false,
+                 "summary": "7 repetition prompts in one scenario and a 4-question interview."}
+  },
+  "tasks": {
+    "complete_words": {
+      "section": "reading", "name": "Complete the Words",
+      "short": "Fill in the missing letters of words in a short passage.",
+      "skills": ["Word forms", "Spelling", "Agreement", "Collocations", "Context clues"],
+      "drill_groups": 1, "timing": {"per_group": 180}
+    },
+    "daily_life": {
+      "section": "reading", "name": "Read in Daily Life",
+      "short": "Notices, messages and schedules: find purpose, details and implied meaning.",
+      "skills": ["Purpose", "Audience", "Scanning", "Implied meaning"],
+      "drill_groups": 2, "timing": {"per_item": 50}
+    },
+    "academic_passage": {
+      "section": "reading", "name": "Read an Academic Passage",
+      "short": "A short academic text with main idea, detail, inference and vocabulary questions.",
+      "skills": ["Main idea", "Detail", "Inference", "Reference", "Vocabulary in context", "Rhetorical purpose"],
+      "drill_groups": 1, "timing": {"per_item": 80}
+    },
+    "choose_response": {
+      "section": "listening", "name": "Listen and Choose a Response",
+      "short": "Hear one line and choose the reply that fits the speaker's intent.",
+      "skills": ["Intent", "Register", "Indirect requests", "Conversational function"],
+      "drill_groups": 4, "timing": {"per_item": 20}
+    },
+    "conversation": {
+      "section": "listening", "name": "Listen to a Conversation",
+      "short": "A campus conversation: goals, problems, solutions and next steps.",
+      "skills": ["Speaker goals", "Problem and solution", "Attitude", "Inferred meaning", "Next steps"],
+      "drill_groups": 1, "timing": {"per_item": 30}
+    },
+    "announcement": {
+      "section": "listening", "name": "Listen to an Announcement",
+      "short": "Campus and class announcements: purpose, logistics and required action.",
+      "skills": ["Purpose", "Logistics", "Exceptions", "Required action"],
+      "drill_groups": 1, "timing": {"per_item": 30}
+    },
+    "academic_talk": {
+      "section": "listening", "name": "Listen to an Academic Talk",
+      "short": "A short lecture: gist, organization, examples and implied meaning.",
+      "skills": ["Gist", "Organization", "Supporting examples", "Implied meaning"],
+      "drill_groups": 1, "timing": {"per_item": 30}
+    },
+    "build_sentence": {
+      "section": "writing", "name": "Build a Sentence",
+      "short": "Put word groups in order to make a correct reply.",
+      "skills": ["Word order", "Questions", "Clauses", "Modifiers", "Agreement"],
+      "drill_groups": 5, "timing": {"per_item": 40}
+    },
+    "email": {
+      "section": "writing", "name": "Write an Email",
+      "short": "Write an email that covers every requirement in the right tone. 7 minutes.",
+      "skills": ["Addressing requirements", "Purpose", "Tone and register", "Organization", "Clarity"],
+      "drill_groups": 1, "timing": {"per_group": 420}
+    },
+    "academic_discussion": {
+      "section": "writing", "name": "Write for an Academic Discussion",
+      "short": "Add your view to a class discussion with clear support. 10 minutes.",
+      "skills": ["Clear position", "Relevant support", "Examples", "Cohesion", "Engaging with others"],
+      "drill_groups": 1, "timing": {"per_group": 600}
+    },
+    "listen_repeat": {
+      "section": "speaking", "name": "Listen and Repeat",
+      "short": "Repeat sentences exactly, one at a time, in a single scenario.",
+      "skills": ["Accurate recall", "Function words", "Inflections", "Phrasing and stress", "Intelligibility"],
+      "drill_groups": 1, "timing": {"overhead_per_item": 8}
+    },
+    "interview": {
+      "section": "speaking", "name": "Take an Interview",
+      "short": "Answer four questions, from personal experience to broader opinion. 45 seconds each.",
+      "skills": ["Direct answers", "Reasoning", "Elaboration", "Fluency", "Grammar and vocabulary"],
+      "drill_groups": 1, "timing": {"overhead_per_item": 12}
+    }
+  },
+  "section_tests": {
+    "reading": [{"label": "Reading", "tasks": [["complete_words", 1], ["daily_life", 2], ["academic_passage", 1]]}],
+    "listening": [{"label": "Listening", "tasks": [["choose_response", 4], ["conversation", 1], ["announcement", 1], ["academic_talk", 1]]}],
+    "writing": [
+      {"label": "Build a Sentence", "tasks": [["build_sentence", 5]]},
+      {"label": "Write an Email", "tasks": [["email", 1]]},
+      {"label": "Academic Discussion", "tasks": [["academic_discussion", 1]]}
+    ],
+    "speaking": [
+      {"label": "Listen and Repeat", "tasks": [["listen_repeat", 1]]},
+      {"label": "Take an Interview", "tasks": [["interview", 1]]}
+    ]
+  },
+  "routing": {
+    "threshold": 0.6,
+    "note": "Simulator choice. ETS does not publish routing cut-offs. A learner who answers at least 60% of the routing module correctly is sent to the upper module."
+  },
+  "simulator_notes": [
+    "Published section maxima are used as upper bounds. Practice section tests are shorter than the real test.",
+    "Writing response windows follow ETS: 7 minutes for the email and 10 minutes for the academic discussion.",
+    "Listen and Repeat response windows are set per sentence between 8 and 12 seconds. Interview answers have 45 seconds.",
+    "Drill and section time allowances per item are simulator choices recorded in this profile.",
+    "In timed mode each listening track plays once. Guided practice allows replay and transcripts after checking."
+  ]
+}

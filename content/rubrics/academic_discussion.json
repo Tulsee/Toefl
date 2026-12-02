@@ -1,0 +1,15 @@
+{
+  "id": "academic_discussion",
+  "title": "Academic Discussion: practice rubric",
+  "scale": 5,
+  "how_to_judge": "Ask first: does the post take a clear position on the professor's question and add something to the discussion? Then judge how well the position is supported and how the language carries it. A post that only repeats a classmate's idea is capped at 3. Pick the level that fits best overall.",
+  "dimensions": ["Clear position", "Development and support", "Contribution to the discussion", "Language accuracy and range"],
+  "levels": [
+    {"score": 5, "label": "Fully successful", "descriptor": "A clear, relevant position that adds a new idea or angle. Reasons and examples are well developed and connected. Language is varied and precise; errors are rare and minor."},
+    {"score": 4, "label": "Successful", "descriptor": "A clear position with relevant support, though one point may be less developed. Connects to the discussion. Some errors or less precise wording, but meaning is clear."},
+    {"score": 3, "label": "Partly successful", "descriptor": "A position is stated but support is thin, general, or partly repeats classmates' ideas. Connections between ideas are sometimes unclear. Noticeable errors and limited range."},
+    {"score": 2, "label": "Limited", "descriptor": "The position is unclear or the response is only loosely related to the question. Little development. Frequent errors obscure meaning."},
+    {"score": 1, "label": "Very limited", "descriptor": "Very little relevant content, mostly copied, or largely hard to understand."},
+    {"score": 0, "label": "No response", "descriptor": "Blank, not in English, or unrelated to the task."}
+  ]
+}

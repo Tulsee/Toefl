@@ -1,0 +1,40 @@
+# Listen and Repeat
+
+You hear a series of sentences in one setting, such as a staff member giving instructions, and repeat each one exactly. Sentences get longer as you go. It tests listening accuracy, memory for grammar, and clear pronunciation.
+
+## What you'll see
+
+- A short scenario, for example *You are volunteering at a campus open day.*
+- Up to seven sentences, each played **once**.
+- After each tone, you have roughly 8–12 seconds to repeat the sentence.
+
+## How it's judged
+
+Every word counts, especially the small ones. Raters listen for:
+
+- **Accurate recall:** all the words, in the right order.
+- **Function words and endings:** *a, the, to, of*, plural **-s**, past **-ed**.
+- **Natural phrasing and stress:** words grouped as the speaker grouped them.
+- **Intelligibility:** easy to understand at first listening.
+
+## Strategy
+
+1. **Listen for meaning, not sounds.** If you understand the sentence, you can rebuild it, which is far easier than memorizing noise.
+2. **Notice the chunks.** *Visitors will start arriving / at nine o'clock.* Repeat in the same chunks, with the same pauses.
+3. **Keep the small words.** Saying *Please give each family a map and a schedule* without the *a* costs marks.
+4. **Start straight after the tone** at a steady pace. Rushing causes more mistakes than a short pause.
+5. **If you lose a word, keep going.** A complete sentence with one slip scores better than stopping.
+
+## Self-marking
+
+For each sentence, play the model and then your recording, and compare word by word:
+
+| Mark | Meaning |
+| --- | --- |
+| 2: Exact | Every word present and correct, natural phrasing |
+| 1: Minor slips | Meaning kept, but a small word or ending is missing or wrong |
+| 0: Missed | Key words missing, or hard to understand |
+
+## Practice plan
+
+Use headphones. In Practice mode you can re-record a sentence straight away. Do it until you get a **2**, then move on. Shadowing (speaking along with English audio) between sessions helps a lot.

@@ -1,0 +1,397 @@
+"""FastAPI app: local API under /api and the built web app at /."""
+
+from __future__ import annotations
+
+import json
+import logging
+import re
+import sqlite3
+from contextlib import asynccontextmanager
+from datetime import date
+from pathlib import Path
+from typing import Any, Iterator, Literal
+from urllib.parse import urlparse
+
+from fastapi import Depends, FastAPI, File, Form, HTTPException, Request, UploadFile
+from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, Response
+from pydantic import BaseModel, Field
+
+from . import config, content, db, progress, scoring, sessions
+from .profile import load_profile
+
+logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
+log = logging.getLogger("bandwise")
+SAFE_NAME = re.compile(r"^[A-Za-z0-9_.-]+$")
+SECTION_ORDER = ["reading", "listening", "writing", "speaking"]
+
+
+@asynccontextmanager
+async def lifespan(_: FastAPI):
+    conn = db.connect()
+    try:
+        db.migrate(conn)
+        report = content.sync_content(conn)
+        log.info("Content: %s active groups from %s", report["active_groups"], ", ".join(report["imported"]) or "no packs")
+        for skipped in report["skipped"]:
+            log.warning("Pack %s was not imported: %s", skipped["id"], "; ".join(skipped["errors"][:3]))
+        for leftover in config.recordings_dir().glob("*/.*.part") if config.recordings_dir().exists() else []:
+            leftover.unlink(missing_ok=True)
+    finally:
+        conn.close()
+    yield
+
+
+app = FastAPI(title=f"{config.APP_NAME} local API", version=config.APP_VERSION, lifespan=lifespan)
+
+
+@app.middleware("http")
+async def local_only(request: Request, call_next):
+    """Refuse requests from other hosts and cross-site writes (the API only listens on loopback)."""
+    host = (request.headers.get("host") or "").rsplit(":", 1)[0].strip("[]")
+    if host not in config.ALLOWED_HOSTS:
+        return JSONResponse({"detail": {"code": "forbidden_host", "message": "Forbidden host."}}, status_code=403)
+    if request.method not in ("GET", "HEAD", "OPTIONS") and request.url.path.startswith("/api/"):
+        origin = request.headers.get("origin")
+        if origin and urlparse(origin).hostname not in config.ALLOWED_HOSTS:
+            return JSONResponse({"detail": {"code": "forbidden_origin", "message": "Forbidden origin."}},
+                                status_code=403)
+        if request.headers.get("x-bandwise") != "1":
+            return JSONResponse({"detail": {"code": "missing_header", "message": "Missing client header."}},
+                                status_code=403)
+    return await call_next(request)
+
+
+def get_db() -> Iterator[sqlite3.Connection]:
+    conn = db.connect()
+    try:
+        yield conn
+    finally:
+        conn.close()
+
+
+# --------------------------------------------------------------------------- models
+class SettingsPatch(BaseModel):
+    name: str | None = Field(default=None, max_length=60)
+    goal_overall: float | None = Field(default=None, ge=1, le=6)
+    exam_date: str | None = None
+    section_minimums: dict[str, float | None] | None = None
+    onboarded: bool | None = None
+
+
+class NewSession(BaseModel):
+    kind: Literal["drill", "section", "form"]
+    task: str | None = None
+    section: str | None = None
+    form_id: str | None = None
+    mode: Literal["guided", "timed"] = "guided"
+
+
+class ResponseIn(BaseModel):
+    item_key: str
+    value: Any = None
+    request_id: str | None = Field(default=None, max_length=64)
+    seq: int = 0
+
+
+class SelfMarkIn(BaseModel):
+    item_key: str
+    score: int
+    checks: dict[str, bool] = {}
+    note: str = Field(default="", max_length=4000)
+
+
+class BandsIn(BaseModel):
+    reading: float
+    listening: float
+    writing: float
+    speaking: float
+
+
+class ResetIn(BaseModel):
+    confirm: str
+
+
+# --------------------------------------------------------------------------- app info
+@app.get("/api/health")
+def health() -> dict[str, Any]:
+    return {"ok": True, "app": config.APP_NAME, "version": config.APP_VERSION}
+
+
+@app.get("/api/bootstrap")
+def bootstrap(conn: sqlite3.Connection = Depends(get_db)) -> dict[str, Any]:
+    profile = load_profile()
+    tasks = [
+        {"id": tid, "section": t["section"], "name": t["name"], "short": t["short"], "skills": t["skills"],
+         "kind": "open" if tid in content.OPEN_TASKS else "objective"}
+        for tid, t in profile["tasks"].items()
+    ]
+    sections = [{"id": sid, **s} for sid, s in profile["sections"].items()]
+    return {
+        "app": {"name": config.APP_NAME, "version": config.APP_VERSION},
+        "profile": {"id": profile["id"], "name": profile["name"], "effective_date": profile["effective_date"],
+                    "verified": profile["verified"], "sections": sections, "tasks": tasks},
+        "settings": db.get_settings(conn),
+        "content": {
+            "groups": conn.execute("SELECT COUNT(*) FROM task_group WHERE active=1").fetchone()[0],
+            "packs": conn.execute("SELECT COUNT(*) FROM content_pack").fetchone()[0],
+        },
+    }
+
+
+@app.get("/api/settings")
+def read_settings(conn: sqlite3.Connection = Depends(get_db)) -> dict[str, Any]:
+    return db.get_settings(conn)
+
+
+@app.put("/api/settings")
+def write_settings(patch: SettingsPatch, conn: sqlite3.Connection = Depends(get_db)) -> dict[str, Any]:
+    data = patch.model_dump(exclude_unset=True)
+    if "goal_overall" in data and data["goal_overall"] is not None:
+        if (data["goal_overall"] * 2) % 1:
+            raise HTTPException(422, {"code": "bad_goal", "message": "Use half-band steps (for example 5.5)."})
+    if data.get("exam_date"):
+        try:
+            date.fromisoformat(data["exam_date"])
+        except ValueError:
+            raise HTTPException(422, {"code": "bad_date", "message": "Use a YYYY-MM-DD date."}) from None
+    if "name" in data and data["name"] is not None:
+        data["name"] = data["name"].strip()
+    return db.put_settings(conn, data)
+
+
+@app.get("/api/dashboard")
+def get_dashboard(conn: sqlite3.Connection = Depends(get_db)) -> dict[str, Any]:
+    return progress.dashboard(conn)
+
+
+# --------------------------------------------------------------------------- library
+def _lesson_files() -> list[tuple[str, str, Path]]:
+    files = []
+    for kind, folder in (("handbook", "handbook"), ("task", "lessons")):
+        for path in sorted((config.CONTENT_DIR / folder).glob("*.md")):
+            files.append((kind, path.stem, path))
+    return files
+
+
+def _title(markdown: str, fallback: str) -> str:
+    for line in markdown.splitlines():
+        if line.startswith("# "):
+            return line[2:].strip()
+    return fallback
+
+
+@app.get("/api/lessons")
+def list_lessons() -> list[dict[str, Any]]:
+    tasks = load_profile()["tasks"]
+    out = []
+    for kind, slug, path in _lesson_files():
+        text = path.read_text(encoding="utf-8")
+        entry: dict[str, Any] = {"slug": slug, "kind": kind, "title": _title(text, slug)}
+        if kind == "task" and slug in tasks:
+            entry.update(task=slug, section=tasks[slug]["section"])
+        summary = next((l.strip() for l in text.splitlines()[1:] if l.strip() and not l.startswith("#")), "")
+        entry["summary"] = summary[:220]
+        out.append(entry)
+    return out
+
+
+@app.get("/api/lessons/{slug}")
+def get_lesson(slug: str) -> dict[str, Any]:
+    for kind, s, path in _lesson_files():
+        if s == slug:
+            text = path.read_text(encoding="utf-8")
+            tasks = load_profile()["tasks"]
+            return {"slug": s, "kind": kind, "title": _title(text, s), "markdown": text,
+                    "task": s if s in tasks else None}
+    raise HTTPException(404, {"code": "not_found", "message": "Lesson not found."})
+
+
+@app.get("/api/tests")
+def list_tests(conn: sqlite3.Connection = Depends(get_db)) -> list[dict[str, Any]]:
+    out = []
+    for form in content.load_forms():
+        reviewed = content.form_is_reviewed(conn, form)
+        if form.get("kind", "mock") == "mock" and not reviewed:
+            continue
+        rows = conn.execute(
+            "SELECT id, status FROM session WHERE form_id=? AND status IN ('active','submitted') ORDER BY created_at DESC",
+            (form["id"],),
+        ).fetchall()
+        out.append({
+            "id": form["id"],
+            "kind": form.get("kind", "mock"),
+            "title": form["title"],
+            "description": form.get("description", ""),
+            "reviewed": reviewed,
+            "estimated_minutes": form.get("estimated_minutes"),
+            "adaptive": any(p["module"] == "routing" for p in form["parts"]),
+            "parts": [{"section": p["section"], "label": p["label"], "module": p["module"]} for p in form["parts"]],
+            "completed": sum(1 for r in rows if r["status"] == "submitted"),
+            "active_session_id": next((r["id"] for r in rows if r["status"] == "active"), None),
+            "last_session_id": next((r["id"] for r in rows if r["status"] == "submitted"), None),
+        })
+    return out
+
+
+@app.get("/api/content/status")
+def content_status(conn: sqlite3.Connection = Depends(get_db)) -> dict[str, Any]:
+    packs = [
+        {"id": r["id"], "title": r["title"], "version": r["version"], "imported_at": r["imported_at"],
+         "groups": conn.execute("SELECT COUNT(*) FROM task_group WHERE pack_id=? AND active=1", (r["id"],)).fetchone()[0]}
+        for r in conn.execute("SELECT * FROM content_pack ORDER BY id")
+    ]
+    by_state = {r["review_state"]: r["n"] for r in conn.execute(
+        "SELECT review_state, COUNT(*) AS n FROM task_group WHERE active=1 GROUP BY review_state")}
+    audio_missing = 0
+    for r in conn.execute("SELECT id, revision, pack_id, task FROM task_group WHERE active=1"):
+        if r["task"] in ("choose_response", "conversation", "announcement", "academic_talk"):
+            audio_missing += content.audio_ref(r["pack_id"], r["id"]) is None
+    profile = load_profile()
+    return {"packs": packs, "review_states": by_state, "listening_groups_without_audio": audio_missing,
+            "profile": {"id": profile["id"], "name": profile["name"], "verified": profile["verified"]}}
+
+
+@app.post("/api/content/reload")
+def reload_content(conn: sqlite3.Connection = Depends(get_db)) -> dict[str, Any]:
+    return content.sync_content(conn)
+
+
+@app.get("/api/media/{pack_id}/{name}")
+def media(pack_id: str, name: str) -> FileResponse:
+    if not SAFE_NAME.match(pack_id) or not SAFE_NAME.match(name) or not name.endswith(".wav"):
+        raise HTTPException(404)
+    base = (config.CONTENT_DIR / "packs" / pack_id / "audio").resolve()
+    path = (base / name).resolve()
+    if base not in path.parents or not path.is_file():
+        raise HTTPException(404)
+    return FileResponse(path, media_type="audio/wav", headers={"Cache-Control": "max-age=86400"})
+
+
+# --------------------------------------------------------------------------- sessions
+@app.post("/api/sessions")
+def new_session(body: NewSession, conn: sqlite3.Connection = Depends(get_db)) -> dict[str, str]:
+    if body.kind == "drill":
+        if not body.task:
+            raise HTTPException(422, {"code": "missing_task", "message": "Choose a task."})
+        sid = sessions.create_drill(conn, body.task, body.mode)
+    elif body.kind == "section":
+        if body.section not in SECTION_ORDER:
+            raise HTTPException(422, {"code": "missing_section", "message": "Choose a section."})
+        sid = sessions.create_section_test(conn, body.section)
+    else:
+        if not body.form_id:
+            raise HTTPException(422, {"code": "missing_form", "message": "Choose a test."})
+        sid = sessions.create_form_session(conn, body.form_id)
+    return {"id": sid}
+
+
+@app.get("/api/sessions")
+def all_sessions(conn: sqlite3.Connection = Depends(get_db)) -> list[dict[str, Any]]:
+    return sessions.list_sessions(conn)
+
+
+@app.get("/api/sessions/{sid}")
+def get_session(sid: str, conn: sqlite3.Connection = Depends(get_db)) -> dict[str, Any]:
+    return sessions.session_state(conn, sid)
+
+
+@app.post("/api/sessions/{sid}/parts/{idx}/start")
+def start_part(sid: str, idx: int, conn: sqlite3.Connection = Depends(get_db)) -> dict[str, Any]:
+    return sessions.start_part(conn, sid, idx)
+
+
+@app.put("/api/sessions/{sid}/responses")
+def put_response(sid: str, body: ResponseIn, conn: sqlite3.Connection = Depends(get_db)) -> dict[str, Any]:
+    return sessions.save_response(conn, sid, body.item_key, body.value, body.request_id, body.seq)
+
+
+@app.post("/api/sessions/{sid}/recordings")
+async def upload_recording(sid: str, item_key: str = Form(...), duration_ms: int | None = Form(default=None),
+                           file: UploadFile = File(...), conn: sqlite3.Connection = Depends(get_db)) -> dict[str, Any]:
+    data = await file.read(config.MAX_RECORDING_BYTES + 1)
+    return sessions.save_recording(conn, sid, item_key, file.content_type or "", data, duration_ms)
+
+
+@app.get("/api/recordings/{rid}")
+def get_recording(rid: str, conn: sqlite3.Connection = Depends(get_db)) -> FileResponse:
+    if not SAFE_NAME.match(rid):
+        raise HTTPException(404)
+    path, mime = sessions.recording_file(conn, rid)
+    return FileResponse(path, media_type=mime)
+
+
+@app.post("/api/sessions/{sid}/parts/{idx}/submit")
+def submit(sid: str, idx: int, conn: sqlite3.Connection = Depends(get_db)) -> dict[str, Any]:
+    return sessions.submit_part(conn, sid, idx)
+
+
+@app.get("/api/sessions/{sid}/review")
+def review(sid: str, conn: sqlite3.Connection = Depends(get_db)) -> dict[str, Any]:
+    return sessions.session_review(conn, sid)
+
+
+@app.post("/api/sessions/{sid}/self-marks")
+def post_self_mark(sid: str, body: SelfMarkIn, conn: sqlite3.Connection = Depends(get_db)) -> dict[str, Any]:
+    return sessions.self_mark(conn, sid, body.item_key, body.score, {"checks": body.checks, "note": body.note})
+
+
+@app.post("/api/sessions/{sid}/discard")
+def discard(sid: str, conn: sqlite3.Connection = Depends(get_db)) -> dict[str, bool]:
+    sessions.discard_session(conn, sid)
+    return {"ok": True}
+
+
+# --------------------------------------------------------------------------- scores and data
+@app.post("/api/scores/overall")
+def official_overall(bands: BandsIn) -> dict[str, Any]:
+    try:
+        overall = scoring.overall_band(bands.reading, bands.listening, bands.writing, bands.speaking)
+    except ValueError as exc:
+        raise HTTPException(422, {"code": "bad_band", "message": str(exc)}) from None
+    return {"overall": overall, "cefr": scoring.cefr_for(overall)}
+
+
+@app.get("/api/data/export")
+def export_data(conn: sqlite3.Connection = Depends(get_db)) -> Response:
+    tables = ["meta", "session", "session_part", "response", "recording", "exposure", "grade"]
+    payload = {
+        "app": config.APP_NAME, "version": config.APP_VERSION, "exported_at": db.iso(db.utcnow()),
+        "note": "Recordings are stored as files in the data/recordings folder and are not included here.",
+        "tables": {t: [dict(r) for r in conn.execute(f"SELECT * FROM {t}")] for t in tables},
+    }
+    return Response(json.dumps(payload, indent=2), media_type="application/json",
+                    headers={"Content-Disposition": 'attachment; filename="bandwise-export.json"'})
+
+
+@app.post("/api/data/reset")
+def reset_data(body: ResetIn, conn: sqlite3.Connection = Depends(get_db)) -> dict[str, bool]:
+    if body.confirm != "RESET":
+        raise HTTPException(422, {"code": "confirm", "message": "Type RESET to confirm."})
+    with db.tx(conn):
+        # Learning history only; profile settings (name, goal, exam date) are kept.
+        for table in ("grade", "exposure", "recording", "response", "session_part", "session"):
+            conn.execute(f"DELETE FROM {table}")
+    folder = config.recordings_dir()
+    if folder.exists():
+        for f in folder.rglob("*"):
+            if f.is_file():
+                f.unlink(missing_ok=True)
+    return {"ok": True}
+
+
+# --------------------------------------------------------------------------- web app
+@app.get("/{full_path:path}", include_in_schema=False)
+def web_app(full_path: str) -> Response:
+    if full_path.startswith("api/"):
+        raise HTTPException(404, {"code": "not_found", "message": "Unknown API route."})
+    dist = config.WEB_DIST.resolve()
+    if full_path:
+        candidate = (dist / full_path).resolve()
+        if dist in candidate.parents and candidate.is_file():
+            return FileResponse(candidate)
+    index = dist / "index.html"
+    if index.is_file():
+        return FileResponse(index, headers={"Cache-Control": "no-cache"})
+    return HTMLResponse(
+        "<h1>Bandwise</h1><p>The web app has not been built yet. Run <code>setup.bat</code>.</p>", status_code=503
+    )

@@ -1,0 +1,12 @@
+{
+  "id": "listen_repeat",
+  "title": "Listen and Repeat: sentence check",
+  "scale": 2,
+  "how_to_judge": "Play the original sentence, then your recording. Compare word by word, paying attention to small words (a, the, to, of), word endings (-s, -ed, -ing) and the stress on key words.",
+  "dimensions": ["Accurate recall", "Function words and endings", "Phrasing and stress", "Intelligibility"],
+  "levels": [
+    {"score": 2, "label": "Exact", "descriptor": "Every word is present and correct, with natural phrasing. Easy to understand."},
+    {"score": 1, "label": "Minor slips", "descriptor": "The meaning is kept, but a small word or ending is missing or changed, or one word is unclear."},
+    {"score": 0, "label": "Missed", "descriptor": "Meaning changed, large parts missing, mostly unclear, or no response."}
+  ]
+}

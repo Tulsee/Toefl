@@ -1,0 +1,361 @@
+[
+  {
+    "id": "rd-cw-001",
+    "task": "complete_words",
+    "title": "Urban heat islands",
+    "topic": "Environmental science",
+    "level": "B2",
+    "subskills": ["word_forms", "spelling", "context_clues"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "text": "Cities are often several degrees warmer than the countryside around them. This effect, kno[wn] as the urban heat island, hap[pens] because roads and roofs abs[orb] sunlight during the day and rel[ease] it slowly at night. Trees and par[ks] help to cool neigh[borhoods|bourhoods] by providing shade and by releasing water vapor from their lea[ves]. For this rea[son], many city planners now enco[urage] green roofs and light-colored pav[ement]."
+    },
+    "explanations": [
+      "'Known as' introduces the name of something. After 'This effect,' a past participle is needed.",
+      "The subject 'the urban heat island' is singular, so the present-tense verb takes -s: happens.",
+      "Roads and roofs take in sunlight. 'Absorb' pairs with 'release' later in the sentence.",
+      "Parallel verb with 'absorb': surfaces absorb heat by day and release it at night.",
+      "'Trees and ___' needs a plural noun naming green spaces: parks.",
+      "A plural noun is needed after 'cool': the places that are cooled. British 'neighbourhoods' is also accepted.",
+      "Irregular plural: leaf → leaves (f changes to v, add -es).",
+      "Fixed phrase: 'For this reason' links a cause to its result.",
+      "Plural subject 'city planners' with the present simple: encourage.",
+      "A noun after the adjective 'light-colored', paired with 'green roofs': pavement."
+    ]
+  },
+  {
+    "id": "rd-cw-002",
+    "task": "complete_words",
+    "title": "How honeybees share directions",
+    "topic": "Biology",
+    "level": "C1",
+    "subskills": ["word_forms", "collocations", "context_clues"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "text": "Honeybees share information about food in a remarkable way. When a forager ret[urns] to the hive, it performs a 'waggle dance' that sig[nals] both the direction and the dis[tance] of a flower patch. The angle of the da[nce] relative to vertical corresponds to the angle bet[ween] the sun and the food source. Longer waggle runs gen[erally] indicate that the flowers are far[ther] away. Researchers first deco[ded] this behavior in the twentieth cen[tury], and it remains one of the best-stu[died] examples of animal communication."
+    },
+    "explanations": [
+      "Singular subject 'a forager' in a general statement → present simple with -s: returns.",
+      "The relative clause 'that ___ both…' needs a verb meaning 'communicates': signals.",
+      "Paired with 'direction' after 'both … and': two nouns naming information: distance.",
+      "'The angle of the dance' refers back to the waggle dance just described.",
+      "'The angle between X and Y' is the standard phrase for comparing two directions.",
+      "An adverb is needed before the verb 'indicate'. 'Generally' shows a tendency, not a fixed rule.",
+      "Comparative of 'far' for physical distance: 'farther away'.",
+      "Past simple with 'first … in the twentieth century'. To decode is to work out what a signal means.",
+      "Time expression: 'in the twentieth century'.",
+      "Compound adjective 'best-studied' = studied more than almost any other."
+    ]
+  },
+  {
+    "id": "rd-dl-001",
+    "task": "daily_life",
+    "title": "Library weekend hours",
+    "topic": "Campus life",
+    "level": "B2",
+    "subskills": ["purpose", "scanning", "vocabulary"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "format": "notice",
+      "heading": "Harlow Library: Changes to Weekend Hours",
+      "text": "Starting Saturday, March 7, the Harlow Library will open at 10:00 a.m. instead of 8:00 a.m. on weekends while the heating system on the second floor is replaced. Closing time will not change (6:00 p.m.).\n\nDuring the work, the second-floor study rooms will be unavailable. Students who have already booked a second-floor room should check their email for a new room assignment on the first floor. If no confirmation has arrived by Friday, please visit the front desk.\n\nThe quiet reading area on the third floor is not affected and will remain open during normal hours."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "What is the main purpose of the notice?",
+        "options": [
+          {"id": "a", "text": "To announce new rules for booking study rooms"},
+          {"id": "b", "text": "To explain temporary changes caused by repair work"},
+          {"id": "c", "text": "To ask students to help choose a new heating system"},
+          {"id": "d", "text": "To inform students that the library will close earlier on weekends"}
+        ],
+        "answer": "b",
+        "explanation": "Every change in the notice (later opening, unavailable rooms) lasts only while the heating system is replaced. The notice exists to explain those temporary changes.",
+        "option_notes": {
+          "a": "Bookings are mentioned only because of the repair. No new booking rules are given.",
+          "c": "Students are not asked for any input.",
+          "d": "The opening time is later. The closing time 'will not change'."
+        },
+        "evidence": ["while the heating system on the second floor is replaced", "During the work, the second-floor study rooms will be unavailable."],
+        "subskill": "purpose"
+      },
+      {
+        "id": "q2",
+        "prompt": "A student booked a second-floor room for Saturday but has received no email by Friday. What should the student do?",
+        "options": [
+          {"id": "a", "text": "Book a room on the third floor"},
+          {"id": "b", "text": "Arrive at 8:00 a.m. on Saturday"},
+          {"id": "c", "text": "Go to the front desk"},
+          {"id": "d", "text": "Wait for an email on Saturday morning"}
+        ],
+        "answer": "c",
+        "explanation": "The notice says exactly what to do in this case: 'If no confirmation has arrived by Friday, please visit the front desk.'",
+        "option_notes": {
+          "a": "The third floor has a quiet reading area, not bookable rooms.",
+          "b": "During the work the library opens at 10:00 a.m. on weekends.",
+          "d": "Friday is the deadline for checking. Waiting longer is not suggested."
+        },
+        "evidence": ["If no confirmation has arrived by Friday, please visit the front desk."],
+        "subskill": "scanning"
+      },
+      {
+        "id": "q3",
+        "prompt": "The word 'affected' in the last paragraph is closest in meaning to",
+        "options": [
+          {"id": "a", "text": "changed"},
+          {"id": "b", "text": "visited"},
+          {"id": "c", "text": "improved"},
+          {"id": "d", "text": "reserved"}
+        ],
+        "answer": "a",
+        "explanation": "'Not affected' means the repair work does not change the third floor. It stays open as normal.",
+        "option_notes": {
+          "c": "'Improved' adds a positive meaning that the sentence does not have.",
+          "d": "'Reserved' relates to booking, which is not the point of the sentence."
+        },
+        "evidence": ["The quiet reading area on the third floor is not affected"],
+        "subskill": "vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "rd-dl-002",
+    "task": "daily_life",
+    "title": "Lab partners' group chat",
+    "topic": "Campus life",
+    "level": "B2",
+    "subskills": ["detail", "implied_meaning"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "format": "messages",
+      "heading": "Group chat: Biology 210 lab partners",
+      "text": "Maya (4:12 p.m.): Hi both! Dr. Osei just moved our lab report deadline from Thursday to Monday at noon.\nLeo (4:15 p.m.): Great news. Does that mean the data analysis also moves?\nMaya (4:16 p.m.): No, she still wants the graphs uploaded by Thursday so she can check them before we write the discussion.\nPriya (4:20 p.m.): I can do the graphs tonight if someone sends me the spreadsheet. I left my laptop in the lab.\nLeo (4:21 p.m.): I'll email it now. Can we meet Saturday to draft the discussion?\nMaya (4:23 p.m.): Saturday works, but not before 2."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "What did Dr. Osei change?",
+        "options": [
+          {"id": "a", "text": "The deadline for the full lab report"},
+          {"id": "b", "text": "The date for uploading the graphs"},
+          {"id": "c", "text": "The location of the lab session"},
+          {"id": "d", "text": "The topic of the discussion section"}
+        ],
+        "answer": "a",
+        "explanation": "Maya's first message: the lab report deadline moved from Thursday to Monday.",
+        "option_notes": {"b": "Maya says the graphs are still due Thursday. That date did not change."},
+        "evidence": ["moved our lab report deadline from Thursday to Monday at noon"],
+        "subskill": "detail"
+      },
+      {
+        "id": "q2",
+        "prompt": "Why does Priya ask for the spreadsheet?",
+        "options": [
+          {"id": "a", "text": "She wants to check Leo's calculations."},
+          {"id": "b", "text": "She cannot reach her own copy right now."},
+          {"id": "c", "text": "Dr. Osei asked her to submit it."},
+          {"id": "d", "text": "She is writing the discussion section."}
+        ],
+        "answer": "b",
+        "explanation": "Priya left her laptop in the lab, so she implies she cannot get to the data herself tonight.",
+        "option_notes": {"a": "Nothing suggests she doubts Leo's work.", "d": "The group plans to draft the discussion together on Saturday."},
+        "evidence": ["I left my laptop in the lab."],
+        "subskill": "implied_meaning"
+      },
+      {
+        "id": "q3",
+        "prompt": "When will the group most likely meet on Saturday?",
+        "options": [
+          {"id": "a", "text": "In the morning"},
+          {"id": "b", "text": "At noon"},
+          {"id": "c", "text": "At 2:00 p.m. or later"},
+          {"id": "d", "text": "They will not meet on Saturday."}
+        ],
+        "answer": "c",
+        "explanation": "Maya agrees to Saturday 'but not before 2', so the earliest time is 2:00 p.m.",
+        "option_notes": {"b": "Noon is the new report deadline on Monday, not a meeting time."},
+        "evidence": ["Saturday works, but not before 2."],
+        "subskill": "detail"
+      }
+    ]
+  },
+  {
+    "id": "rd-ac-001",
+    "task": "academic_passage",
+    "title": "How Coral Reefs Are Built",
+    "topic": "Marine biology",
+    "level": "C1",
+    "subskills": ["detail", "vocabulary", "reference", "inference", "rhetorical_purpose"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "format": "article",
+      "heading": "How Coral Reefs Are Built",
+      "text": "Coral reefs are among the most diverse ecosystems on Earth, yet the animals that build them are remarkably small. A reef-building coral is a colony of thousands of tiny animals called polyps, each only a few millimeters across. Every polyp extracts calcium and carbonate from seawater and deposits a hard skeleton of calcium carbonate beneath itself. As generations of polyps grow on top of the skeletons left by earlier ones, the colony slowly expands. Over thousands of years, countless colonies cemented together can form structures large enough to be seen from space.\n\nThe speed of this construction depends heavily on a partnership. Living inside the tissues of most reef-building corals are microscopic algae known as zooxanthellae. Through photosynthesis, the algae produce sugars and other compounds, and they pass most of this food to their host. In return, the coral provides the algae with shelter and with nutrients from its waste. Because the algae need sunlight, reef-building corals are largely restricted to clear, shallow water, where light can penetrate.\n\nThis partnership is also the reef's greatest weakness. When water temperatures stay unusually high for several weeks, corals expel their algae. Without the pigmented algae, the coral's tissue becomes transparent and the white skeleton shows through, a process called bleaching. A bleached coral is not dead, and it can recover if conditions return to normal relatively quickly. However, if the stress continues, the coral may starve, since it has lost its main source of food.\n\nScientists therefore treat bleaching as an early warning sign. Because a reef depends on the steady growth of its corals, repeated bleaching events can tip a reef from net growth to net erosion, as waves and boring organisms wear away the skeleton faster than the remaining corals can replace it."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "According to paragraph 2, why are reef-building corals mostly found in shallow water?",
+        "options": [
+          {"id": "a", "text": "Shallow water contains more calcium carbonate."},
+          {"id": "b", "text": "The algae living in coral tissue need sunlight."},
+          {"id": "c", "text": "Waves in deep water damage young polyps."},
+          {"id": "d", "text": "Polyps can only feed near the surface."}
+        ],
+        "answer": "b",
+        "explanation": "The paragraph links the location directly to the algae: they photosynthesize, so they need light, and light reaches only clear, shallow water.",
+        "option_notes": {
+          "a": "The passage says polyps take calcium and carbonate from seawater, but never compares deep and shallow water.",
+          "c": "Waves are mentioned only in paragraph 4, as a cause of erosion.",
+          "d": "The passage says the corals get most of their food from the algae, not that polyps feed near the surface."
+        },
+        "evidence": ["Because the algae need sunlight, reef-building corals are largely restricted to clear, shallow water"],
+        "subskill": "detail"
+      },
+      {
+        "id": "q2",
+        "prompt": "The word 'restricted' in paragraph 2 is closest in meaning to",
+        "options": [
+          {"id": "a", "text": "limited"},
+          {"id": "b", "text": "attracted"},
+          {"id": "c", "text": "protected"},
+          {"id": "d", "text": "adapted"}
+        ],
+        "answer": "a",
+        "explanation": "'Largely restricted to clear, shallow water' means they are mostly limited to those places and are rarely found elsewhere.",
+        "option_notes": {"b": "'Attracted' suggests choice or preference, but the point is a physical limit."},
+        "evidence": ["largely restricted to clear, shallow water"],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "In paragraph 2, the word 'their' in 'they pass most of this food to their host' refers to",
+        "options": [
+          {"id": "a", "text": "the corals"},
+          {"id": "b", "text": "the algae"},
+          {"id": "c", "text": "the sugars"},
+          {"id": "d", "text": "the tissues"}
+        ],
+        "answer": "b",
+        "explanation": "'They' and 'their' both refer back to 'the algae', the subject of the sentence. The algae pass food to their host, the coral.",
+        "option_notes": {"a": "The coral is the host. It receives the food, so 'their host' cannot mean the corals' own host."},
+        "evidence": ["the algae produce sugars and other compounds, and they pass most of this food to their host"],
+        "subskill": "reference"
+      },
+      {
+        "id": "q4",
+        "prompt": "What can be inferred from paragraph 3 about a coral that has bleached?",
+        "options": [
+          {"id": "a", "text": "It has already died."},
+          {"id": "b", "text": "Its skeleton has started to dissolve."},
+          {"id": "c", "text": "It may survive if water temperatures fall soon."},
+          {"id": "d", "text": "It will grow new algae of a different color."}
+        ],
+        "answer": "c",
+        "explanation": "A bleached coral is 'not dead' and 'can recover if conditions return to normal relatively quickly'. Since high temperature causes bleaching, cooler water soon means it may survive.",
+        "option_notes": {
+          "a": "Directly contradicted: 'A bleached coral is not dead'.",
+          "b": "The white skeleton 'shows through'; nothing says it dissolves.",
+          "d": "No new type of algae is mentioned."
+        },
+        "evidence": ["A bleached coral is not dead, and it can recover if conditions return to normal relatively quickly."],
+        "subskill": "inference"
+      },
+      {
+        "id": "q5",
+        "prompt": "Why does the author describe bleaching as 'an early warning sign' in paragraph 4?",
+        "options": [
+          {"id": "a", "text": "Bleaching shows that a reef's growth may soon be overtaken by erosion."},
+          {"id": "b", "text": "Bleaching is the first stage of every coral's life cycle."},
+          {"id": "c", "text": "Bleaching warns fish to leave a damaged reef."},
+          {"id": "d", "text": "Bleaching makes reefs easier for scientists to see from space."}
+        ],
+        "answer": "a",
+        "explanation": "The paragraph explains the warning: repeated bleaching can tip a reef from net growth to net erosion. Bleaching signals that future decline is possible.",
+        "option_notes": {"d": "Visibility from space is mentioned in paragraph 1 about the size of reefs, not bleaching."},
+        "evidence": ["repeated bleaching events can tip a reef from net growth to net erosion"],
+        "subskill": "rhetorical_purpose"
+      }
+    ]
+  },
+  {
+    "id": "rd-ac-002",
+    "task": "academic_passage",
+    "title": "The Rain Shadow Effect",
+    "topic": "Geography",
+    "level": "B2",
+    "subskills": ["main_idea", "detail", "vocabulary", "rhetorical_purpose"],
+    "provenance": {"origin": "original", "author": "Bandwise starter content (AI-assisted draft)", "created": "2026-12-02"},
+    "stimulus": {
+      "format": "article",
+      "heading": "The Rain Shadow Effect",
+      "text": "Some of the driest places on Earth lie only a short distance from some of the wettest. The explanation often involves a mountain range and a process known as the rain shadow effect.\n\nWhen moist air moving from an ocean meets a mountain range, it is forced to rise. As the air rises, it expands and cools. Cooler air cannot hold as much water vapor as warm air, so the vapor condenses into clouds, and much of it falls as rain or snow on the side of the mountains facing the wind. This side, called the windward side, is often green and heavily forested.\n\nBy the time the air crosses the peaks, it has lost much of its moisture. As it descends the far side, known as the leeward side, it is compressed and warms up. Warm air can hold more water vapor, so clouds tend to evaporate rather than form, and little rain falls. The land on this side may receive only a fraction of the precipitation that falls on the windward slopes.\n\nThe rain shadow effect helps explain why the eastern side of the Sierra Nevada in California is far drier than the western side, and why parts of Patagonia, east of the Andes, are arid. In each case, the mountains act as a barrier that removes moisture before the air arrives."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "What is paragraph 2 mainly about?",
+        "options": [
+          {"id": "a", "text": "Why air cools and loses moisture as it rises over mountains"},
+          {"id": "b", "text": "How forests change the climate of mountain regions"},
+          {"id": "c", "text": "Why oceans are warmer than mountain air"},
+          {"id": "d", "text": "How snow forms at the tops of high peaks"}
+        ],
+        "answer": "a",
+        "explanation": "The paragraph follows rising air step by step: it rises, expands, cools, and its vapor condenses and falls as rain or snow.",
+        "option_notes": {
+          "b": "Forests are a result of the rain, mentioned only in the last sentence.",
+          "d": "Snow is mentioned, but only as one form of the precipitation."
+        },
+        "evidence": ["As the air rises, it expands and cools.", "the vapor condenses into clouds"],
+        "subskill": "main_idea"
+      },
+      {
+        "id": "q2",
+        "prompt": "According to the passage, what happens to air as it descends the leeward side?",
+        "options": [
+          {"id": "a", "text": "It is compressed and becomes warmer."},
+          {"id": "b", "text": "It picks up moisture from the forest."},
+          {"id": "c", "text": "It rises again and forms clouds."},
+          {"id": "d", "text": "It cools and produces snow."}
+        ],
+        "answer": "a",
+        "explanation": "Paragraph 3 says the descending air 'is compressed and warms up'.",
+        "option_notes": {"d": "Cooling and snow happen on the windward side, as the air rises."},
+        "evidence": ["it is compressed and warms up"],
+        "subskill": "detail"
+      },
+      {
+        "id": "q3",
+        "prompt": "The word 'fraction' in paragraph 3 is closest in meaning to",
+        "options": [
+          {"id": "a", "text": "small part"},
+          {"id": "b", "text": "total"},
+          {"id": "c", "text": "double"},
+          {"id": "d", "text": "season"}
+        ],
+        "answer": "a",
+        "explanation": "'Only a fraction of the precipitation' means only a small part of it. The word 'only' signals a small amount.",
+        "option_notes": {},
+        "evidence": ["only a fraction of the precipitation"],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "Why does the author mention the Sierra Nevada and Patagonia?",
+        "options": [
+          {"id": "a", "text": "To give real examples of the process described"},
+          {"id": "b", "text": "To compare the heights of two mountain ranges"},
+          {"id": "c", "text": "To argue that deserts are expanding"},
+          {"id": "d", "text": "To show that rain shadows occur only in the Americas"}
+        ],
+        "answer": "a",
+        "explanation": "The final paragraph opens with 'The rain shadow effect helps explain why…'. The two places are examples of the effect.",
+        "option_notes": {"d": "The examples are illustrations. The passage never says rain shadows are limited to the Americas."},
+        "evidence": ["The rain shadow effect helps explain why the eastern side of the Sierra Nevada"],
+        "subskill": "rhetorical_purpose"
+      }
+    ]
+  }
+]

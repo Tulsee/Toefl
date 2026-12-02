@@ -1,9 +1,12 @@
 import json
 import sqlite3
+from pathlib import Path
+from runpy import run_path
+from types import SimpleNamespace
 
 import pytest
 
-from app import content, db, marking, scoring
+from app import coaching, content, db, marking, scoring
 
 
 @pytest.mark.parametrize(
@@ -74,6 +77,35 @@ def test_all_shipped_content_is_valid():
     assert content.validate_everything() == []
 
 
+def test_local_drafting_keeps_new_model_output_unreviewed_and_rejects_copies():
+    script = Path(__file__).resolve().parents[3] / "scripts" / "draft_content.py"
+    functions = run_path(str(script))
+    assert functions["RULES"].keys() == content.TASK_SECTION.keys()
+    sample = next(group for pack in content.load_all_packs() for group in pack.groups if group.task == "email")
+    payload = sample.model_dump(mode="json")
+    group, signature = functions["validate_draft"](payload, "email", "C1", "test-model", [])
+    assert group.review_state == "draft" and group.provenance.origin == "generated"
+    with pytest.raises(ValueError, match="near-duplicate"):
+        functions["validate_draft"](payload, "email", "C1", "test-model", [signature])
+
+
+def test_speech_diff_requires_recognizable_audio(tmp_path, monkeypatch):
+    monkeypatch.setattr(coaching.config, "DATA_DIR", tmp_path)
+    monkeypatch.setenv("BANDWISE_WHISPER_MODEL_DIR", str(tmp_path))
+    folder = tmp_path / "recordings"
+    folder.mkdir()
+    (folder / "clip.wav").write_bytes(b"fixture")
+    segment = SimpleNamespace(start=0, end=2, text="Please bring notebook",
+                              avg_logprob=-0.5, no_speech_prob=0.1)
+    engine = SimpleNamespace(transcribe=lambda *a, **kw: (iter([segment]), None))
+    monkeypatch.setattr(coaching, "_speech_engine", lambda _: engine)
+    result = coaching.speech("recordings/clip.wav", "Please bring your notebook")
+    assert result["differences"] == [{"expected": "your", "heard": ""}]
+    assert "score" not in result
+    segment.avg_logprob = -2
+    assert coaching.speech("recordings/clip.wav", "Please bring your notebook")["differences"] == []
+
+
 def test_mock_layout_requires_both_branches_and_unique_groups():
     form = content.get_form("diagnostic-a")
     assert content.mock_layout_errors(form) == []
@@ -138,8 +170,16 @@ def test_invalid_pack_update_preserves_active_revision_and_history(tmp_path, mon
 
 
 def test_public_view_hides_keys():
+    def keys(value):
+        if isinstance(value, dict):
+            yield from value
+            for nested in value.values():
+                yield from keys(nested)
+        elif isinstance(value, list):
+            for nested in value:
+                yield from keys(nested)
+
+    private = {"answer", "answers", "explanation", "evidence", "option_notes", "samples"}
     for pack in content.load_all_packs():
         for group in pack.groups:
-            view = str(content.public_view(group, pack.pack_id))
-            assert "'answer'" not in view and "'explanation'" not in view and "'evidence'" not in view
-            assert "'answers'" not in view and "'samples'" not in view
+            assert private.isdisjoint(keys(content.public_view(group, pack.pack_id)))

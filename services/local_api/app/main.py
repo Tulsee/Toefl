@@ -16,7 +16,7 @@ from fastapi import Depends, FastAPI, File, Form, HTTPException, Request, Upload
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, Response
 from pydantic import BaseModel, Field
 
-from . import config, content, db, progress, scoring, sessions
+from . import coaching, config, content, db, progress, scoring, sessions
 from .profile import load_profile
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
@@ -253,7 +253,7 @@ def list_tests(conn: sqlite3.Connection = Depends(get_db)) -> list[dict[str, Any
     out = []
     for form in content.load_forms():
         reviewed = content.form_is_reviewed(conn, form)
-        if form.get("kind", "mock") == "mock" and (not reviewed or content.mock_layout_errors(form)):
+        if form.get("kind", "mock") == "mock" and (not reviewed or content.live_mock_errors(conn, form)):
             continue
         rows = conn.execute(
             "SELECT id, status FROM session WHERE form_id=? AND status IN ('active','submitted') ORDER BY created_at DESC",
@@ -375,6 +375,32 @@ def review(sid: str, conn: sqlite3.Connection = Depends(get_db)) -> dict[str, An
     return sessions.session_review(conn, sid)
 
 
+class CoachingIn(BaseModel):
+    item_key: str = Field(min_length=3, max_length=150)
+
+
+@app.post("/api/sessions/{sid}/coaching")
+def coach(sid: str, body: CoachingIn, conn: sqlite3.Connection = Depends(get_db)) -> dict[str, Any]:
+    if not sessions.ITEM_KEY_RE.fullmatch(body.item_key):
+        raise HTTPException(422, "Choose a response to review.")
+    group_id, item_id = body.item_key.split(":", 1)
+    result = sessions.session_review(conn, sid)
+    group = next((g for p in result["parts"] for g in p["groups"] if g["id"] == group_id), None)
+    if not group or group["task"] not in content.OPEN_TASKS or item_id not in group["item_ids"]:
+        raise HTTPException(404, "Submit this response before asking for coaching.")
+    if group["task"] in ("email", "academic_discussion"):
+        text = group["responses"].get(item_id)
+        if not isinstance(text, str) or not text.strip():
+            raise HTTPException(422, "There is no written response to review.")
+        return coaching.writing(group["stimulus"], text, group["task"])
+    recording = conn.execute("SELECT path FROM recording WHERE session_id=? AND item_key=?",
+                             (sid, body.item_key)).fetchone()
+    if recording is None:
+        raise HTTPException(422, "There is no recording to transcribe.")
+    reference = next(i["text"] for i in group["items"] if i["id"] == item_id) if group["task"] == "listen_repeat" else None
+    return coaching.speech(recording["path"], reference)
+
+
 @app.post("/api/sessions/{sid}/self-marks")
 def post_self_mark(sid: str, body: SelfMarkIn, conn: sqlite3.Connection = Depends(get_db)) -> dict[str, Any]:
     return sessions.self_mark(conn, sid, body.item_key, body.score, {"checks": body.checks, "note": body.note})
@@ -396,9 +422,36 @@ def official_overall(bands: BandsIn) -> dict[str, Any]:
     return {"overall": overall, "cefr": scoring.cefr_for(overall)}
 
 
+class OfficialResultIn(BandsIn):
+    taken_on: date
+
+
+@app.get("/api/scores/official")
+def official_results(conn: sqlite3.Connection = Depends(get_db)) -> list[dict[str, Any]]:
+    return [dict(row) for row in conn.execute("SELECT * FROM official_result ORDER BY taken_on DESC")]
+
+
+@app.post("/api/scores/official")
+def save_official_result(report: OfficialResultIn, conn: sqlite3.Connection = Depends(get_db)) -> dict[str, Any]:
+    taken_on = report.taken_on.isoformat()
+    if report.taken_on > date.today() or taken_on < load_profile()["effective_date"]:
+        raise HTTPException(422, "Enter a test date on or after the current format's start date and no later than today.")
+    result = official_overall(report)
+    conn.execute(
+        """INSERT INTO official_result(taken_on, reading, listening, writing, speaking, overall, profile)
+           VALUES (?, ?, ?, ?, ?, ?, ?) ON CONFLICT(taken_on) DO UPDATE SET
+           reading=excluded.reading, listening=excluded.listening, writing=excluded.writing,
+           speaking=excluded.speaking, overall=excluded.overall, profile=excluded.profile""",
+        (taken_on, report.reading, report.listening, report.writing, report.speaking,
+         result["overall"], config.PROFILE_ID),
+    )
+    return result
+
+
 @app.get("/api/data/export")
 def export_data(conn: sqlite3.Connection = Depends(get_db)) -> Response:
-    tables = ["meta", "session", "session_part", "response", "recording", "exposure", "grade", "mistake_review"]
+    tables = ["meta", "session", "session_part", "response", "recording", "exposure", "grade", "mistake_review",
+              "official_result"]
     payload = {
         "app": config.APP_NAME, "version": config.APP_VERSION, "exported_at": db.iso(db.utcnow()),
         "note": "Recordings are stored as files in the data/recordings folder and are not included here.",
@@ -414,7 +467,7 @@ def reset_data(body: ResetIn, conn: sqlite3.Connection = Depends(get_db)) -> dic
         raise HTTPException(422, {"code": "confirm", "message": "Type RESET to confirm."})
     with db.tx(conn):
         # Learning history only; profile settings (name, goal, exam date) are kept.
-        for table in ("grade", "exposure", "recording", "response", "session_part", "session"):
+        for table in ("grade", "exposure", "recording", "response", "session_part", "session", "official_result"):
             conn.execute(f"DELETE FROM {table}")
     folder = config.recordings_dir()
     if folder.exists():

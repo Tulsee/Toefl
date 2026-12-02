@@ -1,0 +1,88 @@
+[
+  {
+    "id": "pilot-rd-sensor-placement",
+    "task": "academic_passage",
+    "title": "Choosing sites for temperature sensors",
+    "topic": "Environmental measurement",
+    "level": "C1",
+    "review_state": "draft",
+    "subskills": ["main_idea", "evidence", "inference"],
+    "provenance": {"author": "Bandwise original draft", "created": "2026-12-02"},
+    "stimulus": {
+      "format": "academic",
+      "text": "A university team used inexpensive sensors to map temperatures across a city. Volunteers initially installed the sensors wherever access was easiest. Many ended up outside public buildings and on broad, exposed streets. The instruments worked well, but their locations made one kind of urban environment much more visible than others. The resulting map described where sensors could readily be placed as much as it described how temperature varied.\n\nFor a second survey, the team classified streets by features such as tree cover and building height. It then sought locations within every class, even when that meant asking residents to host a sensor. This strategy produced a less even-looking map: points were concentrated in some districts and sparse in others. Nevertheless, the measurements covered a wider range of street conditions.\n\nThe aim of the survey determines which map is more useful. Someone planning to walk from one building to another would benefit from measurements along that particular route. A researcher asking whether tree cover is associated with lower temperatures needs comparable readings from shaded and exposed streets. Adding more sensors to the original survey would have provided more precise measurements of already common environments. It would not, by itself, have supplied evidence about the missing ones."
+    },
+    "items": [
+      {"id":"q1","prompt":"What is the main point of the passage?","options":[{"id":"a","text":"A survey should place sensors according to the question it aims to answer."},{"id":"b","text":"A survey becomes more useful whenever it adds more sensors."},{"id":"c","text":"Measurements from public buildings give the most precise estimates."},{"id":"d","text":"A map becomes more reliable when its points are spaced evenly."}],"answer":"a","explanation":"The final paragraph links the two survey designs to different uses. Precision and coverage depend on the question.","evidence":["The aim of the survey determines which map is more useful."],"option_notes":{"b":"Extra sensors in similar environments could leave the main coverage problem intact.","c":"Public buildings were easy to access. Their readings were not described as inherently better.","d":"The less even-looking map covered a wider range of conditions."},"subskill":"main_idea"},
+      {"id":"q2","prompt":"What limited the first survey?","options":[{"id":"a","text":"The instruments often malfunctioned."},{"id":"b","text":"The team collected no data from exposed streets."},{"id":"c","text":"Convenient sites made some street conditions more common in the sample."},{"id":"d","text":"Volunteers used different temperature scales."}],"answer":"c","explanation":"The limitation came from selecting accessible sites, which favored certain types of locations.","evidence":["Volunteers initially installed the sensors wherever access was easiest.","their locations made one kind of urban environment much more visible than others"],"option_notes":{"a":"The passage explicitly says the instruments worked well.","b":"Many sensors were placed on exposed streets.","d":"The passage gives no indication of conflicting units."},"subskill":"detail"},
+      {"id":"q3","prompt":"Why did the team ask some residents to host a sensor?","options":[{"id":"a","text":"To replace instruments that volunteers had lost"},{"id":"b","text":"To reach places that fit street classes missing from convenient sites"},{"id":"c","text":"To collect residents' opinions about walking routes"},{"id":"d","text":"To place the devices at equal distances from each other"}],"answer":"b","explanation":"The second survey sought a location in every street class, with residents helping when necessary.","evidence":["It then sought locations within every class, even when that meant asking residents to host a sensor."],"option_notes":{"a":"No instruments are described as lost.","c":"Residents hosted measurement devices. The project did not collect opinions.","d":"The resulting layout was uneven."},"subskill":"inference"},
+      {"id":"q4","prompt":"What does 'sparse' in paragraph 2 most nearly mean?","options":[{"id":"a","text":"Inconsistent in quality"},{"id":"b","text":"Recently added"},{"id":"c","text":"Difficult to locate"},{"id":"d","text":"Few and widely spaced"}],"answer":"d","explanation":"The word contrasts with 'concentrated', identifying districts with relatively few measurement points.","evidence":["points were concentrated in some districts and sparse in others"],"option_notes":{"a":"The contrast concerns the density of points, rather than quality.","b":"The sentence describes where points are placed, rather than when.","c":"The points are visible on the map. Their number and spacing are at issue."},"subskill":"vocabulary"},
+      {"id":"q5","prompt":"Why does the author mention a person planning a walk?","options":[{"id":"a","text":"To give an example where readings from a particular route matter most"},{"id":"b","text":"To show how volunteers initially carried the equipment"},{"id":"c","text":"To suggest that people avoid streets with few sensors"},{"id":"d","text":"To propose a new explanation for why tree cover affects temperature"}],"answer":"a","explanation":"The walker illustrates a question that requires route-specific data. It precedes a contrasting example about research.","evidence":["Someone planning to walk from one building to another would benefit from measurements along that particular route."],"option_notes":{"b":"Transporting instruments is not discussed in the example.","c":"The passage discusses how to obtain useful measurements. It gives no advice about which streets to avoid.","d":"The point is about sampling needs. The passage does not explain a physical mechanism for cooling."},"subskill":"rhetorical_purpose"}
+    ]
+  },
+  {
+    "id":"pilot-ls-equipment-return",
+    "task":"conversation",
+    "title":"Returning borrowed field equipment",
+    "topic":"Campus services",
+    "level":"B2",
+    "review_state":"draft",
+    "subskills":["detail","speaker_intent","next_step"],
+    "provenance":{"author":"Bandwise original draft","created":"2026-12-02"},
+    "stimulus":{"setting":"At a campus equipment desk","lines":[
+      {"speaker":"Rina","voice":"female","text":"I borrowed a recorder for my fieldwork. It's due tomorrow at noon, but my group just arranged an interview at eleven. Are extensions possible?"},
+      {"speaker":"Lee","voice":"male","text":"Normally yes. This recorder has been booked by another group at one, so I can't keep it assigned to you after noon."},
+      {"speaker":"Rina","voice":"female","text":"We probably only need until twelve thirty. Could we switch to another recorder for the interview?"},
+      {"speaker":"Lee","voice":"male","text":"There is a spare, but it uses a different memory card. Have you copied your earlier files off this recorder yet?"},
+      {"speaker":"Rina","voice":"female","text":"Not yet. I can do that in the media room now and bring it straight back."},
+      {"speaker":"Lee","voice":"male","text":"Good. I'll reserve the spare for you until noon tomorrow. When you return this one today, I'll show you how to use the new card."}
+    ]},
+    "items":[
+      {"id":"q1","prompt":"Why can't the student keep her current recorder beyond noon?","options":[{"id":"a","text":"Another group needs the same recorder."},{"id":"b","text":"The desk closes for the afternoon."},{"id":"c","text":"Extensions are prohibited for fieldwork."},{"id":"d","text":"The recorder must be repaired."}],"answer":"a","explanation":"The staff member would usually allow an extension, but a later reservation prevents it.","evidence":["This recorder has been booked by another group at one"],"option_notes":{"b":"The conversation gives no closing time.","c":"The staff member says extensions are normally possible.","d":"The recorder is needed for another reservation and no fault is mentioned."},"subskill":"detail"},
+      {"id":"q2","prompt":"Why does Lee ask about the earlier files?","options":[{"id":"a","text":"He needs to edit them for Rina."},{"id":"b","text":"He wants to make sure Rina can keep her recordings when switching devices."},{"id":"c","text":"He suspects the earlier files were lost."},{"id":"d","text":"He needs to test whether the spare recorder connects to the media room."}],"answer":"b","explanation":"Lee asks just after pointing out that the spare uses a different card. Rina offers to copy her work before returning the current recorder.","evidence":["it uses a different memory card","Have you copied your earlier files off this recorder yet?"],"option_notes":{"a":"Rina offers to copy the files herself. Lee does not offer editing services.","c":"The files are still on the current recorder.","d":"They discuss preserving files and using a different card, with no connection test."},"subskill":"speaker_intent"},
+      {"id":"q3","prompt":"What will Rina probably do next?","options":[{"id":"a","text":"Ask the other group to cancel its booking"},{"id":"b","text":"Move the interview to next week"},{"id":"c","text":"Go to the media room and save her existing files"},{"id":"d","text":"Get a new memory card from a shop"}],"answer":"c","explanation":"Rina says she will copy the files now, then bring the recorder back.","evidence":["I can do that in the media room now and bring it straight back."],"option_notes":{"a":"Lee offers a spare and keeps the other reservation.","b":"They make a plan that preserves the interview time.","d":"Lee offers to show Rina how to use the card supplied with the spare."},"subskill":"next_step"}
+    ]
+  },
+  {
+    "id":"pilot-wr-class-observation",
+    "task":"academic_discussion",
+    "title":"Observation before discussion",
+    "topic":"Teaching and learning",
+    "level":"C1",
+    "review_state":"draft",
+    "subskills":["position","examples","engagement"],
+    "provenance":{"author":"Bandwise original draft","created":"2026-12-02"},
+    "stimulus":{"course":"Education","professor":{"name":"Professor Malik","text":"Imagine that a large lecture includes brief small-group discussions. Should the teacher give students a few minutes to write privately before they talk, or should groups start discussing immediately? Explain your view and make a contribution to the discussion."},"posts":[{"name":"Nora","text":"Writing first gives everyone a chance to formulate an idea. My group often repeats the first suggestion because the quickest speaker sets the agenda."},{"name":"Daren","text":"In some discussions I only discover what I think by hearing a surprising comment. Starting with quiet writing can use several minutes before the group has made any progress."}]},
+    "samples":[
+      {"level":5,"text":"I would give everyone a short planning period, particularly when the question has several defensible answers. Nora is right about the effect of a quick first speaker. If an environmental studies class has to choose between reducing traffic and improving building efficiency, two quiet minutes let each student select evidence before hearing the group's initial preference. Daren's concern is also fair. I would keep the writing brief and ask for a reason rather than a polished paragraph. The group can then revise those first ideas together. The private notes make more viewpoints available, and the conversation still does the work of testing them.","commentary":"The response makes a qualified recommendation, adds a concrete example, and explains how it would address both students' concerns."},
+      {"level":3,"text":"I think students should write before they talk. They have more time to think and this is good for students who do not speak first. When I have a hard question I like to prepare a little. Daren thinks it is useful to listen to different ideas, and I agree with that too. Maybe writing can be short. Then people can say what they wrote.","commentary":"The response stays on topic and states a position. Its example remains general and it gives limited detail about how the notes would change the discussion."}
+    ]
+  },
+  {
+    "id":"pilot-sp-learning-shared-space",
+    "task":"interview",
+    "title":"Finding a place to study",
+    "topic":"Campus study habits",
+    "level":"C1",
+    "review_state":"draft",
+    "subskills":["direct_answers","elaboration","reasoning"],
+    "provenance":{"author":"Bandwise original draft","created":"2026-12-02"},
+    "stimulus":{"scenario":"A researcher is interviewing students about campus study spaces.","voice":"female","intro":"Answer the researcher's questions about where and how students study."},
+    "items":[
+      {"id":"q1","text":"Tell me about a place where you studied recently. What made it suitable for the work you were doing?","seconds":45,"tip":"Name the place and connect one feature to a specific task."},
+      {"id":"q2","text":"Have you ever had to change where you were studying? What caused you to move, and how did the change affect your work?","seconds":45,"tip":"Describe the situation, the change, and its result."},
+      {"id":"q3","text":"Some students use a busy café to stay motivated. Others need a quiet room. Why might the same environment help one student and distract another?","seconds":45,"tip":"Compare two mechanisms and give a specific example."},
+      {"id":"q4","text":"A university has space for either one large quiet room or several small rooms for groups. Which would you recommend it build first, and why?","seconds":45,"tip":"Make a choice and explain the trade-off."}
+    ],
+    "samples":[
+      {"item_id":"q1","level":5,"text":"Yesterday I used a small desk by the windows in the library. I was comparing two articles and needed space to spread notes out, so having a large surface mattered more than having a power outlet. The room was also quiet enough that I could reread a paragraph slowly without losing my place.","commentary":"Connects specific features of the place to the work the speaker needed to do."},
+      {"item_id":"q1","level":3,"text":"I studied at the library yesterday. I like the library because it is quiet. I read some articles there and the room was good for me.","commentary":"Answers directly. A specific detail about reading or the room would develop the response."},
+      {"item_id":"q2","level":5,"text":"I started reviewing slides in the student lounge, but a group began rehearsing nearby. I moved to a room where speech was easier to ignore. I lost ten minutes in the move, yet I finished the slides faster after that because I could follow each explanation without starting it again.","commentary":"Explains the trigger and gives a concrete result, including the cost of moving."},
+      {"item_id":"q2","level":3,"text":"I moved from the lounge to the library because it was loud. After that I studied better and it was easier to finish.","commentary":"Covers the move and outcome. The response could show what the noise interrupted."},
+      {"item_id":"q3","level":5,"text":"Background conversation can make routine work feel less isolated. I can sort vocabulary cards in a café for a long time, for example. A learner who is trying to understand a difficult paragraph may need to retain exact wording, and nearby conversations compete for that attention. It also depends on the activity someone is doing that day.","commentary":"Gives distinct reasons and a clear example tied to differences between tasks."},
+      {"item_id":"q3","level":3,"text":"Some people prefer noise and some prefer quiet. A café might be good if you are bored. Other people can hear other conversations and get distracted.","commentary":"Addresses both preferences, with limited explanation of how the effect differs."},
+      {"item_id":"q4","level":5,"text":"I would build the small group rooms first. One conversation in a large open room can disturb dozens of quiet readers, while a few enclosed rooms let several groups rehearse or talk at once. Students who need silence may still find it at a library desk. If the campus has very few quiet seats already, I would revisit that decision.","commentary":"Makes a choice, explains how design affects more than one group, and acknowledges a relevant condition."},
+      {"item_id":"q4","level":3,"text":"I think several group rooms are better because many students need to work together. A quiet room is also useful, but groups sometimes need to speak.","commentary":"Takes a position. Further detail about who would use the rooms and why would strengthen the reason."}
+    ]
+  }
+]

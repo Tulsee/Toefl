@@ -192,8 +192,9 @@ def create_form_session(conn: sqlite3.Connection, form_id: str) -> str:
     if form.get("kind", "mock") == "mock":
         if not content.form_is_reviewed(conn, form):
             _err(409, "form_unreviewed", "This mock needs editorial review before it can be taken.")
-        if content.mock_layout_errors(form):
-            _err(409, "form_incomplete", "This mock's sections or adaptive branches are incomplete.")
+        errors = content.live_mock_errors(conn, form)
+        if errors:
+            _err(409, "form_incomplete", errors[0])
 
     def resolve(ids: list[str]) -> list[list[Any]]:
         out = []

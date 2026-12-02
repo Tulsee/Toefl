@@ -533,11 +533,68 @@ def mock_layout_errors(form: dict[str, Any]) -> list[str]:
     return errors
 
 
+def mock_content_errors(form: dict[str, Any], groups: dict[str, tuple[Any, str]]) -> list[str]:
+    """Check both adaptive paths and the fixed productive tasks for a full simulator form."""
+    errors = mock_layout_errors(form)
+    if errors or not form_group_ids(form).issubset(groups):
+        return errors or ["mock references unavailable groups"]
+    profile = load_profile()
+
+    def task_counts(ids: list[str]) -> dict[str, int]:
+        counts: dict[str, int] = {}
+        for gid in ids:
+            group, _ = groups[gid]
+            counts[group.task] = counts.get(group.task, 0) + len(item_ids(group))
+        return counts
+
+    def coverage(section: str, counts: dict[str, int], label: str) -> None:
+        expected = {task for task, value in profile["tasks"].items() if value["section"] == section}
+        if set(counts) != expected:
+            errors.append(f"{label} needs all {section} task types")
+
+    for section, block in groupby(form["parts"], key=lambda part: part["section"]):
+        parts = list(block)
+        if section in ("reading", "listening"):
+            for branch, candidates in parts[1]["candidates"].items():
+                counts = task_counts(parts[0]["groups"] + candidates)
+                label = f"{section} {branch}"
+                coverage(section, counts, label)
+                if not 35 <= sum(counts.values()) <= profile["sections"][section]["max_items"]:
+                    errors.append(f"{label} needs at least 35 interactions within the profile maximum")
+        else:
+            counts = task_counts([gid for part in parts for gid in part["groups"]])
+            expected = ({"build_sentence": 10, "email": 1, "academic_discussion": 1} if section == "writing"
+                        else {"listen_repeat": 7, "interview": 4})
+            if counts != expected:
+                errors.append(f"{section} task counts must be {expected}")
+    for gid in sorted(form_group_ids(form)):
+        group, pack_id = groups[gid]
+        names = []
+        if isinstance(group, ListeningGroup):
+            names.append(gid)
+        elif isinstance(group, (RepeatGroup, InterviewGroup)):
+            names.extend(f"{gid}__{item.id}" for item in group.items)
+        if any(audio_ref(pack_id, name) is None for name in names):
+            errors.append(f"mock group {gid} needs local audio for every prompt")
+    return errors
+
+
+def live_mock_errors(conn: sqlite3.Connection, form: dict[str, Any]) -> list[str]:
+    ids = form_group_ids(form)
+    groups = {
+        row["id"]: get_group(conn, row["id"], row["revision"])
+        for row in conn.execute("SELECT id, revision FROM task_group WHERE active=1 AND review_state='reviewed'")
+        if row["id"] in ids
+    }
+    return mock_content_errors(form, groups)
+
+
 def validate_everything() -> list[str]:
     """Full offline check used by scripts/validate_content.py and the test suite."""
     errors: list[str] = []
     owner: dict[str, str] = {}
     tasks: dict[str, str] = {}
+    groups: dict[str, tuple[Any, str]] = {}
     review_states: dict[str, str] = {}
     for pack in load_all_packs():
         errors.extend(f"[{pack.pack_id}] {e}" for e in pack.errors)
@@ -547,11 +604,12 @@ def validate_everything() -> list[str]:
             owner[group.id] = pack.pack_id
             tasks[group.id] = group.task
             review_states[group.id] = group.review_state
+            groups[group.id] = (group, pack.pack_id)
     reserved_by: dict[str, str] = {}
     for form in load_forms():
         fid = form.get("id", "?")
         if form.get("kind", "mock") == "mock":
-            errors.extend(f"[form {fid}] {error}" for error in mock_layout_errors(form))
+            errors.extend(f"[form {fid}] {error}" for error in mock_content_errors(form, groups))
         for part in form.get("parts", []):
             module = part.get("module")
             if module == "stage2":

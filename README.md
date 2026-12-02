@@ -22,7 +22,7 @@ For development, **`dev.bat`** runs the API with auto-reload and the web app wit
 | Practice | All 12 tasks in guided or timed mode, section tests, difficulty and subskill filters, and local sentence generation |
 | Tests | Adaptive 8-part starting diagnostic (Reading/Listening routing → easier or harder Module 2); official overall-band calculator |
 | Review | Highlighted evidence, option-by-option notes, time-aligned listening transcripts, model audio vs. your recording, level samples with commentary |
-| Self-marking | Rubric levels, a checklist of what the response did, notes, history of re-marks |
+| Feedback | Rubric self-marking, writing revision checks, and optional local Speaking transcription |
 | Progress | Accuracy by task and section, recent accuracy, streak, recommendations, readiness evidence (diagnostic, timed sections, mocks) |
 | Learn | Searchable handbook and task guides, plus a searchable source catalog with offline summaries |
 | Mistakes | Recent missed answers, supporting evidence, links to explanations, and fresh practice for the same subskill when available |
@@ -84,6 +84,30 @@ The bundled questions are original **AI-assisted drafts** and are labelled as su
 
 **Practice → Generate practice** builds up to five new indirect-question sentence exercises per request from a local template. The current template has 32 distinct subject and question combinations. Generated items remain draft practice, with their keys and explanations stored locally.
 
+### Drafting across all task types
+
+With Ollama running on this computer and a model already installed, run:
+
+```powershell
+uv run --project services/local_api python scripts/draft_content.py academic_talk water-study --topic "Managing urban rainwater" --level C1 --count 2
+```
+
+The command validates the schema, answer references, evidence and duplicate candidates, then stages accepted groups in `data/draft-packs/`. Review the text, keys, ambiguity and difficulty before copying the pack to `content/packs/`. For Listening and Speaking packs, run `scripts/generate_audio.py`, listen to each prompt, and check the timing files. Use `scripts/validate_content.py --target pilot` for the three-mock pilot gate, or `--target public` for the full release gates. [Ollama chat and structured output](https://docs.ollama.com/api/chat)
+
+### Optional local transcription
+
+Writing revision feedback runs without an AI model. To enable transcription, install Faster Whisper in the service's Python environment and set `BANDWISE_WHISPER_MODEL_DIR` to an existing local CTranslate2 Whisper model directory before launching the app. In Speaking review, select **Transcribe recording locally**. Bandwise opens the model from disk and flags uncertain segments. Transcripts and revision feedback leave rubric scores and official score history separate. [Faster Whisper](https://github.com/SYSTRAN/faster-whisper)
+
+### Portable Windows build
+
+Build the frontend and render the audio on the development machine, then run:
+
+```powershell
+uv run --project services/local_api python scripts/package_offline.py data/releases/Bandwise-Windows-x64.zip
+```
+
+Extract the zip and open **Start Bandwise.bat**. The portable build includes the Python runtime, pinned backend dependencies, built pages and practice audio. For a starter build only, `--omit-unrendered-drafts` can exclude unreserved drafts whose audio has yet to be rendered. The bundle records excluded IDs in `BUILD.json`. Model weights are set up separately. Run `node scripts/browser_smoke.mjs` with Microsoft Edge or set `BANDWISE_TEST_BROWSER` to another installed Chromium executable.
+
 ## Full backup and restore
 
 Stop Bandwise before creating or restoring a backup. A full backup includes the SQLite database, saved question revisions, and recordings. Use a new archive name and restore into a new directory.
@@ -100,7 +124,7 @@ Use trusted Bandwise backups. Keep the usual `data/` directory for your original
 ## Roadmap
 
 - Independently review the current bank, expand it to the pilot size, and build at least three full mocks
-- Extend offline generation to additional task types and validate broader question quality
-- Optional AI feedback on writing and speech recognition for speaking (local models), kept separate from self-marks
+- Test local model generation and transcription on representative input with the required model assets
+- Collect independent human ratings to validate any future automated task marks. A practice-to-official band estimate also needs an external calibration dataset.
 - Higher-quality neural voices (e.g. Kokoro) behind the existing audio job format
 - Packaging as a desktop installer; accounts and sync only if needed for a hosted version

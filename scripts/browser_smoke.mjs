@@ -1,0 +1,154 @@
+import assert from "node:assert/strict";
+import { spawn } from "node:child_process";
+import { existsSync } from "node:fs";
+import { mkdir, mkdtemp, rm } from "node:fs/promises";
+import { createServer } from "node:net";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = dirname(dirname(fileURLToPath(import.meta.url)));
+const browser = process.env.BANDWISE_TEST_BROWSER
+  ?? join(process.env["ProgramFiles(x86)"] ?? "C:/Program Files (x86)", "Microsoft/Edge/Application/msedge.exe");
+const python = process.env.BANDWISE_TEST_PYTHON ?? join(root, "services/local_api/.venv/Scripts/python.exe");
+if (!existsSync(browser) || !existsSync(python)) throw new Error("Set BANDWISE_TEST_BROWSER and BANDWISE_TEST_PYTHON.");
+if (!existsSync(join(root, "apps/web/dist/index.html"))) throw new Error("Build the web frontend first.");
+await mkdir(join(root, "data"), { recursive: true });
+const scratch = await mkdtemp(join(root, "data", "browser-smoke-"));
+const processes = [];
+let connection;
+
+function run(path, args, env = process.env) {
+  const child = spawn(path, args, { cwd: root, env, windowsHide: true, stdio: "ignore" });
+  child.on("error", (error) => { child.launchError = error; });
+  processes.push(child);
+  return child;
+}
+
+async function freePort() {
+  const server = createServer();
+  return new Promise((resolve, reject) => {
+    server.once("error", reject);
+    server.listen(0, "127.0.0.1", () => {
+      const port = server.address().port;
+      server.close(() => resolve(port));
+    });
+  });
+}
+
+async function waitFor(description, check) {
+  const end = Date.now() + 25_000;
+  while (Date.now() < end) {
+    for (const child of processes) {
+      if (child.launchError) throw child.launchError;
+      if (child.exitCode !== null) throw new Error(`A process exited before ${description} (${child.exitCode}).`);
+    }
+    const value = await check();
+    if (value) return value;
+    await new Promise((resolve) => setTimeout(resolve, 200));
+  }
+  throw new Error(`Timed out waiting for ${description}.`);
+}
+
+const http = async (url, options) => {
+  try { return await fetch(url, { ...options, signal: AbortSignal.timeout(1000) }); }
+  catch { return null; }
+};
+
+try {
+  const [port, debugPort] = await Promise.all([freePort(), freePort()]);
+  const url = `http://127.0.0.1:${port}`;
+  run(python, ["-m", "uvicorn", "app.main:app", "--app-dir", "services/local_api", "--port", String(port)],
+    { ...process.env, BANDWISE_DATA_DIR: join(scratch, "learner") });
+  await waitFor("the local app", async () => (await http(`${url}/api/health`))?.ok);
+  const setup = await http(`${url}/api/settings`, {
+    method: "PUT", headers: { "X-Bandwise": "1", "Content-Type": "application/json" },
+    body: JSON.stringify({ name: "Browser Test", onboarded: true }),
+  });
+  assert.ok(setup?.ok);
+
+  run(browser, ["--headless=new", "--disable-gpu", "--no-first-run", "--no-default-browser-check", "--disable-extensions",
+    "--use-fake-device-for-media-stream", "--use-fake-ui-for-media-stream",
+    `--user-data-dir=${join(scratch, "browser")}`, `--remote-debugging-port=${debugPort}`, url]);
+  const target = await waitFor("the browser tab", async () => {
+    const result = await http(`http://127.0.0.1:${debugPort}/json/list`);
+    return result?.ok && (await result.json()).find((entry) => entry.type === "page");
+  });
+  connection = new WebSocket(target.webSocketDebuggerUrl);
+  await new Promise((resolve, reject) => {
+    connection.addEventListener("open", resolve, { once: true });
+    connection.addEventListener("error", reject, { once: true });
+  });
+  let id = 0;
+  const pending = new Map();
+  connection.addEventListener("message", ({ data }) => {
+    const message = JSON.parse(data);
+    pending.get(message.id)?.(message);
+    pending.delete(message.id);
+  });
+  async function cdp(method, params) {
+    const requestId = ++id;
+    const reply = await new Promise((resolve, reject) => {
+      const timer = setTimeout(() => {
+        pending.delete(requestId);
+        reject(new Error(`${method} timed out`));
+      }, 10_000);
+      pending.set(requestId, (message) => { clearTimeout(timer); resolve(message); });
+      connection.send(JSON.stringify({ id: requestId, method, params }));
+    });
+    if (reply.error) throw new Error(reply.error.message);
+    return reply.result;
+  }
+  async function evaluate(expression) {
+    const value = await cdp("Runtime.evaluate", { expression, awaitPromise: true, returnByValue: true });
+    if (value.exceptionDetails) throw new Error(value.exceptionDetails.exception?.description ?? "Page evaluation failed.");
+    return value.result.value;
+  }
+  const has = (text) => evaluate(`document.body.innerText.includes(${JSON.stringify(text)})`);
+  const goto = (route) => cdp("Page.navigate", { url: url + route });
+  const click = (text) => evaluate(`[...document.querySelectorAll("button")].findLast(
+    (button) => button.textContent.trim().includes(${JSON.stringify(text)})
+  )?.click()`);
+
+  await waitFor("the home page", () => has("Browser Test"));
+  console.log("Loaded local app");
+  await goto("/learn/resources");
+  await waitFor("the offline source catalog", () => has("Resource catalog"));
+  await goto("/practice");
+  await waitFor("practice controls", () => has("Generate practice"));
+  await click("Generate practice");
+  await waitFor("a generated sentence drill", () => has("Generated practice draft"));
+  await click("Check answers");
+  await waitFor("answer confirmation", () => has("Check your answers now?"));
+  await click("Check answers");
+  await waitFor("guided drill feedback", () => has("Read each explanation, then continue."));
+  console.log("Completed generated drill");
+  await goto("/tests");
+  await waitFor("official score history", () => has("Official score history"));
+  console.log("Loaded official score history");
+
+  const bytes = await evaluate(`(async () => {
+    const stream = await Promise.race([
+      navigator.mediaDevices.getUserMedia({ audio: true }),
+      new Promise((_, reject) => setTimeout(() => reject(new Error("Microphone permission was not granted.")), 5000)),
+    ]);
+    try {
+      const recorder = new MediaRecorder(stream);
+      return await new Promise((resolve) => {
+        recorder.ondataavailable = (event) => resolve(event.data.size);
+        recorder.start();
+        setTimeout(() => recorder.stop(), 450);
+      });
+    } finally { stream.getTracks().forEach((track) => track.stop()); }
+  })()`);
+  assert.ok(bytes > 0, "Chromium should capture nonempty simulated microphone audio.");
+  console.log("Browser smoke passed: catalog, offline generated drill and feedback, official scores, simulated microphone.");
+} finally {
+  connection?.close();
+  for (const child of processes.reverse()) child.kill();
+  await Promise.all(processes.map((child) => child.exitCode === null && !child.launchError
+    ? new Promise((resolve) => {
+        child.once("close", resolve);
+        setTimeout(resolve, 2000).unref();
+      }) : undefined));
+  await rm(scratch, { recursive: true, force: true, maxRetries: 6, retryDelay: 200 });
+}

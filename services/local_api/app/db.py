@@ -84,6 +84,17 @@ MIGRATIONS: list[str] = [
         PRIMARY KEY (session_id, item_key)
     );
     """,
+    """
+    CREATE TABLE official_result (
+        taken_on TEXT PRIMARY KEY,
+        reading REAL NOT NULL,
+        listening REAL NOT NULL,
+        writing REAL NOT NULL,
+        speaking REAL NOT NULL,
+        overall REAL NOT NULL,
+        profile TEXT NOT NULL
+    );
+    """,
 ]
 
 DEFAULT_SETTINGS: dict[str, Any] = {

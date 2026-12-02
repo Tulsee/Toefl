@@ -1,4 +1,4 @@
-import { useMutation, useQuery } from "@tanstack/react-query";
+import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { ArrowRight, Calculator, Clock, Lock, Route } from "lucide-react";
 import { useState } from "react";
 import { Button, ButtonLink, Card, cx, FullPageSpinner, PageHeader, Pill } from "../components/ui";
@@ -96,6 +96,16 @@ const BANDS = [1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6];
 
 function ScoreCalculator() {
   const [bands, setBands] = useState<Record<SectionId, number>>({ reading: 4.5, listening: 4.5, writing: 4, speaking: 4 });
+  const [takenOn, setTakenOn] = useState("");
+  const queryClient = useQueryClient();
+  const reports = useQuery({
+    queryKey: ["official-scores"],
+    queryFn: () => api.get<(Record<SectionId, number> & { taken_on: string; overall: number })[]>("/scores/official"),
+  });
+  const save = useMutation({
+    mutationFn: () => api.post("/scores/official", { ...bands, taken_on: takenOn }),
+    onSuccess: () => queryClient.invalidateQueries({ queryKey: ["official-scores"] }),
+  });
   const calc = useMutation({ mutationFn: (b: Record<SectionId, number>) => api.post<{ overall: number; cefr: string }>("/scores/overall", b) });
   const mean = (bands.reading + bands.listening + bands.writing + bands.speaking) / 4;
 
@@ -155,6 +165,28 @@ function ScoreCalculator() {
             <p className="mt-4 text-xs text-slate-500">For official results only. Bandwise does not turn practice results into band scores.</p>
           </div>
         </div>
+      </Card>
+      <Card className="mt-4 space-y-3 p-5">
+        <h2 className="text-lg font-semibold text-slate-900">Official score history</h2>
+        <p className="text-sm text-slate-600">After entering your official section bands above, save them with the test date.</p>
+        <div className="flex flex-wrap items-end gap-3">
+          <label className="text-sm font-medium text-slate-700">
+            Test date
+            <input type="date" min="2026-01-21" value={takenOn} onChange={(event) => setTakenOn(event.target.value)}
+              className="mt-1 block rounded-lg border border-slate-200 px-3 py-2" />
+          </label>
+          <Button variant="secondary" disabled={!takenOn} loading={save.isPending} onClick={() => save.mutate()}>
+            Save official result
+          </Button>
+        </div>
+        {save.isError && <p role="alert" className="text-sm text-rose-700">{save.error.message}</p>}
+        {reports.isError && <p role="alert" className="text-sm text-rose-700">{reports.error.message}</p>}
+        {(reports.data ?? []).map((report) => (
+          <div key={report.taken_on} className="flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 pt-3 text-sm">
+            <p><strong>{report.taken_on}</strong> · Overall {report.overall.toFixed(1)}</p>
+            <p className="text-slate-600">{SECTION_ORDER.map((section) => `${SECTION[section].name} ${report[section].toFixed(1)}`).join(" · ")}</p>
+          </div>
+        ))}
       </Card>
     </section>
   );

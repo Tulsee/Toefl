@@ -1,0 +1,9 @@
+{
+  "id": "pilot-extension",
+  "title": "Campus and academic practice",
+  "version": "0.1.0",
+  "profile": "2026-01-21",
+  "description": "Original draft practice across four sections. Editorial review pending.",
+  "license": "Original content. All rights reserved by the project owner.",
+  "files": ["groups.json"]
+}

@@ -48,6 +48,29 @@ def test_resource_catalog_available_locally(client):
     assert all(entry["links"] and entry["guidance"] for entry in entries)
 
 
+def test_coaching_uses_only_submitted_writing(client):
+    payload = {"kind": "drill", "mode": "timed", "task": "email"}
+    sid = client.post("/api/sessions", json=payload, headers=HEADERS).json()["id"]
+    group = client.post(f"/api/sessions/{sid}/parts/0/start", headers=HEADERS).json()["active"]["groups"][0]
+    key = f"{group['id']}:response"
+    text = "Dear colleague,\n\nCould we move the the appointment?"
+    assert client.put(f"/api/sessions/{sid}/responses", json={"item_key": key, "value": text}, headers=HEADERS).is_success
+    assert client.post(f"/api/sessions/{sid}/coaching", json={"item_key": key}, headers=HEADERS).status_code == 403
+    assert client.post(f"/api/sessions/{sid}/parts/0/submit", headers=HEADERS).is_success
+    result = client.post(f"/api/sessions/{sid}/coaching", json={"item_key": key}, headers=HEADERS).json()
+    assert result["checklist"] == group["stimulus"]["requirements"]
+    assert [note["quote"] for note in result["notes"]] == ["Dear colleague,", "the the"]
+    assert "score" not in result
+
+
+def test_official_history_does_not_turn_practice_into_a_band(client):
+    report = {"taken_on": "2026-01-21", "reading": 5, "listening": 5.5, "writing": 5, "speaking": 5.5}
+    response = client.post("/api/scores/official", json=report, headers=HEADERS)
+    assert response.is_success and response.json()["overall"] == 5.5
+    history = client.get("/api/scores/official").json()
+    assert any(row["taken_on"] == report["taken_on"] and row["overall"] == 5.5 for row in history)
+
+
 def test_listen_and_repeat_uses_five_point_practice_rubric(client):
     sid = client.post("/api/sessions", json={"kind": "drill", "task": "listen_repeat"}, headers=HEADERS).json()["id"]
     group = client.post(f"/api/sessions/{sid}/parts/0/start", headers=HEADERS).json()["active"]["groups"][0]

@@ -7,6 +7,7 @@ import type { ReviewGroupData } from "../lib/types";
 import { DailyText } from "../tasks/shared";
 import { DiscussionPrompt, EmailPrompt } from "../tasks/WritingTask";
 import { SelfMark } from "./SelfMark";
+import { Coach } from "./Coach";
 
 interface Props {
   group: ReviewGroupData;
@@ -392,6 +393,7 @@ function WritingReview({ group, sessionId }: { group: ReviewGroupData; sessionId
           </div>
           <p className="min-h-32 px-5 py-4 text-[15px] leading-7 whitespace-pre-line text-slate-800">{text || <span className="text-slate-400 italic">No response was written.</span>}</p>
         </Card>
+        {text.trim() && <Coach sessionId={sessionId} itemKey={`${group.id}:response`} />}
         {group.rubric && <SelfMark sessionId={sessionId} itemKey={`${group.id}:response`} rubric={group.rubric} saved={group.grades.response?.self} />}
       </div>
     </div>
@@ -430,6 +432,7 @@ function SpeakingReview({ group, sessionId }: { group: ReviewGroupData; sessionI
                 <Lightbulb className="mt-0.5 size-4 shrink-0" /> {item.tip}
               </div>
             )}
+            {recording && <Coach sessionId={sessionId} itemKey={`${group.id}:${item.id}`} speech />}
             {samples.length > 0 && (
               <div className="mt-4">
                 <Samples samples={samples} />

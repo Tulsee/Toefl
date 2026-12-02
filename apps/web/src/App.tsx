@@ -5,7 +5,9 @@ import { useBootstrap } from "./lib/hooks";
 import { Dashboard } from "./pages/Dashboard";
 import { History } from "./pages/History";
 import { Learn, Lesson } from "./pages/Learn";
+import { Mistakes } from "./pages/Mistakes";
 import { Practice } from "./pages/Practice";
+import { Resources } from "./pages/Resources";
 import { Review } from "./pages/Review";
 import { SessionPlayer } from "./pages/SessionPlayer";
 import { Settings } from "./pages/Settings";
@@ -37,8 +39,10 @@ export function App() {
         <Route path="practice" element={<Practice />} />
         <Route path="learn" element={<Learn />} />
         <Route path="learn/:slug" element={<Lesson />} />
+        <Route path="learn/resources" element={<Resources />} />
         <Route path="tests" element={<Tests />} />
         <Route path="history" element={<History />} />
+        <Route path="mistakes" element={<Mistakes />} />
         <Route path="review/:sid" element={<Review />} />
         <Route path="settings" element={<Settings />} />
         <Route path="*" element={<Navigate to="/" replace />} />

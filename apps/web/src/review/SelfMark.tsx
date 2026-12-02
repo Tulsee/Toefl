@@ -16,7 +16,8 @@ interface Props {
 /** Rubric-guided self-assessment. Practice estimate only, never shown as an official score. */
 export function SelfMark({ sessionId, itemKey, rubric, saved, compact }: Props) {
   const qc = useQueryClient();
-  const [score, setScore] = useState<number | null>(saved?.score ?? null);
+  const savedScore = saved?.max_score === rubric.scale ? saved.score : null;
+  const [score, setScore] = useState<number | null>(savedScore);
   const [checks, setChecks] = useState<Record<string, boolean>>(saved?.detail?.checks ?? {});
   const [note, setNote] = useState<string>(saved?.detail?.note ?? "");
   const [justSaved, setJustSaved] = useState(false);
@@ -31,7 +32,7 @@ export function SelfMark({ sessionId, itemKey, rubric, saved, compact }: Props) 
     },
   });
 
-  const dirty = score !== (saved?.score ?? null) || note !== (saved?.detail?.note ?? "") || JSON.stringify(checks) !== JSON.stringify(saved?.detail?.checks ?? {});
+  const dirty = score !== savedScore || note !== (saved?.detail?.note ?? "") || JSON.stringify(checks) !== JSON.stringify(saved?.detail?.checks ?? {});
 
   return (
     <div className="rounded-2xl border border-indigo-200 bg-indigo-50/40 p-5">
@@ -41,7 +42,7 @@ export function SelfMark({ sessionId, itemKey, rubric, saved, compact }: Props) 
         </div>
         {saved && (
           <span className="rounded-full bg-white px-2.5 py-0.5 text-xs font-semibold text-indigo-700 ring-1 ring-indigo-200">
-            Saved: {saved.score} / {rubric.scale}
+            Saved: {saved.score} / {saved.max_score}
           </span>
         )}
       </div>
@@ -79,7 +80,7 @@ export function SelfMark({ sessionId, itemKey, rubric, saved, compact }: Props) 
               <span className={cx("grid size-8 shrink-0 place-items-center rounded-lg text-sm font-bold tabular-nums", active ? "bg-white/15" : "bg-slate-100 text-slate-700")}>{level.score}</span>
               <span className="min-w-0">
                 <span className={cx("block text-sm font-semibold", active ? "text-white" : "text-slate-900")}>{level.label}</span>
-                {!compact && <span className={cx("block text-[13px] leading-5", active ? "text-white/80" : "text-slate-500")}>{level.descriptor}</span>}
+                <span className={cx("block text-[13px] leading-5", active ? "text-white/80" : "text-slate-500")}>{level.descriptor}</span>
               </span>
             </button>
           );

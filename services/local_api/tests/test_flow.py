@@ -8,6 +8,56 @@ def test_health_and_bootstrap(client):
     assert boot["content"]["groups"] > 20
 
 
+def test_targeted_mistake_review_and_fresh_practice(client):
+    filters = client.get("/api/practice/filters").json()
+    assert any(entry["task"] == "daily_life" and "purpose" in entry["skills"] for entry in filters)
+    request = {"kind": "drill", "mode": "timed", "task": "daily_life", "skill": "purpose", "level": "B2"}
+    sid = client.post("/api/sessions", json=request, headers=HEADERS).json()["id"]
+    state = client.post(f"/api/sessions/{sid}/parts/0/start", headers=HEADERS).json()
+    assert [group["id"] for group in state["active"]["groups"]] == ["rd-dl-001"]
+    group = state["active"]["groups"][0]
+    key = f"{group['id']}:q1"
+    assert client.put(f"/api/sessions/{sid}/responses", json={"item_key": key, "value": "a"}, headers=HEADERS).is_success
+    assert all(row["session_id"] != sid for row in client.get("/api/mistakes").json())
+    assert client.post(f"/api/sessions/{sid}/parts/0/submit", headers=HEADERS).is_success
+    mistakes = [row for row in client.get("/api/mistakes").json() if row["session_id"] == sid]
+    assert len(mistakes) == 1 and mistakes[0]["skill"] == "purpose" and mistakes[0]["evidence"]
+    retry = client.post("/api/sessions", json={**request, "unseen_only": True}, headers=HEADERS)
+    assert retry.status_code == 409
+    assert client.post("/api/mistakes/review", json={"session_id": sid, "item_key": key}, headers=HEADERS).is_success
+    assert all(row["session_id"] != sid for row in client.get("/api/mistakes").json())
+
+
+def test_local_sentence_practice_survives_pack_reload(client):
+    seen = set()
+    for _ in range(2):
+        response = client.post("/api/sessions", json={"kind": "generated"}, headers=HEADERS)
+        assert response.is_success
+        sid = response.json()["id"]
+        assert client.post("/api/content/reload", headers=HEADERS).is_success
+        group = client.post(f"/api/sessions/{sid}/parts/0/start", headers=HEADERS).json()["active"]["groups"][0]
+        assert group["task"] == "build_sentence"
+        assert group["review_state"] == "checked"
+        assert group["id"] not in seen
+        seen.add(group["id"])
+
+
+def test_resource_catalog_available_locally(client):
+    entries = client.get("/api/resources").json()["entries"]
+    assert len(entries) == 41
+    assert all(entry["links"] and entry["guidance"] for entry in entries)
+
+
+def test_listen_and_repeat_uses_five_point_practice_rubric(client):
+    sid = client.post("/api/sessions", json={"kind": "drill", "task": "listen_repeat"}, headers=HEADERS).json()["id"]
+    group = client.post(f"/api/sessions/{sid}/parts/0/start", headers=HEADERS).json()["active"]["groups"][0]
+    result = client.post(f"/api/sessions/{sid}/parts/0/submit", headers=HEADERS).json()
+    assert result["feedback"]["groups"][0]["rubric"]["scale"] == 5
+    key = f"{group['id']}:{group['items'][0]['id']}"
+    mark = client.post(f"/api/sessions/{sid}/self-marks", json={"item_key": key, "score": 0}, headers=HEADERS)
+    assert mark.is_success and mark.json()["max_score"] == 5
+
+
 def test_unreviewed_diagnostic_is_visible_but_unreviewed_mock_is_blocked(client, monkeypatch):
     from app import content
 

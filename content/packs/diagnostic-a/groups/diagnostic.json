@@ -25,6 +25,7 @@
   },
   {
     "id": "dx-rd-dl-01",
+    "revision": 2,
     "task": "daily_life",
     "title": "Room inspection email",
     "topic": "Campus life",
@@ -48,7 +49,7 @@
         ],
         "answer": "b",
         "explanation": "The email asks residents to make sure the area around the heater is clear so it can be inspected.",
-        "option_notes": {"a": "Residents 'do not need to be present'.", "d": "Staff will report damage themselves."},
+        "option_notes": {"a": "Residents 'do not need to be present'.", "d": "Staff will report damage themselves.", "c": "The notice asks residents to clear access to the heater. It gives no instructions about smoke detectors."},
         "evidence": ["Please make sure the area around your heater is clear"],
         "subskill": "required_action"
       },
@@ -63,7 +64,7 @@
         ],
         "answer": "c",
         "explanation": "Rooms where the heater cannot be reached 'will need a second visit'.",
-        "option_notes": {},
+        "option_notes": {"a": "The stated consequence is a second visit. The notice mentions no fee or fine.", "b": "Inspectors need another chance to reach the heater. The notice gives no reason to replace it.", "d": "The second visit concerns the same heater. The notice gives no instruction to move residents."},
         "evidence": ["will need a second visit"],
         "subskill": "detail"
       }
@@ -71,6 +72,7 @@
   },
   {
     "id": "dx-rd-ac-01",
+    "revision": 2,
     "task": "academic_passage",
     "title": "Why Bridges Have Gaps",
     "topic": "Engineering",
@@ -94,7 +96,7 @@
         ],
         "answer": "a",
         "explanation": "The joints leave gaps that open and close with temperature, so the bridge can expand and contract instead of cracking.",
-        "option_notes": {},
+        "option_notes": {"b": "The problem is movement as temperatures change. The passage gives no role for the joints in reducing weight.", "c": "The gaps open and close so the bridge can move. The passage discusses temperature, with no drainage claim.", "d": "The gaps allow parts of a single bridge to expand and contract."},
         "evidence": ["leaving deliberate gaps that open and close as the temperature changes", "without them many bridges would crack"],
         "subskill": "main_idea"
       },
@@ -109,7 +111,7 @@
         ],
         "answer": "a",
         "explanation": "Small changes across a long bridge combine to reach a total of many centimeters.",
-        "option_notes": {},
+        "option_notes": {"b": "Division would split a quantity into parts. Here, many small changes combine.", "c": "The changes contribute to a total length. The sentence describes nothing being removed.", "d": "Many centimeters is the combined result across the bridge, not the starting amount."},
         "evidence": ["it can add up to many centimeters"],
         "subskill": "vocabulary"
       },
@@ -124,7 +126,7 @@
         ],
         "answer": "b",
         "explanation": "The last sentence lists length, materials and 'the range of temperatures expected at the site'.",
-        "option_notes": {"a": "Cars are mentioned only as crossing smoothly, not as a factor in the calculation."},
+        "option_notes": {"a": "Cars are mentioned only as crossing smoothly, not as a factor in the calculation.", "c": "The passage mentions the construction material. It gives no role for the steel's color.", "d": "The listed considerations concern the bridge and its environment. The designers' ages are irrelevant to this account."},
         "evidence": ["the range of temperatures expected at the site"],
         "subskill": "detail"
       }
@@ -132,6 +134,7 @@
   },
   {
     "id": "dx-rd-ac-02",
+    "revision": 2,
     "task": "academic_passage",
     "title": "Sleep and Memory",
     "topic": "Psychology",
@@ -155,7 +158,7 @@
         ],
         "answer": "a",
         "explanation": "The overturned view is that sleep was 'a passive state' in which the brain 'simply rested'.",
-        "option_notes": {"b": "This is the newer view that replaced the old one."},
+        "option_notes": {"b": "This is the newer view that replaced the old one.", "c": "Rat experiments appear later as supporting evidence for replay. The older view concerns the brain's activity during sleep.", "d": "The passage discusses the effect of sleep on learning. It gives no age-based comparison of sleep requirements."},
         "evidence": ["sleep was widely regarded as a passive state"],
         "subskill": "detail"
       },
@@ -170,7 +173,7 @@
         ],
         "answer": "a",
         "explanation": "The rat studies are introduced with 'for instance' as evidence for replay: neurons fire during sleep in the same sequences as during the maze.",
-        "option_notes": {"d": "Damage to the hippocampus is never mentioned."},
+        "option_notes": {"d": "Damage to the hippocampus is never mentioned.", "b": "The experiment tracks patterns of neuron activity across learning and sleep. It gives no comparison with people.", "c": "The author uses this research as evidence in support of a proposed explanation."},
         "evidence": ["firing during sleep in sequences resembling those observed while the animals explored a maze"],
         "subskill": "rhetorical_purpose"
       },
@@ -187,7 +190,8 @@
         "explanation": "Sacrificing sleep 'may be undermining the very learning' students want, so late-night study can be counterproductive.",
         "option_notes": {
           "b": "The paragraph says scientists 'continue to debate'.",
-          "d": "The author does not rank them; the point is that losing sleep can weaken what studying achieves."
+          "d": "The author does not rank them; the point is that losing sleep can weaken what studying achieves.",
+          "c": "The author's warning concerns sacrificing sleep while learning. It gives no basis for restricting the benefit to certain students."
         },
         "evidence": ["may be undermining the very learning they are trying to secure"],
         "subskill": "inference"
@@ -196,6 +200,7 @@
   },
   {
     "id": "dx-ls-cr-01",
+    "revision": 2,
     "task": "choose_response",
     "title": "A difficult lecture",
     "topic": "Academic life",
@@ -217,13 +222,14 @@
       ],
       "answer": "a",
       "explanation": "'Went over my head' means it was too difficult to understand. The best reply agrees and offers help.",
-      "option_notes": {"b": "Takes 'over my head' literally.", "d": "Confuses difficulty with length."},
+      "option_notes": {"b": "Takes 'over my head' literally.", "d": "Confuses difficulty with length.", "c": "The speaker is talking about difficulty understanding the lecture. Seating location misses the idiom."},
       "evidence": ["That lecture went way over my head."],
       "subskill": "intent"
     }]
   },
   {
     "id": "dx-ls-cr-02",
+    "revision": 2,
     "task": "choose_response",
     "title": "The printer",
     "topic": "Campus life",
@@ -245,13 +251,14 @@
       ],
       "answer": "a",
       "explanation": "'Out of order' means broken, and 'I'm afraid' is a polite way to give bad news. The natural reply asks for an alternative.",
-      "option_notes": {"b": "Misreads 'out of order'.", "c": "Takes 'I'm afraid' literally."},
+      "option_notes": {"b": "Misreads 'out of order'.", "c": "Takes 'I'm afraid' literally.", "d": "A previous print job leaves the present problem with the broken printer unresolved."},
       "evidence": ["the printer on this floor is out of order"],
       "subskill": "intent"
     }]
   },
   {
     "id": "dx-ls-cr-03",
+    "revision": 2,
     "task": "choose_response",
     "title": "Narrowing a topic",
     "topic": "Academic life",
@@ -273,13 +280,14 @@
       ],
       "answer": "a",
       "explanation": "'You might want to…' is polite advice. Narrowing a topic means making it more specific, and the reply does exactly that.",
-      "option_notes": {"b": "Agrees and then says the opposite.", "d": "Plays on the word 'narrow' with a different meaning."},
+      "option_notes": {"b": "Agrees and then says the opposite.", "d": "Plays on the word 'narrow' with a different meaning.", "c": "When the topic was assigned does not address the advice to make it more specific."},
       "evidence": ["You might want to narrow down your topic a bit."],
       "subskill": "indirect_requests"
     }]
   },
   {
     "id": "dx-ls-an-01",
+    "revision": 2,
     "task": "announcement",
     "title": "Late-night dining",
     "topic": "Campus life",
@@ -305,7 +313,7 @@
         ],
         "answer": "a",
         "explanation": "The announcement is mainly about the new late-night menu. The cup rule is a detail of that service.",
-        "option_notes": {"b": "Breakfast hours 'are not changing'."},
+        "option_notes": {"b": "Breakfast hours 'are not changing'.", "c": "The announcement introduces a service and explains how to use it. It does not discuss meal plan prices.", "d": "The cup instruction supports the new service. It is about bringing a reusable cup."},
         "evidence": ["will offer a new late-night menu"],
         "subskill": "purpose"
       },
@@ -320,7 +328,7 @@
         ],
         "answer": "b",
         "explanation": "To reduce waste, students should bring a reusable cup for coffee or tea; disposable cups will not be available in the evenings.",
-        "option_notes": {"a": "Meal plan holders can use one swipe."},
+        "option_notes": {"a": "Meal plan holders can use one swipe.", "c": "The times describe service hours. The instruction to students concerns what to bring for coffee or tea.", "d": "The announcement asks students to bring a cup and gives no instructions for returning dishes."},
         "evidence": ["please bring your own reusable cup"],
         "subskill": "required_action"
       }
@@ -328,6 +336,7 @@
   },
   {
     "id": "dx-ls-cv-01",
+    "revision": 2,
     "task": "conversation",
     "title": "A checked-out book",
     "topic": "Campus life",
@@ -358,7 +367,7 @@
         ],
         "answer": "a",
         "explanation": "The book he needs is checked out until next month.",
-        "option_notes": {},
+        "option_notes": {"b": "The student is trying to obtain a book currently checked out by someone else.", "c": "His immediate reason for speaking to the librarian is finding a copy. The conversation gives no request for writing help.", "d": "The obstacle is the book's availability. He gives no indication that he cannot log in."},
         "evidence": ["the catalog says it's checked out until next month"],
         "subskill": "problem_solution"
       },
@@ -373,7 +382,7 @@
         ],
         "answer": "a",
         "explanation": "Ten people can use it at once, so there may be a wait during busy weeks.",
-        "option_notes": {"b": "He can read it from home with his student account."},
+        "option_notes": {"b": "He can read it from home with his student account.", "c": "The librarian's warning concerns the number of simultaneous users. There is no mention of a fee.", "d": "Busy weeks may cause a wait for access. The librarian gives no removal date."},
         "evidence": ["ten people can use it at once"],
         "subskill": "detail"
       }
@@ -381,6 +390,7 @@
   },
   {
     "id": "dx-ls-at-01",
+    "revision": 2,
     "task": "academic_talk",
     "title": "How bats hunt in the dark",
     "topic": "Zoology",
@@ -408,7 +418,7 @@
         ],
         "answer": "a",
         "explanation": "The timing of the echo gives distance: the longer the delay, the farther the target.",
-        "option_notes": {},
+        "option_notes": {"b": "The professor connects distance to the echo's return time. The loudness of the outgoing call is not the measure described.", "c": "The professor describes information from sound echoes. The object's appearance is irrelevant to this method.", "d": "A rapid series of calls gives more frequent updates. The travel time of an individual echo indicates distance."},
         "evidence": ["the longer the delay, the more distant the target"],
         "subskill": "detail"
       },
@@ -423,7 +433,7 @@
         ],
         "answer": "b",
         "explanation": "The rapid burst of calls gives the bat constant updates in the final moments before it catches the insect.",
-        "option_notes": {},
+        "option_notes": {"a": "The rapid calls help the bat track its target. The effect of detecting calls is discussed separately as a moth defense.", "c": "The extra calls provide updates about the prey's position. The talk gives no role for communication with other bats.", "d": "The feeding buzz occurs in the final moments near capture. The talk describes frequent updates during approach."},
         "evidence": ["gives the bat constant updates in the final moments before capture"],
         "subskill": "supporting_examples"
       },
@@ -438,7 +448,7 @@
         ],
         "answer": "a",
         "explanation": "'This isn't a one-sided story' signals the prey's side: some moths can hear bat calls and escape.",
-        "option_notes": {"d": "Moths detect bat calls; they do not echolocate."},
+        "option_notes": {"d": "Moths detect bat calls; they do not echolocate.", "b": "The example explains how moths react to bat calls. It gives no information about which prey bats prefer.", "c": "The comparison is between the bat's hunting strategy and its prey's defense. Human hearing is not discussed."},
         "evidence": ["Some moths have evolved ears that can detect bat calls."],
         "subskill": "organization"
       }

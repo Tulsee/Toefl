@@ -19,13 +19,14 @@ For development, **`dev.bat`** runs the API with auto-reload and the web app wit
 | Area | Features |
 | --- | --- |
 | Onboarding | Name, goal band, exam date, speaker and microphone check, choice of diagnostic or free exploration |
-| Practice | All 12 tasks in **Practice mode** (untimed, instant explanations) or **Test mode** (timed); timed section tests |
+| Practice | All 12 tasks in guided or timed mode, section tests, difficulty and subskill filters, and local sentence generation |
 | Tests | Adaptive 8-part starting diagnostic (Reading/Listening routing → easier or harder Module 2); official overall-band calculator |
 | Review | Highlighted evidence, option-by-option notes, time-aligned listening transcripts, model audio vs. your recording, level samples with commentary |
 | Self-marking | Rubric levels, a checklist of what the response did, notes, history of re-marks |
 | Progress | Accuracy by task and section, recent accuracy, streak, recommendations, readiness evidence (diagnostic, timed sections, mocks) |
-| Learn | 3 handbook guides + a strategy guide for every task |
-| Data | Export to JSON, reset history; everything stored in `data/` |
+| Learn | Searchable handbook and task guides, plus a searchable source catalog with offline summaries |
+| Mistakes | Recent missed answers, supporting evidence, links to explanations, and fresh practice for the same subskill when available |
+| Data | JSON history export, full backup and restore with recordings, and progress reset |
 
 Design choices that matter for a commercial product:
 
@@ -79,11 +80,27 @@ cd apps/web; npm run typecheck; npm run build
 
 Each content pack is a folder in `content/packs/<id>/` with a `manifest.json` and group files in JSON. On startup the service validates answer keys, evidence quotes, chunk orders, timing windows, and duplicate IDs. Increment a group's `revision` when you change it so old attempts retain their original questions and answers. An invalid update leaves the previously active groups in place. Run `validate_content.py` while writing content to see validation errors and counts for editorial review and missing distractor explanations.
 
-The bundled questions are original **AI-assisted drafts** and are labelled as such in review. The short diagnostic uses drafts and helps choose what to study. A full mock requires every group in both possible adaptive branches to be marked as reviewed. Reviewers should solve each item independently, verify its key and distractors, and listen to its audio before marking it reviewed. The local question generator is still planned. Today the app assembles practice from the bundled packs.
+The bundled questions are original **AI-assisted drafts** and are labelled as such in review. The short diagnostic uses drafts and helps choose what to study. A full mock requires every group in both possible adaptive branches to be marked as reviewed. Reviewers should solve each item independently, verify its key and distractors, and listen to its audio before marking it reviewed.
+
+**Practice → Generate practice** builds up to five new indirect-question sentence exercises per request from a local template. The current template has 32 distinct subject and question combinations. Generated items remain draft practice, with their keys and explanations stored locally.
+
+## Full backup and restore
+
+Stop Bandwise before creating or restoring a backup. A full backup includes the SQLite database, saved question revisions, and recordings. Use a new archive name and restore into a new directory.
+
+```powershell
+uv run --project services/local_api python scripts/backup_data.py backup data data/bandwise-backup.zip
+uv run --project services/local_api python scripts/backup_data.py restore data/bandwise-backup.zip data/recovered-data
+$env:BANDWISE_DATA_DIR = (Resolve-Path data/recovered-data).Path
+.\start.bat
+```
+
+Use trusted Bandwise backups. Keep the usual `data/` directory for your original local history.
 
 ## Roadmap
 
-- Pilot-size question bank (~240 sets) and full-length mock tests (at least 3)
+- Independently review the current bank, expand it to the pilot size, and build at least three full mocks
+- Extend offline generation to additional task types and validate broader question quality
 - Optional AI feedback on writing and speech recognition for speaking (local models), kept separate from self-marks
 - Higher-quality neural voices (e.g. Kokoro) behind the existing audio job format
 - Packaging as a desktop installer; accounts and sync only if needed for a hosted version

@@ -130,6 +130,7 @@
   },
   {
     "id": "ls-cv-001",
+    "revision": 2,
     "task": "conversation",
     "title": "A scheduling conflict",
     "topic": "Campus life",
@@ -161,7 +162,7 @@
         ],
         "answer": "a",
         "explanation": "Dana explains that Statistics 200 meets at the same time as her required lab.",
-        "option_notes": {"c": "The lab is still offered. It is only in the spring, which is why she cannot move it."},
+        "option_notes": {"c": "The lab is still offered. It is only in the spring, which is why she cannot move it.", "b": "Dana is discussing a timetable conflict involving statistics. She gives no result from an exam.", "d": "Her problem is a clash between two scheduled classes. The advisor discusses waiting for an evening place."},
         "evidence": ["it meets at the same time as my lab for Marine Biology"],
         "subskill": "problem_solution"
       },
@@ -176,7 +177,7 @@
         ],
         "answer": "b",
         "explanation": "If she drops the morning section before getting into the evening one, she 'might end up with neither', with no statistics class at all.",
-        "option_notes": {},
+        "option_notes": {"a": "The advisor warns about losing a place altogether. The difficulty of the two sections is not compared.", "c": "The proposed change is to Dana's statistics section. The advisor gives no indication that the lab will move.", "d": "The consequence the advisor explains is ending up without a place. The conversation gives no fee."},
         "evidence": ["Keep it until you have a confirmed place in the evening section.", "Otherwise you might end up with neither."],
         "subskill": "inferred_meaning"
       },
@@ -191,7 +192,7 @@
         ],
         "answer": "b",
         "explanation": "The advisor suggests two actions (waiting list, email to the instructor) and Dana says she will do both this afternoon.",
-        "option_notes": {},
+        "option_notes": {"a": "Dana accepts the advisor's suggestions about the evening section. She gives no indication of changing her degree plans.", "c": "The two agreed actions concern getting into a section now. Summer study is not one of them.", "d": "The email is about joining the statistics section. Moving the lab is not part of the advice."},
         "evidence": ["Put yourself on the waiting list for the evening section today.", "I'll do both this afternoon."],
         "subskill": "next_steps"
       }
@@ -199,6 +200,7 @@
   },
   {
     "id": "ls-an-001",
+    "revision": 2,
     "task": "announcement",
     "title": "Field trip details",
     "topic": "Academic life",
@@ -225,7 +227,7 @@
         ],
         "answer": "b",
         "explanation": "The bus leaves at seven thirty, 'not at eight as it says on the syllabus', which is earlier than planned.",
-        "option_notes": {"d": "Lunch is provided."},
+        "option_notes": {"d": "Lunch is provided.", "a": "The comparison is between two departure times. The professor does not move the trip to a different date.", "c": "The research station is the destination. The update concerns when the bus leaves."},
         "evidence": ["at seven thirty, not at eight as it says on the syllabus"],
         "subskill": "logistics"
       },
@@ -255,7 +257,7 @@
         ],
         "answer": "a",
         "explanation": "The professor says to email her by Friday so she can arrange an alternative assignment.",
-        "option_notes": {},
+        "option_notes": {"b": "The professor offers to arrange an alternate assignment. There is no later bus in the instructions.", "c": "An alternate assignment must be arranged with the professor. An independent visit is not offered.", "d": "The speaker asks students to contact her by email. The instructions do not direct them to another instructor."},
         "evidence": ["email me by Friday and I'll arrange an alternative assignment"],
         "subskill": "exceptions"
       }
@@ -263,6 +265,7 @@
   },
   {
     "id": "ls-at-001",
+    "revision": 2,
     "task": "academic_talk",
     "title": "Why leaves change color",
     "topic": "Botany",
@@ -290,7 +293,7 @@
         ],
         "answer": "b",
         "explanation": "The professor opens by stating the question of the talk and then explains yellows and reds in turn.",
-        "option_notes": {"c": "Chlorophyll is mentioned as background, not as the main topic."},
+        "option_notes": {"c": "Chlorophyll is mentioned as background, not as the main topic.", "a": "The talk describes leaf pigments. Root preparation is outside its subject.", "d": "The professor focuses on the origins of autumn colors in leaves. The talk gives no explanation of evergreen trees."},
         "evidence": ["why do leaves change color in autumn?"],
         "subskill": "gist"
       },
@@ -305,7 +308,7 @@
         ],
         "answer": "b",
         "explanation": "Carotenoids are present all summer but hidden by chlorophyll. When the chlorophyll breaks down, they become visible.",
-        "option_notes": {"a": "This is the common belief the professor corrects for yellows."},
+        "option_notes": {"a": "This is the common belief the professor corrects for yellows.", "c": "Chlorophyll breaks down. Yellow pigments present underneath then become visible.", "d": "The yellow pigments are already in the leaves during summer. The explanation does not involve movement from branches."},
         "evidence": ["As the green fades, the carotenoids that were present all along become visible."],
         "subskill": "supporting_examples"
       },
@@ -320,7 +323,7 @@
         ],
         "answer": "a",
         "explanation": "Yellows are revealed rather than produced, but reds really are produced in autumn. So the belief that trees make new colors is right for reds and wrong for yellows.",
-        "option_notes": {"b": "Contradicted: trees 'actively produce' anthocyanins in autumn."},
+        "option_notes": {"b": "Contradicted: trees 'actively produce' anthocyanins in autumn.", "c": "The belief applies to some colors, including reds. The professor is qualifying it.", "d": "The qualification concerns whether autumn pigments are newly produced. It makes no general claim about the effects of colder weather."},
         "evidence": ["That's only partly true.", "Reds and purples are a different story."],
         "subskill": "implied_meaning"
       },
@@ -335,7 +338,7 @@
         ],
         "answer": "b",
         "explanation": "The leading idea mentioned is that anthocyanins act like a sunscreen while the tree pulls nutrients out of the leaf.",
-        "option_notes": {},
+        "option_notes": {"a": "The analogy is sunscreen for the leaf during nutrient recovery. The professor does not connect the pigment to seed dispersal.", "c": "The proposed role is protecting the leaf from light. The professor gives no claim about faster shedding.", "d": "The tree recovers nutrients from the leaf. The pigment itself is described as protecting the leaf during that process."},
         "evidence": ["anthocyanins act like a sunscreen, protecting the leaf while the tree pulls nutrients out of it"],
         "subskill": "supporting_examples"
       }

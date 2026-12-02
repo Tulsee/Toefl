@@ -79,11 +79,14 @@ class SettingsPatch(BaseModel):
 
 
 class NewSession(BaseModel):
-    kind: Literal["drill", "section", "form"]
+    kind: Literal["drill", "section", "form", "generated"]
     task: str | None = None
     section: str | None = None
     form_id: str | None = None
     mode: Literal["guided", "timed"] = "guided"
+    skill: str | None = Field(default=None, min_length=1, max_length=80)
+    level: content.Level | None = None
+    unseen_only: bool = False
 
 
 class ResponseIn(BaseModel):
@@ -164,6 +167,45 @@ def get_dashboard(conn: sqlite3.Connection = Depends(get_db)) -> dict[str, Any]:
     return progress.dashboard(conn)
 
 
+@app.get("/api/practice/filters")
+def practice_filters(conn: sqlite3.Connection = Depends(get_db)) -> list[dict[str, Any]]:
+    return progress.practice_filters(conn)
+
+
+@app.get("/api/mistakes")
+def list_mistakes(conn: sqlite3.Connection = Depends(get_db)) -> list[dict[str, Any]]:
+    return progress.mistakes(conn)
+
+
+class MistakeReviewIn(BaseModel):
+    session_id: str
+    item_key: str
+
+
+@app.post("/api/mistakes/review")
+def review_mistake(body: MistakeReviewIn, conn: sqlite3.Connection = Depends(get_db)) -> dict[str, bool]:
+    with db.tx(conn):
+        row = conn.execute(
+            """SELECT 1 FROM grade g JOIN session s ON s.id=g.session_id AND s.status='submitted'
+               WHERE g.session_id=? AND g.item_key=? AND g.method='auto' AND g.correct=0
+                 AND COALESCE(json_extract(g.detail, '$.skipped'), 0)=0""",
+            (body.session_id, body.item_key),
+        ).fetchone()
+        if row is None:
+            raise HTTPException(404, {"code": "mistake_not_found", "message": "Missed answer not found."})
+        conn.execute("INSERT OR IGNORE INTO mistake_review(session_id, item_key) VALUES (?, ?)",
+                     (body.session_id, body.item_key))
+    return {"ok": True}
+
+
+@app.get("/api/resources")
+def list_resources() -> dict[str, Any]:
+    path = config.CONTENT_DIR / "sources" / "catalog.json"
+    if not path.is_file():
+        return {"reviewed": None, "entries": []}
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
 # --------------------------------------------------------------------------- library
 def _lesson_files() -> list[tuple[str, str, Path]]:
     files = []
@@ -211,7 +253,7 @@ def list_tests(conn: sqlite3.Connection = Depends(get_db)) -> list[dict[str, Any
     out = []
     for form in content.load_forms():
         reviewed = content.form_is_reviewed(conn, form)
-        if form.get("kind", "mock") == "mock" and not reviewed:
+        if form.get("kind", "mock") == "mock" and (not reviewed or content.mock_layout_errors(form)):
             continue
         rows = conn.execute(
             "SELECT id, status FROM session WHERE form_id=? AND status IN ('active','submitted') ORDER BY created_at DESC",
@@ -273,7 +315,10 @@ def new_session(body: NewSession, conn: sqlite3.Connection = Depends(get_db)) ->
     if body.kind == "drill":
         if not body.task:
             raise HTTPException(422, {"code": "missing_task", "message": "Choose a task."})
-        sid = sessions.create_drill(conn, body.task, body.mode)
+        sid = sessions.create_drill(conn, body.task, body.mode, skill=body.skill,
+                                    level=body.level, unseen_only=body.unseen_only)
+    elif body.kind == "generated":
+        sid = sessions.create_generated_drill(conn)
     elif body.kind == "section":
         if body.section not in SECTION_ORDER:
             raise HTTPException(422, {"code": "missing_section", "message": "Choose a section."})
@@ -353,7 +398,7 @@ def official_overall(bands: BandsIn) -> dict[str, Any]:
 
 @app.get("/api/data/export")
 def export_data(conn: sqlite3.Connection = Depends(get_db)) -> Response:
-    tables = ["meta", "session", "session_part", "response", "recording", "exposure", "grade"]
+    tables = ["meta", "session", "session_part", "response", "recording", "exposure", "grade", "mistake_review"]
     payload = {
         "app": config.APP_NAME, "version": config.APP_VERSION, "exported_at": db.iso(db.utcnow()),
         "note": "Recordings are stored as files in the data/recordings folder and are not included here.",

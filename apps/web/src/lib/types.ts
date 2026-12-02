@@ -99,6 +99,7 @@ export interface PublicGroup {
   level: string;
   subskills: string[];
   review_state: string;
+  origin: string;
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   stimulus: any;
   items: PublicItem[];

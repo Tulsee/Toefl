@@ -1,5 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 import { ArrowLeft, ArrowRight, BookOpen, Compass, Play } from "lucide-react";
+import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { Markdown } from "../components/Markdown";
 import { Button, ButtonLink, Card, ErrorState, FullPageSpinner, PageHeader, SectionBadge, SectionIcon } from "../components/ui";
@@ -10,14 +11,26 @@ import type { LessonMeta, SectionId, TaskId } from "../lib/types";
 
 export function Learn() {
   const q = useQuery({ queryKey: ["lessons"], queryFn: () => api.get<LessonMeta[]>("/lessons") });
+  const [search, setSearch] = useState("");
   if (q.isLoading) return <FullPageSpinner />;
-  const lessons = q.data ?? [];
+  if (q.isError) return <ErrorState title="Couldn't load lessons" message={q.error.message} />;
+  const term = search.trim().toLowerCase();
+  const lessons = (q.data ?? []).filter((lesson) =>
+    `${lesson.title} ${lesson.summary} ${lesson.section ?? ""}`.toLowerCase().includes(term),
+  );
   const handbook = lessons.filter((l) => l.kind === "handbook");
   const guides = lessons.filter((l) => l.kind === "task");
 
   return (
     <div className="space-y-10">
       <PageHeader title="Learn" subtitle="How the 2026 test works, and a strategy guide for every task. Read the guide, then practise straight away." />
+      <div className="flex flex-wrap items-center gap-3">
+        <input type="search" aria-label="Search lessons" placeholder="Search lessons" value={search}
+          onChange={(event) => setSearch(event.target.value)}
+          className="w-full max-w-sm rounded-lg border border-slate-200 px-3 py-2 text-sm" />
+        <ButtonLink to="/learn/resources" variant="secondary">Browse resources</ButtonLink>
+      </div>
+      {!lessons.length && <p className="text-sm text-slate-600">No lessons match this search.</p>}
 
       {handbook.length > 0 && (
         <section>

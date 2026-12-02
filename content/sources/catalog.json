@@ -1,0 +1,658 @@
+{
+  "reviewed": "2026-12-02",
+  "entries": [
+    {
+      "id": "ets-current-test-content-and-overview",
+      "title": "ETS current test content and overview",
+      "category": "Official exam and scoring",
+      "summary": "Public. Exam order, four sections, timing, task descriptions, and examples.",
+      "guidance": "Specification. Implement versioned profiles and original task guides.",
+      "links": [
+        {
+          "title": "Test content",
+          "url": "https://www.ets.org/toefl/test-takers/ibt/about/content.html?version=after-jan-2026"
+        },
+        {
+          "title": "Overview with sample tasks",
+          "url": "https://www.ets.org/pdfs/toefl/toefl-ibt-test-overview.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ets-blueprint-and-technical-manual",
+      "title": "ETS blueprint and Technical Manual",
+      "category": "Official exam and scoring",
+      "summary": "Public. Task specs, adaptive design, constructs, and score interpretation.",
+      "guidance": "Specification. Use for exam rules and to distinguish published design from simulator assumptions.",
+      "links": [
+        {
+          "title": "2026 blueprint",
+          "url": "https://www.ets.org/pdfs/toefl/toefl-ibt-test-specifications-2026.pdf"
+        },
+        {
+          "title": "Technical Manual",
+          "url": "https://www.ets.org/research/policy_research_reports/publications/report/2025/khnn.html"
+        }
+      ]
+    },
+    {
+      "id": "ets-score-reports-and-cefr-mapping",
+      "title": "ETS score reports and CEFR mapping",
+      "category": "Official exam and scoring",
+      "summary": "Public. Half-band reporting, rounding, and 5.5/C1 interpretation.",
+      "guidance": "Specification. Build an original score guide and formula fixtures.",
+      "links": [
+        {
+          "title": "Understanding scores",
+          "url": "https://www.ets.org/toefl/test-takers/ibt/scores/understand-scores.htm.html"
+        },
+        {
+          "title": "Scale guidance",
+          "url": "https://www.ets.org/toefl/institutions/ibt/score-scale-update.html"
+        }
+      ]
+    },
+    {
+      "id": "ets-speaking-and-writing-scoring-guides",
+      "title": "ETS Speaking and Writing scoring guides",
+      "category": "Official exam and scoring",
+      "summary": "Public PDFs. Separate criteria for the two speaking tasks and both open writing tasks.",
+      "guidance": "Specification. Use as evidence for scoring dimensions and author local descriptors and anchors.",
+      "links": [
+        {
+          "title": "Speaking",
+          "url": "https://www.ets.org/pdfs/toefl/speaking-rubrics.pdf"
+        },
+        {
+          "title": "Writing",
+          "url": "https://www.ets.org/pdfs/toefl/writing-rubrics.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ets-full-length-practice-tests-1-and-2",
+      "title": "ETS Full-Length Practice Tests 1 and 2",
+      "category": "Official exam and scoring",
+      "summary": "Public 2026-aligned PDFs, with audio from the teacher resource page. The PDFs adapt the material for paper.",
+      "guidance": "Reference. Check item structure, keys, and media sequencing during renderer QA.",
+      "links": [
+        {
+          "title": "Test 1",
+          "url": "https://www.ets.org/pdfs/toefl/toefl-ibt-full-length-practice-test-1.pdf"
+        },
+        {
+          "title": "Test 2",
+          "url": "https://www.ets.org/pdfs/toefl/toefl-ibt-full-length-practice-test-2.pdf"
+        },
+        {
+          "title": "Audio index",
+          "url": "https://www.ets.org/toefl/teachers-advisors-agents/ibt/teaching/preparing-students.html"
+        }
+      ]
+    },
+    {
+      "id": "ets-teacher-practice-tests-1-5",
+      "title": "ETS Teacher Practice Tests 1–5",
+      "category": "Official exam and scoring",
+      "summary": "Public index with PDF/audio pairs. Includes Reading and Listening keys.",
+      "guidance": "Reference. Register seven listed forms across both ETS practice-test collections and confirm uniqueness by artifact before counting them as distinct exemplars.",
+      "links": [
+        {
+          "title": "Teacher resource index",
+          "url": "https://www.ets.org/toefl/teachers-advisors-agents/ibt/teaching/preparing-students.html"
+        }
+      ]
+    },
+    {
+      "id": "ets-lesson-plans-and-scored-speaking-samples",
+      "title": "ETS lesson plans and scored speaking samples",
+      "category": "Official exam and scoring",
+      "summary": "Public lesson PDFs for all four sections, selected audio, and a speaking sample collection.",
+      "guidance": "Reference. Design instruction, listening exercises, and original marking anchors. Inspect the sample task format before using it in a calibration protocol.",
+      "links": [
+        {
+          "title": "Plans and samples",
+          "url": "https://www.ets.org/toefl/teachers-advisors-agents/ibt/teaching/preparing-students.html"
+        }
+      ]
+    },
+    {
+      "id": "ets-testready-and-student-preparation",
+      "title": "ETS TestReady and student preparation",
+      "category": "Official exam and scoring",
+      "summary": "Official online prep, with free-account material and additional offerings.",
+      "guidance": "Reference. Compare diagnostic, test, review, and feedback workflows. Keep learners' daily practice independent of the account.",
+      "links": [
+        {
+          "title": "Student preparation",
+          "url": "https://www.ets.org/toefl/test-takers/ibt/prepare.html"
+        },
+        {
+          "title": "TestReady",
+          "url": "https://goglobal.ets.org/try-the-toefl-test-for-free"
+        }
+      ]
+    },
+    {
+      "id": "ets-and-study-com-official-toefl-test-prep",
+      "title": "ETS and Study.com Official TOEFL Test Prep",
+      "category": "Official exam and scoring",
+      "summary": "Commercial partner course announced for the enhanced exam.",
+      "guidance": "Reference. Compare adaptive preparation, lessons, and feedback where visible on provider pages.",
+      "links": [
+        {
+          "title": "ETS announcement",
+          "url": "https://www.in.ets.org/newsroom/toefl-studycom-partnership.html"
+        },
+        {
+          "title": "Study.com methodology",
+          "url": "https://study.com/toefl/preparation/how-was-studycom-official-toefl-test-prep-built-with-ets.html"
+        }
+      ]
+    },
+    {
+      "id": "tst-prep",
+      "title": "TST Prep",
+      "category": "Practice providers and books",
+      "summary": "Public 2026 mock page plus free preparation materials. Individual PDFs and links have their own access conditions.",
+      "guidance": "Reference. Compare complete forms, answer explanations, and guided section drills.",
+      "links": [
+        {
+          "title": "Current mock",
+          "url": "https://tstprep.com/articles/toefl/complete-practice-test-for-the-toefl-test/"
+        },
+        {
+          "title": "Resource index",
+          "url": "https://tstprep.com/free-toefl-resources/"
+        }
+      ]
+    },
+    {
+      "id": "test-resources-toefl-resources",
+      "title": "Test Resources / TOEFL Resources",
+      "category": "Practice providers and books",
+      "summary": "Public current-format practice inventory; dedicated Writing and interview examples.",
+      "guidance": "Reference. Compare prompt design, example responses, and teaching explanations.",
+      "links": [
+        {
+          "title": "2026 practice inventory",
+          "url": "https://www.toeflresources.com/practice-questions-for-the-new-toefl-january-2026-and-beyond/"
+        },
+        {
+          "title": "Writing examples",
+          "url": "https://www.toeflresources.com/sample-toefl-essays/"
+        },
+        {
+          "title": "Interview practice",
+          "url": "https://www.toeflresources.com/blog/new-toefl-take-an-interview-practice-test/"
+        }
+      ]
+    },
+    {
+      "id": "magoosh",
+      "title": "Magoosh",
+      "category": "Practice providers and books",
+      "summary": "Freemium platform. The free current-format practice asks for an email and offers a full test or section choices.",
+      "guidance": "Reference. Compare sectional diagnostics, adaptive flow, and reports.",
+      "links": [
+        {
+          "title": "Free mock",
+          "url": "https://toefl.magoosh.com/practice_tests/free"
+        }
+      ]
+    },
+    {
+      "id": "testglider",
+      "title": "TestGlider",
+      "category": "Practice providers and books",
+      "summary": "Commercial simulator with a published 2026 mock rollout.",
+      "guidance": "Reference. Check individual current forms and compare timers, routing behavior, and result presentation.",
+      "links": [
+        {
+          "title": "Updated mock announcement",
+          "url": "https://blog.testglider.com/testglider-pre-releases-the-new-toefl-mock-tests/"
+        }
+      ]
+    },
+    {
+      "id": "bestmytest",
+      "title": "BestMyTest",
+      "category": "Practice providers and books",
+      "summary": "Public 2026 redesign guide and online practice offerings. The provider also publishes older practice pages.",
+      "guidance": "Reference. Check individual task lists before using an item as a current-format example.",
+      "links": [
+        {
+          "title": "2026 guide",
+          "url": "https://www.bestmytest.com/id/toefl/2026-redesign"
+        },
+        {
+          "title": "Practice catalog",
+          "url": "https://www.bestmytest.com/toefl/practice-test"
+        }
+      ]
+    },
+    {
+      "id": "arno",
+      "title": "Arno",
+      "category": "Practice providers and books",
+      "summary": "Provider advertises a free bank for all 12 current task types.",
+      "guidance": "Reference. Compare task filtering, breadth, and repeat-practice metrics.",
+      "links": [
+        {
+          "title": "Question bank",
+          "url": "https://goarno.io/toefl/practice-free-unlimited-practice-questions"
+        }
+      ]
+    },
+    {
+      "id": "englishwithisa",
+      "title": "EnglishWithIsa",
+      "category": "Practice providers and books",
+      "summary": "Public 2026 task practice from a TOEFL tutor.",
+      "guidance": "Reference. Compare task-by-task teaching and interactive drills.",
+      "links": [
+        {
+          "title": "Practice hub",
+          "url": "https://englishwithisa.com/toefl/toefl-practice/"
+        }
+      ]
+    },
+    {
+      "id": "goodmocks",
+      "title": "GoodMocks",
+      "category": "Practice providers and books",
+      "summary": "Free current-format section PDFs with keys or response examples. Its listening PDF describes scripts to read aloud.",
+      "guidance": "Reference. Compare printable review and accessibility; check the online player independently for audio and timing.",
+      "links": [
+        {
+          "title": "Section PDFs",
+          "url": "https://goodmocks.com/toefl/practice-test-pdf"
+        }
+      ]
+    },
+    {
+      "id": "prepdrills",
+      "title": "PrepDrills",
+      "category": "Practice providers and books",
+      "summary": "Public 2026 printable mock and an online free-account practice offering.",
+      "guidance": "Reference. Compare task-specific explanations and report presentation.",
+      "links": [
+        {
+          "title": "Mock and PDF",
+          "url": "https://prepdrills.com/toefl-practice-test/"
+        }
+      ]
+    },
+    {
+      "id": "test-prep-guides",
+      "title": "Test Prep Guides",
+      "category": "Practice providers and books",
+      "summary": "Public current-format shortened test with audio and all 12 task types, per provider.",
+      "guidance": "Reference. Compare coverage for a short four-skill diagnostic.",
+      "links": [
+        {
+          "title": "Practice test",
+          "url": "https://testprepguides.com/toefl/practice-test/"
+        }
+      ]
+    },
+    {
+      "id": "bright-sprouts-academy",
+      "title": "Bright Sprouts Academy",
+      "category": "Practice providers and books",
+      "summary": "Public mock page labeled for the 2026 test.",
+      "guidance": "Reference. Compare section counts and content coverage. Audit any adaptive behavior as a separate check.",
+      "links": [
+        {
+          "title": "Mock 1",
+          "url": "https://brightsproutsacademy.com/mock-tests/toefl/mock-1"
+        }
+      ]
+    },
+    {
+      "id": "toefluent",
+      "title": "TOEFLuent",
+      "category": "Practice providers and books",
+      "summary": "Provider lists multiple current-format practice tests and AI feedback.",
+      "guidance": "Reference. Compare sequence of practice sets and speaking/listening review.",
+      "links": [
+        {
+          "title": "Practice catalog",
+          "url": "https://toefluent.app/"
+        }
+      ]
+    },
+    {
+      "id": "prepscore",
+      "title": "PrepScore",
+      "category": "Practice providers and books",
+      "summary": "Provider advertises a current-format diagnostic, practice bank, and adaptive mock.",
+      "guidance": "Reference. Compare feedback evidence and readiness-report labels.",
+      "links": [
+        {
+          "title": "PrepScore TOEFL",
+          "url": "https://toefl.prepscore.ai/"
+        }
+      ]
+    },
+    {
+      "id": "my-speaking-score",
+      "title": "My Speaking Score",
+      "category": "Practice providers and books",
+      "summary": "Current Speaking examples and feedback discussion for the repetition and interview tasks.",
+      "guidance": "Reference. Map high-value feedback features for playback and coached retries. Provider metrics do not calibrate our scorer by themselves.",
+      "links": [
+        {
+          "title": "2026 Speaking example",
+          "url": "https://www.myspeakingscore.com/blog/toefl-speaking-4-0-in-listen-and-repeat-2-5-in-the-interview"
+        }
+      ]
+    },
+    {
+      "id": "barron-s-toefl-ibt-premium-19th-edition",
+      "title": "Barron's TOEFL iBT Premium, 19th edition",
+      "category": "Practice providers and books",
+      "summary": "Paid book and online audio. Publisher identifies the July 2026 edition as updated for the new format.",
+      "guidance": "Reference. Track the exact edition by ISBN and use it for course structure comparisons if access is obtained.",
+      "links": [
+        {
+          "title": "Publisher listing",
+          "url": "https://www.simonandschuster.com/books/TOEFL-iBT-Premium-Nineteenth-Edition-Prep-Book-with-10-Practice-Tests-%2B-Comprehensive-Review-%2B/Pamela-J-Sharpe/Barrons-Test-Prep/9798349703164"
+        }
+      ]
+    },
+    {
+      "id": "mcgraw-hill-official-ets-guidebooks-and-kaplan-toefl-prep",
+      "title": "McGraw Hill official ETS guidebooks and Kaplan TOEFL Prep",
+      "category": "Practice providers and books",
+      "summary": "Commercial catalogs. These listings are insufficient to establish the format of every edition or course asset.",
+      "guidance": "Hold. Check ISBN, item types, and practice-media versions before any current-format use.",
+      "links": [
+        {
+          "title": "McGraw Hill",
+          "url": "https://learn.mheducation.com/official_toefl_guides.html"
+        },
+        {
+          "title": "Kaplan",
+          "url": "https://www.kaptest.com/toefl"
+        }
+      ]
+    },
+    {
+      "id": "etsx-insider-s-guide-on-edx",
+      "title": "ETSx Insider's Guide on edX",
+      "category": "Practice providers and books",
+      "summary": "Online course listing and a separately discoverable older syllabus.",
+      "guidance": "Hold. Match the specific course run and regional edition to the current target exam before using it for format or timing.",
+      "links": [
+        {
+          "title": "Course listing",
+          "url": "https://www.edx.org/learn/test-prep/educational-testing-service-toefl-r-test-preparation-the-insiders-guide"
+        },
+        {
+          "title": "2019 syllabus",
+          "url": "https://studio.edx.org/asset-v1%3AETSx%2BTOEFLx%2B2T2019%2Btype%40asset%2Bblock%40Course_Syllabus_MOOC_R6__ADA.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gregmat-toefl",
+      "title": "GregMAT TOEFL",
+      "category": "Practice providers and books",
+      "summary": "Provider describes the material as the July 2023 version.",
+      "guidance": "Hold for exam practice. Index selected evergreen skill topics if useful and create fresh drills under the current profile.",
+      "links": [
+        {
+          "title": "Provider format note",
+          "url": "https://help.gregmat.com/en/article/gregmat-for-toefl-paip45/"
+        }
+      ]
+    },
+    {
+      "id": "council-of-europe-cefr-companion-volume",
+      "title": "Council of Europe CEFR Companion Volume",
+      "category": "English and open resources",
+      "summary": "Proficiency descriptors for reception, production, and interaction.",
+      "guidance": "Specification for CEFR skill descriptions. Use to ground original C1 milestones. ETS controls the TOEFL band mapping.",
+      "links": [
+        {
+          "title": "CEFR descriptors",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors"
+        },
+        {
+          "title": "Companion Volume",
+          "url": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions"
+        }
+      ]
+    },
+    {
+      "id": "british-council-learnenglish",
+      "title": "British Council LearnEnglish",
+      "category": "English and open resources",
+      "summary": "CEFR-level skills practice and advanced English material.",
+      "guidance": "Reference. Identify gaps in listening, reading, and communication instruction and write local practice.",
+      "links": [
+        {
+          "title": "C1 resource index",
+          "url": "https://learnenglish.britishcouncil.org/level/understand-your-level/c1-advanced"
+        }
+      ]
+    },
+    {
+      "id": "purdue-owl-unc-writing-center-manchester-academic-phrasebank",
+      "title": "Purdue OWL, UNC Writing Center, Manchester Academic Phrasebank",
+      "category": "English and open resources",
+      "summary": "Academic writing, organization, revision, register, and rhetorical functions.",
+      "guidance": "Reference. Use to plan original writing lessons. Verify the terms of any specific asset proposed for bundling.",
+      "links": [
+        {
+          "title": "Purdue OWL",
+          "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/index.html"
+        },
+        {
+          "title": "UNC Writing Center",
+          "url": "https://writingcenter.unc.edu/tips-and-tools/"
+        },
+        {
+          "title": "Academic Phrasebank",
+          "url": "https://www.phrasebank.manchester.ac.uk/about-academic-phrasebank/"
+        }
+      ]
+    },
+    {
+      "id": "university-of-new-mexico-core-writing-oer",
+      "title": "University of New Mexico Core Writing OER",
+      "category": "English and open resources",
+      "summary": "Writing, reading, rhetoric, and revision. Collection defaults to CC BY 4.0 with marked exceptions.",
+      "guidance": "Candidate. Curate compatible excerpts and write TOEFL-specific examples and drill keys.",
+      "links": [
+        {
+          "title": "Collection and license",
+          "url": "https://nmoer.pressbooks.pub/unmcorewriting/"
+        }
+      ]
+    },
+    {
+      "id": "university-of-minnesota-writing-for-success-and-humanities-libretexts",
+      "title": "University of Minnesota Writing for Success and Humanities LibreTexts",
+      "category": "English and open resources",
+      "summary": "Composition, grammar, paragraphs, style, and revision.",
+      "guidance": "Candidate. Verify the chosen edition or page and its embedded content before adaptation.",
+      "links": [
+        {
+          "title": "Writing for Success",
+          "url": "https://open.lib.umn.edu/writingforsuccess/"
+        },
+        {
+          "title": "LibreTexts example collection",
+          "url": "https://human.libretexts.org/Courses/Chabot_College/English_and_Composition"
+        }
+      ]
+    },
+    {
+      "id": "cambridge-english-grammar-today-and-princeton-wordnet",
+      "title": "Cambridge English Grammar Today and Princeton WordNet",
+      "category": "English and open resources",
+      "summary": "Grammar usage, vocabulary, and lexical relationships.",
+      "guidance": "Reference for Cambridge lesson design. Candidate for a curated WordNet-backed vocabulary index with its notices.",
+      "links": [
+        {
+          "title": "Cambridge Grammar",
+          "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/"
+        },
+        {
+          "title": "WordNet license",
+          "url": "https://wordnet.princeton.edu/license-and-commercial-use"
+        }
+      ]
+    },
+    {
+      "id": "openstax",
+      "title": "OpenStax",
+      "category": "English and open resources",
+      "summary": "Textbooks spanning biology, sociology, economics, computing, and writing.",
+      "guidance": "Candidate. Check the exact edition, page, and assets. For example, current Biology 2e lists CC BY-NC-SA 4.0. Route material with incompatible conditions to reference-only, or author a fresh passage from independently verified facts.",
+      "links": [
+        {
+          "title": "Licensing update",
+          "url": "https://openstax.org/blog/openstax-licensing"
+        },
+        {
+          "title": "Biology 2e preface",
+          "url": "https://openstax.org/books/biology-2e/pages/preface"
+        }
+      ]
+    },
+    {
+      "id": "the-open-university-openlearn-and-university-of-ottawa-oer-guide",
+      "title": "The Open University OpenLearn and University of Ottawa OER guide",
+      "category": "English and open resources",
+      "summary": "Academic subjects, study skills, and discovery of open English textbooks.",
+      "guidance": "Candidate. Use each resource's license and credit lines. A discovery index does not establish rights for linked resources.",
+      "links": [
+        {
+          "title": "OpenLearn FAQ",
+          "url": "https://www.open.edu/openlearn/about-openlearn/frequently-asked-questions-on-openlearn"
+        },
+        {
+          "title": "Ottawa English OER guide",
+          "url": "https://ecampusontario.pressbooks.pub/uottawaoerdisciplineversion2/chapter/english/"
+        }
+      ]
+    },
+    {
+      "id": "noaa-usgs-and-nasa",
+      "title": "NOAA, USGS, and NASA",
+      "category": "English and open resources",
+      "summary": "Academic topics and science media covering water, climate, oceans, geology, and space.",
+      "guidance": "Candidate. Verify rights and third-party credits for each asset, then adapt eligible material or author original passages with fact citations.",
+      "links": [
+        {
+          "title": "NOAA education",
+          "url": "https://www.noaa.gov/education/resource-collections/about"
+        },
+        {
+          "title": "USGS Water Science School",
+          "url": "https://www.usgs.gov/water-science-school"
+        },
+        {
+          "title": "USGS credits",
+          "url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+        },
+        {
+          "title": "NASA media guidance",
+          "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+        }
+      ]
+    },
+    {
+      "id": "project-gutenberg-and-librivox",
+      "title": "Project Gutenberg and LibriVox",
+      "category": "English and open resources",
+      "summary": "Historical text and read-aloud material.",
+      "guidance": "Candidate. Check the text and recording individually, including applicable territory, original work status, and notices. Use for supplemental reading, listening, or shadowing.",
+      "links": [
+        {
+          "title": "Project Gutenberg permission policy",
+          "url": "https://www.gutenberg.org/policy/permission.html"
+        },
+        {
+          "title": "LibriVox public-domain policy",
+          "url": "https://librivox.org/pages/public-domain/"
+        }
+      ]
+    },
+    {
+      "id": "wikimedia-commons",
+      "title": "Wikimedia Commons",
+      "category": "English and open resources",
+      "summary": "Images, diagrams, audio, maps, and other media for task scenarios.",
+      "guidance": "Candidate. Use file-level rights, attribution, and license evidence.",
+      "links": [
+        {
+          "title": "Commons reuse guidance",
+          "url": "https://commons.wikimedia.org/wiki/Commons%3AReuse"
+        }
+      ]
+    },
+    {
+      "id": "bbc-learning-english-elllo-and-ted",
+      "title": "BBC Learning English, ELLLO, and TED",
+      "category": "English and open resources",
+      "summary": "Conversational English, listening scripts, and talks.",
+      "guidance": "Reference. Use to study recording style, voice variation, and discourse patterns. Verify specific permissions before any distribution or adaptation. TED's usage rules matter for edited clips.",
+      "links": [
+        {
+          "title": "BBC example worksheet",
+          "url": "https://downloads.bbc.co.uk/learningenglish/features/6min/260115_6_minute_english_what_english_phrases_really_mean_worksheet.pdf"
+        },
+        {
+          "title": "ELLLO conversations",
+          "url": "https://www.elllo.org/english/Mixers/"
+        },
+        {
+          "title": "TED usage policy",
+          "url": "https://www.ted.com/about/our-organization/our-policies-terms/ted-talks-usage-policy"
+        }
+      ]
+    },
+    {
+      "id": "voa-learning-english-and-u-s-department-of-state-american-english",
+      "title": "VOA Learning English and U.S. Department of State American English",
+      "category": "English and open resources",
+      "summary": "Graded audio, stories, and teacher resources.",
+      "guidance": "Reference by default. Review specific content permission, credit, and third-party terms before promoting an asset to candidate.",
+      "links": [
+        {
+          "title": "VOA Learning English",
+          "url": "https://learningenglish.voanews.com/"
+        },
+        {
+          "title": "VOA content requests",
+          "url": "https://learningenglish.voanews.com/p/6861.html"
+        },
+        {
+          "title": "American English stories",
+          "url": "https://americanenglish.state.gov/resources/voa-american-stories"
+        }
+      ]
+    },
+    {
+      "id": "openslr-librispeech-and-mozilla-common-voice",
+      "title": "OpenSLR LibriSpeech and Mozilla Common Voice",
+      "category": "English and open resources",
+      "summary": "Speech clips and transcripts with multiple voices. OpenSLR identifies LibriSpeech as CC BY 4.0.",
+      "guidance": "Candidate for audio/ASR engineering checks. Pin the dataset release and confirm its terms. Use suitable clips to test transcription and audio playback. Rubric calibration needs consented, task-specific spoken responses and human marks.",
+      "links": [
+        {
+          "title": "LibriSpeech",
+          "url": "https://www.openslr.org/12/"
+        },
+        {
+          "title": "Common Voice terms",
+          "url": "https://commonvoice.mozilla.org/en/terms"
+        }
+      ]
+    }
+  ]
+}

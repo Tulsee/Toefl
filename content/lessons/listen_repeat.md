@@ -31,10 +31,13 @@ For each sentence, play the model and then your recording, and compare word by w
 
 | Mark | Meaning |
 | --- | --- |
-| 2: Exact | Every word present and correct, natural phrasing |
-| 1: Minor slips | Meaning kept, but a small word or ending is missing or wrong |
-| 0: Missed | Key words missing, or hard to understand |
+| 5 | Accurate and clear repetition |
+| 4 | Small changes with the meaning preserved |
+| 3 | Most of the sentence is present, with some change in meaning |
+| 2 | Partial repetition with substantial omissions or changes |
+| 1 | Only a few matching words are clear |
+| 0 | No usable repetition |
 
 ## Practice plan
 
-Use headphones. In Practice mode you can re-record a sentence straight away. Do it until you get a **2**, then move on. Shadowing (speaking along with English audio) between sessions helps a lot.
+Use headphones. In Practice mode you can re-record a sentence straight away. Aim for a clear, complete repetition before moving on. Shadowing (speaking along with English audio) between sessions gives you more practice with phrasing.

@@ -49,6 +49,7 @@
   },
   {
     "id": "rd-dl-001",
+    "revision": 2,
     "task": "daily_life",
     "title": "Library weekend hours",
     "topic": "Campus life",
@@ -112,7 +113,8 @@
         "explanation": "'Not affected' means the repair work does not change the third floor. It stays open as normal.",
         "option_notes": {
           "c": "'Improved' adds a positive meaning that the sentence does not have.",
-          "d": "'Reserved' relates to booking, which is not the point of the sentence."
+          "d": "'Reserved' relates to booking, which is not the point of the sentence.",
+          "b": "The sentence says normal hours continue. “Visited” would describe someone going to the area, rather than a change to it."
         },
         "evidence": ["The quiet reading area on the third floor is not affected"],
         "subskill": "vocabulary"
@@ -121,6 +123,7 @@
   },
   {
     "id": "rd-dl-002",
+    "revision": 2,
     "task": "daily_life",
     "title": "Lab partners' group chat",
     "topic": "Campus life",
@@ -144,7 +147,7 @@
         ],
         "answer": "a",
         "explanation": "Maya's first message: the lab report deadline moved from Thursday to Monday.",
-        "option_notes": {"b": "Maya says the graphs are still due Thursday. That date did not change."},
+        "option_notes": {"b": "Maya says the graphs are still due Thursday. That date did not change.", "c": "The first message gives an old and new report deadline. The lab's location does not change.", "d": "The message concerns when the report is due. It gives no change of discussion topic."},
         "evidence": ["moved our lab report deadline from Thursday to Monday at noon"],
         "subskill": "detail"
       },
@@ -159,7 +162,7 @@
         ],
         "answer": "b",
         "explanation": "Priya left her laptop in the lab, so she implies she cannot get to the data herself tonight.",
-        "option_notes": {"a": "Nothing suggests she doubts Leo's work.", "d": "The group plans to draft the discussion together on Saturday."},
+        "option_notes": {"a": "Nothing suggests she doubts Leo's work.", "d": "The group plans to draft the discussion together on Saturday.", "c": "Priya explains that her own laptop is in the lab. She does not mention a separate request from Dr. Osei."},
         "evidence": ["I left my laptop in the lab."],
         "subskill": "implied_meaning"
       },
@@ -174,7 +177,7 @@
         ],
         "answer": "c",
         "explanation": "Maya agrees to Saturday 'but not before 2', so the earliest time is 2:00 p.m.",
-        "option_notes": {"b": "Noon is the new report deadline on Monday, not a meeting time."},
+        "option_notes": {"b": "Noon is the new report deadline on Monday, not a meeting time.", "a": "Maya rules out times before 2 p.m., including the entire morning.", "d": "Maya says Saturday works, with a restriction on the time."},
         "evidence": ["Saturday works, but not before 2."],
         "subskill": "detail"
       }
@@ -182,6 +185,7 @@
   },
   {
     "id": "rd-ac-001",
+    "revision": 2,
     "task": "academic_passage",
     "title": "How Coral Reefs Are Built",
     "topic": "Marine biology",
@@ -224,7 +228,7 @@
         ],
         "answer": "a",
         "explanation": "'Largely restricted to clear, shallow water' means they are mostly limited to those places and are rarely found elsewhere.",
-        "option_notes": {"b": "'Attracted' suggests choice or preference, but the point is a physical limit."},
+        "option_notes": {"b": "'Attracted' suggests choice or preference, but the point is a physical limit.", "c": "“Protected” would imply safety from a threat. This sentence describes the environments in which reef-building corals are found.", "d": "“Adapted” would describe how corals suit an environment. “Restricted to” describes the limits of their distribution."},
         "evidence": ["largely restricted to clear, shallow water"],
         "subskill": "vocabulary"
       },
@@ -239,7 +243,7 @@
         ],
         "answer": "b",
         "explanation": "'They' and 'their' both refer back to 'the algae', the subject of the sentence. The algae pass food to their host, the coral.",
-        "option_notes": {"a": "The coral is the host. It receives the food, so 'their host' cannot mean the corals' own host."},
+        "option_notes": {"a": "The coral is the host. It receives the food, so 'their host' cannot mean the corals' own host.", "c": "Sugars are part of the food passed along. The possessive refers to the organisms passing it to their host.", "d": "The tissues are where the algae live. The possessive 'their' points to the algae themselves."},
         "evidence": ["the algae produce sugars and other compounds, and they pass most of this food to their host"],
         "subskill": "reference"
       },
@@ -273,7 +277,7 @@
         ],
         "answer": "a",
         "explanation": "The paragraph explains the warning: repeated bleaching can tip a reef from net growth to net erosion. Bleaching signals that future decline is possible.",
-        "option_notes": {"d": "Visibility from space is mentioned in paragraph 1 about the size of reefs, not bleaching."},
+        "option_notes": {"d": "Visibility from space is mentioned in paragraph 1 about the size of reefs, not bleaching.", "b": "Bleaching is discussed as a stress response. The warning concerns long-term reef decline after repeated events.", "c": "The warning is about the reef's future growth and erosion. The passage gives no warning signal to fish."},
         "evidence": ["repeated bleaching events can tip a reef from net growth to net erosion"],
         "subskill": "rhetorical_purpose"
       }
@@ -281,6 +285,7 @@
   },
   {
     "id": "rd-ac-002",
+    "revision": 2,
     "task": "academic_passage",
     "title": "The Rain Shadow Effect",
     "topic": "Geography",
@@ -306,7 +311,8 @@
         "explanation": "The paragraph follows rising air step by step: it rises, expands, cools, and its vapor condenses and falls as rain or snow.",
         "option_notes": {
           "b": "Forests are a result of the rain, mentioned only in the last sentence.",
-          "d": "Snow is mentioned, but only as one form of the precipitation."
+          "d": "Snow is mentioned, but only as one form of the precipitation.",
+          "c": "The paragraph begins with moist air and follows it up the slope. It gives no comparison of ocean and mountain temperatures."
         },
         "evidence": ["As the air rises, it expands and cools.", "the vapor condenses into clouds"],
         "subskill": "main_idea"
@@ -322,7 +328,7 @@
         ],
         "answer": "a",
         "explanation": "Paragraph 3 says the descending air 'is compressed and warms up'.",
-        "option_notes": {"d": "Cooling and snow happen on the windward side, as the air rises."},
+        "option_notes": {"d": "Cooling and snow happen on the windward side, as the air rises.", "b": "The leeward air is warmer and drier after losing moisture. The paragraph describes no uptake from a forest.", "c": "That account fits the rising air on the windward side. The air in question is descending the opposite slope."},
         "evidence": ["it is compressed and warms up"],
         "subskill": "detail"
       },
@@ -337,7 +343,7 @@
         ],
         "answer": "a",
         "explanation": "'Only a fraction of the precipitation' means only a small part of it. The word 'only' signals a small amount.",
-        "option_notes": {},
+        "option_notes": {"b": "“Only a fraction” refers to less than the whole amount of precipitation.", "c": "“Double” would indicate a greater amount. The sentence contrasts the drier side with the wetter one.", "d": "The expression quantifies precipitation. It does not refer to the time of year."},
         "evidence": ["only a fraction of the precipitation"],
         "subskill": "vocabulary"
       },
@@ -352,7 +358,7 @@
         ],
         "answer": "a",
         "explanation": "The final paragraph opens with 'The rain shadow effect helps explain why…'. The two places are examples of the effect.",
-        "option_notes": {"d": "The examples are illustrations. The passage never says rain shadows are limited to the Americas."},
+        "option_notes": {"d": "The examples are illustrations. The passage never says rain shadows are limited to the Americas.", "b": "The examples illustrate contrasting precipitation across mountain ranges. The author gives no comparison of heights.", "c": "The places illustrate a geographical pattern. The paragraph gives no evidence of change over time."},
         "evidence": ["The rain shadow effect helps explain why the eastern side of the Sierra Nevada"],
         "subskill": "rhetorical_purpose"
       }

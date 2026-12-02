@@ -16,6 +16,7 @@ import re
 import sqlite3
 from dataclasses import dataclass, field
 from functools import lru_cache
+from itertools import groupby
 from pathlib import Path
 from typing import Annotated, Any, Literal, Union
 
@@ -25,6 +26,7 @@ from . import config, db
 from .profile import load_profile
 
 log = logging.getLogger("bandwise.content")
+LOCAL_DRAFT_PACK = "local-generated-drafts"
 
 Level = Literal["B1", "B2", "C1", "C2"]
 ReviewState = Literal["draft", "checked", "reviewed"]
@@ -224,7 +226,7 @@ TASK_SECTION = {
     "interview": "speaking",
 }
 OPEN_TASKS = {"email", "academic_discussion", "listen_repeat", "interview"}
-SELF_MARK_SCALE = {"email": 5, "academic_discussion": 5, "interview": 5, "listen_repeat": 2}
+SELF_MARK_SCALE = {task: 5 for task in OPEN_TASKS}
 RUBRIC_FOR = {
     "email": "email",
     "academic_discussion": "academic_discussion",
@@ -273,6 +275,13 @@ def item_ids(group: Any) -> list[str]:
     if isinstance(group, (EmailGroup, DiscussionGroup)):
         return ["response"]
     return [item.id for item in group.items]
+
+
+def group_skills(group: Any) -> set[str]:
+    skills = set(group.subskills)
+    if isinstance(group, (ReadingGroup, ListeningGroup)):
+        skills.update(item.subskill for item in group.items if item.subskill)
+    return skills
 
 
 def source_text(group: Any) -> str | None:
@@ -405,6 +414,9 @@ class PackLoad:
 def load_pack(manifest_path: Path) -> PackLoad:
     pack_dir = manifest_path.parent
     pack = PackLoad(pack_id=pack_dir.name, path=pack_dir, manifest={})
+    if pack.pack_id == LOCAL_DRAFT_PACK:
+        pack.errors.append("pack id is reserved for locally generated questions")
+        return pack
     digest = hashlib.sha256()
     try:
         raw = manifest_path.read_bytes()
@@ -489,6 +501,38 @@ def form_is_reviewed(conn: sqlite3.Connection, form: dict[str, Any]) -> bool:
     return ids.issubset(row["id"] for row in reviewed)
 
 
+def mock_layout_errors(form: dict[str, Any]) -> list[str]:
+    """Reject incomplete layouts before describing a manifest as a full mock."""
+    errors: list[str] = []
+    parts = form.get("parts", [])
+    sections = [(section, list(block)) for section, block in groupby(parts, key=lambda part: part.get("section"))]
+    section_order = [section for section, _ in sections]
+    if section_order != load_profile()["section_order"]:
+        errors.append("mock must include all four sections in exam order")
+    used: set[str] = set()
+    for section, block in sections:
+        modules = [part.get("module") for part in block]
+        if section in ("reading", "listening"):
+            if modules != ["routing", "stage2"]:
+                errors.append(f"{section} needs one routing module and one adaptive second module")
+        elif any(module != "linear" for module in modules):
+            errors.append(f"{section} needs linear parts")
+    for part in parts:
+        candidates = part.get("candidates") or {}
+        groups = part.get("groups") or []
+        if part.get("module") == "stage2":
+            if groups or set(candidates) != {"lower", "upper"} or not all(candidates.values()):
+                errors.append("adaptive second module needs nonempty lower and upper branches")
+            groups = [gid for branch in candidates.values() for gid in branch]
+        elif not groups or candidates:
+            errors.append("each routing or linear part needs groups and no branch candidates")
+        for gid in groups:
+            if gid in used:
+                errors.append(f"mock reuses group {gid}")
+            used.add(gid)
+    return errors
+
+
 def validate_everything() -> list[str]:
     """Full offline check used by scripts/validate_content.py and the test suite."""
     errors: list[str] = []
@@ -506,6 +550,8 @@ def validate_everything() -> list[str]:
     reserved_by: dict[str, str] = {}
     for form in load_forms():
         fid = form.get("id", "?")
+        if form.get("kind", "mock") == "mock":
+            errors.extend(f"[form {fid}] {error}" for error in mock_layout_errors(form))
         for part in form.get("parts", []):
             module = part.get("module")
             if module == "stage2":
@@ -663,6 +709,7 @@ def _base(group: Any) -> dict[str, Any]:
         "level": group.level,
         "subskills": group.subskills,
         "review_state": group.review_state,
+        "origin": group.provenance.origin,
     }
 
 

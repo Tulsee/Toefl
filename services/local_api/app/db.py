@@ -77,6 +77,13 @@ MIGRATIONS: list[str] = [
     );
     CREATE INDEX idx_grade_task ON grade(task, method);
     """,
+    """
+    CREATE TABLE mistake_review (
+        session_id TEXT NOT NULL REFERENCES session(id) ON DELETE CASCADE,
+        item_key TEXT NOT NULL,
+        PRIMARY KEY (session_id, item_key)
+    );
+    """,
 ]
 
 DEFAULT_SETTINGS: dict[str, Any] = {

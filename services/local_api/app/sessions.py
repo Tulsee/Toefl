@@ -13,7 +13,7 @@ from typing import Any
 
 from fastapi import HTTPException
 
-from . import config, content, db, marking
+from . import config, content, db, generation, marking
 from .profile import load_profile
 
 SAVE_GRACE_S = 3        # late saves allowed after the deadline (network jitter)
@@ -79,14 +79,20 @@ def _exposure_map(conn: sqlite3.Connection) -> dict[str, str]:
     return {r["group_id"]: r["last"] for r in rows}
 
 
-def pick_groups(conn: sqlite3.Connection, task: str, count: int, rng: random.Random) -> list[list[Any]]:
+def pick_groups(conn: sqlite3.Connection, task: str, count: int, rng: random.Random, *,
+                skill: str | None = None, level: str | None = None, unseen_only: bool = False) -> list[list[Any]]:
     """Prefer unseen practice groups; then the least recently seen. Reserved groups are never used."""
     pool = conn.execute(
-        "SELECT id, revision FROM task_group WHERE task=? AND active=1 AND reserved=0 ORDER BY id", (task,)
+        """SELECT id, revision FROM task_group WHERE task=? AND active=1 AND reserved=0
+           AND (? IS NULL OR level=?) ORDER BY id""", (task, level, level)
     ).fetchall()
+    if skill:
+        pool = [r for r in pool if skill in content.group_skills(content.get_group(conn, r["id"], r["revision"])[0])]
     seen = _exposure_map(conn)
     unseen = [r for r in pool if r["id"] not in seen]
     rng.shuffle(unseen)
+    if unseen_only:
+        return [[r["id"], r["revision"]] for r in unseen[:count]]
     repeats = sorted((r for r in pool if r["id"] in seen), key=lambda r: seen[r["id"]])
     return [[r["id"], r["revision"]] for r in (unseen + repeats)[:count]]
 
@@ -122,14 +128,29 @@ def _create(conn: sqlite3.Connection, *, kind: str, mode: str, title: str, parts
     return sid
 
 
-def create_drill(conn: sqlite3.Connection, task: str, mode: str) -> str:
+def create_drill(conn: sqlite3.Connection, task: str, mode: str, *, skill: str | None = None,
+                 level: str | None = None, unseen_only: bool = False) -> str:
     tasks = load_profile()["tasks"]
     if task not in tasks:
         _err(404, "unknown_task", "Unknown task.")
     info = tasks[task]
-    groups = pick_groups(conn, task, info["drill_groups"], random.Random())
+    groups = pick_groups(conn, task, info["drill_groups"], random.Random(),
+                         skill=skill, level=level, unseen_only=unseen_only)
     if not groups:
-        _err(409, "no_content", f"There is no practice content for {info['name']} yet.")
+        prefix = "No unseen sets" if unseen_only else "No sets"
+        _err(409, "no_content", f"{prefix} available for {info['name']} with these filters.")
+    return _create_drill_from_groups(conn, task, mode, info, groups)
+
+
+def create_generated_drill(conn: sqlite3.Connection) -> str:
+    task = "build_sentence"
+    with db.tx(conn):
+        groups = generation.sentence_drill(conn)
+        return _create_drill_from_groups(conn, task, "guided", load_profile()["tasks"][task], groups)
+
+
+def _create_drill_from_groups(conn: sqlite3.Connection, task: str, mode: str, info: dict[str, Any],
+                              groups: list[list[Any]]) -> str:
     section = info["section"]
     if mode == "guided":
         parts = [
@@ -168,8 +189,11 @@ def create_form_session(conn: sqlite3.Connection, form_id: str) -> str:
     form = content.get_form(form_id)
     if form is None:
         _err(404, "unknown_form", "Unknown test form.")
-    if form.get("kind", "mock") == "mock" and not content.form_is_reviewed(conn, form):
-        _err(409, "form_unreviewed", "This mock needs editorial review before it can be taken.")
+    if form.get("kind", "mock") == "mock":
+        if not content.form_is_reviewed(conn, form):
+            _err(409, "form_unreviewed", "This mock needs editorial review before it can be taken.")
+        if content.mock_layout_errors(form):
+            _err(409, "form_incomplete", "This mock's sections or adaptive branches are incomplete.")
 
     def resolve(ids: list[str]) -> list[list[Any]]:
         out = []
@@ -615,14 +639,17 @@ def self_mark(conn: sqlite3.Connection, sid: str, item_key: str, score: int, det
             "SELECT first_seen FROM exposure WHERE group_id=? AND session_id=?", (gid, sid)
         ).fetchone()
         previous = conn.execute(
-            "SELECT score, detail, updated_at, created_at FROM grade WHERE session_id=? AND item_key=? AND method='self'",
+            "SELECT score, max_score, detail, updated_at, created_at FROM grade "
+            "WHERE session_id=? AND item_key=? AND method='self'",
             (sid, item_key),
         ).fetchone()
         history = []
         created = db.iso(_now())
         if previous:
             old = json.loads(previous["detail"])
-            history = (old.get("history") or []) + [{"score": previous["score"], "at": previous["updated_at"]}]
+            history = (old.get("history") or []) + [
+                {"score": previous["score"], "max_score": previous["max_score"], "at": previous["updated_at"]}
+            ]
             created = previous["created_at"]
         record = {**detail, "history": history[-5:], "method": "self-marked with practice rubric"}
         now = db.iso(_now())

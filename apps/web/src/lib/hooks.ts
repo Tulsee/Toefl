@@ -17,7 +17,8 @@ export function useDashboard() {
 }
 
 type StartArgs =
-  | { kind: "drill"; task: TaskId; mode: Mode }
+  | { kind: "drill"; task: TaskId; mode: Mode; skill?: string; level?: string; unseen_only?: boolean }
+  | { kind: "generated" }
   | { kind: "section"; section: SectionId }
   | { kind: "form"; form_id: string };
 
@@ -29,6 +30,7 @@ export function useStartSession() {
     mutationFn: (args: StartArgs) => api.post<{ id: string }>("/sessions", args),
     onSuccess: ({ id }) => {
       void qc.invalidateQueries({ queryKey: ["dashboard"] });
+      void qc.invalidateQueries({ queryKey: ["practice-filters"] });
       navigate(`/session/${id}`);
     },
   });

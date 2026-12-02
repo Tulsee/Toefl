@@ -40,6 +40,71 @@ def _streak(conn: sqlite3.Connection) -> int:
     return streak
 
 
+def practice_filters(conn: sqlite3.Connection) -> list[dict[str, Any]]:
+    options: dict[str, dict[str, set[str]]] = defaultdict(lambda: {"levels": set(), "skills": set()})
+    for row in conn.execute("SELECT id, revision, task, level FROM task_group WHERE active=1 AND reserved=0"):
+        group, _ = content.get_group(conn, row["id"], row["revision"])
+        options[row["task"]]["levels"].add(row["level"])
+        options[row["task"]]["skills"].update(content.group_skills(group))
+    return [
+        {"task": task, "levels": sorted(values["levels"]), "skills": sorted(values["skills"])}
+        for task, values in options.items()
+    ]
+
+
+def mistakes(conn: sqlite3.Connection) -> list[dict[str, Any]]:
+    rows = conn.execute(
+        """WITH attempted AS (
+               SELECT g.*, ROW_NUMBER() OVER (
+                   PARTITION BY g.item_key ORDER BY g.created_at DESC, g.session_id DESC
+               ) AS latest
+               FROM grade g JOIN session s ON s.id = g.session_id
+               WHERE g.method='auto' AND s.status='submitted'
+                 AND COALESCE(json_extract(g.detail, '$.skipped'), 0) = 0
+           )
+           SELECT * FROM attempted WHERE latest=1 AND correct=0
+             AND NOT EXISTS (
+                 SELECT 1 FROM mistake_review
+                 WHERE session_id=attempted.session_id AND item_key=attempted.item_key
+             )
+           ORDER BY created_at DESC, item_key LIMIT 60"""
+    )
+    pending: list[dict[str, Any]] = []
+    unseen_skills: dict[str, list[set[str]]] = defaultdict(list)
+    for row in conn.execute(
+        """SELECT id, revision, task FROM task_group WHERE active=1 AND reserved=0
+           AND NOT EXISTS (SELECT 1 FROM exposure WHERE group_id=task_group.id)"""
+    ):
+        group, _ = content.get_group(conn, row["id"], row["revision"])
+        unseen_skills[row["task"]].append(content.group_skills(group))
+    for row in rows:
+        group, _ = content.get_group(conn, row["group_id"], row["group_rev"])
+        item_id = row["item_key"].split(":", 1)[1]
+        skill = group.subskills[0] if group.subskills else None
+        evidence: list[str] = []
+        prompt = group.title
+        explanation = ""
+        if isinstance(group, content.CompleteWordsGroup):
+            idx = content.item_ids(group).index(item_id)
+            prompt = f"Missing letters for word {idx + 1}"
+            if group.explanations:
+                explanation = group.explanations[idx]
+        else:
+            item = next(item for item in group.items if item.id == item_id)
+            explanation = item.explanation
+            if isinstance(item, content.ChoiceItem):
+                skill = item.subskill or skill
+                prompt = item.prompt
+                evidence = item.evidence
+        pending.append({
+            "item_key": row["item_key"], "session_id": row["session_id"], "task": row["task"],
+            "section": row["section"], "title": group.title, "prompt": prompt, "skill": skill,
+            "evidence": evidence, "explanation": explanation, "attempted_at": row["created_at"],
+            "has_unseen": any(skill is None or skill in skills for skills in unseen_skills[row["task"]]),
+        })
+    return pending
+
+
 def dashboard(conn: sqlite3.Connection) -> dict[str, Any]:
     profile = load_profile()
     task_order = list(profile["tasks"].keys())
@@ -51,7 +116,7 @@ def dashboard(conn: sqlite3.Connection) -> dict[str, Any]:
         "SELECT task, COUNT(*) AS n, COALESCE(SUM(correct),0) AS c "
         "FROM grade WHERE method='auto' AND first_seen=1 AND assisted=0 GROUP BY task")}
     selfm = {r["task"]: r for r in conn.execute(
-        "SELECT task, COUNT(*) AS n, AVG(score) AS avg, AVG(max_score) AS mx "
+        "SELECT task, COUNT(*) AS n, AVG(score / NULLIF(max_score, 0)) AS ratio "
         "FROM grade WHERE method='self' GROUP BY task")}
     recent: dict[str, list[int]] = defaultdict(list)
     for r in conn.execute("SELECT task, correct FROM grade WHERE method='auto' ORDER BY created_at DESC"):
@@ -82,7 +147,7 @@ def dashboard(conn: sqlite3.Connection) -> dict[str, Any]:
             "recent_accuracy": (sum(rec) / len(rec)) if rec else None,
             "first_seen_accuracy": (fs["c"] / fs["n"]) if fs and fs["n"] else None,
             "self_count": s["n"] if s else 0,
-            "self_avg": round(s["avg"], 2) if s else None,
+            "self_avg": round(s["ratio"] * content.SELF_MARK_SCALE[task_id], 2) if s and s["ratio"] is not None else None,
             "self_scale": content.SELF_MARK_SCALE.get(task_id),
             "sessions": pr["n"] if pr else 0,
             "last_practised": pr["last"] if pr else None,

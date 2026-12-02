@@ -74,6 +74,15 @@ def test_all_shipped_content_is_valid():
     assert content.validate_everything() == []
 
 
+def test_mock_layout_requires_both_branches_and_unique_groups():
+    form = content.get_form("diagnostic-a")
+    assert content.mock_layout_errors(form) == []
+    form["parts"][1]["candidates"] = {"lower": form["parts"][0]["groups"], "upper": []}
+    errors = content.mock_layout_errors(form)
+    assert any("nonempty lower and upper" in error for error in errors)
+    assert any("reuses group" in error for error in errors)
+
+
 def test_editorial_checks_reject_malformed_generated_content():
     cloze = _group({"id": "test-cloze", "task": "complete_words", "title": "Cloze", "topic": "Test",
                     "level": "B2", "provenance": PROV, "stimulus": {"text": "First sentence. kno[|] []"}})
@@ -117,13 +126,14 @@ def test_invalid_pack_update_preserves_active_revision_and_history(tmp_path, mon
         groups_path.write_text(json.dumps([changed]), encoding="utf-8")
         assert "without a revision bump" in content.sync_content(conn)["skipped"][0]["errors"][0]
 
-        groups_path.write_text(json.dumps([{**changed, "revision": 2}]), encoding="utf-8")
+        previous_revision = original["revision"]
+        groups_path.write_text(json.dumps([{**changed, "revision": previous_revision + 1}]), encoding="utf-8")
         assert content.sync_content(conn)["imported"] == ["test"]
 
         groups_path.write_text("[123]", encoding="utf-8")
         assert content.sync_content(conn)["skipped"]
         rows = conn.execute("SELECT revision, active, data FROM task_group ORDER BY revision").fetchall()
-        assert [(row["revision"], row["active"]) for row in rows] == [(1, 0), (2, 1)]
+        assert [(row["revision"], row["active"]) for row in rows] == [(previous_revision, 0), (previous_revision + 1, 1)]
         assert json.loads(rows[0]["data"])["title"] == original["title"]
 
 

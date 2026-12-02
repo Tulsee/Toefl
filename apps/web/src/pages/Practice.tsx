@@ -1,16 +1,21 @@
 import { BookOpen, Clock, GraduationCap, Play, Timer } from "lucide-react";
+import { useQuery } from "@tanstack/react-query";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Button, Card, cx, FullPageSpinner, PageHeader, Pill, Segmented, SectionIcon } from "../components/ui";
+import { api } from "../lib/api";
 import { pct, relativeDay } from "../lib/format";
 import { useBootstrap, useDashboard, useStartSession } from "../lib/hooks";
 import { SECTION, SECTION_ORDER } from "../lib/sections";
 import type { Mode, SectionId, TaskInfo, TaskStats } from "../lib/types";
 
+type PracticeFilters = { task: string; levels: string[]; skills: string[] };
+
 export function Practice() {
   const boot = useBootstrap();
   const dash = useDashboard();
   const start = useStartSession();
+  const filters = useQuery({ queryKey: ["practice-filters"], queryFn: () => api.get<PracticeFilters[]>("/practice/filters") });
   const [mode, setMode] = useState<Mode>("guided");
   const [filter, setFilter] = useState<SectionId | "all">("all");
 
@@ -22,6 +27,17 @@ export function Practice() {
   return (
     <div>
       <PageHeader title="Practice" subtitle="Pick a task to drill. Practice mode explains every answer straight away; test mode is timed, like the real exam." />
+      {(filter === "all" || filter === "writing") && (
+        <Card className="mb-5 flex flex-wrap items-center justify-between gap-3 p-4">
+          <div>
+            <p className="font-semibold text-slate-900">New sentence drills</p>
+            <p className="mt-1 text-sm text-slate-600">Generate fresh indirect-question exercises locally.</p>
+          </div>
+          <Button variant="secondary" disabled={start.isPending} onClick={() => start.mutate({ kind: "generated" })}>
+            Generate practice
+          </Button>
+        </Card>
+      )}
 
       <div className="sticky top-[104px] z-10 -mx-2 mb-8 flex flex-col gap-3 rounded-2xl bg-slate-50/90 px-2 py-2 backdrop-blur sm:flex-row sm:items-center sm:justify-between lg:top-0">
         <div className="flex flex-wrap gap-1.5">
@@ -85,7 +101,8 @@ export function Practice() {
                     stats={stats[t.id]}
                     mode={mode}
                     loading={start.isPending && start.variables?.kind === "drill" && start.variables.task === t.id}
-                    onStart={() => start.mutate({ kind: "drill", task: t.id, mode })}
+                      filters={filters.data?.find((options) => options.task === t.id)}
+                      onStart={(level, skill) => start.mutate({ kind: "drill", task: t.id, mode, level, skill })}
                   />
                 ))}
               </div>
@@ -97,7 +114,12 @@ export function Practice() {
   );
 }
 
-function TaskCard({ task, stats, mode, loading, onStart }: { task: TaskInfo; stats?: TaskStats; mode: Mode; loading: boolean; onStart: () => void }) {
+function TaskCard({ task, stats, mode, loading, filters, onStart }: {
+  task: TaskInfo; stats?: TaskStats; mode: Mode; loading: boolean; filters?: PracticeFilters;
+  onStart: (level?: string, skill?: string) => void;
+}) {
+  const [level, setLevel] = useState("");
+  const [skill, setSkill] = useState("");
   const sec = SECTION[task.section];
   const open = task.kind === "open";
   const value = open ? (stats?.self_avg != null && stats.self_scale ? stats.self_avg / stats.self_scale : null) : stats?.accuracy ?? null;
@@ -108,6 +130,22 @@ function TaskCard({ task, stats, mode, loading, onStart }: { task: TaskInfo; sta
         <h3 className="text-[15.5px] leading-snug font-semibold text-slate-900">{task.name}</h3>
         {open ? <Pill tone="indigo">Self-marked</Pill> : <Pill>Auto-marked</Pill>}
       </div>
+      {filters && (
+        <div className="mt-3 flex flex-wrap gap-2">
+          <select aria-label={`Difficulty for ${task.name}`} className="max-w-full rounded-lg border border-slate-200 px-2 py-1 text-xs"
+            value={filters.levels.includes(level) ? level : ""} onChange={(event) => setLevel(event.target.value)}>
+            <option value="">Any difficulty</option>
+            {filters.levels.map((value) => <option key={value}>{value}</option>)}
+          </select>
+          {filters.skills.length > 0 && (
+            <select aria-label={`Subskill for ${task.name}`} className="max-w-full rounded-lg border border-slate-200 px-2 py-1 text-xs"
+              value={filters.skills.includes(skill) ? skill : ""} onChange={(event) => setSkill(event.target.value)}>
+              <option value="">Any subskill</option>
+              {filters.skills.map((value) => <option key={value} value={value}>{value.replaceAll("_", " ")}</option>)}
+            </select>
+          )}
+        </div>
+      )}
       <p className="mt-1.5 text-sm leading-6 text-slate-500">{task.short}</p>
       <div className="mt-3 flex flex-wrap gap-1">
         {task.skills.slice(0, 4).map((s) => (
@@ -122,7 +160,9 @@ function TaskCard({ task, stats, mode, loading, onStart }: { task: TaskInfo; sta
         <Metric label="New sets" value={`${stats?.unseen ?? 0}/${stats?.available ?? 0}`} />
       </div>
       <div className="mt-4 flex items-center gap-2">
-        <Button className="flex-1" variant={mode === "guided" ? "primary" : "secondary"} onClick={onStart} loading={loading} disabled={empty}>
+        <Button className="flex-1" variant={mode === "guided" ? "primary" : "secondary"}
+          onClick={() => onStart(filters?.levels.includes(level) ? level : undefined, filters?.skills.includes(skill) ? skill : undefined)}
+          loading={loading} disabled={empty}>
           <Play className="size-4" /> {empty ? "No content yet" : mode === "guided" ? "Practise" : "Start timed"}
         </Button>
         <Link to={`/learn/${task.id}`} className="grid size-10 place-items-center rounded-xl text-slate-500 ring-1 ring-slate-200 transition hover:bg-slate-50 hover:text-slate-900" aria-label={`Strategy guide for ${task.name}`} title="Strategy guide">

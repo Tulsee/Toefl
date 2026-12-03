@@ -32,6 +32,16 @@ An interviewer asks you four questions on one theme, and you answer each one for
 
 Listen to each answer once all the way through. Then compare it with the Level 5 and Level 3 samples and choose the level that fits best. Note one thing to change, such as *I paused too long before my example*.
 
+## Skills this task tests
+
+Practice results and your mistake list use these skill names.
+
+- **Direct answers.** Answer the question in your first sentence before adding anything else.
+- **Reasoning.** Give a *because* for your answer and explain how it connects.
+- **Elaboration.** Add an example, a comparison or a consequence. Aim to fill most of the 45 seconds.
+- **Fluency.** Keep talking with short, natural pauses. Use phrases like *that said* or *for example* to gain thinking time.
+- **Grammar and vocabulary.** Use accurate verb forms and a few precise words instead of many simple repeated ones.
+
 ## Practice plan
 
 In Practice mode the question text and a tip appear on screen. Read the tip **after** you answer, then try again. Over time, practise in Test mode, where you only hear each question once.

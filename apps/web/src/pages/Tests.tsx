@@ -1,16 +1,17 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { ArrowRight, Calculator, Clock, Lock, Route } from "lucide-react";
 import { useState } from "react";
-import { Button, ButtonLink, Card, cx, FullPageSpinner, PageHeader, Pill } from "../components/ui";
+import { Button, ButtonLink, Card, cx, ErrorState, FullPageSpinner, PageHeader, Pill } from "../components/ui";
 import { api } from "../lib/api";
 import { useStartSession } from "../lib/hooks";
 import { SECTION, SECTION_ORDER } from "../lib/sections";
 import type { SectionId, TestForm } from "../lib/types";
 
 export function Tests() {
-  const q = useQuery({ queryKey: ["tests"], queryFn: () => api.get<TestForm[]>("/tests") });
+  const q = useQuery({ queryKey: ["tests", "practice"], queryFn: () => api.get<TestForm[]>("/tests?include_practice=true") });
   const start = useStartSession();
   if (q.isLoading) return <FullPageSpinner />;
+  if (q.isError) return <ErrorState title="Couldn't load tests" message={q.error.message} />;
   const forms = q.data ?? [];
 
   return (
@@ -23,7 +24,7 @@ export function Tests() {
             <div className="flex flex-col gap-6 p-6 lg:flex-row lg:items-start">
               <div className="flex-1">
                 <div className="flex flex-wrap items-center gap-2">
-                  <Pill tone="indigo">{f.kind === "diagnostic" ? "Diagnostic" : "Mock test"}</Pill>
+                  <Pill tone="indigo">{f.kind === "diagnostic" ? "Diagnostic" : f.practice_only ? "Full practice mock" : "Reviewed benchmark"}</Pill>
                   {!f.reviewed && <Pill tone="amber">Draft questions</Pill>}
                   {f.adaptive && (
                     <Pill>
@@ -39,14 +40,21 @@ export function Tests() {
                 </div>
                 <h2 className="mt-3 text-xl font-semibold tracking-tight text-slate-900">{f.title}</h2>
                 <p className="mt-1.5 max-w-2xl text-[15px] leading-7 text-slate-600">{f.description}</p>
+                {f.practice_only && (
+                  <p className="mt-2 text-sm text-amber-800">
+                    {f.reviewed
+                      ? "You opened this form in practice. It stays available for practice."
+                      : "These questions are awaiting independent review. If you start this form, save a different form for a future benchmark."}
+                  </p>
+                )}
                 <div className="mt-5 flex flex-wrap items-center gap-2">
                   {f.active_session_id ? (
                     <ButtonLink to={`/session/${f.active_session_id}`} variant="brand">
                       Resume <ArrowRight className="size-4" />
                     </ButtonLink>
                   ) : (
-                    <Button loading={start.isPending} onClick={() => start.mutate({ kind: "form", form_id: f.id })}>
-                      {f.completed ? "Take it again" : "Start test"} <ArrowRight className="size-4" />
+                    <Button loading={start.isPending} onClick={() => start.mutate({ kind: f.practice_only ? "practice_form" : "form", form_id: f.id })}>
+                      {f.practice_only ? "Start as practice" : f.completed ? "Take it again" : "Start test"} <ArrowRight className="size-4" />
                     </Button>
                   )}
                   {f.last_session_id && (
@@ -78,7 +86,7 @@ export function Tests() {
           </span>
           <div className="flex-1">
             <div className="font-semibold text-slate-900">Full mock tests</div>
-            <p className="text-sm text-slate-500">Full-length, two-hour mocks are being written and reviewed. Until they're ready, use the timed section tests on the Practice page.</p>
+            <p className="text-sm text-slate-500">There are no complete mock packs available. You can take a timed section test from Practice.</p>
           </div>
           <ButtonLink to="/practice" variant="secondary">
             Section tests

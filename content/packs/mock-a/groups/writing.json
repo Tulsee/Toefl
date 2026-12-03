@@ -1,0 +1,687 @@
+[
+ {
+  "id": "ma-wr-bs-01",
+  "task": "build_sentence",
+  "title": "Lab report progress",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "word_order",
+   "clauses"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Classmate",
+   "context": "Have you finished the lab report yet?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "I still need"
+     },
+     {
+      "id": "c2",
+      "text": "to write"
+     },
+     {
+      "id": "c3",
+      "text": "the conclusion"
+     },
+     {
+      "id": "c4",
+      "text": "before"
+     },
+     {
+      "id": "c5",
+      "text": "I submit it"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": ".",
+    "explanation": "'Need' is followed by an infinitive ('to write'). 'Before' introduces a time clause with a present-tense verb: before I submit it."
+   }
+  ]
+ },
+ {
+  "id": "ma-wr-bs-02",
+  "task": "build_sentence",
+  "title": "Choosing a topic",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "word_order",
+   "questions"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Professor",
+   "context": "Why did you choose this topic for your paper?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "I have always"
+     },
+     {
+      "id": "c2",
+      "text": "been interested in"
+     },
+     {
+      "id": "c3",
+      "text": "how cities"
+     },
+     {
+      "id": "c4",
+      "text": "manage"
+     },
+     {
+      "id": "c5",
+      "text": "their water supply"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": ".",
+    "explanation": "The adverb 'always' sits between 'have' and 'been'. After the preposition 'in', the embedded question uses statement order: how cities manage."
+   }
+  ]
+ },
+ {
+  "id": "ma-wr-bs-03",
+  "task": "build_sentence",
+  "title": "Next term's course",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "clauses"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Advisor",
+   "context": "Which course are you planning to take next term?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "I'm planning"
+     },
+     {
+      "id": "c2",
+      "text": "to take"
+     },
+     {
+      "id": "c3",
+      "text": "the course"
+     },
+     {
+      "id": "c4",
+      "text": "that"
+     },
+     {
+      "id": "c5",
+      "text": "you recommended"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": ".",
+    "explanation": "'Planning' is followed by an infinitive. The relative clause 'that you recommended' comes directly after the noun it describes."
+   }
+  ]
+ },
+ {
+  "id": "ma-wr-bs-04",
+  "task": "build_sentence",
+  "title": "The nearest pharmacy",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "questions",
+   "clauses"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Roommate",
+   "context": "Do you know where the nearest pharmacy is?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "I'm not sure"
+     },
+     {
+      "id": "c2",
+      "text": "where"
+     },
+     {
+      "id": "c3",
+      "text": "it is,"
+     },
+     {
+      "id": "c4",
+      "text": "but I can"
+     },
+     {
+      "id": "c5",
+      "text": "check online"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": ".",
+    "explanation": "An embedded question uses statement order: 'where it is', not 'where is it'. 'But' then adds a contrasting clause."
+   }
+  ]
+ },
+ {
+  "id": "ma-wr-bs-05",
+  "task": "build_sentence",
+  "title": "What the professor said",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "clauses",
+   "modifiers"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Classmate",
+   "context": "What did the professor say about the exam?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "She said"
+     },
+     {
+      "id": "c2",
+      "text": "that the exam"
+     },
+     {
+      "id": "c3",
+      "text": "would cover"
+     },
+     {
+      "id": "c4",
+      "text": "the last"
+     },
+     {
+      "id": "c5",
+      "text": "three chapters"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": ".",
+    "explanation": "Reported speech shifts 'will' to 'would'. In 'the last three chapters', 'last' comes before the number."
+   }
+  ]
+ },
+ {
+  "id": "ma-wr-bs-06",
+  "task": "build_sentence",
+  "title": "Presenting the results",
+  "topic": "Campus life",
+  "level": "C1",
+  "subskills": [
+   "agreement"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Teaching assistant",
+   "context": "Did anyone in your group volunteer to present?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "Neither"
+     },
+     {
+      "id": "c2",
+      "text": "of us"
+     },
+     {
+      "id": "c3",
+      "text": "wants"
+     },
+     {
+      "id": "c4",
+      "text": "to present"
+     },
+     {
+      "id": "c5",
+      "text": "the results"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": ".",
+    "explanation": "In formal English 'neither of us' takes a singular verb: wants."
+   }
+  ]
+ },
+ {
+  "id": "ma-wr-bs-07",
+  "task": "build_sentence",
+  "title": "Last night's concert",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "clauses",
+   "modifiers"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Friend",
+   "context": "How was the concert last night?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "It was"
+     },
+     {
+      "id": "c2",
+      "text": "so loud"
+     },
+     {
+      "id": "c3",
+      "text": "that I"
+     },
+     {
+      "id": "c4",
+      "text": "could barely"
+     },
+     {
+      "id": "c5",
+      "text": "hear my friends"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": ".",
+    "explanation": "'So + adjective + that' introduces a result. 'Barely' goes after the modal and before the main verb: could barely hear."
+   }
+  ]
+ },
+ {
+  "id": "ma-wr-bs-08",
+  "task": "build_sentence",
+  "title": "At the library desk",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "word_order"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Librarian",
+   "context": "Can I help you find something?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "I'm looking for"
+     },
+     {
+      "id": "c2",
+      "text": "a book"
+     },
+     {
+      "id": "c3",
+      "text": "about"
+     },
+     {
+      "id": "c4",
+      "text": "the history"
+     },
+     {
+      "id": "c5",
+      "text": "of the university"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": ".",
+    "explanation": "Verb + object, then the topic: 'a book about the history of the university'. The 'of' phrase follows the noun it describes."
+   }
+  ]
+ },
+ {
+  "id": "ma-wr-bs-09",
+  "task": "build_sentence",
+  "title": "A thesis topic",
+  "topic": "Campus life",
+  "level": "C1",
+  "subskills": [
+   "word_order",
+   "modifiers"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Professor",
+   "context": "Have you decided on a topic for your thesis?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "Not yet,"
+     },
+     {
+      "id": "c2",
+      "text": "but I'm"
+     },
+     {
+      "id": "c3",
+      "text": "considering"
+     },
+     {
+      "id": "c4",
+      "text": "writing about"
+     },
+     {
+      "id": "c5",
+      "text": "renewable energy"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": ".",
+    "explanation": "'Consider' is followed by a gerund: considering writing. 'Not yet' answers the question first."
+   }
+  ]
+ },
+ {
+  "id": "ma-wr-bs-10",
+  "task": "build_sentence",
+  "title": "Missing class",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "clauses"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Classmate",
+   "context": "Why weren't you in class yesterday?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "I had"
+     },
+     {
+      "id": "c2",
+      "text": "a doctor's appointment"
+     },
+     {
+      "id": "c3",
+      "text": "that"
+     },
+     {
+      "id": "c4",
+      "text": "I couldn't"
+     },
+     {
+      "id": "c5",
+      "text": "reschedule"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": ".",
+    "explanation": "The relative clause 'that I couldn't reschedule' describes the appointment, so it follows that noun."
+   }
+  ]
+ },
+ {
+  "id": "ma-wr-em",
+  "task": "email",
+  "title": "A group member who is not contributing",
+  "topic": "Academic life",
+  "level": "B2",
+  "subskills": [
+   "addressing_requirements",
+   "tone_register",
+   "organization",
+   "purpose"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "scenario": "You are working on a group project for your marketing class with three other students. One member, Alex, has missed two group meetings and has not completed the part of the project assigned to him. The project is due in ten days.",
+   "recipient": "Dr. Hughes",
+   "subject": "Group project concern",
+   "requirements": [
+    "Describe the problem with the group project",
+    "Explain what your group has already tried",
+    "Ask for advice or a specific solution"
+   ]
+  },
+  "samples": [
+   {
+    "level": 5,
+    "text": "Dear Dr. Hughes,\n\nI am writing about a problem in our marketing group project, which is due in ten days. One of our four members, Alex, has missed our last two meetings, and the market research section that was assigned to him has not been started.\n\nWe have tried to resolve this ourselves. After the first missed meeting, we sent him a friendly message with the new meeting time, and last week I asked him in class whether he needed help or wanted to switch sections. He said he would send his part by Sunday, but we have not received anything.\n\nWould it be possible to meet with you briefly this week to discuss our options? Alternatively, could the three of us divide Alex's section and have our contributions noted separately? We want to be fair to him, but we also need to finish the project on time.\n\nThank you for your help.\n\nBest regards,\nPriya Sharma",
+    "commentary": "Covers all three requirements in clear paragraphs: a specific description of the problem, concrete steps already taken, and two polite, realistic requests. The tone is respectful and fair to Alex, which suits writing to a professor. Language is accurate and varied ('Would it be possible…', 'Alternatively', 'have our contributions noted')."
+   },
+   {
+    "level": 3,
+    "text": "Dear Dr. Hughes,\n\nI have a problem with my group. Alex is not coming to meetings and he didn't do his part. The project is in ten days and we are worry.\n\nWe sent him message but he don't answer us. So we don't know what to do.\n\nCan you help us? Thank you.\n\nPriya",
+    "commentary": "Addresses the problem and asks for help, and mentions one thing the group tried. The request is vague ('Can you help us?') and there is little detail. Grammar errors ('we are worry', 'he don't') are noticeable but meaning stays clear. The tone is appropriate but very brief."
+   }
+  ]
+ },
+ {
+  "id": "ma-wr-ad",
+  "task": "academic_discussion",
+  "title": "Car-free city centers",
+  "topic": "Urban studies",
+  "level": "C1",
+  "subskills": [
+   "clear_position",
+   "relevant_support",
+   "engaging_with_others",
+   "examples"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "course": "Urban Studies",
+   "professor": {
+    "name": "Dr. Patel",
+    "text": "Several cities have banned private cars from their downtown areas, allowing only pedestrians, bicycles and public transportation. Supporters say this reduces pollution and makes city centers more pleasant. Opponents worry that it hurts local businesses and makes the center harder to reach for older or disabled people. Should more cities ban cars from their downtown areas? Why or why not?"
+   },
+   "posts": [
+    {
+     "name": "Sofia",
+     "text": "I think it's a great idea. When my hometown closed its main street to cars, cafés put tables outside and the area became much livelier. People actually spend more time downtown now."
+    },
+    {
+     "name": "Marcus",
+     "text": "I understand the environmental benefits, but a complete ban seems unfair. My grandmother can't walk far or ride a bike, and buses don't stop near many shops. Cities should reduce traffic gradually instead."
+    }
+   ]
+  },
+  "samples": [
+   {
+    "level": 5,
+    "text": "I agree with Sofia that car-free centers can bring a downtown back to life, but Marcus raises a point that a good policy has to address rather than ignore. In my view, cities should ban private cars downtown, provided they first make the area easy to reach without one. For example, a city could run small electric shuttles every few minutes and keep a limited number of permits for disabled drivers and deliveries. With these measures, people like Marcus's grandmother would actually find the center easier to visit than before, because they would no longer have to compete with traffic or search for parking. The economic worry also seems overstated: as Sofia's experience suggests, pedestrians tend to stop and spend more than drivers passing through. So the real question is not whether to remove cars, but how carefully the change is planned.",
+    "commentary": "Takes a clear, qualified position and engages with both classmates by name. The support is specific (shuttles, permits, spending by pedestrians) and the response answers the strongest objection directly. Ideas are connected smoothly ('In my view', 'For example', 'So'), with accurate, varied language."
+   },
+   {
+    "level": 3,
+    "text": "I think cities should ban cars from downtown because it is better for environment. Cars make a lot of pollution and noise. Like Sofia said, people can sit outside and enjoy. But Marcus is right that old people have problem. Maybe they can use the bus. I think the environment is more important so the ban is good idea.",
+    "commentary": "States a position and refers to both classmates, but the support is general and the reply to Marcus ('Maybe they can use the bus') ignores his point that buses don't reach many shops. Missing articles ('the environment', 'a problem') and limited vocabulary reduce precision, though the meaning stays clear."
+   }
+  ]
+ }
+]

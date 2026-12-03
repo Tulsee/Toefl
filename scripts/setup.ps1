@@ -16,8 +16,13 @@ if (-not (Get-Command npm -ErrorAction SilentlyContinue)) {
 Write-Host "uv $(uv --version)  |  node $(node --version)"
 
 Step 'Installing the local service (Python)'
-uv sync --project services/local_api
-if ($LASTEXITCODE) { Fail 'Python dependencies could not be installed.' }
+# The asr extra adds local speech transcription (Faster Whisper). A plain "uv sync" would remove it again.
+uv sync --project services/local_api --extra asr
+if ($LASTEXITCODE) {
+    Write-Host 'Speech transcription could not be installed; continuing without it.' -ForegroundColor Yellow
+    uv sync --project services/local_api
+    if ($LASTEXITCODE) { Fail 'Python dependencies could not be installed.' }
+}
 
 Step 'Installing and building the web app'
 Push-Location apps/web
@@ -34,5 +39,10 @@ if ($LASTEXITCODE) { Fail 'Content has errors (see above).' }
 Step 'Rendering audio with the built-in Windows voices'
 uv run --project services/local_api python scripts/generate_audio.py
 if ($LASTEXITCODE) { Write-Host 'Audio rendering failed; the app will use the browser voice instead.' -ForegroundColor Yellow }
+
+if (-not (Get-ChildItem -Directory -Path 'models' -Filter 'faster-whisper-*' -ErrorAction SilentlyContinue)) {
+    Write-Host "`nOptional: to transcribe Speaking recordings, download a speech model once (about 150 MB):" -ForegroundColor Yellow
+    Write-Host '  uv run --project services/local_api python scripts/get_speech_model.py'
+}
 
 Write-Host "`nSetup complete. Run start.bat to open Bandwise." -ForegroundColor Green

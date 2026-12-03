@@ -1,0 +1,160 @@
+[
+ {
+  "id": "px-rd-cw-01",
+  "task": "complete_words",
+  "title": "Recycling old electronics",
+  "topic": "Technology and environment",
+  "level": "B2",
+  "subskills": [
+   "agreement",
+   "word_forms",
+   "spelling",
+   "context_clues"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "text": "Old phones and laptops contain valuable metals such as gold and copper. However, most electronic waste is not recy[cled] properly. When devices are thr[own] into ordinary trash, the metals are lost, and harmful subs[tances] can leak into the soil. Recycling is difficult because each device con[tains] many small parts that ha[ve] to be separated by hand. Some companies now des[ign] products that are easier to take ap[art]. If more people retu[rned] their old devices, manufacturers could reu[se] the metals and red[uce] the need for new mines."
+  },
+  "explanations": [
+   "The passive 'is not ___ properly' needs a past participle: recycled.",
+   "The passive 'are ___ into' needs the past participle of throw: thrown.",
+   "'Harmful ___ can leak' needs a plural noun for chemical materials: substances.",
+   "Agreement: the singular subject 'each device' takes contains.",
+   "Agreement: 'parts that ___ to be separated' refers to the plural 'parts', so have.",
+   "The plural subject 'Some companies' with the present simple: design.",
+   "'Take ___' meaning separate into pieces is the fixed phrase take apart.",
+   "The second conditional 'If more people ___' uses the past simple: returned.",
+   "'Could ___ the metals' needs a base verb meaning use again: reuse.",
+   "Parallel with 'reuse' after 'could': reduce."
+  ]
+ },
+ {
+  "id": "px-rd-dl-01",
+  "task": "daily_life",
+  "title": "Lounge renovation",
+  "topic": "Campus facilities",
+  "level": "B2",
+  "subskills": [
+   "audience",
+   "required_action",
+   "implied_meaning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "format": "notice",
+   "text": "The graduate student lounge on the third floor will be renovated from April 3 to April 28. During this period, graduate students may use Room 214 as a temporary lounge. The kitchen in Room 214 has a microwave but no refrigerator.\n\nAll personal items must be removed from the lounge lockers by Friday, March 31. Items left after that date will be taken to the building office and kept for two weeks.\n\nIf you need a locker during the renovation, please email the building office with your student number. A limited number of temporary lockers are available in Room 214.",
+   "heading": "Notice to Graduate Students in the Hall Building"
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Who is the notice mainly for?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Graduate students who use the third-floor lounge"
+     },
+     {
+      "id": "b",
+      "text": "Everyone who lives in the Hall Building"
+     },
+     {
+      "id": "c",
+      "text": "Staff in the building office"
+     },
+     {
+      "id": "d",
+      "text": "Undergraduates looking for a study room"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The notice is addressed to graduate students and explains changes to their lounge.",
+    "option_notes": {
+     "b": "The Hall Building is where the lounge is; the notice does not say anyone lives there.",
+     "c": "The office receives emails and items, but the notice is not written to its staff.",
+     "d": "Undergraduates are not mentioned."
+    },
+    "evidence": [
+     "graduate students may use Room 214 as a temporary lounge"
+    ],
+    "subskill": "audience"
+   },
+   {
+    "id": "q2",
+    "prompt": "What must lounge users do by March 31?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Remove their belongings from the lockers"
+     },
+     {
+      "id": "b",
+      "text": "Email the building office"
+     },
+     {
+      "id": "c",
+      "text": "Move their things into Room 214"
+     },
+     {
+      "id": "d",
+      "text": "Collect their items from the building office"
+     }
+    ],
+    "answer": "a",
+    "explanation": "All personal items must be removed from the lounge lockers by Friday, March 31.",
+    "option_notes": {
+     "b": "Emailing is only for students who need a locker during the renovation.",
+     "c": "Room 214 opens as a lounge during the renovation; moving items there is not required.",
+     "d": "Items go to the office only if they are left after the deadline."
+    },
+    "evidence": [
+     "All personal items must be removed from the lounge lockers by Friday, March 31."
+    ],
+    "subskill": "required_action"
+   },
+   {
+    "id": "q3",
+    "prompt": "What can be inferred about Room 214?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Students cannot keep cold food there."
+     },
+     {
+      "id": "b",
+      "text": "It will also be renovated in April."
+     },
+     {
+      "id": "c",
+      "text": "It has more lockers than the old lounge."
+     },
+     {
+      "id": "d",
+      "text": "It is on the third floor."
+     }
+    ],
+    "answer": "a",
+    "explanation": "Its kitchen has no refrigerator, so there is nowhere to keep food cold.",
+    "option_notes": {
+     "b": "The renovation is of the third-floor lounge, not Room 214.",
+     "c": "Only a limited number of temporary lockers are mentioned.",
+     "d": "The third floor is where the lounge being renovated is."
+    },
+    "evidence": [
+     "The kitchen in Room 214 has a microwave but no refrigerator."
+    ],
+    "subskill": "implied_meaning"
+   }
+  ]
+ }
+]

@@ -30,7 +30,17 @@ Lecturers signal their structure. Learn to hear these signals:
 
 - **An example taken as the main idea.** The talk is *about* echolocation, not *about* moths.
 - **Wrong cause and effect.** Check the direction: does A lead to B, or B to A?
-- **"Mentioned, but not as an example of…"**: the option uses the right word for the wrong role.
+- **"Mentioned, but not as an example of…".** The option uses the right word for the wrong role.
+
+## Skills this task tests
+
+Practice results and your mistake list use these skill names.
+
+- **Gist.** State the lecture's topic and main claim in one sentence after the first minute.
+- **Organization.** Notice how the talk is built (problem then solution, past then present, claim then evidence).
+- **Supporting examples.** Ask why the professor mentions an example. It almost always illustrates the point just made.
+- **Implied meaning.** Hear the professor's view without it being stated, e.g. *so the lesson isn't simply that weaker is better*.
+- **Detail.** Note definitions, names and findings. Questions test details the professor emphasizes or repeats.
 
 ## Practice plan
 

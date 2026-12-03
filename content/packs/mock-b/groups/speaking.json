@@ -1,0 +1,139 @@
+[
+ {
+  "id": "mb-sp-lr",
+  "task": "listen_repeat",
+  "title": "The library help desk",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "accurate_recall",
+   "function_words",
+   "phrasing",
+   "intelligibility"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "scenario": "You are a new student assistant in the university library. A librarian is explaining what to do at the help desk.",
+   "voice": "male",
+   "intro": "Listen and repeat each sentence exactly as you hear it."
+  },
+  "items": [
+   {
+    "id": "s1",
+    "text": "Welcome to your first shift at the help desk.",
+    "seconds": 8
+   },
+   {
+    "id": "s2",
+    "text": "Most questions are about finding books on the shelves.",
+    "seconds": 8
+   },
+   {
+    "id": "s3",
+    "text": "Show students how to search the catalog on the computer.",
+    "seconds": 9
+   },
+   {
+    "id": "s4",
+    "text": "If a printer runs out of paper, there is more in the storage room.",
+    "seconds": 10
+   },
+   {
+    "id": "s5",
+    "text": "Students can reserve a group study room for up to three hours.",
+    "seconds": 10
+   },
+   {
+    "id": "s6",
+    "text": "When someone needs help with research, take them to a librarian on the second floor.",
+    "seconds": 11
+   },
+   {
+    "id": "s7",
+    "text": "Please remember that phones should be on silent and that food is not allowed in the reading rooms.",
+    "seconds": 12
+   }
+  ]
+ },
+ {
+  "id": "mb-sp-iv",
+  "task": "interview",
+  "title": "Staying in touch",
+  "topic": "Communication",
+  "level": "B2",
+  "subskills": [
+   "direct_answers",
+   "reasoning",
+   "elaboration",
+   "grammar_vocabulary"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "scenario": "You are taking part in a university study about how students communicate. An interviewer will ask you four questions.",
+   "voice": "female",
+   "intro": "Answer each question as fully as you can. You have 45 seconds for each answer."
+  },
+  "items": [
+   {
+    "id": "q1",
+    "text": "First, how do you usually keep in touch with your family and friends?",
+    "seconds": 45,
+    "tip": "Name the main way and give one example of when you use it."
+   },
+   {
+    "id": "q2",
+    "text": "Can you describe a time when a message you sent was misunderstood?",
+    "seconds": 45,
+    "tip": "Tell a short story: what you wrote, how it was understood, and what happened next."
+   },
+   {
+    "id": "q3",
+    "text": "Some people think video calls are almost as good as meeting in person. Do you agree?",
+    "seconds": 45,
+    "tip": "Give your view early, then compare one specific thing that is better or worse."
+   },
+   {
+    "id": "q4",
+    "text": "In the future, do you think people will communicate more by voice or more by text? Why?",
+    "seconds": 45,
+    "tip": "Choose one, give a reason connected to technology or habits, and consider one exception."
+   }
+  ],
+  "samples": [
+   {
+    "item_id": "q3",
+    "level": 5,
+    "text": "I partly agree. For staying in touch with family who live far away, video calls are amazing; I talk to my grandparents every Sunday, and seeing their faces makes a huge difference compared with phone calls. But I don't think they're almost as good as meeting in person. You can't share a meal, and conversations on video tend to be more formal, with everyone waiting for their turn to speak. So I'd say video calls are a very good substitute when meeting isn't possible, but not an equal one.",
+    "commentary": "Gives a clear, nuanced position immediately, supports both sides with specific personal details, and concludes with a precise summary. Fluent delivery with natural connectors and accurate vocabulary ('substitute', 'formal')."
+   },
+   {
+    "item_id": "q3",
+    "level": 3,
+    "text": "I don't agree. Because in video call, the internet is sometimes bad and you cannot hear well. Meeting in person is better, you can see the person really. But video call is OK for family far away.",
+    "commentary": "States an opinion and gives a reason, plus a brief concession. Ideas are not well developed, and there are grammar errors ('in video call', 'see the person really'), but the meaning is clear."
+   },
+   {
+    "item_id": "q4",
+    "level": 5,
+    "text": "I think we'll actually use more voice, even though text is dominant now. Voice assistants and voice messages are getting much better, and for many people speaking is simply faster than typing, especially on a phone. My older relatives already send voice messages instead of texts because it's easier for them. That said, text will stay important at work and in situations where you need a written record, like confirming a meeting time.",
+    "commentary": "Takes a clear position, supports it with a trend and a specific example, and acknowledges an exception, as the tip suggests. Well organized and fluent."
+   },
+   {
+    "item_id": "q4",
+    "level": 3,
+    "text": "More text, I think. Young people like text more than call. Text is easy and quiet. Voice is sometimes not polite in public.",
+    "commentary": "Answers directly with two short reasons. There is no example or exception, and the sentences are simple and repetitive, but they are understandable."
+   }
+  ]
+ }
+]

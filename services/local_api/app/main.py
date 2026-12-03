@@ -12,11 +12,11 @@ from pathlib import Path
 from typing import Any, Iterator, Literal
 from urllib.parse import urlparse
 
-from fastapi import Depends, FastAPI, File, Form, HTTPException, Request, UploadFile
+from fastapi import BackgroundTasks, Depends, FastAPI, File, Form, HTTPException, Request, UploadFile
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, Response
 from pydantic import BaseModel, Field
 
-from . import coaching, config, content, db, progress, scoring, sessions
+from . import coaching, config, content, db, draft_jobs, progress, scoring, sessions
 from .profile import load_profile
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
@@ -30,6 +30,7 @@ async def lifespan(_: FastAPI):
     conn = db.connect()
     try:
         db.migrate(conn)
+        draft_jobs.recover(conn)
         report = content.sync_content(conn)
         log.info("Content: %s active groups from %s", report["active_groups"], ", ".join(report["imported"]) or "no packs")
         for skipped in report["skipped"]:
@@ -79,7 +80,7 @@ class SettingsPatch(BaseModel):
 
 
 class NewSession(BaseModel):
-    kind: Literal["drill", "section", "form", "generated"]
+    kind: Literal["drill", "section", "form", "generated", "practice_form"]
     task: str | None = None
     section: str | None = None
     form_id: str | None = None
@@ -206,6 +207,28 @@ def list_resources() -> dict[str, Any]:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+class DraftIn(BaseModel):
+    task: str
+    level: content.Level = "C1"
+    topic: str = Field(min_length=1, max_length=120)
+
+
+@app.get("/api/drafts")
+def list_drafts(conn: sqlite3.Connection = Depends(get_db)) -> list[dict[str, Any]]:
+    return draft_jobs.history(conn)
+
+
+@app.post("/api/drafts", status_code=202)
+def request_draft(body: DraftIn, background: BackgroundTasks,
+                  conn: sqlite3.Connection = Depends(get_db)) -> dict[str, str]:
+    topic = body.topic.strip()
+    if not topic:
+        raise HTTPException(422, "Enter a topic for the new draft.")
+    job_id = draft_jobs.start(conn, body.task, body.level, topic)
+    background.add_task(draft_jobs.generate, job_id, body.task, body.level, topic)
+    return {"id": job_id}
+
+
 # --------------------------------------------------------------------------- library
 def _lesson_files() -> list[tuple[str, str, Path]]:
     files = []
@@ -249,22 +272,28 @@ def get_lesson(slug: str) -> dict[str, Any]:
 
 
 @app.get("/api/tests")
-def list_tests(conn: sqlite3.Connection = Depends(get_db)) -> list[dict[str, Any]]:
+def list_tests(include_practice: bool = False, conn: sqlite3.Connection = Depends(get_db)) -> list[dict[str, Any]]:
     out = []
     for form in content.load_forms():
         reviewed = content.form_is_reviewed(conn, form)
-        if form.get("kind", "mock") == "mock" and (not reviewed or content.live_mock_errors(conn, form)):
-            continue
+        kind = form.get("kind", "mock")
+        practice_only = kind == "mock" and (not reviewed or sessions.has_mock_practice(conn, form["id"]))
+        if kind == "mock":
+            if practice_only and not include_practice:
+                continue
+            if content.live_mock_errors(conn, form, reviewed_only=not practice_only):
+                continue
         rows = conn.execute(
             "SELECT id, status FROM session WHERE form_id=? AND status IN ('active','submitted') ORDER BY created_at DESC",
             (form["id"],),
         ).fetchall()
         out.append({
             "id": form["id"],
-            "kind": form.get("kind", "mock"),
+            "kind": kind,
             "title": form["title"],
             "description": form.get("description", ""),
             "reviewed": reviewed,
+            "practice_only": practice_only,
             "estimated_minutes": form.get("estimated_minutes"),
             "adaptive": any(p["module"] == "routing" for p in form["parts"]),
             "parts": [{"section": p["section"], "label": p["label"], "module": p["module"]} for p in form["parts"]],
@@ -287,7 +316,8 @@ def content_status(conn: sqlite3.Connection = Depends(get_db)) -> dict[str, Any]
     audio_missing = 0
     for r in conn.execute("SELECT id, revision, pack_id, task FROM task_group WHERE active=1"):
         if r["task"] in ("choose_response", "conversation", "announcement", "academic_talk"):
-            audio_missing += content.audio_ref(r["pack_id"], r["id"]) is None
+            group, pack_id = content.get_group(conn, r["id"], r["revision"])
+            audio_missing += content.audio_ref(pack_id, r["id"], group) is None
     profile = load_profile()
     return {"packs": packs, "review_states": by_state, "listening_groups_without_audio": audio_missing,
             "profile": {"id": profile["id"], "name": profile["name"], "verified": profile["verified"]}}
@@ -326,7 +356,7 @@ def new_session(body: NewSession, conn: sqlite3.Connection = Depends(get_db)) ->
     else:
         if not body.form_id:
             raise HTTPException(422, {"code": "missing_form", "message": "Choose a test."})
-        sid = sessions.create_form_session(conn, body.form_id)
+        sid = sessions.create_form_session(conn, body.form_id, practice=body.kind == "practice_form")
     return {"id": sid}
 
 

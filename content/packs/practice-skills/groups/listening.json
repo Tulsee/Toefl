@@ -1,0 +1,761 @@
+[
+ {
+  "id": "px-ls-cr-01",
+  "task": "choose_response",
+  "title": "Borrowing a charger",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "indirect_requests"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Two students in the library.",
+   "lines": [
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "I don't suppose you have a phone charger I could borrow?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Sure, here you go. Just give it back before you leave."
+     },
+     {
+      "id": "b",
+      "text": "I don't suppose so either."
+     },
+     {
+      "id": "c",
+      "text": "My phone is fully charged, thanks."
+     },
+     {
+      "id": "d",
+      "text": "The library charges for printing."
+     }
+    ],
+    "answer": "a",
+    "explanation": "'I don't suppose you have...' is a polite, indirect request, so lending the charger answers it.",
+    "option_notes": {
+     "b": "Echoes the words without answering the request.",
+     "c": "Talks about your own phone instead of the request.",
+     "d": "Takes 'charge' in a different meaning."
+    },
+    "evidence": [
+     "I don't suppose you have a phone charger I could borrow?"
+    ],
+    "subskill": "indirect_requests"
+   }
+  ]
+ },
+ {
+  "id": "px-ls-cr-02",
+  "task": "choose_response",
+  "title": "Thanking a professor",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "register"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student talks to a professor after class.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Your last essay was a big improvement. Well done."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Thank you. Your comments on my draft really helped."
+     },
+     {
+      "id": "b",
+      "text": "Yes, it was very big."
+     },
+     {
+      "id": "c",
+      "text": "I'll improve your essay next time."
+     },
+     {
+      "id": "d",
+      "text": "Well, done is better than perfect."
+     }
+    ],
+    "answer": "a",
+    "explanation": "A compliment from a professor calls for polite thanks, ideally with something specific.",
+    "option_notes": {
+     "b": "Misreads 'big improvement' as size.",
+     "c": "Confuses whose essay it is.",
+     "d": "Plays on 'well done' instead of responding."
+    },
+    "evidence": [
+     "Your last essay was a big improvement."
+    ],
+    "subskill": "register"
+   }
+  ]
+ },
+ {
+  "id": "px-ls-cr-03",
+  "task": "choose_response",
+  "title": "A message for a roommate",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "conversational_function"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Two roommates talk in the evening.",
+   "lines": [
+    {
+     "speaker": "Roommate",
+     "voice": "male",
+     "text": "Your mom called while you were out."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Oh, thanks. Did she say what it was about?"
+     },
+     {
+      "id": "b",
+      "text": "I'll be out tomorrow too."
+     },
+     {
+      "id": "c",
+      "text": "My mom calls me Lina."
+     },
+     {
+      "id": "d",
+      "text": "Out where?"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The roommate passes on a message. Thanking them and asking for details is natural.",
+    "option_notes": {
+     "b": "Ignores the message.",
+     "c": "Misreads 'called' as naming.",
+     "d": "Asks about the wrong thing."
+    },
+    "evidence": [
+     "Your mom called while you were out."
+    ],
+    "subskill": "conversational_function"
+   }
+  ]
+ },
+ {
+  "id": "px-ls-cr-04",
+  "task": "choose_response",
+  "title": "Group project meeting",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "intent"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Two classmates plan a meeting.",
+   "lines": [
+    {
+     "speaker": "Classmate",
+     "voice": "female",
+     "text": "Is three o'clock too late for you, or should we meet earlier?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Earlier would be better. How about one?"
+     },
+     {
+      "id": "b",
+      "text": "Three o'clock is too many."
+     },
+     {
+      "id": "c",
+      "text": "I was late yesterday."
+     },
+     {
+      "id": "d",
+      "text": "Meeting is important."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The question asks you to choose a time, so the reply picks one and suggests another.",
+    "option_notes": {
+     "b": "Treats 'three' as a number of things.",
+     "c": "Talks about lateness in the past.",
+     "d": "Does not answer the question."
+    },
+    "evidence": [
+     "should we meet earlier?"
+    ],
+    "subskill": "intent"
+   }
+  ]
+ },
+ {
+  "id": "px-ls-cv-01",
+  "task": "conversation",
+  "title": "Changing a paper topic",
+  "topic": "Academic life",
+  "level": "B2",
+  "subskills": [
+   "speaker_goals",
+   "attitude",
+   "next_steps"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student talks to her professor during office hours.",
+   "lines": [
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "Professor Lee, I'd like to change my paper topic. I was going to write about electric cars, but I've become more interested in how cities design bike lanes."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Hmm. We're already in week eight, so I'm a little worried about the timing. How much research have you done on the new topic?"
+    },
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "I've read three articles, and there's a city report on bike lane safety that has a lot of data."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Well, that's a good start, and honestly, the bike lane topic sounds more original. Most students write about electric cars. But you'd need to send me a new outline by Monday."
+    },
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "That's fine. Should I keep any of my old research?"
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Some of it might fit. Both topics are about reducing traffic emissions, so your introduction could stay mostly the same."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Why does the student go to see the professor?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To ask if she can change her paper topic"
+     },
+     {
+      "id": "b",
+      "text": "To get articles about electric cars"
+     },
+     {
+      "id": "c",
+      "text": "To ask for a later deadline"
+     },
+     {
+      "id": "d",
+      "text": "To complain about the city report"
+     }
+    ],
+    "answer": "a",
+    "explanation": "She opens by saying she would like to change her paper topic.",
+    "option_notes": {
+     "b": "Electric cars were her old topic.",
+     "c": "She does not ask for more time; the professor sets a Monday deadline.",
+     "d": "She mentions the report as a useful source."
+    },
+    "evidence": [
+     "I'd like to change my paper topic"
+    ],
+    "subskill": "speaker_goals"
+   },
+   {
+    "id": "q2",
+    "prompt": "What is the professor's attitude toward the new topic?",
+    "options": [
+     {
+      "id": "a",
+      "text": "He is worried about the timing but likes the idea."
+     },
+     {
+      "id": "b",
+      "text": "He thinks it is less original than her old topic."
+     },
+     {
+      "id": "c",
+      "text": "He refuses to allow the change."
+     },
+     {
+      "id": "d",
+      "text": "He does not care which topic she chooses."
+     }
+    ],
+    "answer": "a",
+    "explanation": "He is a little worried because it is week eight, but says the new topic sounds more original.",
+    "option_notes": {
+     "b": "He says the new topic sounds more original.",
+     "c": "He allows it if she sends a new outline.",
+     "d": "He gives a clear opinion about both topics."
+    },
+    "evidence": [
+     "so I'm a little worried about the timing",
+     "the bike lane topic sounds more original"
+    ],
+    "subskill": "attitude"
+   },
+   {
+    "id": "q3",
+    "prompt": "What does the student need to do by Monday?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Send the professor a new outline"
+     },
+     {
+      "id": "b",
+      "text": "Finish the whole paper"
+     },
+     {
+      "id": "c",
+      "text": "Read three more articles"
+     },
+     {
+      "id": "d",
+      "text": "Rewrite her introduction"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The professor says she would need to send a new outline by Monday.",
+    "option_notes": {
+     "b": "Only the outline is due Monday.",
+     "c": "She has already read three articles.",
+     "d": "The professor says the introduction could stay mostly the same."
+    },
+    "evidence": [
+     "But you'd need to send me a new outline by Monday."
+    ],
+    "subskill": "next_steps"
+   }
+  ]
+ },
+ {
+  "id": "px-ls-an-01",
+  "task": "announcement",
+  "title": "Gym hours during exam week",
+  "topic": "Campus recreation",
+  "level": "B2",
+  "subskills": [
+   "purpose",
+   "logistics",
+   "exceptions"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Listen to an announcement from the campus recreation center.",
+   "lines": [
+    {
+     "speaker": "Staff member",
+     "voice": "male",
+     "text": "Good afternoon. This is a message from the campus recreation center about our schedule during final exam week."
+    },
+    {
+     "speaker": "Staff member",
+     "voice": "male",
+     "text": "From Monday, December eighth, the gym will open at six a.m. and close at ten p.m., two hours earlier than usual. Group fitness classes will not run that week."
+    },
+    {
+     "speaker": "Staff member",
+     "voice": "male",
+     "text": "The swimming pool will follow its normal hours, except on Wednesday, when it will be closed all day for cleaning."
+    },
+    {
+     "speaker": "Staff member",
+     "voice": "male",
+     "text": "And please remember that lockers must be emptied by Friday, December nineteenth. Anything left after that will be donated."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the main purpose of the announcement?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To explain schedule changes during exam week"
+     },
+     {
+      "id": "b",
+      "text": "To advertise new fitness classes"
+     },
+     {
+      "id": "c",
+      "text": "To announce that the pool is closing permanently"
+     },
+     {
+      "id": "d",
+      "text": "To ask students to donate clothes"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The message is about the recreation center's schedule during final exam week.",
+    "option_notes": {
+     "b": "Group classes are cancelled that week, not added.",
+     "c": "The pool closes for one day only.",
+     "d": "Items left in lockers will be donated, but donations are not requested."
+    },
+    "evidence": [
+     "about our schedule during final exam week"
+    ],
+    "subskill": "purpose"
+   },
+   {
+    "id": "q2",
+    "prompt": "What time will the gym close during exam week?",
+    "options": [
+     {
+      "id": "a",
+      "text": "At ten p.m."
+     },
+     {
+      "id": "b",
+      "text": "At midnight"
+     },
+     {
+      "id": "c",
+      "text": "At six p.m."
+     },
+     {
+      "id": "d",
+      "text": "At eight p.m."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The gym will close at ten p.m., two hours earlier than usual.",
+    "option_notes": {
+     "b": "Midnight is the usual closing time, two hours later.",
+     "c": "Six is the opening time, in the morning.",
+     "d": "Eight p.m. is not mentioned."
+    },
+    "evidence": [
+     "the gym will open at six a.m. and close at ten p.m."
+    ],
+    "subskill": "logistics"
+   },
+   {
+    "id": "q3",
+    "prompt": "When will the swimming pool be closed?",
+    "options": [
+     {
+      "id": "a",
+      "text": "All day on Wednesday"
+     },
+     {
+      "id": "b",
+      "text": "Every evening after ten"
+     },
+     {
+      "id": "c",
+      "text": "During group fitness classes"
+     },
+     {
+      "id": "d",
+      "text": "From December nineteenth"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The pool keeps normal hours except on Wednesday, when it is closed all day.",
+    "option_notes": {
+     "b": "The ten p.m. closing applies to the gym.",
+     "c": "Group classes are not running that week.",
+     "d": "December nineteenth is the locker deadline."
+    },
+    "evidence": [
+     "except on Wednesday, when it will be closed all day for cleaning"
+    ],
+    "subskill": "exceptions"
+   }
+  ]
+ },
+ {
+  "id": "px-ls-at-01",
+  "task": "academic_talk",
+  "title": "Saving a leaning tower",
+  "topic": "Engineering",
+  "level": "B2",
+  "subskills": [
+   "gist",
+   "detail",
+   "organization",
+   "implied_meaning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Listen to part of a lecture in an introductory engineering class.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "Today I want to use a famous building to talk about soil: the Leaning Tower of Pisa."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "Construction began in 1173. By the time the builders reached the third floor, about five years later, the tower had already started to lean. The reason was the ground underneath: soft clay and sand that compressed unevenly under the tower's weight."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "Then work stopped for almost a century because of wars, and that pause actually helped. It gave the soil time to settle and become stronger, so the tower didn't collapse when building continued."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "By 1990, the tower leaned so far that it was closed to visitors. Engineers tried several solutions. The one that worked was surprisingly simple: they carefully removed small amounts of soil from under the higher side, so that the tower slowly sank back."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "Over about ten years, the lean was reduced by around forty centimeters. That should keep it stable for at least two hundred years. But notice that they didn't make it straight. A straight tower would have lost what makes it famous."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the lecture mainly about?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Why a famous tower leans and how engineers made it stable"
+     },
+     {
+      "id": "b",
+      "text": "The history of wars in medieval Italy"
+     },
+     {
+      "id": "c",
+      "text": "How to build towers on hard rock"
+     },
+     {
+      "id": "d",
+      "text": "Why tourists visit Pisa"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The professor explains the cause of the lean and the solution engineers used.",
+    "option_notes": {
+     "b": "Wars are mentioned only as the reason work stopped.",
+     "c": "The problem was soft ground, not rock.",
+     "d": "Tourism is mentioned only briefly."
+    },
+    "evidence": [
+     "Today I want to use a famous building to talk about soil"
+    ],
+    "subskill": "gist"
+   },
+   {
+    "id": "q2",
+    "prompt": "According to the professor, why did the tower start to lean?",
+    "options": [
+     {
+      "id": "a",
+      "text": "The soil under it compressed unevenly."
+     },
+     {
+      "id": "b",
+      "text": "The builders used poor stone."
+     },
+     {
+      "id": "c",
+      "text": "An earthquake damaged the third floor."
+     },
+     {
+      "id": "d",
+      "text": "The tower was built too quickly."
+     }
+    ],
+    "answer": "a",
+    "explanation": "Soft clay and sand compressed unevenly under the tower's weight.",
+    "option_notes": {
+     "b": "The building materials are not blamed.",
+     "c": "No earthquake is mentioned.",
+     "d": "In fact a long pause in construction helped."
+    },
+    "evidence": [
+     "soft clay and sand that compressed unevenly under the tower's weight"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "Why does the professor say the pause in construction helped?",
+    "options": [
+     {
+      "id": "a",
+      "text": "It gave the soil time to become stronger."
+     },
+     {
+      "id": "b",
+      "text": "It let engineers design a new foundation."
+     },
+     {
+      "id": "c",
+      "text": "It allowed the builders to remove soil."
+     },
+     {
+      "id": "d",
+      "text": "It made the tower lighter."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The pause let the soil settle and strengthen, so the tower did not collapse later.",
+    "option_notes": {
+     "b": "No new foundation is described.",
+     "c": "Soil removal happened after 1990.",
+     "d": "The tower's weight did not change."
+    },
+    "evidence": [
+     "It gave the soil time to settle and become stronger"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q4",
+    "prompt": "How does the professor organize the lecture?",
+    "options": [
+     {
+      "id": "a",
+      "text": "In time order, from construction to the modern repair"
+     },
+     {
+      "id": "b",
+      "text": "By comparing several leaning towers"
+     },
+     {
+      "id": "c",
+      "text": "By listing advantages and disadvantages of clay"
+     },
+     {
+      "id": "d",
+      "text": "By describing a laboratory experiment"
+     }
+    ],
+    "answer": "a",
+    "explanation": "She moves from 1173, to the long pause, to 1990 and the ten-year repair.",
+    "option_notes": {
+     "b": "Only one tower is discussed.",
+     "c": "Clay is a cause, not a list of pros and cons.",
+     "d": "No laboratory experiment is described."
+    },
+    "evidence": [
+     "Construction began in 1173."
+    ],
+    "subskill": "organization"
+   },
+   {
+    "id": "q5",
+    "prompt": "What does the professor imply about straightening the tower completely?",
+    "options": [
+     {
+      "id": "a",
+      "text": "It would have been a mistake."
+     },
+     {
+      "id": "b",
+      "text": "It is planned for the future."
+     },
+     {
+      "id": "c",
+      "text": "It was impossible with modern technology."
+     },
+     {
+      "id": "d",
+      "text": "It would have been cheaper."
+     }
+    ],
+    "answer": "a",
+    "explanation": "A straight tower would lose what makes it famous, so engineers chose not to.",
+    "option_notes": {
+     "b": "No future straightening is mentioned.",
+     "c": "She says they didn't, not that they couldn't.",
+     "d": "Cost is not discussed."
+    },
+    "evidence": [
+     "A straight tower would have lost what makes it famous."
+    ],
+    "subskill": "implied_meaning"
+   }
+  ]
+ }
+]

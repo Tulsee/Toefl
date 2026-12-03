@@ -1,12 +1,14 @@
 import json
+import hashlib
 import sqlite3
 from pathlib import Path
+from random import Random
 from runpy import run_path
 from types import SimpleNamespace
 
 import pytest
 
-from app import coaching, content, db, marking, scoring
+from app import coaching, content, db, marking, scoring, sessions
 
 
 @pytest.mark.parametrize(
@@ -77,6 +79,52 @@ def test_all_shipped_content_is_valid():
     assert content.validate_everything() == []
 
 
+def test_fresh_selection_counts_families_and_avoids_reserved_variants():
+    with sqlite3.connect(":memory:", isolation_level=None) as conn:
+        conn.row_factory = sqlite3.Row
+        db.migrate(conn)
+        conn.executemany(
+            """INSERT INTO task_group(id, revision, pack_id, task, section, level, topic,
+                                      reserved, active, review_state, data, data_hash)
+               VALUES (?, 1, 'test', 'daily_life', 'reading', 'B2', 'Test', ?, 1, 'checked', ?, '')""",
+            [(gid, reserved, json.dumps({"family": family})) for gid, reserved, family in [
+                ("one", 0, "same"), ("two", 0, "same"), ("three", 0, "other"),
+                ("reserved", 1, "benchmark"), ("variant", 0, "benchmark"),
+            ]],
+        )
+        first = sessions.pick_groups(conn, "daily_life", 4, Random(1), unseen_only=True)
+        assert len(first) == 2 and "three" in {group[0] for group in first}
+        conn.execute("INSERT INTO exposure VALUES ('one', 'old-session', '2026-12-03', 1)")
+        assert sessions.pick_groups(conn, "daily_life", 4, Random(1), unseen_only=True) == [["three", 1]]
+
+
+def test_spoken_revision_keeps_its_own_audio(tmp_path, monkeypatch):
+    group = next(g for p in content.load_all_packs() for g in p.groups if g.task == "conversation")
+    older = group.model_copy(deep=True)
+    older.revision = 1
+    revised = older.model_copy(deep=True)
+    revised.revision = 2
+    revised.stimulus.lines[0].text = "A replacement introduction."
+    monkeypatch.setattr(content.config, "CONTENT_DIR", tmp_path)
+    audio_dir = tmp_path / "packs" / "test" / "audio"
+    audio_dir.mkdir(parents=True)
+
+    def write_clip(group, name):
+        _, lines, gap = next(content.audio_clips(group))
+        (audio_dir / f"{name}.wav").touch()
+        (audio_dir / f"{name}.timing.json").write_text(
+            json.dumps({"source_hash": content.clip_source_hash(lines, gap)}), encoding="utf-8"
+        )
+
+    write_clip(older, older.id)
+    assert content.available_audio_name("test", older.id, older) == older.id
+    assert content.available_audio_name("test", revised.id, revised) is None
+    new_name = content.revision_audio_name(revised, revised.id)
+    write_clip(revised, new_name)
+    assert content.available_audio_name("test", revised.id, revised) == new_name
+    assert content.available_audio_name("test", older.id, older) == older.id
+
+
 def test_local_drafting_keeps_new_model_output_unreviewed_and_rejects_copies():
     script = Path(__file__).resolve().parents[3] / "scripts" / "draft_content.py"
     functions = run_path(str(script))
@@ -99,6 +147,7 @@ def test_speech_diff_requires_recognizable_audio(tmp_path, monkeypatch):
                               avg_logprob=-0.5, no_speech_prob=0.1)
     engine = SimpleNamespace(transcribe=lambda *a, **kw: (iter([segment]), None))
     monkeypatch.setattr(coaching, "_speech_engine", lambda _: engine)
+    monkeypatch.setattr(coaching, "_decode", lambda _: [0.0] * 16000)
     result = coaching.speech("recordings/clip.wav", "Please bring your notebook")
     assert result["differences"] == [{"expected": "your", "heard": ""}]
     assert "score" not in result
@@ -154,6 +203,12 @@ def test_invalid_pack_update_preserves_active_revision_and_history(tmp_path, mon
         db.migrate(conn)
         assert content.sync_content(conn)["imported"] == ["test"]
 
+        legacy = json.dumps({key: value for key, value in original.items() if key not in {"family", "reviews"}},
+                            ensure_ascii=False, sort_keys=True)
+        conn.execute("UPDATE task_group SET data=?, data_hash=?", (legacy, hashlib.sha256(legacy.encode()).hexdigest()))
+        assert content.sync_content(conn)["imported"] == ["test"]
+        assert json.loads(conn.execute("SELECT data FROM task_group").fetchone()["data"]) == original
+
         changed = {**original, "title": "Edited question"}
         groups_path.write_text(json.dumps([changed]), encoding="utf-8")
         assert "without a revision bump" in content.sync_content(conn)["skipped"][0]["errors"][0]
@@ -183,3 +238,55 @@ def test_public_view_hides_keys():
     for pack in content.load_all_packs():
         for group in pack.groups:
             assert private.isdisjoint(keys(content.public_view(group, pack.pack_id)))
+
+
+def _coach(group_id: str, text: str) -> dict:
+    group = next(g for p in content.load_all_packs() for g in p.groups if g.id == group_id)
+    return coaching.writing(content.review_view(group, "test")["stimulus"], text, group.task)
+
+
+def test_writing_coaching_quotes_learner_text_and_separates_strong_from_weak_samples():
+    group = next(g for p in content.load_all_packs() for g in p.groups if g.id == "mc-wr-ad")
+    strong, weak = sorted(group.samples, key=lambda s: -s.level)
+    good, poor = _coach("mc-wr-ad", strong.text), _coach("mc-wr-ad", weak.text)
+    found = lambda result: {c["label"] for c in result["checks"] if c["found"]}  # noqa: E731
+    assert {"Your position", "Responds to Hannah", "Responds to Diego", "A reason", "A specific example",
+            "Linking words"} <= found(good)
+    assert {"A specific example", "Linking words"}.isdisjoint(found(poor))
+    for result, text in ((good, strong.text), (poor, weak.text)):
+        assert all(c["quote"] in text for c in result["checks"])
+        assert "score" not in result and "band" not in result
+
+
+def test_email_coaching_flags_register_and_missing_parts():
+    text = "hey ms ortiz\n\ni dropped the projector, sorry!! what should i do\n\nlina"
+    result = _coach("mc-wr-em", text)
+    checks = {c["label"]: c for c in result["checks"]}
+    assert checks["Greeting"]["quote"] == "hey ms ortiz" and "casual" in checks["Greeting"]["tip"]
+    assert not checks["Closing"]["found"]
+    tips = " ".join(n["tip"] for n in result["notes"])
+    assert "informal" in tips and "capital" in tips and "short" in tips
+    # "Ms." and "a.m." do not end sentences, but "p.m. We" does
+    spans = coaching._sentences("Dear Ms. Ortiz, see you at 9 a.m. tomorrow. It ends at 5 p.m. We can stay.")
+    assert len(spans) == 3
+
+
+def test_spoken_numbers_compare_equal_to_digits():
+    assert coaching._spoken_tokens("Rinse for at least fifteen minutes") == coaching._spoken_tokens(
+        "Rinse for at least 15 minutes")
+    assert coaching._spoken_tokens("twenty-five students") == ["25", "students"]
+
+
+def test_damaged_recordings_get_a_clear_message(tmp_path, monkeypatch):
+    pytest.importorskip("av")
+    from fastapi import HTTPException
+
+    monkeypatch.setattr(coaching.config, "DATA_DIR", tmp_path)
+    monkeypatch.setenv("BANDWISE_WHISPER_MODEL_DIR", str(tmp_path))
+    folder = tmp_path / "recordings"
+    folder.mkdir()
+    for name, data in (("empty.webm", b""), ("noise.webm", bytes(range(256)) * 8)):
+        (folder / name).write_bytes(data)
+        with pytest.raises(HTTPException) as caught:
+            coaching.speech(f"recordings/{name}", "Hello")
+        assert caught.value.status_code == 422

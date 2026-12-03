@@ -1,0 +1,697 @@
+[
+ {
+  "id": "mc-wr-bs-01",
+  "task": "build_sentence",
+  "title": "Borrowing notes",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "clauses"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Classmate",
+   "context": "Can I borrow your notes from Monday?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "Sure,"
+     },
+     {
+      "id": "c2",
+      "text": "but"
+     },
+     {
+      "id": "c3",
+      "text": "I need them back"
+     },
+     {
+      "id": "c4",
+      "text": "before"
+     },
+     {
+      "id": "c5",
+      "text": "the quiz on Friday"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": ".",
+    "explanation": "'Need them back' keeps the pronoun before the particle. 'Before' plus a noun phrase gives the deadline."
+   }
+  ]
+ },
+ {
+  "id": "mc-wr-bs-02",
+  "task": "build_sentence",
+  "title": "The study group",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "clauses"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Classmate",
+   "context": "Are you joining the study group tonight?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "I can't,"
+     },
+     {
+      "id": "c2",
+      "text": "because"
+     },
+     {
+      "id": "c3",
+      "text": "I have to"
+     },
+     {
+      "id": "c4",
+      "text": "work"
+     },
+     {
+      "id": "c5",
+      "text": "until nine"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": ".",
+    "explanation": "'Because' introduces the reason. 'Have to' + base verb shows obligation, and 'until nine' gives the end time."
+   }
+  ]
+ },
+ {
+  "id": "mc-wr-bs-03",
+  "task": "build_sentence",
+  "title": "Choosing biology",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "word_order",
+   "clauses"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Advisor",
+   "context": "What made you choose biology as your major?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "I've been"
+     },
+     {
+      "id": "c2",
+      "text": "fascinated by"
+     },
+     {
+      "id": "c3",
+      "text": "animals"
+     },
+     {
+      "id": "c4",
+      "text": "since I was"
+     },
+     {
+      "id": "c5",
+      "text": "a child"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": ".",
+    "explanation": "The present perfect 'I've been fascinated' connects to the past with 'since' + a past-time clause."
+   }
+  ]
+ },
+ {
+  "id": "mc-wr-bs-04",
+  "task": "build_sentence",
+  "title": "A mountain trip",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "modifiers"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Friend",
+   "context": "How was your trip to the mountains?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "It was"
+     },
+     {
+      "id": "c2",
+      "text": "the most"
+     },
+     {
+      "id": "c3",
+      "text": "beautiful place"
+     },
+     {
+      "id": "c4",
+      "text": "I've ever"
+     },
+     {
+      "id": "c5",
+      "text": "visited"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": ".",
+    "explanation": "The superlative 'the most beautiful' comes before the noun, followed by 'I've ever visited'."
+   }
+  ]
+ },
+ {
+  "id": "mc-wr-bs-05",
+  "task": "build_sentence",
+  "title": "Help with homework",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "questions"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Classmate",
+   "context": "I don't understand the homework at all.",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "Have you"
+     },
+     {
+      "id": "c2",
+      "text": "asked"
+     },
+     {
+      "id": "c3",
+      "text": "the teaching assistant"
+     },
+     {
+      "id": "c4",
+      "text": "for"
+     },
+     {
+      "id": "c5",
+      "text": "help"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": "?",
+    "explanation": "A present perfect question starts with 'Have you' + past participle. 'Ask someone for help' is a fixed pattern."
+   }
+  ]
+ },
+ {
+  "id": "mc-wr-bs-06",
+  "task": "build_sentence",
+  "title": "The cafeteria",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "agreement",
+   "word_order"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Friend",
+   "context": "Why don't you eat in the cafeteria anymore?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "The food"
+     },
+     {
+      "id": "c2",
+      "text": "there"
+     },
+     {
+      "id": "c3",
+      "text": "has become"
+     },
+     {
+      "id": "c4",
+      "text": "too expensive"
+     },
+     {
+      "id": "c5",
+      "text": "for me"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": ".",
+    "explanation": "The singular subject 'the food' takes 'has'. 'There' follows the noun it describes, and 'too + adjective + for me' ends the sentence."
+   }
+  ]
+ },
+ {
+  "id": "mc-wr-bs-07",
+  "task": "build_sentence",
+  "title": "Registering for a course",
+  "topic": "Campus life",
+  "level": "C1",
+  "subskills": [
+   "clauses"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Advisor",
+   "context": "Did you manage to register for the course you wanted?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "Yes,"
+     },
+     {
+      "id": "c2",
+      "text": "but only"
+     },
+     {
+      "id": "c3",
+      "text": "after"
+     },
+     {
+      "id": "c4",
+      "text": "a spot"
+     },
+     {
+      "id": "c5",
+      "text": "opened up"
+     },
+     {
+      "id": "c6",
+      "text": "this morning"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5",
+      "c6"
+     ]
+    ],
+    "end": ".",
+    "explanation": "'Only after' + a clause limits when it happened. The phrasal verb 'opened up' is followed by the time phrase."
+   }
+  ]
+ },
+ {
+  "id": "mc-wr-bs-08",
+  "task": "build_sentence",
+  "title": "Practicing the presentation",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "questions",
+   "word_order"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Teammate",
+   "context": "When should we practice the presentation?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "How about"
+     },
+     {
+      "id": "c2",
+      "text": "meeting"
+     },
+     {
+      "id": "c3",
+      "text": "in the library"
+     },
+     {
+      "id": "c4",
+      "text": "on Thursday"
+     },
+     {
+      "id": "c5",
+      "text": "afternoon"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ],
+     [
+      "c1",
+      "c2",
+      "c4",
+      "c5",
+      "c3"
+     ]
+    ],
+    "end": "?",
+    "explanation": "'How about' + gerund makes a suggestion. The place and time phrases follow, and either order is acceptable."
+   }
+  ]
+ },
+ {
+  "id": "mc-wr-bs-09",
+  "task": "build_sentence",
+  "title": "The lost umbrella",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "word_order"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Roommate",
+   "context": "Have you seen my umbrella?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "I think"
+     },
+     {
+      "id": "c2",
+      "text": "you"
+     },
+     {
+      "id": "c3",
+      "text": "left it"
+     },
+     {
+      "id": "c4",
+      "text": "in the car"
+     },
+     {
+      "id": "c5",
+      "text": "yesterday"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": ".",
+    "explanation": "The object pronoun 'it' comes right after the verb, then the place, then the time."
+   }
+  ]
+ },
+ {
+  "id": "mc-wr-bs-10",
+  "task": "build_sentence",
+  "title": "A difficult article",
+  "topic": "Campus life",
+  "level": "C1",
+  "subskills": [
+   "modifiers",
+   "clauses"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Professor",
+   "context": "What did you think of the article I assigned?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "It was"
+     },
+     {
+      "id": "c2",
+      "text": "harder"
+     },
+     {
+      "id": "c3",
+      "text": "to understand"
+     },
+     {
+      "id": "c4",
+      "text": "than"
+     },
+     {
+      "id": "c5",
+      "text": "I expected"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": ".",
+    "explanation": "The comparative 'harder ... than' frames the sentence. 'To understand' completes the adjective, and 'than I expected' finishes the comparison."
+   }
+  ]
+ },
+ {
+  "id": "mc-wr-em",
+  "task": "email",
+  "title": "A damaged projector",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "addressing_requirements",
+   "tone_register",
+   "clarity",
+   "organization"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "scenario": "You borrowed a projector from your university's media center for a club presentation. While packing it up after the event, you accidentally dropped it, and now it doesn't turn on.",
+   "recipient": "Ms. Ortiz, media center manager",
+   "subject": "Projector damaged after club event",
+   "requirements": [
+    "Explain what happened",
+    "Apologize and take responsibility",
+    "Ask what you should do next"
+   ]
+  },
+  "samples": [
+   {
+    "level": 5,
+    "text": "Dear Ms. Ortiz,\n\nI am writing about the projector I borrowed from the media center on Tuesday for the Environmental Club's presentation. After the event, while I was putting it back into its case, it slipped out of my hands and fell onto the floor. Since then, it has not turned on at all, even when connected to a different power outlet.\n\nI am very sorry about this. It was my mistake, and I take full responsibility for the damage. I understand that the media center depends on this equipment for other students.\n\nCould you let me know what I should do next? I can bring the projector in tomorrow morning, and I am prepared to pay for the repair or replacement if necessary. If there is a form I need to complete, please send it to me.\n\nThank you for your understanding.\n\nSincerely,\nLina Haddad",
+    "commentary": "Explains the incident clearly and specifically, apologizes sincerely and accepts responsibility without excuses, and asks a direct question with concrete offers. The tone is appropriately formal and respectful. Well organized, with accurate and varied language."
+   },
+   {
+    "level": 3,
+    "text": "Dear Ms. Ortiz,\n\nI borrowed projector on Tuesday. When I put in the bag it fall down and now it is not working.\n\nI am sorry. It was accident.\n\nWhat I should do? I can pay if it is necessary.\n\nThank you,\nLina",
+    "commentary": "Addresses all three requirements, but each one only briefly. The apology is minimal and does not clearly take responsibility. Grammar errors ('it fall down', 'What I should do?') and missing articles are frequent, though the meaning is clear."
+   }
+  ]
+ },
+ {
+  "id": "mc-wr-ad",
+  "task": "academic_discussion",
+  "title": "Paying for garbage by weight",
+  "topic": "Environmental policy",
+  "level": "C1",
+  "subskills": [
+   "clear_position",
+   "relevant_support",
+   "engaging_with_others",
+   "examples"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "course": "Environmental Policy",
+   "professor": {
+    "name": "Dr. Nguyen",
+    "text": "Many cities are considering charging residents for household garbage by weight, so that people who throw away more pay more. Supporters argue that this encourages recycling and reduces waste. Opponents say it may lead some people to dump garbage illegally and could be unfair to large families. Should cities charge for garbage by weight? Why or why not?"
+   },
+   "posts": [
+    {
+     "name": "Hannah",
+     "text": "I support it. When my town started charging per bag, my family began composting and recycling much more carefully. Paying for what you throw away is fair."
+    },
+    {
+     "name": "Diego",
+     "text": "The idea sounds good in theory, but in my neighborhood people already leave old furniture on the street to avoid fees. Charging by weight would just make that worse. Cities should invest in better recycling programs instead."
+    }
+   ]
+  },
+  "samples": [
+   {
+    "level": 5,
+    "text": "I think charging by weight is a good policy, but only if it's combined with the kind of investment Diego is asking for. Hannah's experience shows that a price signal really does change behavior; when people see a cost attached to each kilogram, composting suddenly seems worth the effort. However, Diego's point about illegal dumping is serious, and I don't think cities can simply ignore it. The solution is to make the cheap option the easy option: free collection of recycling and compost, plus a few free pickups of large items each year, so that no one feels forced to leave a sofa on the sidewalk. Large families could also receive a basic allowance before charges begin. Designed this way, the system rewards reducing waste without punishing people who have no alternative.",
+    "commentary": "Takes a clear, conditional position and engages with both classmates, integrating Diego's concern into the proposal. Support is specific and practical (free large-item pickups, allowances). Ideas are well connected, and language is precise and varied ('price signal', 'make the cheap option the easy option')."
+   },
+   {
+    "level": 3,
+    "text": "I agree with Hannah. If people pay for garbage they will recycle more. This is good for the environment. Diego say people will put garbage on the street but I think police can give them fine. So charging by weight is a good idea for the city.",
+    "commentary": "States a position and responds to both classmates, but the support is general and the reply to Diego is brief and undeveloped. Errors ('Diego say', 'give them fine') and simple sentence structures limit precision, though the meaning is clear."
+   }
+  ]
+ }
+]

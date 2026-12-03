@@ -1,0 +1,139 @@
+[
+ {
+  "id": "px-sp-lr-01",
+  "task": "listen_repeat",
+  "title": "Renting a campus bike",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "inflections",
+   "intelligibility",
+   "accurate_recall",
+   "function_words"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "scenario": "You are starting work at the campus bike rental desk. The manager is explaining how it works.",
+   "voice": "female",
+   "intro": "Listen and repeat each sentence exactly as you hear it."
+  },
+  "items": [
+   {
+    "id": "s1",
+    "text": "Bikes are rented by the hour or by the day.",
+    "seconds": 8
+   },
+   {
+    "id": "s2",
+    "text": "Each rider needs a helmet and a student ID.",
+    "seconds": 8
+   },
+   {
+    "id": "s3",
+    "text": "We checked every bike's brakes this morning.",
+    "seconds": 9
+   },
+   {
+    "id": "s4",
+    "text": "The lights are charged overnight in the back room.",
+    "seconds": 9
+   },
+   {
+    "id": "s5",
+    "text": "If a customer reports a flat tire, write it down in the repair book.",
+    "seconds": 10
+   },
+   {
+    "id": "s6",
+    "text": "Bikes that were returned late are charged an extra five dollars.",
+    "seconds": 11
+   },
+   {
+    "id": "s7",
+    "text": "Before closing, make sure the bikes are locked and the keys are stored in the office.",
+    "seconds": 12
+   }
+  ]
+ },
+ {
+  "id": "px-sp-iv-01",
+  "task": "interview",
+  "title": "Free time and stress",
+  "topic": "Student life",
+  "level": "B2",
+  "subskills": [
+   "fluency",
+   "grammar_vocabulary",
+   "direct_answers",
+   "elaboration"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "scenario": "You are taking part in a study about how students balance work and free time. An interviewer will ask you four questions.",
+   "voice": "male",
+   "intro": "Answer each question as fully as you can. You have 45 seconds for each answer."
+  },
+  "items": [
+   {
+    "id": "q1",
+    "text": "To start, what do you usually do to relax after a busy day?",
+    "seconds": 45,
+    "tip": "Name one activity and say why it helps you relax."
+   },
+   {
+    "id": "q2",
+    "text": "Can you describe a time when you felt too busy? What did you do?",
+    "seconds": 45,
+    "tip": "Tell a short story in the past tense: what happened, what you did and the result."
+   },
+   {
+    "id": "q3",
+    "text": "Some people say students today have less free time than students in the past. Do you agree?",
+    "seconds": 45,
+    "tip": "Give your view early, then support it with a reason and an example."
+   },
+   {
+    "id": "q4",
+    "text": "If your university could add one thing to help students manage stress, what should it be?",
+    "seconds": 45,
+    "tip": "Suggest one specific idea, explain how it would help, and mention one challenge."
+   }
+  ],
+  "samples": [
+   {
+    "item_id": "q3",
+    "level": 5,
+    "text": "I'd say I mostly agree. Students today are expected to do much more outside class: part-time jobs, internships, volunteering, and staying active online. My parents tell me that when they studied, evenings were mostly free once classes ended. Now, many of my friends work fifteen hours a week just to pay rent. That said, we also have tools that save time, like online libraries, so it's not entirely a loss.",
+    "commentary": "Answers directly, keeps a steady pace with natural connectors ('That said'), and supports the view with a comparison and a specific detail. Verb forms and vocabulary ('expected to', 'entirely') are accurate."
+   },
+   {
+    "item_id": "q3",
+    "level": 3,
+    "text": "Yes, I agree. Because students now have job and many homework. In the past is more easy. My friend work every day. So we don't have free time.",
+    "commentary": "Gives a direct answer and a reason, but speech is made of short, separate sentences. Frequent grammar errors ('have job', 'is more easy', 'my friend work') and limited vocabulary."
+   },
+   {
+    "item_id": "q4",
+    "level": 5,
+    "text": "I think the most useful thing would be short, drop-in counseling sessions in the library during exam weeks. A lot of students feel too stressed to book an appointment weeks in advance, so having someone available for fifteen minutes, right where people are studying, would make it much easier to ask for help. The main challenge would be staffing, but the university could train graduate students to run some of the sessions.",
+    "commentary": "Suggests one specific idea, explains how it helps, and addresses a challenge with a solution, as the tip suggests. Fluent, well organized and accurate."
+   },
+   {
+    "item_id": "q4",
+    "level": 3,
+    "text": "Maybe more sports. Sport is good for stress. Students can play after class. But maybe it is expensive.",
+    "commentary": "Gives a relevant idea and mentions a challenge, but neither is explained. Short, simple sentences with some errors, and long pauses would be likely."
+   }
+  ]
+ }
+]

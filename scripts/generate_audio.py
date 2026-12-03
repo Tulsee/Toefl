@@ -11,7 +11,6 @@ Usage:  uv run --project services/local_api python scripts/generate_audio.py [--
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 import platform
 import shutil
@@ -28,17 +27,6 @@ from app import content  # noqa: E402
 
 VOICES = {"female": ("Microsoft Zira Desktop", 0), "male": ("Microsoft David Desktop", 0)}
 LEAD_MS = 300
-GAP_MS = {"conversation": 500, "announcement": 600, "academic_talk": 700, "choose_response": 0}
-ENGINE = "windows-sapi-1"
-
-
-def clips_for(group):
-    """Yield (clip_name, [(voice, text)], gap_ms)."""
-    if isinstance(group, content.ListeningGroup):
-        yield group.id, [(l.voice, l.text) for l in group.stimulus.lines], GAP_MS.get(group.task, 500)
-    elif isinstance(group, (content.RepeatGroup, content.InterviewGroup)):
-        for item in group.items:
-            yield f"{group.id}__{item.id}", [(group.stimulus.voice, item.text)], 0
 
 
 def concat(parts: list[Path], out: Path, gap_ms: int) -> tuple[int, list[dict]]:
@@ -86,16 +74,19 @@ def main() -> int:
         out_dir = pack.path / "audio"
         out_dir.mkdir(exist_ok=True)
         for group in pack.groups:
-            for name, lines, gap in clips_for(group):
-                source_hash = hashlib.sha256(json.dumps([ENGINE, lines, gap]).encode()).hexdigest()
+            for name, lines, gap in content.audio_clips(group):
+                source_hash = content.clip_source_hash(lines, gap)
+                existing = content.available_audio_name(pack.pack_id, name, group)
+                if not args.force and existing:
+                    existing_timing = out_dir / f"{existing}.timing.json"
+                    try:
+                        if json.loads(existing_timing.read_text(encoding="utf-8")).get("source_hash") == source_hash:
+                            continue
+                    except (OSError, ValueError):
+                        pass
+                name = content.revision_audio_name(group, name)
                 timing_path = out_dir / f"{name}.timing.json"
                 wav_path = out_dir / f"{name}.wav"
-                if not args.force and wav_path.exists() and timing_path.exists():
-                    try:
-                        if json.loads(timing_path.read_text(encoding="utf-8")).get("source_hash") == source_hash:
-                            continue
-                    except ValueError:
-                        pass
                 parts = []
                 for i, (voice, text) in enumerate(lines):
                     voice_name, rate = VOICES[voice]
@@ -123,7 +114,7 @@ def main() -> int:
 
     for wav_path, timing_path, parts, gap, source_hash in plans:
         duration, segments = concat(parts, wav_path, gap)
-        timing_path.write_text(json.dumps({"engine": ENGINE, "source_hash": source_hash, "duration_ms": duration,
+        timing_path.write_text(json.dumps({"engine": content.AUDIO_ENGINE, "source_hash": source_hash, "duration_ms": duration,
                                            "segments": segments}, indent=1), encoding="utf-8")
     shutil.rmtree(tmp, ignore_errors=True)
     print(f"Done. {len(plans)} clip(s) written.")

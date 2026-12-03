@@ -30,6 +30,16 @@ A short academic paragraph where some words are missing their second half. You t
 
 You can type either **just the missing letters** or **the whole word**: both are accepted. Capital letters and extra spaces don't matter. Where British and American spellings both fit the gap, both are accepted.
 
+## Skills this task tests
+
+Practice results and your mistake list use these skill names.
+
+- **Word forms.** Choose the right form of the word (noun, verb, adjective or adverb) for its place in the sentence: *eruption* after *the*, *powerful* after *so*.
+- **Spelling.** Finish the word with correct spelling. Watch double letters (*summer*, *recommend*) and silent letters (*listen*).
+- **Agreement.** Make verbs agree with their subjects (*a volcano erupts*, *the birds sing*) and nouns agree with numbers (*many particles*).
+- **Collocations.** Notice word partners that belong together: *rush hour*, *pay attention*, *take part in*.
+- **Context clues.** Use the sentences before and after the gap. A contrast word (*but*, *however*) or an example often points to the missing word.
+
 ## Practice plan
 
 Start in Practice mode and read every explanation, even for words you got right. Once you score 8/10 or better in Practice mode, try one set in Test mode: you'll have about three minutes per paragraph.

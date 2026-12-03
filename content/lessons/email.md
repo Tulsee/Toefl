@@ -34,3 +34,13 @@ You read a short situation and write an email that does three or so specific thi
 ## Self-marking
 
 Use the rubric honestly. **An email that misses a requirement can't score above 3**, however good the English is. Compare your email with the Level 5 and Level 3 samples before you choose a level.
+
+## Skills this task tests
+
+Practice results and your mistake list use these skill names.
+
+- **Addressing requirements.** Cover every point in the task, in order, with specific details for each.
+- **Purpose.** Say why you are writing in the first sentence or two.
+- **Tone and register.** Use a polite greeting, a respectful closing and requests such as *Could you…?* when writing to staff or professors.
+- **Organization.** Write one short paragraph per requirement, plus an opening and a closing line.
+- **Clarity.** Give exact names, dates and numbers so the reader can act without asking you questions.

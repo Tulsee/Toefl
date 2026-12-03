@@ -15,7 +15,13 @@ def main() -> None:
     parser.add_argument("--port", default=8765, type=int)
     parser.add_argument("--no-browser", action="store_true")
     args = parser.parse_args()
-    os.chdir(Path(__file__).resolve().parents[1])
+    root = Path(__file__).resolve().parents[1]
+    os.chdir(root)
+    if not os.environ.get("BANDWISE_WHISPER_MODEL_DIR"):
+        # A speech model placed in models/ (scripts/get_speech_model.py) is used automatically.
+        model = next(iter(sorted((root / "models").glob("faster-whisper-*/model.bin"))), None)
+        if model:
+            os.environ["BANDWISE_WHISPER_MODEL_DIR"] = str(model.parent)
     server = uvicorn.Server(uvicorn.Config("app.main:app", host="127.0.0.1", port=args.port))
 
     def open_when_ready() -> None:

@@ -1,12 +1,12 @@
 [
   {
-    "id": "pilot-rd-sensor-placement",
+    "id": "pilot-rd-sensor-placement", "revision": 2,
     "task": "academic_passage",
     "title": "Choosing sites for temperature sensors",
     "topic": "Environmental measurement",
     "level": "C1",
     "review_state": "draft",
-    "subskills": ["main_idea", "evidence", "inference"],
+    "subskills": ["main_idea", "detail", "inference"],
     "provenance": {"author": "Bandwise original draft", "created": "2026-12-02"},
     "stimulus": {
       "format": "academic",
@@ -21,13 +21,13 @@
     ]
   },
   {
-    "id":"pilot-ls-equipment-return",
+    "id":"pilot-ls-equipment-return", "revision": 2,
     "task":"conversation",
     "title":"Returning borrowed field equipment",
     "topic":"Campus services",
     "level":"B2",
     "review_state":"draft",
-    "subskills":["detail","speaker_intent","next_step"],
+    "subskills":["detail","speaker_goals","next_steps"],
     "provenance":{"author":"Bandwise original draft","created":"2026-12-02"},
     "stimulus":{"setting":"At a campus equipment desk","lines":[
       {"speaker":"Rina","voice":"female","text":"I borrowed a recorder for my fieldwork. It's due tomorrow at noon, but my group just arranged an interview at eleven. Are extensions possible?"},
@@ -39,18 +39,18 @@
     ]},
     "items":[
       {"id":"q1","prompt":"Why can't the student keep her current recorder beyond noon?","options":[{"id":"a","text":"Another group needs the same recorder."},{"id":"b","text":"The desk closes for the afternoon."},{"id":"c","text":"Extensions are prohibited for fieldwork."},{"id":"d","text":"The recorder must be repaired."}],"answer":"a","explanation":"The staff member would usually allow an extension, but a later reservation prevents it.","evidence":["This recorder has been booked by another group at one"],"option_notes":{"b":"The conversation gives no closing time.","c":"The staff member says extensions are normally possible.","d":"The recorder is needed for another reservation and no fault is mentioned."},"subskill":"detail"},
-      {"id":"q2","prompt":"Why does Lee ask about the earlier files?","options":[{"id":"a","text":"He needs to edit them for Rina."},{"id":"b","text":"He wants to make sure Rina can keep her recordings when switching devices."},{"id":"c","text":"He suspects the earlier files were lost."},{"id":"d","text":"He needs to test whether the spare recorder connects to the media room."}],"answer":"b","explanation":"Lee asks just after pointing out that the spare uses a different card. Rina offers to copy her work before returning the current recorder.","evidence":["it uses a different memory card","Have you copied your earlier files off this recorder yet?"],"option_notes":{"a":"Rina offers to copy the files herself. Lee does not offer editing services.","c":"The files are still on the current recorder.","d":"They discuss preserving files and using a different card, with no connection test."},"subskill":"speaker_intent"},
-      {"id":"q3","prompt":"What will Rina probably do next?","options":[{"id":"a","text":"Ask the other group to cancel its booking"},{"id":"b","text":"Move the interview to next week"},{"id":"c","text":"Go to the media room and save her existing files"},{"id":"d","text":"Get a new memory card from a shop"}],"answer":"c","explanation":"Rina says she will copy the files now, then bring the recorder back.","evidence":["I can do that in the media room now and bring it straight back."],"option_notes":{"a":"Lee offers a spare and keeps the other reservation.","b":"They make a plan that preserves the interview time.","d":"Lee offers to show Rina how to use the card supplied with the spare."},"subskill":"next_step"}
+      {"id":"q2","prompt":"Why does Lee ask about the earlier files?","options":[{"id":"a","text":"He needs to edit them for Rina."},{"id":"b","text":"He wants to make sure Rina can keep her recordings when switching devices."},{"id":"c","text":"He suspects the earlier files were lost."},{"id":"d","text":"He needs to test whether the spare recorder connects to the media room."}],"answer":"b","explanation":"Lee asks just after pointing out that the spare uses a different card. Rina offers to copy her work before returning the current recorder.","evidence":["it uses a different memory card","Have you copied your earlier files off this recorder yet?"],"option_notes":{"a":"Rina offers to copy the files herself. Lee does not offer editing services.","c":"The files are still on the current recorder.","d":"They discuss preserving files and using a different card, with no connection test."},"subskill":"speaker_goals"},
+      {"id":"q3","prompt":"What will Rina probably do next?","options":[{"id":"a","text":"Ask the other group to cancel its booking"},{"id":"b","text":"Move the interview to next week"},{"id":"c","text":"Go to the media room and save her existing files"},{"id":"d","text":"Get a new memory card from a shop"}],"answer":"c","explanation":"Rina says she will copy the files now, then bring the recorder back.","evidence":["I can do that in the media room now and bring it straight back."],"option_notes":{"a":"Lee offers a spare and keeps the other reservation.","b":"They make a plan that preserves the interview time.","d":"Lee offers to show Rina how to use the card supplied with the spare."},"subskill":"next_steps"}
     ]
   },
   {
-    "id":"pilot-wr-class-observation",
+    "id":"pilot-wr-class-observation", "revision": 2,
     "task":"academic_discussion",
     "title":"Observation before discussion",
     "topic":"Teaching and learning",
     "level":"C1",
     "review_state":"draft",
-    "subskills":["position","examples","engagement"],
+    "subskills":["clear_position","examples","engaging_with_others"],
     "provenance":{"author":"Bandwise original draft","created":"2026-12-02"},
     "stimulus":{"course":"Education","professor":{"name":"Professor Malik","text":"Imagine that a large lecture includes brief small-group discussions. Should the teacher give students a few minutes to write privately before they talk, or should groups start discussing immediately? Explain your view and make a contribution to the discussion."},"posts":[{"name":"Nora","text":"Writing first gives everyone a chance to formulate an idea. My group often repeats the first suggestion because the quickest speaker sets the agenda."},{"name":"Daren","text":"In some discussions I only discover what I think by hearing a surprising comment. Starting with quiet writing can use several minutes before the group has made any progress."}]},
     "samples":[

@@ -129,7 +129,7 @@ export interface PartInfo {
 
 export interface SessionState {
   id: string;
-  kind: "drill" | "section" | "diagnostic" | "mock";
+  kind: "drill" | "section" | "diagnostic" | "mock" | "practice_mock";
   mode: Mode;
   title: string;
   task: TaskId | null;
@@ -308,6 +308,7 @@ export interface TestForm {
   title: string;
   description: string;
   reviewed: boolean;
+  practice_only: boolean;
   estimated_minutes: number | null;
   adaptive: boolean;
   parts: { section: SectionId; label: string; module: string }[];

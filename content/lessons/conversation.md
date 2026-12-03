@@ -28,6 +28,17 @@ Most conversations follow a pattern you can predict:
 - **Options that were mentioned but rejected:** the speakers discuss them, but they aren't the final plan.
 - **Mixed-up details:** the wrong day or person attached to the right event.
 
+## Skills this task tests
+
+Practice results and your mistake list use these skill names.
+
+- **Speaker goals.** Notice why the student started the conversation. It is usually stated in the first two turns.
+- **Problem and solution.** Follow the problem, the options discussed and the solution chosen.
+- **Attitude.** Listen for how a speaker feels about an idea: phrases such as *let me push back*, *that's a good problem to have*, *I'm not convinced*.
+- **Inferred meaning.** Understand what a speaker implies, for example agreeing politely while suggesting a better plan.
+- **Next steps.** Note what someone will do after the conversation. These are often near the end and start with *I'll* or *Just send me…*.
+- **Detail.** Note key facts (days, places, numbers) as you hear them; the question may come after a long exchange.
+
 ## Practice plan
 
 In Practice mode, listen once without the transcript, answer, then open the transcript in the review and click through the lines that hold the answers. You'll start to hear where answers come from.

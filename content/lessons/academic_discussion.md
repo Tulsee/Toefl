@@ -38,3 +38,13 @@ A professor asks a question on an online class board, and two classmates reply. 
 ## Self-marking
 
 Look at the samples first. A Level 5 post is **well developed and clearly linked to the discussion**, not just long. Choose the rubric level that fits best overall.
+
+## Skills this task tests
+
+Practice results and your mistake list use these skill names.
+
+- **Clear position.** State your view in the first sentence. A conditional view (*yes, but only if…*) is fine if it is clear.
+- **Relevant support.** Give a reason that answers the professor's question, not a related topic.
+- **Examples.** Add one specific case (a place, a study, a personal experience) that makes your reason concrete.
+- **Cohesion.** Link ideas with *however*, *in other words*, *at the same time*, and refer back to earlier points.
+- **Engaging with others.** Name a classmate and respond to their point: agree and add, or disagree with a reason.

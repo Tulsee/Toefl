@@ -1,0 +1,2716 @@
+[
+ {
+  "id": "mc-ls-cr-r1",
+  "task": "choose_response",
+  "title": "Before the seminar",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "intent"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Two students talk before a seminar.",
+   "lines": [
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "Have you done the reading, or should we skim it together now?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "I read most of it. Let's go through the last section together."
+     },
+     {
+      "id": "b",
+      "text": "I don't really like reading novels."
+     },
+     {
+      "id": "c",
+      "text": "Let's skim the menu first."
+     },
+     {
+      "id": "d",
+      "text": "Yes, I should."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The question offers two options. The reply answers and picks a sensible plan.",
+    "option_notes": {
+     "b": "Talks about reading for pleasure.",
+     "c": "Repeats 'skim' with an unrelated object.",
+     "d": "Does not say whether the reading is done or which option to choose."
+    },
+    "evidence": [
+     "should we skim it together now?"
+    ],
+    "subskill": "intent"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-cr-r2",
+  "task": "choose_response",
+  "title": "Dentist appointment",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "conversational_function"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student calls a dentist's office.",
+   "lines": [
+    {
+     "speaker": "Receptionist",
+     "voice": "female",
+     "text": "The earliest appointment we have is next Tuesday at nine."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "That's fine. Please put me down for nine."
+     },
+     {
+      "id": "b",
+      "text": "I'm usually early for appointments."
+     },
+     {
+      "id": "c",
+      "text": "Tuesday is my dentist's day off."
+     },
+     {
+      "id": "d",
+      "text": "I had an appointment last Tuesday."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The receptionist offers a time, so accepting it completes the booking.",
+    "option_notes": {
+     "b": "Repeats 'early' with a different meaning.",
+     "c": "Contradicts the receptionist.",
+     "d": "Talks about the past."
+    },
+    "evidence": [
+     "The earliest appointment we have is next Tuesday at nine."
+    ],
+    "subskill": "conversational_function"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-cr-r3",
+  "task": "choose_response",
+  "title": "Missed information",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "intent"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Two students talk after a lecture.",
+   "lines": [
+    {
+     "speaker": "Student",
+     "voice": "male",
+     "text": "I didn't catch the last part. What did she say about the assignment?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "She said it's due a week later than planned."
+     },
+     {
+      "id": "b",
+      "text": "I didn't catch the bus either."
+     },
+     {
+      "id": "c",
+      "text": "She said it in a very loud voice."
+     },
+     {
+      "id": "d",
+      "text": "The last part was about fish."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The student asks what was said about the assignment, and the reply reports it.",
+    "option_notes": {
+     "b": "Uses 'catch' with a different meaning.",
+     "c": "Describes how, not what, she said.",
+     "d": "Does not answer the question about the assignment."
+    },
+    "evidence": [
+     "What did she say about the assignment?"
+    ],
+    "subskill": "intent"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-cr-r4",
+  "task": "choose_response",
+  "title": "A talk at the museum",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "conversational_function"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A professor speaks to a student.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "If you're interested, there's a talk on this topic at the museum on Friday."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "That sounds great. Do I need a ticket?"
+     },
+     {
+      "id": "b",
+      "text": "I'm interested in Friday, thanks."
+     },
+     {
+      "id": "c",
+      "text": "The museum isn't interesting."
+     },
+     {
+      "id": "d",
+      "text": "I'll give a talk on Friday too."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The professor suggests an event, and the reply shows interest and asks a practical question.",
+    "option_notes": {
+     "b": "Misplaces the interest.",
+     "c": "Rudely dismisses the suggestion.",
+     "d": "Misunderstands who is giving the talk."
+    },
+    "evidence": [
+     "there's a talk on this topic at the museum on Friday"
+    ],
+    "subskill": "conversational_function"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-cr-r5",
+  "task": "choose_response",
+  "title": "Covering a shift",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "indirect_requests"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Two coworkers talk at the campus bookstore.",
+   "lines": [
+    {
+     "speaker": "Coworker",
+     "voice": "female",
+     "text": "Would you mind covering my shift on Saturday? I have a family event."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Not at all. What time does it start?"
+     },
+     {
+      "id": "b",
+      "text": "Yes, I'd mind covering the books."
+     },
+     {
+      "id": "c",
+      "text": "My family is on Saturday too."
+     },
+     {
+      "id": "d",
+      "text": "I'll cover the shelves with paper."
+     }
+    ],
+    "answer": "a",
+    "explanation": "'Not at all' means you don't mind, so it accepts the request.",
+    "option_notes": {
+     "b": "Misreads 'covering'.",
+     "c": "Does not respond to the request.",
+     "d": "Takes 'cover' literally."
+    },
+    "evidence": [
+     "Would you mind covering my shift on Saturday?"
+    ],
+    "subskill": "indirect_requests"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-cr-r6",
+  "task": "choose_response",
+  "title": "Running out of time",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "intent"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student talks to a lab partner.",
+   "lines": [
+    {
+     "speaker": "Lab partner",
+     "voice": "male",
+     "text": "We're running out of time. Should we skip the last measurement?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Let's ask the instructor first. It might be important."
+     },
+     {
+      "id": "b",
+      "text": "Running is good exercise."
+     },
+     {
+      "id": "c",
+      "text": "The last time we measured, it was raining."
+     },
+     {
+      "id": "d",
+      "text": "We skipped class last week."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The partner asks for a decision. Checking with the instructor is a reasonable answer.",
+    "option_notes": {
+     "b": "Takes 'running' literally.",
+     "c": "Repeats 'last' and 'measure' without answering.",
+     "d": "Repeats 'skip' about something else."
+    },
+    "evidence": [
+     "Should we skip the last measurement?"
+    ],
+    "subskill": "intent"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-cr-r7",
+  "task": "choose_response",
+  "title": "A heavy schedule",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "intent"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student meets an advisor.",
+   "lines": [
+    {
+     "speaker": "Advisor",
+     "voice": "female",
+     "text": "Your schedule looks quite heavy for a first semester."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "I know. Do you think I should drop one course?"
+     },
+     {
+      "id": "b",
+      "text": "My backpack is heavy too."
+     },
+     {
+      "id": "c",
+      "text": "The first semester was easy."
+     },
+     {
+      "id": "d",
+      "text": "I'll make it heavier, then."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The advisor is gently warning about the workload, so asking for advice responds to the concern.",
+    "option_notes": {
+     "b": "Takes 'heavy' literally.",
+     "c": "Talks about a semester in the past.",
+     "d": "Does the opposite of what the advisor suggests."
+    },
+    "evidence": [
+     "Your schedule looks quite heavy"
+    ],
+    "subskill": "intent"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-cr-r8",
+  "task": "choose_response",
+  "title": "Going shopping",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "conversational_function"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student talks to a roommate.",
+   "lines": [
+    {
+     "speaker": "Roommate",
+     "voice": "male",
+     "text": "I'm going to the grocery store. Do you need anything?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Could you get some milk? I'll pay you back."
+     },
+     {
+      "id": "b",
+      "text": "I needed a new store last week."
+     },
+     {
+      "id": "c",
+      "text": "No, the store is going to the grocery."
+     },
+     {
+      "id": "d",
+      "text": "I'm going to the library too."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The roommate offers to buy something, and the reply makes a request.",
+    "option_notes": {
+     "b": "Misuses 'need' and 'store'.",
+     "c": "Makes no sense.",
+     "d": "Ignores the offer."
+    },
+    "evidence": [
+     "Do you need anything?"
+    ],
+    "subskill": "conversational_function"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-cv-r",
+  "task": "conversation",
+  "title": "Missing class for a conference",
+  "topic": "Academic life",
+  "level": "B2",
+  "subskills": [
+   "speaker_goals",
+   "detail",
+   "next_steps"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student talks to a professor.",
+   "lines": [
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "Professor Diaz, I wanted to let you know that I'll miss class next Wednesday. I'm presenting a poster at a student research conference."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Congratulations, that's great news. Wednesday is the day of the midterm review, though. Have you looked at the review sheet?"
+    },
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "Not yet. Is it already online?"
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "It'll be posted on Monday. My suggestion is to work through it before you leave, and come to my office hours on Tuesday if you have questions."
+    },
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "That works. Is the review session going to be recorded?"
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "I don't usually record it, but I'll ask a teaching assistant to share notes with you. Just send me a reminder email on Monday."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Why does the student talk to the professor?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To tell him she will miss a class"
+     },
+     {
+      "id": "b",
+      "text": "To ask him to attend her presentation"
+     },
+     {
+      "id": "c",
+      "text": "To ask for a later date for the midterm"
+     },
+     {
+      "id": "d",
+      "text": "To get help with her poster"
+     }
+    ],
+    "answer": "a",
+    "explanation": "She tells him she will miss Wednesday's class because of a conference.",
+    "option_notes": {
+     "b": "She does not invite him.",
+     "c": "The midterm date is not discussed.",
+     "d": "Her poster is mentioned only as the reason for her absence."
+    },
+    "evidence": [
+     "I wanted to let you know that I'll miss class next Wednesday."
+    ],
+    "subskill": "speaker_goals"
+   },
+   {
+    "id": "q2",
+    "prompt": "What will happen in class next Wednesday?",
+    "options": [
+     {
+      "id": "a",
+      "text": "The midterm exam"
+     },
+     {
+      "id": "b",
+      "text": "A review for the midterm"
+     },
+     {
+      "id": "c",
+      "text": "Student poster presentations"
+     },
+     {
+      "id": "d",
+      "text": "A guest lecture"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Wednesday is the midterm review.",
+    "option_notes": {
+     "a": "It is the review, not the exam itself.",
+     "c": "The poster is presented at the conference.",
+     "d": "No guest lecture is mentioned."
+    },
+    "evidence": [
+     "Wednesday is the day of the midterm review"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "What does the professor ask the student to do?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Record the review session"
+     },
+     {
+      "id": "b",
+      "text": "Send him a reminder email"
+     },
+     {
+      "id": "c",
+      "text": "Present her poster in class"
+     },
+     {
+      "id": "d",
+      "text": "Skip the conference"
+     }
+    ],
+    "answer": "b",
+    "explanation": "He asks her to send a reminder email on Monday so he can arrange the notes.",
+    "option_notes": {
+     "a": "He does not usually record the session.",
+     "c": "Presenting in class is not mentioned.",
+     "d": "He congratulates her on going."
+    },
+    "evidence": [
+     "Just send me a reminder email on Monday."
+    ],
+    "subskill": "next_steps"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-an-r",
+  "task": "announcement",
+  "title": "Fire alarm test",
+  "topic": "Campus housing",
+  "level": "B2",
+  "subskills": [
+   "purpose",
+   "exceptions",
+   "required_action"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Listen to an announcement at a residence hall meeting.",
+   "lines": [
+    {
+     "speaker": "Resident advisor",
+     "voice": "female",
+     "text": "Hi, everyone. A quick update about the fire alarm test. The building's alarm system will be tested this Thursday between ten a.m. and noon."
+    },
+    {
+     "speaker": "Resident advisor",
+     "voice": "female",
+     "text": "During the test, the alarm may sound several times. You do not need to leave the building during this period. However, if the alarm sounds outside those hours, treat it as a real emergency and leave immediately."
+    },
+    {
+     "speaker": "Resident advisor",
+     "voice": "female",
+     "text": "Also, a technician will need to enter every room to check the smoke detectors. If you won't be home, you don't have to do anything, but please make sure there's nothing blocking the detector on your ceiling."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the announcement mainly about?",
+    "options": [
+     {
+      "id": "a",
+      "text": "A planned test of the building's alarm system"
+     },
+     {
+      "id": "b",
+      "text": "A real fire in the building"
+     },
+     {
+      "id": "c",
+      "text": "New rules for cooking in rooms"
+     },
+     {
+      "id": "d",
+      "text": "A change in the resident advisor's schedule"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The announcement explains Thursday's alarm test and the related room checks.",
+    "option_notes": {
+     "b": "No real fire has happened.",
+     "c": "Cooking is not mentioned.",
+     "d": "The advisor's schedule is not mentioned."
+    },
+    "evidence": [
+     "The building's alarm system will be tested this Thursday"
+    ],
+    "subskill": "purpose"
+   },
+   {
+    "id": "q2",
+    "prompt": "What should residents do if the alarm sounds at 3 p.m. on Thursday?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Ignore it because it is a test"
+     },
+     {
+      "id": "b",
+      "text": "Leave the building immediately"
+     },
+     {
+      "id": "c",
+      "text": "Call the technician"
+     },
+     {
+      "id": "d",
+      "text": "Wait for the resident advisor"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Three p.m. is outside the test hours, so the alarm must be treated as real.",
+    "option_notes": {
+     "a": "The test runs only from ten to noon.",
+     "c": "Calling the technician is not mentioned.",
+     "d": "Residents must leave immediately, not wait."
+    },
+    "evidence": [
+     "if the alarm sounds outside those hours, treat it as a real emergency and leave immediately"
+    ],
+    "subskill": "exceptions"
+   },
+   {
+    "id": "q3",
+    "prompt": "What are residents asked to do before the technician visits?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Stay in their rooms"
+     },
+     {
+      "id": "b",
+      "text": "Make sure nothing is blocking the smoke detector"
+     },
+     {
+      "id": "c",
+      "text": "Give the technician their keys"
+     },
+     {
+      "id": "d",
+      "text": "Test their own smoke detectors"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Residents should make sure nothing is blocking the detector on the ceiling.",
+    "option_notes": {
+     "a": "They do not need to be home.",
+     "c": "Keys are not mentioned.",
+     "d": "The technician tests the detectors."
+    },
+    "evidence": [
+     "please make sure there's nothing blocking the detector on your ceiling"
+    ],
+    "subskill": "required_action"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-at-r",
+  "task": "academic_talk",
+  "title": "The rise of linear perspective",
+  "topic": "Art history",
+  "level": "B2",
+  "subskills": [
+   "gist",
+   "detail",
+   "supporting_examples"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Listen to part of a lecture in an art history class.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "Before the fifteenth century, most European paintings didn't try to show space the way our eyes see it. Figures that were more important were simply painted larger."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "That changed in Florence in the early fourteen hundreds, when the architect Filippo Brunelleschi demonstrated a mathematical system for creating the illusion of depth: linear perspective."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "The basic idea is that parallel lines, like the edges of a road, appear to meet at a single point on the horizon, called the vanishing point. If a painter arranges all the lines in a picture toward that point, a flat surface suddenly looks like a window into a three-dimensional room."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "Painters adopted the technique quickly, partly because it fit a new interest in observing the natural world carefully. But it also had a practical advantage: it gave artists a consistent method that could be taught to students in a workshop."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the lecture mainly about?",
+    "options": [
+     {
+      "id": "a",
+      "text": "How linear perspective developed and spread"
+     },
+     {
+      "id": "b",
+      "text": "The life of Filippo Brunelleschi"
+     },
+     {
+      "id": "c",
+      "text": "How to paint landscapes"
+     },
+     {
+      "id": "d",
+      "text": "Why important figures were painted larger"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The professor explains what linear perspective is and why painters adopted it.",
+    "option_notes": {
+     "b": "Brunelleschi is mentioned only for his demonstration.",
+     "c": "Landscape painting is not the topic.",
+     "d": "This describes the situation before perspective."
+    },
+    "evidence": [
+     "a mathematical system for creating the illusion of depth: linear perspective"
+    ],
+    "subskill": "gist"
+   },
+   {
+    "id": "q2",
+    "prompt": "How did painters show importance before the fifteenth century?",
+    "options": [
+     {
+      "id": "a",
+      "text": "By using bright colors"
+     },
+     {
+      "id": "b",
+      "text": "By painting important figures larger"
+     },
+     {
+      "id": "c",
+      "text": "By placing figures near the vanishing point"
+     },
+     {
+      "id": "d",
+      "text": "By painting figures in the center"
+     }
+    ],
+    "answer": "b",
+    "explanation": "More important figures were simply painted larger.",
+    "option_notes": {
+     "a": "Color is not mentioned.",
+     "c": "The vanishing point came later.",
+     "d": "Position is not mentioned."
+    },
+    "evidence": [
+     "Figures that were more important were simply painted larger."
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "Why does the professor mention the edges of a road?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To show how parallel lines seem to meet in the distance"
+     },
+     {
+      "id": "b",
+      "text": "To describe a famous painting of a road"
+     },
+     {
+      "id": "c",
+      "text": "To explain how Florence was planned"
+     },
+     {
+      "id": "d",
+      "text": "To show that roads were a common subject"
+     }
+    ],
+    "answer": "a",
+    "explanation": "A road's edges are a familiar example of parallel lines meeting at the horizon.",
+    "option_notes": {
+     "b": "No particular painting is described.",
+     "c": "City planning is not discussed.",
+     "d": "Painting subjects are not discussed."
+    },
+    "evidence": [
+     "parallel lines, like the edges of a road, appear to meet at a single point on the horizon"
+    ],
+    "subskill": "supporting_examples"
+   },
+   {
+    "id": "q4",
+    "prompt": "According to the professor, what was one practical reason painters adopted perspective?",
+    "options": [
+     {
+      "id": "a",
+      "text": "It made paintings cheaper to produce."
+     },
+     {
+      "id": "b",
+      "text": "It could be taught consistently to students."
+     },
+     {
+      "id": "c",
+      "text": "The church required it."
+     },
+     {
+      "id": "d",
+      "text": "It let painters work faster outdoors."
+     }
+    ],
+    "answer": "b",
+    "explanation": "It gave artists a consistent method that could be taught in a workshop.",
+    "option_notes": {
+     "a": "Cost is not mentioned.",
+     "c": "The church is not mentioned.",
+     "d": "Speed and outdoor work are not mentioned."
+    },
+    "evidence": [
+     "it gave artists a consistent method that could be taught to students in a workshop"
+    ],
+    "subskill": "detail"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-cr-l1",
+  "task": "choose_response",
+  "title": "Library hours",
+  "topic": "Campus life",
+  "level": "B1",
+  "subskills": [
+   "intent"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student talks to a classmate.",
+   "lines": [
+    {
+     "speaker": "Classmate",
+     "voice": "female",
+     "text": "What time does the library close tonight?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "I think it's open until ten."
+     },
+     {
+      "id": "b",
+      "text": "I closed it last night."
+     },
+     {
+      "id": "c",
+      "text": "Tonight I'm going to the library."
+     },
+     {
+      "id": "d",
+      "text": "The library is very big."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The question asks for a time, and the reply gives one.",
+    "option_notes": {
+     "b": "The speaker did not close the library.",
+     "c": "Does not answer the question.",
+     "d": "Describes the library instead of giving a time."
+    },
+    "evidence": [
+     "What time does the library close tonight?"
+    ],
+    "subskill": "intent"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-cr-l2",
+  "task": "choose_response",
+  "title": "Ordering food",
+  "topic": "Campus life",
+  "level": "B1",
+  "subskills": [
+   "conversational_function"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student is at a restaurant.",
+   "lines": [
+    {
+     "speaker": "Waiter",
+     "voice": "male",
+     "text": "Are you ready to order, or do you need a few more minutes?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Could I have a few more minutes, please?"
+     },
+     {
+      "id": "b",
+      "text": "I ordered a few minutes ago."
+     },
+     {
+      "id": "c",
+      "text": "Yes, I'm ready for the exam."
+     },
+     {
+      "id": "d",
+      "text": "Minutes are very short."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The waiter offers two options, and the reply chooses one politely.",
+    "option_notes": {
+     "b": "The customer has not ordered yet.",
+     "c": "Picks up 'ready' with another meaning.",
+     "d": "Makes no sense here."
+    },
+    "evidence": [
+     "do you need a few more minutes?"
+    ],
+    "subskill": "conversational_function"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-cr-l3",
+  "task": "choose_response",
+  "title": "A compliment",
+  "topic": "Campus life",
+  "level": "B1",
+  "subskills": [
+   "conversational_function"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Two students talk after class.",
+   "lines": [
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "I really liked your presentation today."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Thanks! I was so nervous."
+     },
+     {
+      "id": "b",
+      "text": "I liked my presentation too."
+     },
+     {
+      "id": "c",
+      "text": "Today is Monday."
+     },
+     {
+      "id": "d",
+      "text": "I'll present it tomorrow."
+     }
+    ],
+    "answer": "a",
+    "explanation": "Thanking the speaker is the natural response to a compliment.",
+    "option_notes": {
+     "b": "Praises yourself instead of thanking the speaker.",
+     "c": "Irrelevant.",
+     "d": "The presentation already happened."
+    },
+    "evidence": [
+     "I really liked your presentation today."
+    ],
+    "subskill": "conversational_function"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-cr-l4",
+  "task": "choose_response",
+  "title": "Low battery",
+  "topic": "Campus life",
+  "level": "B1",
+  "subskills": [
+   "intent"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student talks to a friend.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "voice": "male",
+     "text": "My phone battery is almost dead."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "You can use my charger."
+     },
+     {
+      "id": "b",
+      "text": "My phone is new."
+     },
+     {
+      "id": "c",
+      "text": "The battery is in the store."
+     },
+     {
+      "id": "d",
+      "text": "Dead? That's terrible news."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The friend mentions a problem, and the reply offers a solution.",
+    "option_notes": {
+     "b": "Talks about your own phone.",
+     "c": "Does not respond to the problem.",
+     "d": "Takes 'dead' literally."
+    },
+    "evidence": [
+     "My phone battery is almost dead."
+    ],
+    "subskill": "intent"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-cr-l5",
+  "task": "choose_response",
+  "title": "Sending an essay",
+  "topic": "Campus life",
+  "level": "B1",
+  "subskills": [
+   "conversational_function"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A professor speaks to a student.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "Please send me your essay by email before Friday."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Sure. I'll send it tonight."
+     },
+     {
+      "id": "b",
+      "text": "I sent you a letter on Friday."
+     },
+     {
+      "id": "c",
+      "text": "My email is very long."
+     },
+     {
+      "id": "d",
+      "text": "Before Friday is Thursday."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The professor gives an instruction, and the reply agrees and says when.",
+    "option_notes": {
+     "b": "Talks about a letter in the past.",
+     "c": "Does not respond to the instruction.",
+     "d": "True but unhelpful."
+    },
+    "evidence": [
+     "Please send me your essay by email before Friday."
+    ],
+    "subskill": "conversational_function"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-cr-l6",
+  "task": "choose_response",
+  "title": "A cold room",
+  "topic": "Campus life",
+  "level": "B1",
+  "subskills": [
+   "indirect_requests"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Two roommates talk.",
+   "lines": [
+    {
+     "speaker": "Roommate",
+     "voice": "male",
+     "text": "It's really cold in here."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Should I turn up the heat?"
+     },
+     {
+      "id": "b",
+      "text": "Yes, I like cold drinks."
+     },
+     {
+      "id": "c",
+      "text": "Here is the remote."
+     },
+     {
+      "id": "d",
+      "text": "In here is my room."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The comment hints at a wish for more heat, so offering to turn it up fits.",
+    "option_notes": {
+     "b": "Changes the subject to drinks.",
+     "c": "Gives an object without explaining.",
+     "d": "Repeats 'in here' without meaning."
+    },
+    "evidence": [
+     "It's really cold in here."
+    ],
+    "subskill": "indirect_requests"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-cv-l",
+  "task": "conversation",
+  "title": "Picking up a package",
+  "topic": "Campus life",
+  "level": "B1",
+  "subskills": [
+   "problem_solution",
+   "detail",
+   "next_steps"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student talks to a clerk at the campus post office.",
+   "lines": [
+    {
+     "speaker": "Student",
+     "voice": "male",
+     "text": "Hi, I got a note that a package arrived for me, but I don't have the tracking number."
+    },
+    {
+     "speaker": "Clerk",
+     "voice": "female",
+     "text": "That's okay. Can I see your student ID? I can look it up with your name."
+    },
+    {
+     "speaker": "Student",
+     "voice": "male",
+     "text": "Sure, here it is."
+    },
+    {
+     "speaker": "Clerk",
+     "voice": "female",
+     "text": "Let me see. Yes, it's a large box. It's too heavy for the shelf, so it's in the back room. Can you wait a moment?"
+    },
+    {
+     "speaker": "Student",
+     "voice": "male",
+     "text": "Of course. Actually, can I send a package from here too? I need to mail something to my parents."
+    },
+    {
+     "speaker": "Clerk",
+     "voice": "female",
+     "text": "Yes, but you'll need to come back with the item. We sell boxes here if you need one."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Why does the student go to the post office?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To pick up a package"
+     },
+     {
+      "id": "b",
+      "text": "To buy stamps"
+     },
+     {
+      "id": "c",
+      "text": "To get a new student ID"
+     },
+     {
+      "id": "d",
+      "text": "To report a lost package"
+     }
+    ],
+    "answer": "a",
+    "explanation": "He received a note that a package had arrived for him.",
+    "option_notes": {
+     "b": "Stamps are not mentioned.",
+     "c": "He uses his ID. He does not need a new one.",
+     "d": "The package is not lost."
+    },
+    "evidence": [
+     "I got a note that a package arrived for me"
+    ],
+    "subskill": "problem_solution"
+   },
+   {
+    "id": "q2",
+    "prompt": "How does the clerk find the package?",
+    "options": [
+     {
+      "id": "a",
+      "text": "With the tracking number"
+     },
+     {
+      "id": "b",
+      "text": "By using the student's name"
+     },
+     {
+      "id": "c",
+      "text": "By calling his parents"
+     },
+     {
+      "id": "d",
+      "text": "By checking the shelf"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Without a tracking number, she looks it up by name.",
+    "option_notes": {
+     "a": "He does not have the tracking number.",
+     "c": "His parents are not called.",
+     "d": "The box is too heavy for the shelf."
+    },
+    "evidence": [
+     "I can look it up with your name."
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "What will the student need to do to send something to his parents?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Come back with the item"
+     },
+     {
+      "id": "b",
+      "text": "Send it online"
+     },
+     {
+      "id": "c",
+      "text": "Buy a large box today"
+     },
+     {
+      "id": "d",
+      "text": "Ask the clerk to visit his room"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The clerk says he will need to come back with the item.",
+    "option_notes": {
+     "b": "Online sending is not mentioned.",
+     "c": "Boxes are available, but he only needs one if he wants one.",
+     "d": "The clerk does not visit rooms."
+    },
+    "evidence": [
+     "you'll need to come back with the item"
+    ],
+    "subskill": "next_steps"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-an-l",
+  "task": "announcement",
+  "title": "Yoga class reminders",
+  "topic": "Campus recreation",
+  "level": "B1",
+  "subskills": [
+   "logistics",
+   "required_action",
+   "exceptions"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Listen to an announcement at the start of a yoga class.",
+   "lines": [
+    {
+     "speaker": "Instructor",
+     "voice": "female",
+     "text": "Welcome, everyone! Before we start, here are a few things to know."
+    },
+    {
+     "speaker": "Instructor",
+     "voice": "female",
+     "text": "Today's class is one hour long. If you're new, please stay near the front so you can see me clearly."
+    },
+    {
+     "speaker": "Instructor",
+     "voice": "female",
+     "text": "There are extra mats on the shelf by the window. Please clean your mat with the spray after class."
+    },
+    {
+     "speaker": "Instructor",
+     "voice": "female",
+     "text": "And next week there's no class on Monday because of the holiday, but Wednesday's class will be longer, ninety minutes instead of sixty."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Where can students get an extra mat?",
+    "options": [
+     {
+      "id": "a",
+      "text": "At the front of the room"
+     },
+     {
+      "id": "b",
+      "text": "On the shelf by the window"
+     },
+     {
+      "id": "c",
+      "text": "From the instructor's bag"
+     },
+     {
+      "id": "d",
+      "text": "At the front desk"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Extra mats are on the shelf by the window.",
+    "option_notes": {
+     "a": "New students should stand at the front.",
+     "c": "The instructor's bag is not mentioned.",
+     "d": "A front desk is not mentioned."
+    },
+    "evidence": [
+     "There are extra mats on the shelf by the window."
+    ],
+    "subskill": "logistics"
+   },
+   {
+    "id": "q2",
+    "prompt": "What should students do after class?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Put the mats by the door"
+     },
+     {
+      "id": "b",
+      "text": "Clean their mats"
+     },
+     {
+      "id": "c",
+      "text": "Sign up for next week"
+     },
+     {
+      "id": "d",
+      "text": "Move to the front"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Students should clean their mats with the spray after class.",
+    "option_notes": {
+     "a": "The door is not mentioned.",
+     "c": "Sign-up is not mentioned.",
+     "d": "Standing at the front is advice for new students during class."
+    },
+    "evidence": [
+     "Please clean your mat with the spray after class."
+    ],
+    "subskill": "required_action"
+   },
+   {
+    "id": "q3",
+    "prompt": "What is different about next week?",
+    "options": [
+     {
+      "id": "a",
+      "text": "There will be no classes at all."
+     },
+     {
+      "id": "b",
+      "text": "Monday's class is cancelled and Wednesday's class is longer."
+     },
+     {
+      "id": "c",
+      "text": "Classes will be in a different room."
+     },
+     {
+      "id": "d",
+      "text": "Wednesday's class is cancelled."
+     }
+    ],
+    "answer": "b",
+    "explanation": "There is no Monday class because of the holiday, and Wednesday's class lasts ninety minutes.",
+    "option_notes": {
+     "a": "Wednesday's class still takes place.",
+     "c": "A room change is not mentioned.",
+     "d": "Monday's class is the one cancelled."
+    },
+    "evidence": [
+     "next week there's no class on Monday because of the holiday"
+    ],
+    "subskill": "exceptions"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-at-l",
+  "task": "academic_talk",
+  "title": "Why we crave sugar",
+  "topic": "Nutrition",
+  "level": "B2",
+  "subskills": [
+   "gist",
+   "detail",
+   "supporting_examples",
+   "organization",
+   "implied_meaning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Listen to part of a lecture in a nutrition class.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Most people find sweet foods very hard to resist. Today I want to explain why that craving makes sense from an evolutionary point of view."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "For most of human history, food was scarce and unpredictable. Sweetness in nature usually meant ripe fruit, which is safe to eat and full of energy. So people who liked sweet tastes and ate more fruit when it was available were more likely to survive."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Bitter tastes, on the other hand, often signal poison in plants. That's why children in particular tend to dislike bitter vegetables; their sensitivity may have protected them in the past."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "The problem is that our environment has changed much faster than our preferences. Today sugar is cheap and available everywhere, but our brains still reward us for eating it as if it were rare."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "So, when you find it hard to stop eating cookies, it isn't simply a lack of willpower. You're dealing with an instinct that was useful for hundreds of thousands of years."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the lecture mainly about?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Why humans evolved to like sweet foods"
+     },
+     {
+      "id": "b",
+      "text": "How to stop eating cookies"
+     },
+     {
+      "id": "c",
+      "text": "Why children dislike vegetables"
+     },
+     {
+      "id": "d",
+      "text": "How sugar is produced"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The professor explains the evolutionary origin of the craving for sugar.",
+    "option_notes": {
+     "b": "Cookies are an example at the end.",
+     "c": "Children's tastes are one supporting point.",
+     "d": "Sugar production is not discussed."
+    },
+    "evidence": [
+     "I want to explain why that craving makes sense from an evolutionary point of view"
+    ],
+    "subskill": "gist"
+   },
+   {
+    "id": "q2",
+    "prompt": "According to the professor, what did sweetness in nature usually mean?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Poison"
+     },
+     {
+      "id": "b",
+      "text": "Ripe fruit"
+     },
+     {
+      "id": "c",
+      "text": "Vegetables"
+     },
+     {
+      "id": "d",
+      "text": "Meat"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Sweetness usually signaled ripe fruit, which is safe and full of energy.",
+    "option_notes": {
+     "a": "Bitterness, not sweetness, signals poison.",
+     "c": "Vegetables are linked to bitterness.",
+     "d": "Meat is not mentioned."
+    },
+    "evidence": [
+     "Sweetness in nature usually meant ripe fruit"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "Why does the professor mention children and bitter vegetables?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To show that disliking bitter tastes may have been protective"
+     },
+     {
+      "id": "b",
+      "text": "To recommend that children eat more fruit"
+     },
+     {
+      "id": "c",
+      "text": "To explain why vegetables are expensive"
+     },
+     {
+      "id": "d",
+      "text": "To show that children like sugar more than adults"
+     }
+    ],
+    "answer": "a",
+    "explanation": "Children's sensitivity to bitterness may have protected them from poisonous plants.",
+    "option_notes": {
+     "b": "No dietary advice is given.",
+     "c": "Prices are not discussed.",
+     "d": "No comparison with adults' liking for sugar is made."
+    },
+    "evidence": [
+     "their sensitivity may have protected them in the past"
+    ],
+    "subskill": "supporting_examples"
+   },
+   {
+    "id": "q4",
+    "prompt": "How does the professor organize the lecture?",
+    "options": [
+     {
+      "id": "a",
+      "text": "He explains the origin of an instinct, then contrasts the past with today."
+     },
+     {
+      "id": "b",
+      "text": "He lists recipes from different countries."
+     },
+     {
+      "id": "c",
+      "text": "He describes an experiment step by step."
+     },
+     {
+      "id": "d",
+      "text": "He compares sugar with salt."
+     }
+    ],
+    "answer": "a",
+    "explanation": "He explains why the preference was useful, then shows why it causes problems now.",
+    "option_notes": {
+     "b": "No recipes are given.",
+     "c": "No experiment is described.",
+     "d": "Salt is not mentioned."
+    },
+    "evidence": [
+     "The problem is that our environment has changed much faster than our preferences."
+    ],
+    "subskill": "organization"
+   },
+   {
+    "id": "q5",
+    "prompt": "What does the professor imply about people who find it hard to stop eating sweets?",
+    "options": [
+     {
+      "id": "a",
+      "text": "They lack willpower."
+     },
+     {
+      "id": "b",
+      "text": "They are responding to a natural instinct."
+     },
+     {
+      "id": "c",
+      "text": "They should avoid fruit."
+     },
+     {
+      "id": "d",
+      "text": "They are usually children."
+     }
+    ],
+    "answer": "b",
+    "explanation": "He says it is not simply a lack of willpower but an old instinct.",
+    "option_notes": {
+     "a": "He says it is not simply a lack of willpower.",
+     "c": "Fruit is presented positively.",
+     "d": "He addresses everyone."
+    },
+    "evidence": [
+     "it isn't simply a lack of willpower"
+    ],
+    "subskill": "implied_meaning"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-cr-u1",
+  "task": "choose_response",
+  "title": "Narrowing a topic",
+  "topic": "Campus life",
+  "level": "C1",
+  "subskills": [
+   "indirect_requests"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student talks to a professor.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "I'd strongly encourage you to narrow your topic before you start writing."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "That makes sense. Maybe I'll focus on just one region."
+     },
+     {
+      "id": "b",
+      "text": "Thanks. I'll widen it to the whole world."
+     },
+     {
+      "id": "c",
+      "text": "I'm encouraged that the topic is narrow."
+     },
+     {
+      "id": "d",
+      "text": "I've already finished writing the start."
+     }
+    ],
+    "answer": "a",
+    "explanation": "This is strong advice. The reply accepts it and suggests how to narrow the topic.",
+    "option_notes": {
+     "b": "Does the opposite of the advice.",
+     "c": "Misreads the sentence.",
+     "d": "Misreads 'start writing'."
+    },
+    "evidence": [
+     "narrow your topic before you start writing"
+    ],
+    "subskill": "indirect_requests"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-cr-u2",
+  "task": "choose_response",
+  "title": "This morning's notes",
+  "topic": "Campus life",
+  "level": "C1",
+  "subskills": [
+   "indirect_requests"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Two classmates talk.",
+   "lines": [
+    {
+     "speaker": "Classmate",
+     "voice": "female",
+     "text": "You wouldn't happen to have this morning's notes, would you?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "I do, actually. I'll send you a photo of them."
+     },
+     {
+      "id": "b",
+      "text": "I wouldn't happen to, would I?"
+     },
+     {
+      "id": "c",
+      "text": "This morning happened very fast."
+     },
+     {
+      "id": "d",
+      "text": "No, I never take notes in the morning."
+     }
+    ],
+    "answer": "a",
+    "explanation": "This is a tentative, polite request. Offering the notes answers it.",
+    "option_notes": {
+     "b": "Echoes the words without meaning.",
+     "c": "Takes 'happen' literally.",
+     "d": "Answers a different question about habits."
+    },
+    "evidence": [
+     "You wouldn't happen to have this morning's notes"
+    ],
+    "subskill": "indirect_requests"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-cr-u3",
+  "task": "choose_response",
+  "title": "A brief meeting",
+  "topic": "Campus life",
+  "level": "C1",
+  "subskills": [
+   "conversational_function"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student talks to a department secretary.",
+   "lines": [
+    {
+     "speaker": "Secretary",
+     "voice": "female",
+     "text": "The professor's schedule is rather full this week, but she might be able to see you briefly on Thursday."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Thursday would be perfect, even if it's only for a few minutes."
+     },
+     {
+      "id": "b",
+      "text": "Then I'll fill her schedule."
+     },
+     {
+      "id": "c",
+      "text": "I'm rather full too, thank you."
+     },
+     {
+      "id": "d",
+      "text": "I'll see her on Wednesday, then."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The secretary offers a short meeting, and the reply accepts it gratefully.",
+    "option_notes": {
+     "b": "Misunderstands the offer.",
+     "c": "Takes 'full' literally.",
+     "d": "Ignores the day offered."
+    },
+    "evidence": [
+     "she might be able to see you briefly on Thursday"
+    ],
+    "subskill": "conversational_function"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-cr-u4",
+  "task": "choose_response",
+  "title": "Doubts about a paper",
+  "topic": "Campus life",
+  "level": "C1",
+  "subskills": [
+   "intent"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Two researchers talk.",
+   "lines": [
+    {
+     "speaker": "Researcher",
+     "voice": "male",
+     "text": "Frankly, I doubt the reviewers will accept the paper without more data."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "You may be right. Should we run another round of experiments?"
+     },
+     {
+      "id": "b",
+      "text": "Frankly, I accept your paper."
+     },
+     {
+      "id": "c",
+      "text": "The reviewers were frank about their data."
+     },
+     {
+      "id": "d",
+      "text": "I'm glad they'll accept it."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The speaker doubts acceptance without more data, so proposing more experiments responds directly.",
+    "option_notes": {
+     "b": "Misunderstands who is reviewing.",
+     "c": "Repeats 'frank' and 'data' without meaning.",
+     "d": "Contradicts the doubt."
+    },
+    "evidence": [
+     "I doubt the reviewers will accept the paper without more data"
+    ],
+    "subskill": "intent"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-cr-u5",
+  "task": "choose_response",
+  "title": "Resubmitting",
+  "topic": "Campus life",
+  "level": "C1",
+  "subskills": [
+   "conversational_function"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student talks to a teaching assistant.",
+   "lines": [
+    {
+     "speaker": "Teaching assistant",
+     "voice": "female",
+     "text": "You're more than welcome to resubmit, as long as you address all of the comments."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Thank you. I'll make sure to respond to each one."
+     },
+     {
+      "id": "b",
+      "text": "I'm more than welcome to comment, thanks."
+     },
+     {
+      "id": "c",
+      "text": "As long as it's not too long?"
+     },
+     {
+      "id": "d",
+      "text": "I'll address the envelope."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The permission has a condition, and the reply commits to meeting it.",
+    "option_notes": {
+     "b": "Misuses the phrase.",
+     "c": "Misreads 'as long as'.",
+     "d": "Takes 'address' literally."
+    },
+    "evidence": [
+     "as long as you address all of the comments"
+    ],
+    "subskill": "conversational_function"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-cr-u6",
+  "task": "choose_response",
+  "title": "Another reschedule",
+  "topic": "Campus life",
+  "level": "C1",
+  "subskills": [
+   "register"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A staff member speaks to a student intern.",
+   "lines": [
+    {
+     "speaker": "Staff member",
+     "voice": "male",
+     "text": "I can't say I'm thrilled about rescheduling the meeting again."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "I understand. I'll make sure it doesn't happen again."
+     },
+     {
+      "id": "b",
+      "text": "I'm thrilled too. Let's reschedule."
+     },
+     {
+      "id": "c",
+      "text": "Thrilled? Is there a movie?"
+     },
+     {
+      "id": "d",
+      "text": "Again? We've never met."
+     }
+    ],
+    "answer": "a",
+    "explanation": "'I can't say I'm thrilled' is an understated complaint. Apologizing and promising to improve fits.",
+    "option_notes": {
+     "b": "Misses the negative meaning.",
+     "c": "Takes 'thrilled' literally.",
+     "d": "Contradicts the situation."
+    },
+    "evidence": [
+     "I can't say I'm thrilled about rescheduling the meeting again."
+    ],
+    "subskill": "register"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-cv-u",
+  "task": "conversation",
+  "title": "Choosing an internship",
+  "topic": "Careers",
+  "level": "C1",
+  "subskills": [
+   "speaker_goals",
+   "attitude",
+   "next_steps"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student talks to a career counselor.",
+   "lines": [
+    {
+     "speaker": "Student",
+     "voice": "male",
+     "text": "I have two internship offers for the summer, and I can't decide between them. One's at a large consulting firm, and the other is at a small renewable energy startup."
+    },
+    {
+     "speaker": "Counselor",
+     "voice": "female",
+     "text": "That's a good problem to have. What matters most to you right now?"
+    },
+    {
+     "speaker": "Student",
+     "voice": "male",
+     "text": "Honestly, the consulting job pays almost twice as much, and the name would look great on my résumé. But the work at the startup is closer to what I actually want to do after graduating."
+    },
+    {
+     "speaker": "Counselor",
+     "voice": "female",
+     "text": "Let me push back a little on the résumé point. Employers in the energy sector will care more about what you did than where you did it. At a startup, interns often get real responsibility early on."
+    },
+    {
+     "speaker": "Student",
+     "voice": "male",
+     "text": "That's true. The startup said I'd be managing part of a solar installation project myself."
+    },
+    {
+     "speaker": "Counselor",
+     "voice": "female",
+     "text": "Then here's what I'd do. Ask the startup whether there's any flexibility on pay, and ask the consulting firm for a few more days to decide. You don't want to lose either offer while you're still thinking."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Why does the student meet with the counselor?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To get advice on choosing between two internships"
+     },
+     {
+      "id": "b",
+      "text": "To get help writing his résumé"
+     },
+     {
+      "id": "c",
+      "text": "To find out how to start a business"
+     },
+     {
+      "id": "d",
+      "text": "To complain about low pay at a startup"
+     }
+    ],
+    "answer": "a",
+    "explanation": "He has two offers and cannot decide.",
+    "option_notes": {
+     "b": "His résumé is mentioned as one factor.",
+     "c": "He is not starting a business.",
+     "d": "He compares pay but does not complain."
+    },
+    "evidence": [
+     "I have two internship offers for the summer, and I can't decide between them."
+    ],
+    "subskill": "speaker_goals"
+   },
+   {
+    "id": "q2",
+    "prompt": "What is the counselor's attitude toward the student's concern about his résumé?",
+    "options": [
+     {
+      "id": "a",
+      "text": "She thinks it matters more than pay."
+     },
+     {
+      "id": "b",
+      "text": "She thinks he is giving it too much weight."
+     },
+     {
+      "id": "c",
+      "text": "She agrees that the firm's name is essential."
+     },
+     {
+      "id": "d",
+      "text": "She thinks employers do not read résumés."
+     }
+    ],
+    "answer": "b",
+    "explanation": "She pushes back: employers will care more about what he did than where.",
+    "option_notes": {
+     "a": "She does not rank it above pay.",
+     "c": "She questions that idea.",
+     "d": "She does not say this."
+    },
+    "evidence": [
+     "Let me push back a little on the résumé point."
+    ],
+    "subskill": "attitude"
+   },
+   {
+    "id": "q3",
+    "prompt": "What does the counselor suggest the student do next?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Accept the consulting offer immediately"
+     },
+     {
+      "id": "b",
+      "text": "Ask both organizations questions before deciding"
+     },
+     {
+      "id": "c",
+      "text": "Turn down both offers"
+     },
+     {
+      "id": "d",
+      "text": "Apply for more internships"
+     }
+    ],
+    "answer": "b",
+    "explanation": "She suggests asking the startup about pay and the firm for more time.",
+    "option_notes": {
+     "a": "She advises keeping both offers open.",
+     "c": "She warns against losing either offer.",
+     "d": "More applications are not mentioned."
+    },
+    "evidence": [
+     "Ask the startup whether there's any flexibility on pay, and ask the consulting firm for a few more days to decide."
+    ],
+    "subskill": "next_steps"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-an-u",
+  "task": "announcement",
+  "title": "Journal cancellations",
+  "topic": "University library",
+  "level": "C1",
+  "subskills": [
+   "purpose",
+   "required_action",
+   "exceptions"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Listen to an announcement from a university library director.",
+   "lines": [
+    {
+     "speaker": "Director",
+     "voice": "male",
+     "text": "I'd like to inform you about upcoming changes to our journal subscriptions. Because of rising costs, the library will cancel its subscriptions to about two hundred journals at the end of this year."
+    },
+    {
+     "speaker": "Director",
+     "voice": "male",
+     "text": "The list was based on usage data from the past three years; most of the affected journals were accessed fewer than ten times a year. Faculty who believe a journal on the list is essential for teaching or research may submit an appeal through the library website before November thirtieth."
+    },
+    {
+     "speaker": "Director",
+     "voice": "male",
+     "text": "Please note that articles from cancelled journals will still be available through interlibrary loan, typically within two business days. Back issues that the library has already paid for will remain accessible permanently."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the main purpose of the announcement?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To inform faculty about journal subscriptions that will be cancelled"
+     },
+     {
+      "id": "b",
+      "text": "To announce new journals the library will buy"
+     },
+     {
+      "id": "c",
+      "text": "To explain how to use interlibrary loan"
+     },
+     {
+      "id": "d",
+      "text": "To ask faculty to donate journals"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The library is cancelling about two hundred subscriptions and explains what that means.",
+    "option_notes": {
+     "b": "No new journals are announced.",
+     "c": "Interlibrary loan is mentioned as an alternative.",
+     "d": "Donations are not requested."
+    },
+    "evidence": [
+     "the library will cancel its subscriptions to about two hundred journals"
+    ],
+    "subskill": "purpose"
+   },
+   {
+    "id": "q2",
+    "prompt": "What can faculty do if they need a journal on the list?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Pay for the subscription themselves"
+     },
+     {
+      "id": "b",
+      "text": "Submit an appeal before a deadline"
+     },
+     {
+      "id": "c",
+      "text": "Request a refund"
+     },
+     {
+      "id": "d",
+      "text": "Contact the publisher directly"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Faculty may appeal through the library website before November thirtieth.",
+    "option_notes": {
+     "a": "Personal payment is not mentioned.",
+     "c": "Refunds are not mentioned.",
+     "d": "Contacting publishers is not mentioned."
+    },
+    "evidence": [
+     "may submit an appeal through the library website"
+    ],
+    "subskill": "required_action"
+   },
+   {
+    "id": "q3",
+    "prompt": "What will remain permanently accessible?",
+    "options": [
+     {
+      "id": "a",
+      "text": "All journals on the list"
+     },
+     {
+      "id": "b",
+      "text": "Back issues the library has already paid for"
+     },
+     {
+      "id": "c",
+      "text": "Journals used fewer than ten times a year"
+     },
+     {
+      "id": "d",
+      "text": "New issues through interlibrary loan"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Back issues the library already paid for remain accessible permanently.",
+    "option_notes": {
+     "a": "The listed journals will be cancelled.",
+     "c": "Those are the journals being cancelled.",
+     "d": "Interlibrary loan provides articles on request, not permanent access."
+    },
+    "evidence": [
+     "Back issues that the library has already paid for will remain accessible permanently."
+    ],
+    "subskill": "exceptions"
+   }
+  ]
+ },
+ {
+  "id": "mc-ls-at-u",
+  "task": "academic_talk",
+  "title": "The strength of weak ties",
+  "topic": "Sociology",
+  "level": "C1",
+  "subskills": [
+   "gist",
+   "detail",
+   "supporting_examples",
+   "implied_meaning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Listen to part of a lecture in a sociology class.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "In 1973, the sociologist Mark Granovetter published a paper with a deliberately surprising title: The Strength of Weak Ties."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "Granovetter asked people who had recently changed jobs how they had heard about their new position. You might expect that most heard from close friends or family. In fact, a majority had learned about the job from acquaintances, people they saw only occasionally."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "His explanation was about information. Your close friends tend to know the same people and hear the same news that you do, so they rarely tell you something new. Acquaintances, by contrast, move in different circles, so they act as bridges to information you wouldn't otherwise encounter."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "Recently, researchers tested this idea on a huge scale, using data from a professional networking site with millions of users. They found that moderately weak ties were the most helpful for finding jobs. Extremely weak ties, people you barely know, were less useful, presumably because they had little reason to help."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "So the lesson isn't simply that weaker is better. It's that the most valuable connections combine some trust with access to unfamiliar information."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the lecture mainly about?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Research on how different kinds of social ties help people find jobs"
+     },
+     {
+      "id": "b",
+      "text": "The history of professional networking sites"
+     },
+     {
+      "id": "c",
+      "text": "Why close friends are more reliable than acquaintances"
+     },
+     {
+      "id": "d",
+      "text": "How to write a surprising title"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The lecture presents Granovetter's finding, his explanation, and a recent large-scale test.",
+    "option_notes": {
+     "b": "The networking site is a data source.",
+     "c": "The lecture argues that acquaintances are often more useful.",
+     "d": "The title is a minor detail."
+    },
+    "evidence": [
+     "The Strength of Weak Ties"
+    ],
+    "subskill": "gist"
+   },
+   {
+    "id": "q2",
+    "prompt": "What did Granovetter find about people who had recently changed jobs?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Most heard about the job from close friends."
+     },
+     {
+      "id": "b",
+      "text": "Most heard about the job from acquaintances."
+     },
+     {
+      "id": "c",
+      "text": "Most found the job through newspaper advertisements."
+     },
+     {
+      "id": "d",
+      "text": "Most were recommended by their families."
+     }
+    ],
+    "answer": "b",
+    "explanation": "A majority learned about the job from acquaintances.",
+    "option_notes": {
+     "a": "This is what you might expect, but it was not the finding.",
+     "c": "Advertisements are not mentioned.",
+     "d": "Family is part of the expectation that was not confirmed."
+    },
+    "evidence": [
+     "a majority had learned about the job from acquaintances"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "Why does the professor say acquaintances act as bridges?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To explain how they connect people to new information"
+     },
+     {
+      "id": "b",
+      "text": "To describe where acquaintances usually live"
+     },
+     {
+      "id": "c",
+      "text": "To suggest that acquaintances are unreliable"
+     },
+     {
+      "id": "d",
+      "text": "To show that bridges are a common image in sociology"
+     }
+    ],
+    "answer": "a",
+    "explanation": "Acquaintances link you to circles and information you would not otherwise reach.",
+    "option_notes": {
+     "b": "The image is not about location.",
+     "c": "The image is positive.",
+     "d": "The comparison explains the finding. It is not about sociology's language."
+    },
+    "evidence": [
+     "they act as bridges to information you wouldn't otherwise encounter"
+    ],
+    "subskill": "supporting_examples"
+   },
+   {
+    "id": "q4",
+    "prompt": "What did the recent large-scale study find?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Extremely weak ties were the most helpful."
+     },
+     {
+      "id": "b",
+      "text": "Moderately weak ties were the most helpful."
+     },
+     {
+      "id": "c",
+      "text": "Strong ties were the most helpful."
+     },
+     {
+      "id": "d",
+      "text": "Ties made no difference."
+     }
+    ],
+    "answer": "b",
+    "explanation": "Moderately weak ties helped most, and extremely weak ties less so.",
+    "option_notes": {
+     "a": "Extremely weak ties were less useful.",
+     "c": "Strong ties were not the most helpful.",
+     "d": "Ties clearly made a difference."
+    },
+    "evidence": [
+     "moderately weak ties were the most helpful for finding jobs"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q5",
+    "prompt": "What does the professor imply about Granovetter's original idea?",
+    "options": [
+     {
+      "id": "a",
+      "text": "It was completely wrong."
+     },
+     {
+      "id": "b",
+      "text": "It is basically supported but needs refinement."
+     },
+     {
+      "id": "c",
+      "text": "It applies only to networking sites."
+     },
+     {
+      "id": "d",
+      "text": "It cannot be tested with modern data."
+     }
+    ],
+    "answer": "b",
+    "explanation": "The recent study supports weak ties but shows that the weakest ties help less.",
+    "option_notes": {
+     "a": "The new study largely supports it.",
+     "c": "The original study was not about networking sites.",
+     "d": "It was tested with modern data."
+    },
+    "evidence": [
+     "So the lesson isn't simply that weaker is better."
+    ],
+    "subskill": "implied_meaning"
+   }
+  ]
+ }
+]

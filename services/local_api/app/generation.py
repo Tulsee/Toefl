@@ -28,20 +28,22 @@ OPENINGS = (
 )
 
 
-def sentence_drill(conn: sqlite3.Connection, count: int = 5) -> list[list[str | int]]:
+def sentence_drill(conn: sqlite3.Connection, count: int = 5,
+                   rng: random.Random | None = None) -> list[list[str | int]]:
+    rng = rng or random.Random()
     existing = {
         row["id"] for row in conn.execute("SELECT id FROM task_group WHERE pack_id=?", (content.LOCAL_DRAFT_PACK,))
     }
     # Different polite openings for the same subject and question share a family.
     families = list(itertools.product(PLACES, QUESTIONS))
-    random.shuffle(families)
+    rng.shuffle(families)
     groups: list[list[str | int]] = []
     for subject, (context, connector, predicate) in families:
         identity = f"sentence-v1:{subject}:{connector}:{predicate}"
         group_id = "local-sentence-" + hashlib.sha256(identity.encode()).hexdigest()[:16]
         if group_id in existing:
             continue
-        opening, verb = random.choice(OPENINGS)
+        opening, verb = rng.choice(OPENINGS)
         words = [opening, verb, connector, subject, predicate]
         chunks = [{"id": f"c{i}", "text": text} for i, text in enumerate(words, start=1)]
         group = content.GroupAdapter.validate_python({

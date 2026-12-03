@@ -29,6 +29,17 @@ A short academic text, about the length of a textbook section, with questions on
 - **Extreme wording:** *always, never, proves, only*. Academic writing is usually more careful.
 - **Reversed relationships:** the text says A causes B, and the option says B causes A.
 
+## Skills this task tests
+
+Practice results and your mistake list use these skill names.
+
+- **Main idea.** State the point of the whole passage in one sentence. Options that fit only one paragraph are traps.
+- **Detail.** Locate the sentence that answers the question, then check that every part of the option matches it.
+- **Inference.** Choose what must be true based on the passage, not what might be true or what you know from elsewhere.
+- **Reference.** Find what a pronoun or phrase (*this*, *the last of these*, *such an impact*) points back to, usually in the previous sentence.
+- **Vocabulary in context.** Replace the word with each option and keep the one that keeps the sentence's meaning.
+- **Rhetorical purpose.** Ask why the author mentions an example, a study or a comparison. It usually supports the point just before it.
+
 ## Practice plan
 
 In Practice mode, after each question, find the highlighted evidence and say in your own words why it proves the answer. In Test mode, aim for 70–80 seconds per question, including reading time.

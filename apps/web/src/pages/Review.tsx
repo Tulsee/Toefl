@@ -10,7 +10,7 @@ import { SECTION, TASK_NAMES } from "../lib/sections";
 import type { PartReview, ReviewData } from "../lib/types";
 import { ReviewGroup } from "../review/ReviewGroup";
 
-const KIND_LABEL = { drill: "Practice", section: "Section test", diagnostic: "Diagnostic", mock: "Mock test" } as const;
+const KIND_LABEL = { drill: "Practice", section: "Section test", diagnostic: "Diagnostic", mock: "Reviewed benchmark", practice_mock: "Full practice mock" } as const;
 
 export function Review() {
   const { sid = "" } = useParams();
@@ -39,6 +39,7 @@ export function Review() {
           {session.status !== "submitted" && <Pill tone="amber">In progress</Pill>}
         </div>
         <h1 className="mt-2 text-[28px] leading-tight font-bold tracking-tight text-slate-900">{session.title}</h1>
+        {session.kind === "practice_mock" && <p className="mt-2 text-sm text-slate-600">Use these results for practice and review. Benchmark progress is tracked from other forms.</p>}
       </div>
 
       <div className="grid gap-4 lg:grid-cols-3">

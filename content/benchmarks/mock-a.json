@@ -1,0 +1,155 @@
+{
+  "id": "mock-a",
+  "kind": "mock",
+  "version": "0.1.0",
+  "title": "Mock test A",
+  "description": "A full-length simulation of the 2026 test in the real section order. Reading and Listening are two-stage adaptive; Writing and Speaking use the full task mix. Answers unlock when you finish.",
+  "profile": "2026-01-21",
+  "estimated_minutes": 80,
+  "simulator_notes": [
+    "Each adaptive path has 35 to 39 scored interactions per section, within the published section maxima.",
+    "Part time limits are the sum of the profile's per-item allowances plus recorded audio length, rounded up to 30 seconds.",
+    "Routing threshold comes from the exam profile (simulator choice). Build a Sentence uses 6 minutes for 10 items."
+  ],
+  "parts": [
+    {
+      "section": "reading",
+      "label": "Reading · Module 1",
+      "module": "routing",
+      "time_limit_s": 900,
+      "groups": [
+        "ma-rd-cw-r",
+        "ma-rd-dl-r1",
+        "ma-rd-dl-r2",
+        "ma-rd-ac-r"
+      ]
+    },
+    {
+      "section": "reading",
+      "label": "Reading · Module 2",
+      "module": "stage2",
+      "time_limit_s": {
+        "lower": 750,
+        "upper": 750
+      },
+      "candidates": {
+        "lower": [
+          "ma-rd-cw-l",
+          "ma-rd-dl-l",
+          "ma-rd-ac-l"
+        ],
+        "upper": [
+          "ma-rd-cw-u",
+          "ma-rd-dl-u",
+          "ma-rd-ac-u"
+        ]
+      }
+    },
+    {
+      "section": "listening",
+      "label": "Listening · Module 1",
+      "module": "routing",
+      "time_limit_s": 690,
+      "groups": [
+        "ma-ls-cr-r1",
+        "ma-ls-cr-r2",
+        "ma-ls-cr-r3",
+        "ma-ls-cr-r4",
+        "ma-ls-cr-r5",
+        "ma-ls-cr-r6",
+        "ma-ls-cr-r7",
+        "ma-ls-cr-r8",
+        "ma-ls-cv-r",
+        "ma-ls-an-r",
+        "ma-ls-at-r"
+      ]
+    },
+    {
+      "section": "listening",
+      "label": "Listening · Module 2",
+      "module": "stage2",
+      "time_limit_s": {
+        "lower": 630,
+        "upper": 720
+      },
+      "candidates": {
+        "lower": [
+          "ma-ls-cr-l1",
+          "ma-ls-cr-l2",
+          "ma-ls-cr-l3",
+          "ma-ls-cr-l4",
+          "ma-ls-cr-l5",
+          "ma-ls-cr-l6",
+          "ma-ls-cv-l",
+          "ma-ls-an-l",
+          "ma-ls-at-l"
+        ],
+        "upper": [
+          "ma-ls-cr-u1",
+          "ma-ls-cr-u2",
+          "ma-ls-cr-u3",
+          "ma-ls-cr-u4",
+          "ma-ls-cr-u5",
+          "ma-ls-cr-u6",
+          "ma-ls-cv-u",
+          "ma-ls-an-u",
+          "ma-ls-at-u"
+        ]
+      }
+    },
+    {
+      "section": "writing",
+      "label": "Writing · Build a Sentence",
+      "module": "linear",
+      "time_limit_s": 360,
+      "groups": [
+        "ma-wr-bs-01",
+        "ma-wr-bs-02",
+        "ma-wr-bs-03",
+        "ma-wr-bs-04",
+        "ma-wr-bs-05",
+        "ma-wr-bs-06",
+        "ma-wr-bs-07",
+        "ma-wr-bs-08",
+        "ma-wr-bs-09",
+        "ma-wr-bs-10"
+      ]
+    },
+    {
+      "section": "writing",
+      "label": "Writing · Write an Email",
+      "module": "linear",
+      "time_limit_s": 420,
+      "groups": [
+        "ma-wr-em"
+      ]
+    },
+    {
+      "section": "writing",
+      "label": "Writing · Academic Discussion",
+      "module": "linear",
+      "time_limit_s": 600,
+      "groups": [
+        "ma-wr-ad"
+      ]
+    },
+    {
+      "section": "speaking",
+      "label": "Speaking · Listen and Repeat",
+      "module": "linear",
+      "time_limit_s": 150,
+      "groups": [
+        "ma-sp-lr"
+      ]
+    },
+    {
+      "section": "speaking",
+      "label": "Speaking · Take an Interview",
+      "module": "linear",
+      "time_limit_s": 240,
+      "groups": [
+        "ma-sp-iv"
+      ]
+    }
+  ]
+}

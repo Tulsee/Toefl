@@ -15,6 +15,7 @@ import random
 import re
 import sqlite3
 from dataclasses import dataclass, field
+from datetime import date
 from functools import lru_cache
 from itertools import groupby
 from pathlib import Path
@@ -65,6 +66,17 @@ class Sample(BaseModel):
     item_id: str | None = None
 
 
+class ReviewRecord(BaseModel):
+    """One editorial decision. A group is 'reviewed' only with an approval for its current revision."""
+
+    reviewer: Annotated[str, Field(min_length=1, pattern=r"\S")]
+    date: date
+    revision: int = Field(ge=1)
+    decision: Literal["approved", "changes_requested", "rejected"]
+    attempted_before_key: bool = False
+    notes: str = ""
+
+
 class GroupBase(BaseModel):
     id: str = Field(pattern=r"^[a-z0-9][a-z0-9-]*$")
     revision: int = Field(default=1, ge=1)
@@ -74,6 +86,10 @@ class GroupBase(BaseModel):
     subskills: list[str] = []
     review_state: ReviewState = "checked"
     provenance: Provenance
+    # Stimulus family: groups that share a source text, scenario or near-identical script.
+    # A benchmark form may not share a family with another form or with the practice pool.
+    family: str | None = Field(default=None, pattern=r"^[a-z0-9][a-z0-9-]*$")
+    reviews: list[ReviewRecord] = []
 
 
 class CompleteWordsStimulus(BaseModel):
@@ -296,6 +312,50 @@ def word_count(text: str) -> int:
     return len(re.findall(r"[A-Za-z0-9'’-]+", text))
 
 
+def stimulus_signature(group: Any) -> str:
+    """Lower-case word stream of everything a test taker reads or hears before the questions."""
+    if isinstance(group, CompleteWordsGroup):
+        text = cloze_plain_text(group.stimulus.text)
+    elif isinstance(group, (RepeatGroup, InterviewGroup)):
+        text = " ".join(item.text for item in group.items)
+    elif isinstance(group, BuildSentenceGroup):
+        text = group.stimulus.context + " " + " ".join(
+            " ".join(chunk.text for chunk in item.chunks) for item in group.items)
+    elif isinstance(group, EmailGroup):
+        text = group.stimulus.scenario + " " + " ".join(group.stimulus.requirements)
+    elif isinstance(group, DiscussionGroup):
+        text = " ".join([group.stimulus.professor.text, *(post.text for post in group.stimulus.posts)])
+    else:
+        text = source_text(group) or ""
+    return " ".join(re.findall(r"[a-z0-9]+", text.casefold()))
+
+
+def _shingles(signature: str, size: int = 3) -> set[str]:
+    words = signature.split()
+    if len(words) < size:
+        return {signature} if signature else set()
+    return {" ".join(words[i:i + size]) for i in range(len(words) - size + 1)}
+
+
+def similarity(a: str, b: str) -> float:
+    """Jaccard overlap of word trigrams: 1.0 for identical stimuli, near 0 for unrelated ones."""
+    sa, sb = _shingles(a), _shingles(b)
+    return len(sa & sb) / len(sa | sb) if sa and sb else 0.0
+
+
+NEAR_DUPLICATE = 0.35
+
+
+def review_errors(group: Any) -> list[str]:
+    errors = [f"review by {r.reviewer} refers to future revision {r.revision}"
+              for r in group.reviews if r.revision > group.revision]
+    if group.review_state == "reviewed" and not any(
+        r.decision == "approved" and r.revision == group.revision and r.attempted_before_key for r in group.reviews
+    ):
+        errors.append("reviewed groups need a current approval that confirms the reviewer attempted the questions before seeing the key")
+    return errors
+
+
 def _seeded(key: str) -> random.Random:
     return random.Random(int(hashlib.sha256(key.encode("utf-8")).hexdigest()[:12], 16))
 
@@ -303,9 +363,14 @@ def _seeded(key: str) -> random.Random:
 # --------------------------------------------------------------------------- validation
 def check_group(group: Any) -> list[str]:
     """Editorial checks beyond the schema. Returns human-readable problems."""
-    errors: list[str] = []
+    errors: list[str] = review_errors(group)
     ids = item_ids(group)
     reviewed = group.review_state == "reviewed"
+    vocabulary = load_profile()["tasks"][group.task].get("subskills")
+    if vocabulary is not None:
+        unknown = sorted(group_skills(group) - set(vocabulary))
+        if unknown:
+            errors.append(f"unknown subskill(s) for {group.task}: {', '.join(unknown)}")
     if len(ids) != len(set(ids)):
         errors.append("item ids must be unique")
 
@@ -574,17 +639,17 @@ def mock_content_errors(form: dict[str, Any], groups: dict[str, tuple[Any, str]]
             names.append(gid)
         elif isinstance(group, (RepeatGroup, InterviewGroup)):
             names.extend(f"{gid}__{item.id}" for item in group.items)
-        if any(audio_ref(pack_id, name) is None for name in names):
+        if any(audio_ref(pack_id, name, group) is None for name in names):
             errors.append(f"mock group {gid} needs local audio for every prompt")
     return errors
 
 
-def live_mock_errors(conn: sqlite3.Connection, form: dict[str, Any]) -> list[str]:
+def live_mock_errors(conn: sqlite3.Connection, form: dict[str, Any], *, reviewed_only: bool = True) -> list[str]:
     ids = form_group_ids(form)
     groups = {
         row["id"]: get_group(conn, row["id"], row["revision"])
-        for row in conn.execute("SELECT id, revision FROM task_group WHERE active=1 AND review_state='reviewed'")
-        if row["id"] in ids
+        for row in conn.execute("SELECT id, revision, review_state FROM task_group WHERE active=1")
+        if row["id"] in ids and (not reviewed_only or row["review_state"] == "reviewed")
     }
     return mock_content_errors(form, groups)
 
@@ -595,7 +660,6 @@ def validate_everything() -> list[str]:
     owner: dict[str, str] = {}
     tasks: dict[str, str] = {}
     groups: dict[str, tuple[Any, str]] = {}
-    review_states: dict[str, str] = {}
     for pack in load_all_packs():
         errors.extend(f"[{pack.pack_id}] {e}" for e in pack.errors)
         for group in pack.groups:
@@ -603,7 +667,6 @@ def validate_everything() -> list[str]:
                 errors.append(f"group {group.id} appears in {owner[group.id]} and {pack.pack_id}")
             owner[group.id] = pack.pack_id
             tasks[group.id] = group.task
-            review_states[group.id] = group.review_state
             groups[group.id] = (group, pack.pack_id)
     reserved_by: dict[str, str] = {}
     for form in load_forms():
@@ -623,11 +686,37 @@ def validate_everything() -> list[str]:
                 elif TASK_SECTION[tasks[gid]] != part.get("section"):
                     errors.append(f"[form {fid}] {gid} is not a {part.get('section')} task")
         for gid in form_group_ids(form):
-            if form.get("kind", "mock") == "mock" and gid in owner and review_states[gid] != "reviewed":
-                errors.append(f"[form {fid}] mock group {gid} needs editorial review")
             if gid in reserved_by and reserved_by[gid] != fid:
                 errors.append(f"group {gid} is reserved by both {reserved_by[gid]} and {fid}")
             reserved_by[gid] = fid
+    errors.extend(family_errors(groups, reserved_by))
+    # Editorial review is a release gate, not a structural error: see inventory.gate_errors().
+    return errors
+
+
+def family_errors(groups: dict[str, tuple[Any, str]], reserved_by: dict[str, str]) -> list[str]:
+    """Benchmark groups may not share a stimulus family or near-duplicate text with other owners.
+
+    The owner of a group is the form that reserves it, or "practice". Practice groups may share
+    families with each other. Editorial review still owns the final call on topic overlap.
+    """
+    errors: list[str] = []
+    owners: dict[str, set[str]] = {}
+    for gid, (group, _) in groups.items():
+        owners.setdefault(group.family or gid, set()).add(reserved_by.get(gid, "practice"))
+    for family, found in sorted(owners.items()):
+        if len(found) > 1 and found - {"practice"}:
+            errors.append(f"stimulus family {family} is shared by {', '.join(sorted(found))}")
+    shingles = {gid: _shingles(stimulus_signature(group)) for gid, (group, _) in groups.items()}
+    ids = sorted(groups)
+    for i, gid in enumerate(ids):
+        for other in ids[i + 1:]:
+            mine, theirs = reserved_by.get(gid, "practice"), reserved_by.get(other, "practice")
+            if mine == theirs or groups[gid][0].task != groups[other][0].task:
+                continue
+            a, b = shingles[gid], shingles[other]
+            if a and b and len(a & b) / len(a | b) >= NEAR_DUPLICATE:
+                errors.append(f"{gid} ({mine}) is a near-duplicate of {other} ({theirs})")
     return errors
 
 
@@ -650,15 +739,25 @@ def sync_content(conn: sqlite3.Connection) -> dict[str, Any]:
             revised_groups = []
             if not pack.errors:
                 for group in pack.groups:
-                    data = json.dumps(group.model_dump(mode="json"), ensure_ascii=False, sort_keys=True)
+                    current = group.model_dump(mode="json")
+                    data = json.dumps(current, ensure_ascii=False, sort_keys=True)
                     data_hash = hashlib.sha256(data.encode("utf-8")).hexdigest()
                     rows = conn.execute(
-                        "SELECT revision, pack_id, data_hash FROM task_group WHERE id=?", (group.id,)
+                        "SELECT revision, pack_id, data_hash, data FROM task_group WHERE id=?", (group.id,)
                     ).fetchall()
                     if any(row["pack_id"] != pack.pack_id for row in rows):
                         pack.errors.append(f"{group.id}: group id belongs to another pack")
-                    elif any(row["revision"] == group.revision and row["data_hash"] != data_hash for row in rows):
-                        pack.errors.append(f"{group.id}: content changed without a revision bump")
+                    else:
+                        previous = next((row for row in rows if row["revision"] == group.revision), None)
+                        if previous and previous["data_hash"] != data_hash:
+                            # Older databases omit fields added with defaults. Compare their
+                            # meaning under the current schema before treating a change as an edit.
+                            try:
+                                unchanged = GroupAdapter.validate_json(previous["data"]).model_dump(mode="json") == current
+                            except ValidationError:
+                                unchanged = False
+                            if not unchanged:
+                                pack.errors.append(f"{group.id}: content changed without a revision bump")
                     revised_groups.append((group, data, data_hash))
             if pack.errors:
                 skipped.append({"id": pack.pack_id, "errors": pack.errors[:25]})
@@ -680,7 +779,8 @@ def sync_content(conn: sqlite3.Connection) -> dict[str, Any]:
                     """INSERT INTO task_group(id, revision, pack_id, task, section, level, topic, reserved,
                          active, review_state, data, data_hash)
                        VALUES (?,?,?,?,?,?,?,?,1,?,?,?)
-                       ON CONFLICT(id, revision) DO UPDATE SET reserved=excluded.reserved, active=1""",
+                       ON CONFLICT(id, revision) DO UPDATE SET reserved=excluded.reserved, active=1,
+                         data=excluded.data, data_hash=excluded.data_hash""",
                     (group.id, group.revision, pack.pack_id, group.task, TASK_SECTION[group.task],
                      group.level, group.topic, int(group.id in reserved), group.review_state, data, data_hash),
                 )
@@ -712,6 +812,26 @@ def load_rubric(rubric_id: str) -> dict[str, Any]:
 
 
 # --------------------------------------------------------------------------- audio
+AUDIO_ENGINE = "windows-sapi-1"
+AUDIO_GAPS = {"conversation": 500, "announcement": 600, "academic_talk": 700, "choose_response": 0}
+
+
+def audio_clips(group: Any):
+    if isinstance(group, ListeningGroup):
+        yield group.id, [(line.voice, line.text) for line in group.stimulus.lines], AUDIO_GAPS[group.task]
+    elif isinstance(group, (RepeatGroup, InterviewGroup)):
+        for item in group.items:
+            yield f"{group.id}__{item.id}", [(group.stimulus.voice, item.text)], 0
+
+
+def clip_source_hash(lines: list[tuple[str, str]], gap: int) -> str:
+    return hashlib.sha256(json.dumps([AUDIO_ENGINE, lines, gap]).encode()).hexdigest()
+
+
+def revision_audio_name(group: Any, name: str) -> str:
+    return f"{name}--r{group.revision}"
+
+
 def _audio_dir(pack_id: str) -> Path:
     return config.CONTENT_DIR / "packs" / pack_id / "audio"
 
@@ -726,8 +846,25 @@ def _timing(pack_id: str, name: str) -> dict[str, Any] | None:
         return None
 
 
-def audio_ref(pack_id: str, name: str) -> dict[str, Any] | None:
-    if not (_audio_dir(pack_id) / f"{name}.wav").exists():
+def available_audio_name(pack_id: str, name: str, group: Any) -> str | None:
+    folder = _audio_dir(pack_id)
+    versioned = revision_audio_name(group, name)
+    source_hash = next((clip_source_hash(lines, gap) for clip, lines, gap in audio_clips(group) if clip == name), None)
+    for candidate in (versioned, name):
+        if not (folder / f"{candidate}.wav").is_file():
+            continue
+        recorded_hash = (_timing(pack_id, candidate) or {}).get("source_hash")
+        if recorded_hash is None:
+            if candidate == versioned or group.revision == 1:
+                return candidate
+        elif recorded_hash == source_hash:
+            return candidate
+    return None
+
+
+def audio_ref(pack_id: str, name: str, group: Any) -> dict[str, Any] | None:
+    name = available_audio_name(pack_id, name, group)
+    if name is None:
         return None
     ref: dict[str, Any] = {"url": f"/api/media/{pack_id}/{name}.wav"}
     timing = _timing(pack_id, name)
@@ -737,9 +874,9 @@ def audio_ref(pack_id: str, name: str) -> dict[str, Any] | None:
 
 
 def audio_seconds(group: Any, pack_id: str) -> float:
-    timing = _timing(pack_id, group.id)
-    if timing and timing.get("duration_ms"):
-        return timing["duration_ms"] / 1000
+    audio = audio_ref(pack_id, group.id, group)
+    if audio and audio.get("duration_ms"):
+        return audio["duration_ms"] / 1000
     words = sum(word_count(line.text) for line in group.stimulus.lines)
     return words / 2.5 + 0.6 * len(group.stimulus.lines)
 
@@ -800,7 +937,7 @@ def public_view(group: Any, pack_id: str) -> dict[str, Any]:
         view["stimulus"] = group.stimulus.model_dump()
         view["items"] = [_public_choice(i) for i in group.items]
     elif isinstance(group, ListeningGroup):
-        audio = audio_ref(pack_id, group.id)
+        audio = audio_ref(pack_id, group.id, group)
         speakers: list[dict[str, str]] = []
         for line in group.stimulus.lines:
             if line.speaker not in [s["name"] for s in speakers]:
@@ -826,7 +963,7 @@ def public_view(group: Any, pack_id: str) -> dict[str, Any]:
         view["stimulus"] = group.stimulus.model_dump()
         items = []
         for item in group.items:
-            audio = audio_ref(pack_id, f"{group.id}__{item.id}")
+            audio = audio_ref(pack_id, f"{group.id}__{item.id}", group)
             entry: dict[str, Any] = {
                 "id": item.id,
                 "kind": "speech",
@@ -855,11 +992,12 @@ def review_view(group: Any, pack_id: str) -> dict[str, Any]:
         for item, public in zip(view["items"], group.items):
             item["display_chunks"] = _shuffled_chunks(group.id, public)
     if isinstance(group, ListeningGroup):
-        view["audio"] = audio_ref(pack_id, group.id)
-        timing = _timing(pack_id, group.id)
+        view["audio"] = audio_ref(pack_id, group.id, group)
+        name = available_audio_name(pack_id, group.id, group)
+        timing = _timing(pack_id, name) if name is not None else None
         view["timing"] = timing.get("segments") if timing else None
     if isinstance(group, (RepeatGroup, InterviewGroup)):
-        view["item_audio"] = {i.id: audio_ref(pack_id, f"{group.id}__{i.id}") for i in group.items}
+        view["item_audio"] = {i.id: audio_ref(pack_id, f"{group.id}__{i.id}", group) for i in group.items}
     if group.task in RUBRIC_FOR:
         view["rubric"] = load_rubric(RUBRIC_FOR[group.task])
     return view

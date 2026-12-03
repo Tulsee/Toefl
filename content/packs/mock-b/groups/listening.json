@@ -1,0 +1,2716 @@
+[
+ {
+  "id": "mb-ls-cr-r1",
+  "task": "choose_response",
+  "title": "A term from the lecture",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "intent"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student talks to a classmate.",
+   "lines": [
+    {
+     "speaker": "Classmate",
+     "voice": "female",
+     "text": "Did you understand what the professor meant by opportunity cost?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Sort of. I think it's what you give up when you choose something else."
+     },
+     {
+      "id": "b",
+      "text": "Yes, the opportunity was very costly."
+     },
+     {
+      "id": "c",
+      "text": "The professor meant to come earlier."
+     },
+     {
+      "id": "d",
+      "text": "I don't have any opportunities this week."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The classmate asks about a term. The best reply attempts an explanation.",
+    "option_notes": {
+     "b": "Splits the term into separate everyday words.",
+     "c": "Uses 'meant' with a different meaning.",
+     "d": "Repeats 'opportunity' without answering."
+    },
+    "evidence": [
+     "Did you understand what the professor meant"
+    ],
+    "subskill": "intent"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-cr-r2",
+  "task": "choose_response",
+  "title": "Cards only",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "conversational_function"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student is paying at the campus café.",
+   "lines": [
+    {
+     "speaker": "Cashier",
+     "voice": "male",
+     "text": "We're only taking cards today. Our cash register is broken."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "No problem. Here's my debit card."
+     },
+     {
+      "id": "b",
+      "text": "I'll take two coffees, please."
+     },
+     {
+      "id": "c",
+      "text": "Can you fix my card?"
+     },
+     {
+      "id": "d",
+      "text": "Then I'll pay in cash."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The cashier explains a payment limit, so offering a card is the right response.",
+    "option_notes": {
+     "b": "Ignores the information about payment.",
+     "c": "The register is broken, not the card.",
+     "d": "Cash cannot be accepted today."
+    },
+    "evidence": [
+     "We're only taking cards today."
+    ],
+    "subskill": "conversational_function"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-cr-r3",
+  "task": "choose_response",
+  "title": "Looking tired",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "intent"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Two students talk in the hallway.",
+   "lines": [
+    {
+     "speaker": "Student",
+     "voice": "male",
+     "text": "You look exhausted. Did you stay up late?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Yeah, I was finishing my essay until two."
+     },
+     {
+      "id": "b",
+      "text": "No, I stayed up on the third floor."
+     },
+     {
+      "id": "c",
+      "text": "I'll look at the exhibition later."
+     },
+     {
+      "id": "d",
+      "text": "Thanks, I bought it yesterday."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The question asks about going to bed late. The reply confirms it and gives a reason.",
+    "option_notes": {
+     "b": "Treats 'stay up' as a place.",
+     "c": "Repeats 'look' with a different meaning.",
+     "d": "Responds as if receiving a compliment."
+    },
+    "evidence": [
+     "Did you stay up late?"
+    ],
+    "subskill": "intent"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-cr-r4",
+  "task": "choose_response",
+  "title": "Quiet in class",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "register"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A professor speaks to a student.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "I've noticed you've been quiet in our discussions lately. Is everything all right?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Yes, thanks. I've just been a little unsure about the readings."
+     },
+     {
+      "id": "b",
+      "text": "I noticed that too. The room is very quiet."
+     },
+     {
+      "id": "c",
+      "text": "Everything is right in the readings."
+     },
+     {
+      "id": "d",
+      "text": "I'll be louder in the library."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The professor is showing concern. A polite reply explains the reason.",
+    "option_notes": {
+     "b": "Treats the comment as a remark about the room.",
+     "c": "Misuses 'all right' and does not answer.",
+     "d": "Answers with an irrelevant promise."
+    },
+    "evidence": [
+     "Is everything all right?"
+    ],
+    "subskill": "register"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-cr-r5",
+  "task": "choose_response",
+  "title": "Pool form",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "conversational_function"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student talks to a staff member at the gym.",
+   "lines": [
+    {
+     "speaker": "Staff member",
+     "voice": "female",
+     "text": "You'll need to fill out this form before you can use the pool."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Sure. Do you have a pen I could borrow?"
+     },
+     {
+      "id": "b",
+      "text": "I already filled the pool."
+     },
+     {
+      "id": "c",
+      "text": "The form is in the pool?"
+     },
+     {
+      "id": "d",
+      "text": "I can't swim before nine."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The staff member gives an instruction. Agreeing and asking for a pen moves things forward.",
+    "option_notes": {
+     "b": "Confuses filling out a form with filling a pool.",
+     "c": "Misunderstands where the form is.",
+     "d": "Ignores the instruction."
+    },
+    "evidence": [
+     "You'll need to fill out this form"
+    ],
+    "subskill": "conversational_function"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-cr-r6",
+  "task": "choose_response",
+  "title": "Meeting time",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "conversational_function"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Two classmates plan a group meeting.",
+   "lines": [
+    {
+     "speaker": "Classmate",
+     "voice": "male",
+     "text": "How about we meet at the library at three?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Three works for me. Which floor?"
+     },
+     {
+      "id": "b",
+      "text": "I met him at three yesterday."
+     },
+     {
+      "id": "c",
+      "text": "The library has three floors."
+     },
+     {
+      "id": "d",
+      "text": "How about it? I don't know."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The suggestion needs an acceptance or an alternative. The reply accepts and asks for a detail.",
+    "option_notes": {
+     "b": "Talks about a past meeting.",
+     "c": "Repeats 'three' with a different meaning.",
+     "d": "Repeats the suggestion's words without deciding."
+    },
+    "evidence": [
+     "How about we meet at the library at three?"
+    ],
+    "subskill": "conversational_function"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-cr-r7",
+  "task": "choose_response",
+  "title": "Lost keys",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "intent"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student talks to a roommate.",
+   "lines": [
+    {
+     "speaker": "Roommate",
+     "voice": "female",
+     "text": "I can't find my keys anywhere. Have you seen them?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "I think they're on the kitchen table."
+     },
+     {
+      "id": "b",
+      "text": "I can't find anywhere to live."
+     },
+     {
+      "id": "c",
+      "text": "Yes, I've seen that movie."
+     },
+     {
+      "id": "d",
+      "text": "My keys are in my pocket."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The roommate asks for help locating the keys, so a possible location is the best answer.",
+    "option_notes": {
+     "b": "Repeats 'can't find' with another meaning.",
+     "c": "Answers a different question.",
+     "d": "Talks about your own keys instead."
+    },
+    "evidence": [
+     "Have you seen them?"
+    ],
+    "subskill": "intent"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-cr-r8",
+  "task": "choose_response",
+  "title": "Quiz score",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "conversational_function"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A teaching assistant speaks to a student.",
+   "lines": [
+    {
+     "speaker": "Teaching assistant",
+     "voice": "male",
+     "text": "Your quiz score was a bit lower than usual. Do you want to go over it together?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Yes, please. I wasn't sure about the second section."
+     },
+     {
+      "id": "b",
+      "text": "No, my score was lower than usual."
+     },
+     {
+      "id": "c",
+      "text": "I'll go over to your office yesterday."
+     },
+     {
+      "id": "d",
+      "text": "Together we scored the highest."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The assistant is offering help. Accepting and naming the difficult part is appropriate.",
+    "option_notes": {
+     "b": "Repeats the statement and refuses without reason.",
+     "c": "Mixes future and past.",
+     "d": "Misreads 'together'."
+    },
+    "evidence": [
+     "Do you want to go over it together?"
+    ],
+    "subskill": "conversational_function"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-cv-r",
+  "task": "conversation",
+  "title": "A roommate conflict",
+  "topic": "Campus housing",
+  "level": "B2",
+  "subskills": [
+   "problem_solution",
+   "detail",
+   "inferred_meaning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student talks to an employee at the housing office.",
+   "lines": [
+    {
+     "speaker": "Student",
+     "voice": "male",
+     "text": "Hi, I'd like to ask about changing rooms. My roommate and I have very different schedules."
+    },
+    {
+     "speaker": "Employee",
+     "voice": "female",
+     "text": "I see. What seems to be the problem, exactly?"
+    },
+    {
+     "speaker": "Student",
+     "voice": "male",
+     "text": "He works at a restaurant until midnight, and when he comes back, he turns on the lights and makes noise. I have eight o'clock classes, so I'm not getting enough sleep."
+    },
+    {
+     "speaker": "Employee",
+     "voice": "female",
+     "text": "That sounds difficult. Have you talked to your resident advisor? Usually we ask students to try a roommate agreement first, a written plan about things like quiet hours."
+    },
+    {
+     "speaker": "Student",
+     "voice": "male",
+     "text": "I haven't. I didn't know that was an option."
+    },
+    {
+     "speaker": "Employee",
+     "voice": "female",
+     "text": "It often solves the problem. If it doesn't work after two weeks, come back and we'll put you on the list for a room change. There aren't many empty rooms right now, though, so it could take a while."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the student's problem?",
+    "options": [
+     {
+      "id": "a",
+      "text": "His roommate's schedule is affecting his sleep."
+     },
+     {
+      "id": "b",
+      "text": "His room is too expensive."
+     },
+     {
+      "id": "c",
+      "text": "He wants to work at a restaurant."
+     },
+     {
+      "id": "d",
+      "text": "His resident advisor is too strict."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The roommate comes home late and makes noise, and the student has early classes.",
+    "option_notes": {
+     "b": "Cost is not mentioned.",
+     "c": "The roommate works at the restaurant.",
+     "d": "He has not talked to the resident advisor yet."
+    },
+    "evidence": [
+     "I'm not getting enough sleep"
+    ],
+    "subskill": "problem_solution"
+   },
+   {
+    "id": "q2",
+    "prompt": "What does the employee suggest first?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Moving to an empty room immediately"
+     },
+     {
+      "id": "b",
+      "text": "Making a written agreement with the roommate"
+     },
+     {
+      "id": "c",
+      "text": "Changing his class schedule"
+     },
+     {
+      "id": "d",
+      "text": "Talking to the restaurant manager"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Students are usually asked to try a roommate agreement first.",
+    "option_notes": {
+     "a": "A room change comes only if the agreement fails.",
+     "c": "His schedule is not discussed as something to change.",
+     "d": "The restaurant is not involved."
+    },
+    "evidence": [
+     "Usually we ask students to try a roommate agreement first"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "What does the employee imply about a room change?",
+    "options": [
+     {
+      "id": "a",
+      "text": "It is not allowed during the semester."
+     },
+     {
+      "id": "b",
+      "text": "It may not happen quickly."
+     },
+     {
+      "id": "c",
+      "text": "It costs an extra fee."
+     },
+     {
+      "id": "d",
+      "text": "It requires the roommate's permission."
+     }
+    ],
+    "answer": "b",
+    "explanation": "Few rooms are empty, so a change could take a while.",
+    "option_notes": {
+     "a": "She offers to add him to the list.",
+     "c": "No fee is mentioned.",
+     "d": "Permission is not mentioned."
+    },
+    "evidence": [
+     "so it could take a while"
+    ],
+    "subskill": "inferred_meaning"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-an-r",
+  "task": "announcement",
+  "title": "Next week's chemistry lab",
+  "topic": "Academic life",
+  "level": "B2",
+  "subskills": [
+   "purpose",
+   "logistics",
+   "required_action"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Listen to an announcement in a chemistry class.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Before we start, I want to talk about next week's lab. We'll be working with acids, so safety glasses are required for the entire session. If you don't have your own pair, the department will lend you one."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Also, the lab has moved from Room 104 to Room 210 because of a plumbing problem downstairs. Room 210 is in the same building, on the second floor."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Finally, the pre-lab quiz will be online this time. It opens Monday morning and closes one hour before the lab starts. You won't be allowed into the lab if you haven't completed it."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the main purpose of the announcement?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To give students information about the next lab session"
+     },
+     {
+      "id": "b",
+      "text": "To explain how acids react"
+     },
+     {
+      "id": "c",
+      "text": "To announce a new safety course"
+     },
+     {
+      "id": "d",
+      "text": "To report a problem with the online quiz"
+     }
+    ],
+    "answer": "a",
+    "explanation": "Everything in the announcement concerns next week's lab: safety, location and the quiz.",
+    "option_notes": {
+     "b": "Acids are mentioned, but how they react is not explained.",
+     "c": "No safety course is announced.",
+     "d": "The quiz is moving online. No problem is reported."
+    },
+    "evidence": [
+     "I want to talk about next week's lab."
+    ],
+    "subskill": "purpose"
+   },
+   {
+    "id": "q2",
+    "prompt": "Where will next week's lab be held?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Room 104"
+     },
+     {
+      "id": "b",
+      "text": "Room 210"
+     },
+     {
+      "id": "c",
+      "text": "In a different building"
+     },
+     {
+      "id": "d",
+      "text": "Online"
+     }
+    ],
+    "answer": "b",
+    "explanation": "The lab has moved to Room 210 because of a plumbing problem.",
+    "option_notes": {
+     "a": "Room 104 is the old location.",
+     "c": "Room 210 is in the same building.",
+     "d": "Only the quiz is online."
+    },
+    "evidence": [
+     "the lab has moved from Room 104 to Room 210"
+    ],
+    "subskill": "logistics"
+   },
+   {
+    "id": "q3",
+    "prompt": "What must students do before the lab?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Buy safety glasses"
+     },
+     {
+      "id": "b",
+      "text": "Complete an online quiz"
+     },
+     {
+      "id": "c",
+      "text": "Visit Room 104"
+     },
+     {
+      "id": "d",
+      "text": "Email the professor"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Students who have not completed the pre-lab quiz will not be allowed into the lab.",
+    "option_notes": {
+     "a": "The department will lend glasses to students who do not have them.",
+     "c": "Room 104 is no longer used.",
+     "d": "No email is required."
+    },
+    "evidence": [
+     "You won't be allowed into the lab if you haven't completed it."
+    ],
+    "subskill": "required_action"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-at-r",
+  "task": "academic_talk",
+  "title": "The spacing effect",
+  "topic": "Psychology",
+  "level": "B2",
+  "subskills": [
+   "gist",
+   "supporting_examples",
+   "detail",
+   "implied_meaning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Listen to part of a lecture in a psychology class.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "Let's say you have a test in two weeks and five hours to study. Is it better to study for five hours the night before, or one hour on five different days?"
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "Research gives a clear answer. More than a century ago, the German psychologist Hermann Ebbinghaus memorized lists of nonsense syllables and tested himself later. He found that he remembered far more when his practice was spread out over several days. This is called the spacing effect."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "Since then, the spacing effect has been confirmed in hundreds of studies, with everything from vocabulary to medical skills."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "One reason it works seems to be that a little forgetting is actually useful. When you return to material after a break, you have to work harder to recall it, and that effort makes the memory stronger."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "The problem is that cramming feels more effective. When you study the same thing for hours, it seems familiar, and familiarity is easy to confuse with real learning."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the lecture mainly about?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Why spreading study over time improves memory"
+     },
+     {
+      "id": "b",
+      "text": "The life of Hermann Ebbinghaus"
+     },
+     {
+      "id": "c",
+      "text": "How to create nonsense syllables"
+     },
+     {
+      "id": "d",
+      "text": "Why medical students study more than others"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The lecture introduces the spacing effect, its evidence and the reason it works.",
+    "option_notes": {
+     "b": "Ebbinghaus is mentioned only for his experiment.",
+     "c": "Nonsense syllables were his study material.",
+     "d": "Medical skills are one example of what has been studied."
+    },
+    "evidence": [
+     "This is called the spacing effect."
+    ],
+    "subskill": "gist"
+   },
+   {
+    "id": "q2",
+    "prompt": "Why does the professor mention Hermann Ebbinghaus?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To describe an early study that showed the spacing effect"
+     },
+     {
+      "id": "b",
+      "text": "To show that German students study differently"
+     },
+     {
+      "id": "c",
+      "text": "To give an example of cramming"
+     },
+     {
+      "id": "d",
+      "text": "To explain how tests are designed"
+     }
+    ],
+    "answer": "a",
+    "explanation": "His experiments were the first evidence that spaced practice works better.",
+    "option_notes": {
+     "b": "Nationality is not relevant to the point.",
+     "c": "His finding supports spacing, the opposite of cramming.",
+     "d": "Test design is not discussed."
+    },
+    "evidence": [
+     "He found that he remembered far more when his practice was spread out over several days."
+    ],
+    "subskill": "supporting_examples"
+   },
+   {
+    "id": "q3",
+    "prompt": "According to the professor, why is a little forgetting useful?",
+    "options": [
+     {
+      "id": "a",
+      "text": "It means students can study less."
+     },
+     {
+      "id": "b",
+      "text": "Recalling material after a break takes effort, which strengthens memory."
+     },
+     {
+      "id": "c",
+      "text": "It leaves room to learn new information."
+     },
+     {
+      "id": "d",
+      "text": "It reduces stress before a test."
+     }
+    ],
+    "answer": "b",
+    "explanation": "The effort of recalling material after a break makes the memory stronger.",
+    "option_notes": {
+     "a": "The total study time in her example is the same.",
+     "c": "Making room for new information is not mentioned.",
+     "d": "Stress is not discussed."
+    },
+    "evidence": [
+     "that effort makes the memory stronger"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q4",
+    "prompt": "What does the professor imply about cramming?",
+    "options": [
+     {
+      "id": "a",
+      "text": "It is the best method for short tests."
+     },
+     {
+      "id": "b",
+      "text": "Students may wrongly believe it works well."
+     },
+     {
+      "id": "c",
+      "text": "It is rarely used by students."
+     },
+     {
+      "id": "d",
+      "text": "It helps students recall material after a break."
+     }
+    ],
+    "answer": "b",
+    "explanation": "Cramming feels effective because material seems familiar, but familiarity is not real learning.",
+    "option_notes": {
+     "a": "She argues that spacing works better.",
+     "c": "She suggests it is common because it feels effective.",
+     "d": "Recalling after a break is a benefit of spacing."
+    },
+    "evidence": [
+     "familiarity is easy to confuse with real learning"
+    ],
+    "subskill": "implied_meaning"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-cr-l1",
+  "task": "choose_response",
+  "title": "Lunch plans",
+  "topic": "Campus life",
+  "level": "B1",
+  "subskills": [
+   "intent"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student talks to a friend.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "voice": "female",
+     "text": "Do you want to get lunch after class?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Sure. How about the café on Main Street?"
+     },
+     {
+      "id": "b",
+      "text": "I got lunch for my class."
+     },
+     {
+      "id": "c",
+      "text": "Lunch was delicious yesterday."
+     },
+     {
+      "id": "d",
+      "text": "I want to get a new class."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The friend makes an invitation. Accepting and suggesting a place fits.",
+    "option_notes": {
+     "b": "Misunderstands the invitation.",
+     "c": "Talks about yesterday's lunch.",
+     "d": "Repeats 'get' and 'class' without meaning."
+    },
+    "evidence": [
+     "Do you want to get lunch after class?"
+    ],
+    "subskill": "intent"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-cr-l2",
+  "task": "choose_response",
+  "title": "The wrong bus",
+  "topic": "Campus life",
+  "level": "B1",
+  "subskills": [
+   "conversational_function"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student talks to a bus driver.",
+   "lines": [
+    {
+     "speaker": "Driver",
+     "voice": "male",
+     "text": "This bus doesn't go to the airport. You need the number twelve."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Oh, thanks. Where does the twelve stop?"
+     },
+     {
+      "id": "b",
+      "text": "Twelve tickets, please."
+     },
+     {
+      "id": "c",
+      "text": "I don't need to go to the bus."
+     },
+     {
+      "id": "d",
+      "text": "The airport is very big."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The driver gives directions. Thanking them and asking where to catch the right bus fits.",
+    "option_notes": {
+     "b": "Treats 'twelve' as a number of tickets.",
+     "c": "Misunderstands the sentence.",
+     "d": "Says something true but irrelevant."
+    },
+    "evidence": [
+     "You need the number twelve."
+    ],
+    "subskill": "conversational_function"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-cr-l3",
+  "task": "choose_response",
+  "title": "Forgotten calculator",
+  "topic": "Campus life",
+  "level": "B1",
+  "subskills": [
+   "intent"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Two classmates talk before a test.",
+   "lines": [
+    {
+     "speaker": "Classmate",
+     "voice": "male",
+     "text": "I forgot my calculator. Can I borrow yours for the test?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Sure, I have an extra one."
+     },
+     {
+      "id": "b",
+      "text": "I forgot the test too."
+     },
+     {
+      "id": "c",
+      "text": "Yes, calculators are expensive."
+     },
+     {
+      "id": "d",
+      "text": "I'll borrow yours, thanks."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The classmate asks to borrow something. Agreeing is the natural answer.",
+    "option_notes": {
+     "b": "Repeats 'forgot' without answering.",
+     "c": "Says 'yes' but does not respond to the request.",
+     "d": "Reverses who is borrowing."
+    },
+    "evidence": [
+     "Can I borrow yours for the test?"
+    ],
+    "subskill": "intent"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-cr-l4",
+  "task": "choose_response",
+  "title": "No office hours",
+  "topic": "Campus life",
+  "level": "B1",
+  "subskills": [
+   "conversational_function"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A professor speaks to a student.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "My office hours are cancelled this Thursday."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Could I come on Friday instead?"
+     },
+     {
+      "id": "b",
+      "text": "Thursday is my favorite day."
+     },
+     {
+      "id": "c",
+      "text": "I cancelled my office too."
+     },
+     {
+      "id": "d",
+      "text": "Then I'll see you on Thursday."
+     }
+    ],
+    "answer": "a",
+    "explanation": "Office hours are cancelled, so suggesting another day makes sense.",
+    "option_notes": {
+     "b": "Ignores the cancellation.",
+     "c": "Copies the words without meaning.",
+     "d": "Contradicts the cancellation."
+    },
+    "evidence": [
+     "My office hours are cancelled this Thursday."
+    ],
+    "subskill": "conversational_function"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-cr-l5",
+  "task": "choose_response",
+  "title": "A hard exam",
+  "topic": "Campus life",
+  "level": "B1",
+  "subskills": [
+   "intent"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student talks to a classmate after an exam.",
+   "lines": [
+    {
+     "speaker": "Classmate",
+     "voice": "male",
+     "text": "That was a really difficult exam."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "I agree. The last question took me forever."
+     },
+     {
+      "id": "b",
+      "text": "The exam room was really cold."
+     },
+     {
+      "id": "c",
+      "text": "I'll take the exam next year."
+     },
+     {
+      "id": "d",
+      "text": "It was really difficult to find."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The classmate shares an opinion, and the reply agrees with a detail.",
+    "option_notes": {
+     "b": "Changes the topic.",
+     "c": "Does not respond to the comment.",
+     "d": "Repeats 'really difficult' about something else."
+    },
+    "evidence": [
+     "That was a really difficult exam."
+    ],
+    "subskill": "intent"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-cr-l6",
+  "task": "choose_response",
+  "title": "Quiet floor",
+  "topic": "Campus life",
+  "level": "B1",
+  "subskills": [
+   "conversational_function"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A librarian speaks to a student.",
+   "lines": [
+    {
+     "speaker": "Librarian",
+     "voice": "female",
+     "text": "Please keep your voice down. This is a quiet floor."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Sorry. I'll go downstairs to make my call."
+     },
+     {
+      "id": "b",
+      "text": "Yes, the floor is very clean."
+     },
+     {
+      "id": "c",
+      "text": "I'll keep my voice for later."
+     },
+     {
+      "id": "d",
+      "text": "Thank you. It is very quiet."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The librarian asks the student to be quiet. Apologizing and moving fits.",
+    "option_notes": {
+     "b": "Confuses 'quiet' with 'clean'.",
+     "c": "Takes 'keep' literally.",
+     "d": "Treats the request as a compliment."
+    },
+    "evidence": [
+     "Please keep your voice down."
+    ],
+    "subskill": "conversational_function"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-cv-l",
+  "task": "conversation",
+  "title": "Exchanging a textbook",
+  "topic": "Campus life",
+  "level": "B1",
+  "subskills": [
+   "problem_solution",
+   "detail",
+   "next_steps"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student talks to an employee at the campus bookstore.",
+   "lines": [
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "Hi, I bought this textbook yesterday, but my professor just told us we need the newer edition."
+    },
+    {
+     "speaker": "Employee",
+     "voice": "male",
+     "text": "Okay. Do you have your receipt?"
+    },
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "Yes, here it is. I haven't written in the book."
+    },
+    {
+     "speaker": "Employee",
+     "voice": "male",
+     "text": "Great. We can exchange it for the new edition. The new one costs fifteen dollars more, though."
+    },
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "That's fine. Can I pay the difference by card?"
+    },
+    {
+     "speaker": "Employee",
+     "voice": "male",
+     "text": "Of course. Let me get the new edition from the back. It'll take just a minute."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Why does the student go to the bookstore?",
+    "options": [
+     {
+      "id": "a",
+      "text": "She bought the wrong edition of a textbook."
+     },
+     {
+      "id": "b",
+      "text": "She lost her receipt."
+     },
+     {
+      "id": "c",
+      "text": "She wants to sell her old books."
+     },
+     {
+      "id": "d",
+      "text": "Her book is damaged."
+     }
+    ],
+    "answer": "a",
+    "explanation": "Her professor says the class needs the newer edition.",
+    "option_notes": {
+     "b": "She has her receipt.",
+     "c": "She wants to exchange one book, not sell books.",
+     "d": "She says she has not written in it."
+    },
+    "evidence": [
+     "my professor just told us we need the newer edition"
+    ],
+    "subskill": "problem_solution"
+   },
+   {
+    "id": "q2",
+    "prompt": "How much more does the student need to pay?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Nothing"
+     },
+     {
+      "id": "b",
+      "text": "Fifteen dollars"
+     },
+     {
+      "id": "c",
+      "text": "The full price of the new book"
+     },
+     {
+      "id": "d",
+      "text": "A fee for the exchange"
+     }
+    ],
+    "answer": "b",
+    "explanation": "The new edition costs fifteen dollars more.",
+    "option_notes": {
+     "a": "The new edition costs more.",
+     "c": "She pays only the difference.",
+     "d": "No exchange fee is mentioned."
+    },
+    "evidence": [
+     "The new one costs fifteen dollars more"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "What will the employee do next?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Give the student a refund"
+     },
+     {
+      "id": "b",
+      "text": "Get the new edition"
+     },
+     {
+      "id": "c",
+      "text": "Call the professor"
+     },
+     {
+      "id": "d",
+      "text": "Write a new receipt by hand"
+     }
+    ],
+    "answer": "b",
+    "explanation": "He says he will get the new edition from the back.",
+    "option_notes": {
+     "a": "It is an exchange, not a refund.",
+     "c": "The professor is not contacted.",
+     "d": "A handwritten receipt is not mentioned."
+    },
+    "evidence": [
+     "Let me get the new edition from the back."
+    ],
+    "subskill": "next_steps"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-an-l",
+  "task": "announcement",
+  "title": "Bus route change",
+  "topic": "Campus life",
+  "level": "B1",
+  "subskills": [
+   "purpose",
+   "logistics",
+   "exceptions"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Listen to an announcement on a campus bus.",
+   "lines": [
+    {
+     "speaker": "Announcer",
+     "voice": "female",
+     "text": "Good morning, passengers. Because of road work on College Avenue, this bus will not stop at the Science Center today."
+    },
+    {
+     "speaker": "Announcer",
+     "voice": "female",
+     "text": "Passengers going to the Science Center should get off at the Library stop and walk about five minutes north."
+    },
+    {
+     "speaker": "Announcer",
+     "voice": "female",
+     "text": "All other stops are as usual. Please remember that food and drinks are not allowed on campus buses, except for water in a closed bottle."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Why is the announcement made?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To explain a change to the bus route"
+     },
+     {
+      "id": "b",
+      "text": "To introduce a new bus driver"
+     },
+     {
+      "id": "c",
+      "text": "To tell passengers about a new Science Center"
+     },
+     {
+      "id": "d",
+      "text": "To ask passengers to buy tickets"
+     }
+    ],
+    "answer": "a",
+    "explanation": "Road work means the bus will skip the Science Center today.",
+    "option_notes": {
+     "b": "No driver is introduced.",
+     "c": "The Science Center already exists.",
+     "d": "Tickets are not mentioned."
+    },
+    "evidence": [
+     "this bus will not stop at the Science Center today"
+    ],
+    "subskill": "purpose"
+   },
+   {
+    "id": "q2",
+    "prompt": "Where should passengers for the Science Center get off?",
+    "options": [
+     {
+      "id": "a",
+      "text": "At the Science Center"
+     },
+     {
+      "id": "b",
+      "text": "At the Library stop"
+     },
+     {
+      "id": "c",
+      "text": "On College Avenue"
+     },
+     {
+      "id": "d",
+      "text": "At the last stop"
+     }
+    ],
+    "answer": "b",
+    "explanation": "They should get off at the Library stop and walk north.",
+    "option_notes": {
+     "a": "The bus will not stop there today.",
+     "c": "College Avenue has road work.",
+     "d": "The last stop is not mentioned."
+    },
+    "evidence": [
+     "should get off at the Library stop"
+    ],
+    "subskill": "logistics"
+   },
+   {
+    "id": "q3",
+    "prompt": "What are passengers allowed to bring on the bus?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Coffee in a cup"
+     },
+     {
+      "id": "b",
+      "text": "Snacks"
+     },
+     {
+      "id": "c",
+      "text": "Water in a closed bottle"
+     },
+     {
+      "id": "d",
+      "text": "Any kind of drink"
+     }
+    ],
+    "answer": "c",
+    "explanation": "Water in a closed bottle is the only exception to the food and drink rule.",
+    "option_notes": {
+     "a": "Drinks other than water are not allowed.",
+     "b": "Food is not allowed.",
+     "d": "Only water in a closed bottle is allowed."
+    },
+    "evidence": [
+     "except for water in a closed bottle"
+    ],
+    "subskill": "exceptions"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-at-l",
+  "task": "academic_talk",
+  "title": "How caves form",
+  "topic": "Earth science",
+  "level": "B2",
+  "subskills": [
+   "gist",
+   "detail",
+   "organization",
+   "supporting_examples"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Listen to part of a lecture in an earth science class.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Today we're talking about caves, and in particular limestone caves, which are the most common kind."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Limestone is a rock made mostly of calcium carbonate, often from the shells of ancient sea creatures. On its own, pure water doesn't dissolve limestone very well."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "But rainwater isn't pure. As it falls and then soaks through soil, it picks up carbon dioxide and becomes slightly acidic. This weak acid slowly dissolves the limestone as it flows through small cracks."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Over tens of thousands of years, those cracks widen into passages, and eventually into large caves. It's a very slow process, often just a few millimeters every century."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "The same chemistry also works in reverse. When water drips from a cave ceiling, it releases carbon dioxide into the air, and some of the dissolved limestone is left behind. Drop by drop, that's how stalactites grow."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the lecture mainly about?",
+    "options": [
+     {
+      "id": "a",
+      "text": "How limestone caves form"
+     },
+     {
+      "id": "b",
+      "text": "How to explore caves safely"
+     },
+     {
+      "id": "c",
+      "text": "Why sea creatures have shells"
+     },
+     {
+      "id": "d",
+      "text": "How rain affects soil"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The professor explains the chemistry that turns cracks in limestone into caves.",
+    "option_notes": {
+     "b": "Safety is not discussed.",
+     "c": "Shells explain what limestone is made of.",
+     "d": "Soil is mentioned only as something rainwater passes through."
+    },
+    "evidence": [
+     "Today we're talking about caves, and in particular limestone caves"
+    ],
+    "subskill": "gist"
+   },
+   {
+    "id": "q2",
+    "prompt": "Why is rainwater able to dissolve limestone?",
+    "options": [
+     {
+      "id": "a",
+      "text": "It is very cold."
+     },
+     {
+      "id": "b",
+      "text": "It becomes slightly acidic."
+     },
+     {
+      "id": "c",
+      "text": "It contains shells."
+     },
+     {
+      "id": "d",
+      "text": "It flows very quickly."
+     }
+    ],
+    "answer": "b",
+    "explanation": "Rainwater picks up carbon dioxide and becomes a weak acid.",
+    "option_notes": {
+     "a": "Temperature is not mentioned.",
+     "c": "The shells are in the rock, not the water.",
+     "d": "The process is described as slow."
+    },
+    "evidence": [
+     "becomes slightly acidic"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "How does the professor organize the explanation?",
+    "options": [
+     {
+      "id": "a",
+      "text": "He describes a process in stages, from rainwater to large caves."
+     },
+     {
+      "id": "b",
+      "text": "He compares limestone caves with ice caves."
+     },
+     {
+      "id": "c",
+      "text": "He tells the history of a famous cave."
+     },
+     {
+      "id": "d",
+      "text": "He lists problems with cave tourism."
+     }
+    ],
+    "answer": "a",
+    "explanation": "He moves step by step from rock, to acidic water, to cracks, to passages and caves.",
+    "option_notes": {
+     "b": "Ice caves are not mentioned.",
+     "c": "No particular cave is named.",
+     "d": "Tourism is not discussed."
+    },
+    "evidence": [
+     "Over tens of thousands of years, those cracks widen into passages, and eventually into large caves."
+    ],
+    "subskill": "organization"
+   },
+   {
+    "id": "q4",
+    "prompt": "How fast do caves typically grow, according to the professor?",
+    "options": [
+     {
+      "id": "a",
+      "text": "A few meters each year"
+     },
+     {
+      "id": "b",
+      "text": "A few millimeters every century"
+     },
+     {
+      "id": "c",
+      "text": "Several centimeters a day"
+     },
+     {
+      "id": "d",
+      "text": "They stop growing after a hundred years"
+     }
+    ],
+    "answer": "b",
+    "explanation": "The process is very slow: often a few millimeters every century.",
+    "option_notes": {
+     "a": "Far too fast.",
+     "c": "Far too fast.",
+     "d": "Nothing suggests growth stops."
+    },
+    "evidence": [
+     "often just a few millimeters every century"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q5",
+    "prompt": "Why does the professor mention stalactites?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To show that the same chemistry can also leave rock behind"
+     },
+     {
+      "id": "b",
+      "text": "To explain why caves collapse"
+     },
+     {
+      "id": "c",
+      "text": "To describe the most dangerous part of a cave"
+     },
+     {
+      "id": "d",
+      "text": "To show that caves are getting smaller"
+     }
+    ],
+    "answer": "a",
+    "explanation": "Stalactites show the chemistry working in reverse: dripping water leaves limestone behind.",
+    "option_notes": {
+     "b": "Collapse is not discussed.",
+     "c": "Danger is not mentioned.",
+     "d": "Stalactites do not show that caves are shrinking."
+    },
+    "evidence": [
+     "The same chemistry also works in reverse."
+    ],
+    "subskill": "supporting_examples"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-cr-u1",
+  "task": "choose_response",
+  "title": "A recommendation letter",
+  "topic": "Campus life",
+  "level": "C1",
+  "subskills": [
+   "conversational_function"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student talks to a professor.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "I'd be happy to write you a recommendation, but I'd need your materials by the end of next week."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "That's no problem. I'll send my CV and statement by Wednesday."
+     },
+     {
+      "id": "b",
+      "text": "I'm happy you wrote it already."
+     },
+     {
+      "id": "c",
+      "text": "The end of the week is my favorite part."
+     },
+     {
+      "id": "d",
+      "text": "Then I'll recommend you to my friends."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The professor agrees on a condition, and the reply confirms the condition will be met.",
+    "option_notes": {
+     "b": "The letter has not been written yet.",
+     "c": "Ignores the request.",
+     "d": "Reverses who is recommending whom."
+    },
+    "evidence": [
+     "I'd need your materials by the end of next week"
+    ],
+    "subskill": "conversational_function"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-cr-u2",
+  "task": "choose_response",
+  "title": "Survey wording",
+  "topic": "Campus life",
+  "level": "C1",
+  "subskills": [
+   "intent"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Two researchers talk about a project.",
+   "lines": [
+    {
+     "speaker": "Researcher",
+     "voice": "male",
+     "text": "I'm not entirely convinced the survey questions are neutral."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Fair point. Should we ask someone outside the team to review them?"
+     },
+     {
+      "id": "b",
+      "text": "I'm convinced too. They're excellent."
+     },
+     {
+      "id": "c",
+      "text": "The survey used a neutral color."
+     },
+     {
+      "id": "d",
+      "text": "Entirely! Let's send them today."
+     }
+    ],
+    "answer": "a",
+    "explanation": "'Not entirely convinced' expresses doubt. Proposing an independent review responds to it.",
+    "option_notes": {
+     "b": "Misses the doubt in the statement.",
+     "c": "Misreads 'neutral'.",
+     "d": "Picks up 'entirely' and ignores the concern."
+    },
+    "evidence": [
+     "I'm not entirely convinced the survey questions are neutral."
+    ],
+    "subskill": "intent"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-cr-u3",
+  "task": "choose_response",
+  "title": "A summer course",
+  "topic": "Campus life",
+  "level": "C1",
+  "subskills": [
+   "intent"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student talks to an advisor.",
+   "lines": [
+    {
+     "speaker": "Advisor",
+     "voice": "female",
+     "text": "You could take the course this summer, although the online version tends to move quite fast."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Good to know. Maybe I'll wait for the regular semester, then."
+     },
+     {
+      "id": "b",
+      "text": "I'll move quite fast to the summer."
+     },
+     {
+      "id": "c",
+      "text": "Although I like summer, I can't swim."
+     },
+     {
+      "id": "d",
+      "text": "So the online version is slower?"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The advisor gives an option with a warning. Weighing the warning shows understanding.",
+    "option_notes": {
+     "b": "Misuses 'move'.",
+     "c": "Repeats 'although' and 'summer' without meaning.",
+     "d": "Reverses what the advisor said."
+    },
+    "evidence": [
+     "the online version tends to move quite fast"
+    ],
+    "subskill": "intent"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-cr-u4",
+  "task": "choose_response",
+  "title": "Restricted archives",
+  "topic": "Campus life",
+  "level": "C1",
+  "subskills": [
+   "conversational_function"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student talks to a librarian.",
+   "lines": [
+    {
+     "speaker": "Librarian",
+     "voice": "male",
+     "text": "Those archives are only available to faculty, unless you have a letter from your supervisor."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "I see. I'll ask my supervisor to write one."
+     },
+     {
+      "id": "b",
+      "text": "Then I'll become a faculty member."
+     },
+     {
+      "id": "c",
+      "text": "I don't need a letter; I'm a student."
+     },
+     {
+      "id": "d",
+      "text": "My supervisor archives everything."
+     }
+    ],
+    "answer": "a",
+    "explanation": "'Unless' gives a way to get access, and the reply follows it.",
+    "option_notes": {
+     "b": "Not a realistic way to get access.",
+     "c": "Students are exactly the ones who need the letter.",
+     "d": "Misuses 'archives' as a verb."
+    },
+    "evidence": [
+     "unless you have a letter from your supervisor"
+    ],
+    "subskill": "conversational_function"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-cr-u5",
+  "task": "choose_response",
+  "title": "Over time",
+  "topic": "Campus life",
+  "level": "C1",
+  "subskills": [
+   "register"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A colleague speaks during a meeting.",
+   "lines": [
+    {
+     "speaker": "Colleague",
+     "voice": "female",
+     "text": "I hate to interrupt, but we're already ten minutes over time."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "You're right. Let's finish this point next week."
+     },
+     {
+      "id": "b",
+      "text": "Please don't hate the meeting."
+     },
+     {
+      "id": "c",
+      "text": "Then we'll start ten minutes early."
+     },
+     {
+      "id": "d",
+      "text": "Interrupting isn't allowed here."
+     }
+    ],
+    "answer": "a",
+    "explanation": "'I hate to interrupt' politely introduces a request to stop. Agreeing to stop fits.",
+    "option_notes": {
+     "b": "Takes 'hate' literally.",
+     "c": "The meeting has already started.",
+     "d": "Criticizes the colleague and ignores the time problem."
+    },
+    "evidence": [
+     "we're already ten minutes over time"
+    ],
+    "subskill": "register"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-cr-u6",
+  "task": "choose_response",
+  "title": "A complicated answer",
+  "topic": "Campus life",
+  "level": "C1",
+  "subskills": [
+   "intent"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student asks a question after a lecture.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "That's a fair question, though I suspect the answer is more complicated than the textbook suggests."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Could you recommend something I could read about it?"
+     },
+     {
+      "id": "b",
+      "text": "So the textbook is completely wrong?"
+     },
+     {
+      "id": "c",
+      "text": "I suspect you're right about the question."
+     },
+     {
+      "id": "d",
+      "text": "I'll buy a more complicated textbook."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The professor hints that the topic goes beyond the textbook. Asking for further reading follows naturally.",
+    "option_notes": {
+     "b": "Overstates the comment. 'More complicated' does not mean wrong.",
+     "c": "Repeats 'suspect' and misses the point.",
+     "d": "Takes 'complicated' literally."
+    },
+    "evidence": [
+     "the answer is more complicated than the textbook suggests"
+    ],
+    "subskill": "intent"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-cv-u",
+  "task": "conversation",
+  "title": "Discussing a paper grade",
+  "topic": "Academic life",
+  "level": "C1",
+  "subskills": [
+   "speaker_goals",
+   "attitude",
+   "inferred_meaning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "A student talks to a professor.",
+   "lines": [
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "Professor Grant, could I ask about my grade on the policy paper? I got a B minus, and I'm not sure where I lost points."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Of course. Your research was thorough, honestly some of the best in the class. The issue was the argument. You described three policy options in detail, but you never told me which one you'd recommend, or why."
+    },
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "I thought I should stay neutral and let the reader decide."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "That's a common assumption, but a policy paper is meant to advise a decision maker. A minister reading it wants your judgment. Being balanced means weighing the options fairly, not refusing to choose."
+    },
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "That makes sense. Is there any way I can improve the grade?"
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "I don't allow rewrites for this paper, but the final project is also a policy paper, and it's worth twice as much. If you send me an outline with your recommendation by next Friday, I'll give you feedback before you write it."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Why does the student visit the professor?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To understand why her paper received its grade"
+     },
+     {
+      "id": "b",
+      "text": "To ask for an extension on the final project"
+     },
+     {
+      "id": "c",
+      "text": "To complain that her research was not credited"
+     },
+     {
+      "id": "d",
+      "text": "To ask permission to rewrite the paper"
+     }
+    ],
+    "answer": "a",
+    "explanation": "She is not sure where she lost points.",
+    "option_notes": {
+     "b": "No extension is requested.",
+     "c": "She is not complaining, and her research was praised.",
+     "d": "She asks about improving the grade only later, and rewrites are not allowed."
+    },
+    "evidence": [
+     "I'm not sure where I lost points"
+    ],
+    "subskill": "speaker_goals"
+   },
+   {
+    "id": "q2",
+    "prompt": "What does the professor think of the student's research?",
+    "options": [
+     {
+      "id": "a",
+      "text": "It was excellent."
+     },
+     {
+      "id": "b",
+      "text": "It was too long."
+     },
+     {
+      "id": "c",
+      "text": "It was biased."
+     },
+     {
+      "id": "d",
+      "text": "It lacked sources."
+     }
+    ],
+    "answer": "a",
+    "explanation": "He calls it thorough and among the best in the class.",
+    "option_notes": {
+     "b": "Length is not criticized.",
+     "c": "Her problem was being too neutral, not biased.",
+     "d": "Her research was thorough."
+    },
+    "evidence": [
+     "Your research was thorough, honestly some of the best in the class."
+    ],
+    "subskill": "attitude"
+   },
+   {
+    "id": "q3",
+    "prompt": "What does the professor mean when he mentions a minister?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Policy papers should be sent to government officials."
+     },
+     {
+      "id": "b",
+      "text": "A policy paper should make a clear recommendation."
+     },
+     {
+      "id": "c",
+      "text": "Ministers rarely read student papers."
+     },
+     {
+      "id": "d",
+      "text": "Students should avoid describing several options."
+     }
+    ],
+    "answer": "b",
+    "explanation": "The imagined reader wants advice, so the paper must recommend an option.",
+    "option_notes": {
+     "a": "The minister is an imagined reader, not an instruction.",
+     "c": "He is not making a claim about real ministers.",
+     "d": "Describing options is fine. The problem is not choosing one."
+    },
+    "evidence": [
+     "A minister reading it wants your judgment."
+    ],
+    "subskill": "inferred_meaning"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-an-u",
+  "task": "announcement",
+  "title": "AI tools in the final essay",
+  "topic": "Academic integrity",
+  "level": "C1",
+  "subskills": [
+   "purpose",
+   "required_action",
+   "exceptions"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Listen to an announcement at the beginning of a seminar.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "Before we begin, I need to clarify the policy on using AI tools for the final essay, since there's been some confusion."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "You may use these tools to brainstorm topics or to check grammar, but the arguments, structure and wording of the essay must be your own. If you use a tool at any stage, you must include a short statement at the end of the essay describing what you used it for."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "Undisclosed use will be treated as an academic integrity violation, regardless of how minor it seems. However, nothing changes for the reading responses; those are informal, and you don't need to include a statement for them."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the main purpose of the announcement?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To clarify the rules on AI tools for the final essay"
+     },
+     {
+      "id": "b",
+      "text": "To ban all technology from the seminar"
+     },
+     {
+      "id": "c",
+      "text": "To introduce a grammar course"
+     },
+     {
+      "id": "d",
+      "text": "To change the deadline for the final essay"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The professor clarifies how AI tools may be used for the final essay.",
+    "option_notes": {
+     "b": "Some uses are explicitly allowed.",
+     "c": "Grammar checking is one permitted use, not a course.",
+     "d": "No deadline is mentioned."
+    },
+    "evidence": [
+     "I need to clarify the policy on using AI tools for the final essay"
+    ],
+    "subskill": "purpose"
+   },
+   {
+    "id": "q2",
+    "prompt": "What must students do if they use an AI tool for the essay?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Ask the professor for permission first"
+     },
+     {
+      "id": "b",
+      "text": "Describe their use in a short statement"
+     },
+     {
+      "id": "c",
+      "text": "Use it only for the arguments"
+     },
+     {
+      "id": "d",
+      "text": "Submit two versions of the essay"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Any use must be described in a short statement at the end of the essay.",
+    "option_notes": {
+     "a": "Permission is not required. Disclosure is.",
+     "c": "The arguments must be the student's own.",
+     "d": "Two versions are not requested."
+    },
+    "evidence": [
+     "you must include a short statement at the end of the essay describing what you used it for"
+    ],
+    "subskill": "required_action"
+   },
+   {
+    "id": "q3",
+    "prompt": "Which assignment does NOT require a statement?",
+    "options": [
+     {
+      "id": "a",
+      "text": "The final essay"
+     },
+     {
+      "id": "b",
+      "text": "The reading responses"
+     },
+     {
+      "id": "c",
+      "text": "Essays that use AI only for grammar"
+     },
+     {
+      "id": "d",
+      "text": "Essays that use AI only for brainstorming"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Reading responses are informal and need no statement.",
+    "option_notes": {
+     "a": "The final essay requires a statement if a tool was used.",
+     "c": "Any use, at any stage, must be disclosed in the essay.",
+     "d": "Brainstorming is still use and must be disclosed."
+    },
+    "evidence": [
+     "nothing changes for the reading responses"
+    ],
+    "subskill": "exceptions"
+   }
+  ]
+ },
+ {
+  "id": "mb-ls-at-u",
+  "task": "academic_talk",
+  "title": "Endangered languages",
+  "topic": "Linguistics",
+  "level": "C1",
+  "subskills": [
+   "gist",
+   "detail",
+   "supporting_examples",
+   "implied_meaning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "setting": "Listen to part of a lecture in a linguistics class.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Of the roughly seven thousand languages spoken today, linguists estimate that about forty percent are endangered, meaning that children are no longer learning them as their first language."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "A language rarely disappears because its speakers suddenly stop using it. More often, the decline happens over two or three generations. Parents who speak a minority language decide that their children will have better opportunities in a dominant language, so they speak that language at home."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Revitalization efforts have had mixed results. Hebrew is the famous success: it was used mainly for religious texts for centuries, and it became the everyday language of millions within about a hundred years. But that case involved unusual conditions, including a new state that adopted Hebrew in its schools and government."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Most communities work on a smaller scale. In New Zealand, Maori language nests immerse preschool children in the language, with grandparents often serving as teachers. Programs like these don't restore a language overnight, but they can produce a new generation of speakers."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "What these cases suggest is that a language survives when it's needed in daily life. Recording older speakers is valuable for scholars, but documentation alone doesn't keep a language alive."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the lecture mainly about?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Why languages become endangered and how communities try to save them"
+     },
+     {
+      "id": "b",
+      "text": "The history of the Hebrew language"
+     },
+     {
+      "id": "c",
+      "text": "How children learn a second language"
+     },
+     {
+      "id": "d",
+      "text": "Why linguists record elderly speakers"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The lecture covers how languages decline and what revitalization efforts have achieved.",
+    "option_notes": {
+     "b": "Hebrew is one example.",
+     "c": "Second-language learning is not the topic.",
+     "d": "Recording speakers is mentioned briefly at the end."
+    },
+    "evidence": [
+     "Revitalization efforts have had mixed results."
+    ],
+    "subskill": "gist"
+   },
+   {
+    "id": "q2",
+    "prompt": "According to the professor, how does a language usually decline?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Its speakers suddenly stop using it."
+     },
+     {
+      "id": "b",
+      "text": "Over a few generations, as parents choose another language for their children"
+     },
+     {
+      "id": "c",
+      "text": "Governments ban it."
+     },
+     {
+      "id": "d",
+      "text": "It has no written form."
+     }
+    ],
+    "answer": "b",
+    "explanation": "Parents choose a dominant language for their children, and the decline takes two or three generations.",
+    "option_notes": {
+     "a": "He says this rarely happens.",
+     "c": "Government bans are not mentioned.",
+     "d": "Writing systems are not discussed."
+    },
+    "evidence": [
+     "Parents who speak a minority language decide that their children will have better opportunities in a dominant language"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "Why does the professor mention Hebrew?",
+    "options": [
+     {
+      "id": "a",
+      "text": "As a successful revival that happened under unusual conditions"
+     },
+     {
+      "id": "b",
+      "text": "As an example of an endangered language today"
+     },
+     {
+      "id": "c",
+      "text": "To show that religious languages cannot be revived"
+     },
+     {
+      "id": "d",
+      "text": "To compare it with Maori grammar"
+     }
+    ],
+    "answer": "a",
+    "explanation": "Hebrew is a famous success, but the professor stresses that its conditions were unusual.",
+    "option_notes": {
+     "b": "It is presented as a revived language, not an endangered one.",
+     "c": "It shows the opposite.",
+     "d": "Grammar is not compared."
+    },
+    "evidence": [
+     "But that case involved unusual conditions"
+    ],
+    "subskill": "supporting_examples"
+   },
+   {
+    "id": "q4",
+    "prompt": "What is a feature of the Maori language nests?",
+    "options": [
+     {
+      "id": "a",
+      "text": "They teach adults to write the language."
+     },
+     {
+      "id": "b",
+      "text": "They immerse young children in the language."
+     },
+     {
+      "id": "c",
+      "text": "They record the oldest speakers."
+     },
+     {
+      "id": "d",
+      "text": "They are run by the national government."
+     }
+    ],
+    "answer": "b",
+    "explanation": "The nests immerse preschool children in Maori.",
+    "option_notes": {
+     "a": "The learners are preschool children.",
+     "c": "Recording is mentioned separately.",
+     "d": "Grandparents often teach. Government control is not mentioned."
+    },
+    "evidence": [
+     "immerse preschool children in the language"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q5",
+    "prompt": "What does the professor imply about recording older speakers?",
+    "options": [
+     {
+      "id": "a",
+      "text": "It is the most effective way to save a language."
+     },
+     {
+      "id": "b",
+      "text": "It is useful, but it cannot keep a language alive by itself."
+     },
+     {
+      "id": "c",
+      "text": "It should be stopped."
+     },
+     {
+      "id": "d",
+      "text": "It is mainly done by grandparents."
+     }
+    ],
+    "answer": "b",
+    "explanation": "Documentation is valuable, but a language survives only when it is needed in daily life.",
+    "option_notes": {
+     "a": "He says documentation alone is not enough.",
+     "c": "He calls it valuable.",
+     "d": "Grandparents teach in the language nests."
+    },
+    "evidence": [
+     "documentation alone doesn't keep a language alive"
+    ],
+    "subskill": "implied_meaning"
+   }
+  ]
+ }
+]

@@ -36,6 +36,16 @@ Auxiliary + subject + verb: ***Have you** finished…?*, ***Did she** say…?*
 
 Press **Tab** to reach a word group and **Enter** to place it. On a placed group, the **← →** arrow keys move it and **Enter** removes it.
 
+## Skills this task tests
+
+Practice results and your mistake list use these skill names.
+
+- **Word order.** Put subject, verb and object first, then place, then time. Keep pronouns next to their verbs (*left it*).
+- **Questions.** An auxiliary comes before the subject (*Have you asked…?*, *Why don't you…?*).
+- **Clauses.** Join ideas with *because*, *when*, *who* or *that*, and keep normal statement order inside them (*what we expected*).
+- **Modifiers.** Place adjectives before nouns, adverbs such as *right* before prepositions, and comparatives with *than*.
+- **Agreement.** Check that every verb agrees with its subject (*the food has*, *the bus was*).
+
 ## Practice plan
 
 Do five items per set. Aim for full marks in Practice mode, then switch to Test mode with about 40 seconds per sentence.

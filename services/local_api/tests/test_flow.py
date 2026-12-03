@@ -48,6 +48,32 @@ def test_resource_catalog_available_locally(client):
     assert all(entry["links"] and entry["guidance"] for entry in entries)
 
 
+def test_local_draft_queue_stages_output_without_importing_it(client, monkeypatch):
+    import json
+    from pathlib import Path
+    from types import SimpleNamespace
+
+    from app import draft_jobs
+
+    def run(command, **kwargs):
+        task, pack_id = command[2:4]
+        assert task == "academic_talk" and "--topic=Campus water systems" in command
+        assert kwargs["timeout"] == 900
+        dest = Path(kwargs["env"]["BANDWISE_DATA_DIR"]) / "draft-packs" / pack_id
+        dest.mkdir(parents=True)
+        (dest / "manifest.json").write_text(json.dumps({"id": pack_id}), encoding="utf-8")
+        return SimpleNamespace(returncode=0, stderr="")
+
+    monkeypatch.setattr(draft_jobs.subprocess, "run", run)
+    body = {"task": "academic_talk", "topic": "Campus water systems", "level": "C1"}
+    response = client.post("/api/drafts", json=body, headers=HEADERS)
+    assert response.status_code == 202
+    job_id = response.json()["id"]
+    jobs = client.get("/api/drafts").json()
+    assert next(job for job in jobs if job["id"] == job_id)["status"] == "ready"
+    assert not any(pack["id"] == job_id for pack in client.get("/api/content/status").json()["packs"])
+
+
 def test_coaching_uses_only_submitted_writing(client):
     payload = {"kind": "drill", "mode": "timed", "task": "email"}
     sid = client.post("/api/sessions", json=payload, headers=HEADERS).json()["id"]
@@ -59,7 +85,13 @@ def test_coaching_uses_only_submitted_writing(client):
     assert client.post(f"/api/sessions/{sid}/parts/0/submit", headers=HEADERS).is_success
     result = client.post(f"/api/sessions/{sid}/coaching", json={"item_key": key}, headers=HEADERS).json()
     assert result["checklist"] == group["stimulus"]["requirements"]
-    assert [note["quote"] for note in result["notes"]] == ["Dear colleague,", "the the"]
+    labels = [check["label"] for check in result["checks"]]
+    assert labels == group["stimulus"]["requirements"] + ["Greeting", "Closing"]
+    greeting = next(check for check in result["checks"] if check["label"] == "Greeting")
+    assert greeting == {**greeting, "found": True, "quote": "Dear colleague,"}
+    assert "the the" in [note["quote"] for note in result["notes"]]
+    # every quote is an exact excerpt of what the learner submitted
+    assert all(c["quote"] in text for c in result["checks"]) and all(n["quote"] in text for n in result["notes"])
     assert "score" not in result
 
 

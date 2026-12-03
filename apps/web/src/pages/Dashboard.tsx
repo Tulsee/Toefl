@@ -213,7 +213,7 @@ function ReadinessCard({ d }: { d: DashboardData }) {
   const steps = [
     { done: !!e.diagnostic, label: "Starting diagnostic", detail: e.diagnostic ? `Completed ${relativeDay(e.diagnostic.completed_at).toLowerCase()}` : "Not taken yet", to: e.diagnostic ? `/review/${e.diagnostic.id}` : "/tests" },
     { done: timed >= 4, label: "Timed section tests", detail: `${timed} completed · aim for one per section`, to: "/practice" },
-    { done: e.mocks_completed >= e.mocks_required, label: "Full mock tests", detail: `${e.mocks_completed} of ${e.mocks_required} distinct mocks in the last 30 days`, to: "/tests" },
+    { done: e.mocks_completed >= e.mocks_required, label: "Reviewed benchmarks", detail: `${e.mocks_completed} of ${e.mocks_required} distinct mocks with work in every section in the last 30 days`, to: "/tests" },
   ];
   return (
     <Card className="p-6">
@@ -261,7 +261,7 @@ function RecentCard({ sessions }: { sessions: SessionSummary[] }) {
 export function SessionRow({ s }: { s: SessionSummary }) {
   const section = s.sections[0] ?? "reading";
   const done = s.status === "submitted";
-  const kindLabel = { drill: s.mode === "guided" ? "Practice" : "Timed drill", section: "Section test", diagnostic: "Diagnostic", mock: "Mock test" }[s.kind];
+  const kindLabel = { drill: s.mode === "guided" ? "Practice" : "Timed drill", section: "Section test", diagnostic: "Diagnostic", mock: "Reviewed benchmark", practice_mock: "Full practice mock" }[s.kind];
   return (
     <Link to={done ? `/review/${s.id}` : `/session/${s.id}`} className="-mx-2 flex items-center gap-4 rounded-xl px-2 py-3 transition hover:bg-slate-50">
       <SectionIcon section={section} size="sm" />

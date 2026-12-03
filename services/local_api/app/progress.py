@@ -42,7 +42,7 @@ def _streak(conn: sqlite3.Connection) -> int:
 
 def practice_filters(conn: sqlite3.Connection) -> list[dict[str, Any]]:
     options: dict[str, dict[str, set[str]]] = defaultdict(lambda: {"levels": set(), "skills": set()})
-    for row in conn.execute("SELECT id, revision, task, level FROM task_group WHERE active=1 AND reserved=0"):
+    for row in sessions.practice_candidates(conn):
         group, _ = content.get_group(conn, row["id"], row["revision"])
         options[row["task"]]["levels"].add(row["level"])
         options[row["task"]]["skills"].update(content.group_skills(group))
@@ -71,10 +71,10 @@ def mistakes(conn: sqlite3.Connection) -> list[dict[str, Any]]:
     )
     pending: list[dict[str, Any]] = []
     unseen_skills: dict[str, list[set[str]]] = defaultdict(list)
-    for row in conn.execute(
-        """SELECT id, revision, task FROM task_group WHERE active=1 AND reserved=0
-           AND NOT EXISTS (SELECT 1 FROM exposure WHERE group_id=task_group.id)"""
-    ):
+    seen = sessions.seen_families(conn)
+    for row in sessions.practice_candidates(conn):
+        if row["family"] in seen:
+            continue
         group, _ = content.get_group(conn, row["id"], row["revision"])
         unseen_skills[row["task"]].append(content.group_skills(group))
     for row in rows:
@@ -122,9 +122,10 @@ def dashboard(conn: sqlite3.Connection) -> dict[str, Any]:
     for r in conn.execute("SELECT task, correct FROM grade WHERE method='auto' ORDER BY created_at DESC"):
         if len(recent[r["task"]]) < RECENT_WINDOW:
             recent[r["task"]].append(r["correct"])
-    supply = {r["task"]: r for r in conn.execute(
-        "SELECT task, COUNT(*) AS n, SUM(CASE WHEN id NOT IN (SELECT group_id FROM exposure) THEN 1 ELSE 0 END) AS unseen "
-        "FROM task_group WHERE active=1 AND reserved=0 GROUP BY task")}
+    seen = sessions.seen_families(conn)
+    supply: dict[str, set[str]] = defaultdict(set)
+    for row in sessions.practice_candidates(conn):
+        supply[row["task"]].add(row["family"])
     practised = {r["task"]: r for r in conn.execute(
         "SELECT tg.task AS task, COUNT(DISTINCT e.session_id) AS n, MAX(e.seen_at) AS last "
         "FROM exposure e JOIN (SELECT DISTINCT id, task FROM task_group) tg ON tg.id = e.group_id GROUP BY tg.task")}
@@ -132,7 +133,7 @@ def dashboard(conn: sqlite3.Connection) -> dict[str, Any]:
     tasks: list[dict[str, Any]] = []
     for order, task_id in enumerate(task_order):
         info = profile["tasks"][task_id]
-        a, s, sup, pr = auto.get(task_id), selfm.get(task_id), supply.get(task_id), practised.get(task_id)
+        a, s, sup, pr = auto.get(task_id), selfm.get(task_id), supply[task_id], practised.get(task_id)
         fs = first_seen.get(task_id)
         rec = recent.get(task_id, [])
         tasks.append({
@@ -151,8 +152,8 @@ def dashboard(conn: sqlite3.Connection) -> dict[str, Any]:
             "self_scale": content.SELF_MARK_SCALE.get(task_id),
             "sessions": pr["n"] if pr else 0,
             "last_practised": pr["last"] if pr else None,
-            "available": sup["n"] if sup else 0,
-            "unseen": (sup["unseen"] or 0) if sup else 0,
+            "available": len(sup),
+            "unseen": len(sup - seen.keys()),
         })
 
     sections = []
@@ -204,8 +205,23 @@ def dashboard(conn: sqlite3.Connection) -> dict[str, Any]:
     ).fetchone()
     recent_since = db.iso(db.utcnow() - timedelta(days=MOCK_READINESS_DAYS))
     mocks = conn.execute(
-        """SELECT COUNT(DISTINCT form_id) FROM session
-           WHERE kind='mock' AND status='submitted' AND completed_at >= ?""",
+        """SELECT COUNT(DISTINCT s.form_id) FROM session s
+           WHERE s.kind='mock' AND s.status='submitted' AND s.completed_at >= ?
+             AND 2 = (
+                 SELECT COUNT(DISTINCT g.section) FROM grade g
+                 WHERE g.session_id=s.id AND g.method='auto' AND g.section IN ('reading','listening')
+                   AND COALESCE(json_extract(g.detail, '$.skipped'), 0)=0
+             )
+             AND EXISTS (
+                 SELECT 1 FROM response r JOIN task_group g ON g.id=r.group_id AND g.revision=r.group_rev
+                 WHERE r.session_id=s.id AND g.task IN ('email','academic_discussion')
+                   AND json_type(r.value)='text'
+                   AND length(trim(json_extract(r.value, '$'), ' ' || char(9) || char(10) || char(13)))>0
+             )
+             AND EXISTS (SELECT 1 FROM recording r WHERE r.session_id=s.id AND r.bytes>0)
+             AND NOT EXISTS (
+                 SELECT 1 FROM session_part p WHERE p.session_id=s.id AND json_extract(p.result,'$.expired')=1
+             )""",
         (recent_since,),
     ).fetchone()[0]
     timed_sections = {r["section"]: r["n"] for r in conn.execute(

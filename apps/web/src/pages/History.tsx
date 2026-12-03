@@ -18,9 +18,11 @@ export function History() {
   const [filter, setFilter] = useState<(typeof FILTERS)[number]["id"]>("all");
   if (q.isLoading) return <FullPageSpinner />;
   const all = q.data ?? [];
-  const rows = all.filter((s) =>
-    filter === "all" ? true : filter === "practice" ? s.kind === "drill" : filter === "tests" ? s.kind !== "drill" : s.status === "active",
-  );
+  const rows = all.filter((s) => {
+    const practice = s.kind === "drill" || s.kind === "practice_mock";
+    return filter === "all" || (filter === "practice" && practice) || (filter === "tests" && !practice)
+      || (filter === "active" && s.status === "active");
+  });
 
   // Group by day for a calmer list.
   const groups = new Map<string, SessionSummary[]>();

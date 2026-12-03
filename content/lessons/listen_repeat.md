@@ -38,6 +38,16 @@ For each sentence, play the model and then your recording, and compare word by w
 | 1 | Only a few matching words are clear |
 | 0 | No usable repetition |
 
+## Skills this task tests
+
+Practice results and your mistake list use these skill names.
+
+- **Accurate recall.** Repeat every word in order. Chunk the sentence into 2–4 word phrases as you listen.
+- **Function words.** Keep small words such as *the*, *of*, *to*, *that* and *has*. They are the easiest to drop.
+- **Inflections.** Keep endings such as *-s*, *-ed* and *-ing*. *Rinse it* is not the same as *rinsed it*.
+- **Phrasing and stress.** Copy where the speaker pauses and which words they stress.
+- **Intelligibility.** Speak clearly at a steady pace. Being understood matters more than sounding fast.
+
 ## Practice plan
 
 Use headphones. In Practice mode you can re-record a sentence straight away. Aim for a clear, complete repetition before moving on. Shadowing (speaking along with English audio) between sessions gives you more practice with phrasing.

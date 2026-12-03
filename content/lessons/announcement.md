@@ -28,6 +28,15 @@ A short campus or classroom announcement: a change of plan, a new service or ins
 - **"Not changing" information** turned into an option that says it changes.
 - **The wrong group:** the instruction applies only to *meal-plan holders* or *students in the lab section*.
 
+## Skills this task tests
+
+Practice results and your mistake list use these skill names.
+
+- **Purpose.** Say why the announcement was made in one phrase: a change, a reminder, a warning or new rules.
+- **Logistics.** Write down times, places and what to bring. Announcements pack several of these into a few sentences.
+- **Exceptions.** Listen for *however*, *except*, *unless*, *outside those hours*. Questions often test the exception, not the rule.
+- **Required action.** Catch what listeners must do, and what they don't need to do.
+
 ## Practice plan
 
 After each set, replay the audio and write the purpose in one sentence of no more than 12 words. If you can do that easily, you're ready for Test mode.

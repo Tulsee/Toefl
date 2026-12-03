@@ -1,0 +1,91 @@
+[
+ {
+  "id": "px-wr-em-01",
+  "task": "email",
+  "title": "Changing a lab section",
+  "topic": "Academic life",
+  "level": "B2",
+  "subskills": [
+   "purpose",
+   "clarity",
+   "addressing_requirements",
+   "tone_register"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "scenario": "You have just started a part-time job that now overlaps with your Thursday chemistry lab section. You want to move to a different section for the rest of the semester.",
+   "recipient": "Dr. Patel, chemistry lab coordinator",
+   "subject": "Request to change lab section",
+   "requirements": [
+    "Explain why you need to change",
+    "Say which sections you could attend",
+    "Ask what happens to the lab reports you have already submitted"
+   ]
+  },
+  "samples": [
+   {
+    "level": 5,
+    "text": "Dear Dr. Patel,\n\nI am writing to ask whether I could move from the Thursday 2:00 p.m. lab section (Section 4) to a different section for the rest of the semester. I recently started a part-time job at the campus bookstore, and my shifts on Thursday afternoons cannot be changed.\n\nI could attend either the Monday 9:00 a.m. section or the Tuesday 3:00 p.m. section. If both are full, I would also be happy to join a waiting list.\n\nI have already submitted three lab reports in Section 4. Could you tell me whether those grades will transfer automatically, or whether I need to ask my current teaching assistant to send them to the new section?\n\nThank you for considering my request.\n\nBest regards,\nOmar Haddad\nStudent ID 2041187",
+    "commentary": "States the purpose in the first sentence, gives exact section times and numbers, and asks a precise question about the reports. The request is polite and easy to act on. Each requirement has its own paragraph."
+   },
+   {
+    "level": 3,
+    "text": "Dear Dr. Patel,\n\nI have a new job so I can't come on Thursday. I want change my lab.\n\nI can come Monday or Tuesday.\n\nWhat about my old reports?\n\nThanks,\nOmar",
+    "commentary": "Covers all three requirements, but without the details the coordinator needs (current section, times, which reports). The purpose is clear but abrupt, and the last question is vague. Grammar errors ('I want change') and a very short closing."
+   }
+  ]
+ },
+ {
+  "id": "px-wr-ad-01",
+  "task": "academic_discussion",
+  "title": "Free museum entry",
+  "topic": "Arts and culture",
+  "level": "C1",
+  "subskills": [
+   "cohesion",
+   "clear_position",
+   "engaging_with_others",
+   "relevant_support"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "course": "Arts Management",
+   "professor": {
+    "name": "Dr. Kaplan",
+    "text": "Some cities have made entry to public museums free, paid for by taxes. Supporters say this brings in visitors who would never pay for a ticket. Critics say museums lose income they need for exhibitions and repairs, and that most free visitors would have come anyway. Should public museums be free to enter? Why or why not?"
+   },
+   "posts": [
+    {
+     "name": "Ana",
+     "text": "Yes. When the museum in my city became free, I started going after class just to see one or two paintings. I never would have paid for a ticket to stay for twenty minutes."
+    },
+    {
+     "name": "Kwame",
+     "text": "I'm not sure. Free entry sounds fair, but our local museum had to close a whole wing after it stopped charging. I'd rather pay a small fee and have the museum stay open."
+    }
+   ]
+  },
+  "samples": [
+   {
+    "level": 5,
+    "text": "I think public museums should be free, but Kwame's example shows why the funding has to be planned first. Ana's experience points to the main benefit: when there is no ticket, a museum becomes somewhere you can drop in for twenty minutes, rather than a special trip you have to justify. At the same time, closing a wing, as happened in Kwame's city, cancels out that benefit, because visitors lose access to part of the collection anyway. For this reason, free entry should come with a guaranteed budget from the city, and special exhibitions could still charge a fee. In other words, the permanent collection should be free, while the extra costs are shared by the people who choose the extras.",
+    "commentary": "Takes a clear position and builds it from both classmates' points. Ideas are linked with precise connectors ('At the same time', 'For this reason', 'In other words'), and each sentence follows from the one before. The proposal is specific."
+   },
+   {
+    "level": 3,
+    "text": "I agree with Ana. Free museum is good for students. Kwame say the museum closed. But I think the city can pay. Also people learn about art. So museum should be free.",
+    "commentary": "Clear position and both classmates are mentioned, but the ideas are listed without linking words, and the reply to Kwame is one short sentence. Errors ('Free museum is good', 'Kwame say') and repetition limit cohesion."
+   }
+  ]
+ }
+]

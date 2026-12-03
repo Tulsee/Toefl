@@ -1,0 +1,1173 @@
+[
+ {
+  "id": "mb-rd-cw-r",
+  "task": "complete_words",
+  "title": "Why stories are memorable",
+  "topic": "Psychology",
+  "level": "B2",
+  "subskills": [
+   "word_forms",
+   "spelling",
+   "collocations",
+   "context_clues"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "text": "Psychologists have long known that people remember stories better than lists of facts. One rea[son] is that a story conn[ects] events through causes and effects, so each event hel[ps] us recall the next. Stories also cre[ate] emotional reactions, and emo[tions] strengthen memory. Teachers can use this by pres[enting] new information as part of a nar[rative]. For exa[mple], a history lesson might fol[low] a single person through a war ins[tead] of listing dates and battles."
+  },
+  "explanations": [
+   "'One ___ is that' introduces an explanation: reason.",
+   "The singular subject 'a story' takes a verb with -s: connects.",
+   "The singular subject 'each event' takes a verb with -s: helps.",
+   "The plural subject 'Stories' with the present simple: create.",
+   "A plural noun that links back to 'emotional': emotions.",
+   "After the preposition 'by', a gerund is needed: presenting.",
+   "A noun meaning story after 'part of a': narrative.",
+   "Fixed phrase that introduces an illustration: For example.",
+   "After the modal 'might', a base verb: follow.",
+   "Fixed phrase meaning rather than: instead of."
+  ]
+ },
+ {
+  "id": "mb-rd-dl-r1",
+  "task": "daily_life",
+  "title": "Writing center hours",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "scanning",
+   "required_action",
+   "implied_meaning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "format": "schedule",
+   "text": "Monday to Thursday: 10:00 a.m. to 8:00 p.m. (Room 214, Lowell Library)\nFriday: 10:00 a.m. to 2:00 p.m. (Room 214, Lowell Library)\nSunday: 4:00 p.m. to 8:00 p.m. (online only)\n\nAppointments last 45 minutes and can be booked up to two weeks in advance. Walk-in sessions are available on Fridays only, if a tutor is free.\n\nPlease bring a printed copy of your draft and the assignment instructions. Tutors will not edit or proofread papers for you; instead, they will help you plan, organize and revise your own work.",
+   "heading": "Lowell Library Writing Center: Spring Semester"
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "When can a student get help without an appointment?",
+    "options": [
+     {
+      "id": "a",
+      "text": "On Sunday evenings"
+     },
+     {
+      "id": "b",
+      "text": "On Fridays, if a tutor is available"
+     },
+     {
+      "id": "c",
+      "text": "On any weekday after 2:00 p.m."
+     },
+     {
+      "id": "d",
+      "text": "Monday through Thursday"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Walk-in sessions are offered only on Fridays, and only when a tutor is free.",
+    "option_notes": {
+     "a": "Sunday sessions are online, and walk-ins are not mentioned for them.",
+     "c": "The center closes at 2:00 p.m. on Fridays, and walk-ins are not offered on other weekdays.",
+     "d": "Monday to Thursday sessions require appointments."
+    },
+    "evidence": [
+     "Walk-in sessions are available on Fridays only, if a tutor is free."
+    ],
+    "subskill": "scanning"
+   },
+   {
+    "id": "q2",
+    "prompt": "What should students bring to a session?",
+    "options": [
+     {
+      "id": "a",
+      "text": "A laptop with the assignment open"
+     },
+     {
+      "id": "b",
+      "text": "A printed draft and the assignment instructions"
+     },
+     {
+      "id": "c",
+      "text": "A list of spelling errors"
+     },
+     {
+      "id": "d",
+      "text": "Their student ID"
+     }
+    ],
+    "answer": "b",
+    "explanation": "The schedule asks for a printed draft and the assignment instructions.",
+    "option_notes": {
+     "a": "A laptop is not mentioned.",
+     "c": "Students are not asked to bring a list of errors.",
+     "d": "An ID is not mentioned."
+    },
+    "evidence": [
+     "Please bring a printed copy of your draft and the assignment instructions."
+    ],
+    "subskill": "required_action"
+   },
+   {
+    "id": "q3",
+    "prompt": "What can be inferred about the tutors?",
+    "options": [
+     {
+      "id": "a",
+      "text": "They correct grammar mistakes in students' papers."
+     },
+     {
+      "id": "b",
+      "text": "They expect students to make the changes themselves."
+     },
+     {
+      "id": "c",
+      "text": "They work only online on weekdays."
+     },
+     {
+      "id": "d",
+      "text": "They charge a fee for proofreading."
+     }
+    ],
+    "answer": "b",
+    "explanation": "Tutors help students plan and revise 'your own work', so students make the changes.",
+    "option_notes": {
+     "a": "Tutors 'will not edit or proofread papers'.",
+     "c": "Only Sunday sessions are online.",
+     "d": "No fees are mentioned, and tutors do not proofread."
+    },
+    "evidence": [
+     "Tutors will not edit or proofread papers for you; instead, they will help you plan, organize and revise your own work."
+    ],
+    "subskill": "implied_meaning"
+   }
+  ]
+ },
+ {
+  "id": "mb-rd-dl-r2",
+  "task": "daily_life",
+  "title": "New laundry payments",
+  "topic": "Campus housing",
+  "level": "B2",
+  "subskills": [
+   "purpose",
+   "detail",
+   "vocabulary"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "format": "notice",
+   "text": "Beginning November 4, the washing machines and dryers in Maple Hall will accept payment only through the CampusPay app. Coins will no longer be accepted, and the coin-operated change machine in the basement will be removed.\n\nResidents who do not have a smartphone can buy a reusable laundry card at the front desk for $5, which can be refilled with cash.\n\nThe new machines will also send a notification when your laundry is finished. Please collect your clothes promptly; items left in a machine for more than 30 minutes may be removed and placed on the shelf by the door.",
+   "heading": "Notice to Residents of Maple Hall"
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the main purpose of the notice?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To inform residents about a new way to pay for laundry"
+     },
+     {
+      "id": "b",
+      "text": "To explain how to download a new app"
+     },
+     {
+      "id": "c",
+      "text": "To announce that laundry prices will rise"
+     },
+     {
+      "id": "d",
+      "text": "To warn residents about lost clothing"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The notice announces app-only payment and explains the alternative and related changes.",
+    "option_notes": {
+     "b": "The app is named, but download instructions are not given.",
+     "c": "Prices are not mentioned.",
+     "d": "Removing items left too long is one detail, not the purpose."
+    },
+    "evidence": [
+     "will accept payment only through the CampusPay app"
+    ],
+    "subskill": "purpose"
+   },
+   {
+    "id": "q2",
+    "prompt": "What can residents without a smartphone do?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Pay with coins at the front desk"
+     },
+     {
+      "id": "b",
+      "text": "Use the change machine in the basement"
+     },
+     {
+      "id": "c",
+      "text": "Buy a laundry card that can be refilled"
+     },
+     {
+      "id": "d",
+      "text": "Ask a friend to lend them a phone"
+     }
+    ],
+    "answer": "c",
+    "explanation": "A reusable card can be bought at the front desk and refilled with cash.",
+    "option_notes": {
+     "a": "Coins will no longer be accepted.",
+     "b": "The change machine will be removed.",
+     "d": "Borrowing a phone is not suggested."
+    },
+    "evidence": [
+     "Residents who do not have a smartphone can buy a reusable laundry card at the front desk for $5"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "The word 'promptly' in the last paragraph is closest in meaning to",
+    "options": [
+     {
+      "id": "a",
+      "text": "carefully"
+     },
+     {
+      "id": "b",
+      "text": "quickly"
+     },
+     {
+      "id": "c",
+      "text": "quietly"
+     },
+     {
+      "id": "d",
+      "text": "regularly"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Items left for more than 30 minutes may be removed, so residents should collect them quickly.",
+    "option_notes": {
+     "a": "Care is not the issue. Time is.",
+     "c": "Noise is not mentioned.",
+     "d": "The point is speed after each wash, not doing laundry often."
+    },
+    "evidence": [
+     "Please collect your clothes promptly"
+    ],
+    "subskill": "vocabulary"
+   }
+  ]
+ },
+ {
+  "id": "mb-rd-ac-r",
+  "task": "academic_passage",
+  "title": "The invention of standard time",
+  "topic": "History of technology",
+  "level": "B2",
+  "subskills": [
+   "main_idea",
+   "detail",
+   "inference",
+   "reference",
+   "rhetorical_purpose"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "format": "article",
+   "text": "Before the 1880s, most towns in North America and Europe kept their own local time, setting their clocks so that noon fell when the sun was highest in the sky. Because the sun appears to move westward, noon in a town a few hundred kilometers to the west arrived several minutes later. For most of history, these small differences hardly mattered.\n\nRailways changed that. A train traveling across a country passed through dozens of local times, and each railway company published timetables based on the time in its home city. A single station might display several clocks, each showing a different company's time. Passengers missed connections, and the confusion contributed to accidents when two trains were scheduled on the same track.\n\nIn 1883, railways in the United States and Canada adopted a system of standard time zones, each about fifteen degrees of longitude wide, in which every clock showed the same time. The following year, an international conference in Washington chose the meridian passing through Greenwich, England, as the starting point for measuring longitude. Many people initially resisted what they called railroad time, and it was not until 1918 that standard time became law in the United States.",
+   "heading": "How Railways Changed the Clock"
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the passage mainly about?",
+    "options": [
+     {
+      "id": "a",
+      "text": "How railways led to the adoption of standard time"
+     },
+     {
+      "id": "b",
+      "text": "Why the sun appears to move westward"
+     },
+     {
+      "id": "c",
+      "text": "How train accidents were investigated in the 1800s"
+     },
+     {
+      "id": "d",
+      "text": "Why Greenwich was chosen as the center of the world"
+     }
+    ],
+    "answer": "a",
+    "explanation": "Local time worked until railways made it confusing, which led to standard time zones.",
+    "option_notes": {
+     "b": "The sun's movement explains local time. It is not the topic.",
+     "c": "Accidents are one consequence of the confusion.",
+     "d": "Greenwich is mentioned as a starting point for longitude, not the center of the world."
+    },
+    "evidence": [
+     "Railways changed that."
+    ],
+    "subskill": "main_idea"
+   },
+   {
+    "id": "q2",
+    "prompt": "How did towns set their clocks before the 1880s?",
+    "options": [
+     {
+      "id": "a",
+      "text": "According to the time in the nearest large city"
+     },
+     {
+      "id": "b",
+      "text": "So that noon was when the sun was highest"
+     },
+     {
+      "id": "c",
+      "text": "According to railway timetables"
+     },
+     {
+      "id": "d",
+      "text": "Using a national standard"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Towns set noon to the moment the sun was highest in the sky.",
+    "option_notes": {
+     "a": "Railway companies, not towns, used the time of a home city.",
+     "c": "Timetables came later and caused the confusion.",
+     "d": "No national standard existed yet."
+    },
+    "evidence": [
+     "setting their clocks so that noon fell when the sun was highest in the sky"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "Why might a single station display several clocks?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Different railway companies used different times."
+     },
+     {
+      "id": "b",
+      "text": "Passengers came from different countries."
+     },
+     {
+      "id": "c",
+      "text": "The clocks were often broken."
+     },
+     {
+      "id": "d",
+      "text": "Each clock showed a different time zone."
+     }
+    ],
+    "answer": "a",
+    "explanation": "Each clock showed one company's time, based on its home city.",
+    "option_notes": {
+     "b": "Passengers' origins are not mentioned.",
+     "c": "Nothing suggests the clocks were broken.",
+     "d": "Time zones did not exist until 1883."
+    },
+    "evidence": [
+     "each showing a different company's time"
+    ],
+    "subskill": "inference"
+   },
+   {
+    "id": "q4",
+    "prompt": "In paragraph 2, what does the word 'that' in 'Railways changed that' refer to?",
+    "options": [
+     {
+      "id": "a",
+      "text": "The movement of the sun"
+     },
+     {
+      "id": "b",
+      "text": "The fact that small differences in local time did not matter"
+     },
+     {
+      "id": "c",
+      "text": "The location of towns in the west"
+     },
+     {
+      "id": "d",
+      "text": "The price of clocks"
+     }
+    ],
+    "answer": "b",
+    "explanation": "'That' points back to the previous sentence: the small differences hardly mattered.",
+    "option_notes": {
+     "a": "Railways could not change the movement of the sun.",
+     "c": "The location of towns did not change.",
+     "d": "Prices are not mentioned."
+    },
+    "evidence": [
+     "For most of history, these small differences hardly mattered."
+    ],
+    "subskill": "reference"
+   },
+   {
+    "id": "q5",
+    "prompt": "Why does the author mention that standard time became law in the United States only in 1918?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To show that the new system was not accepted immediately"
+     },
+     {
+      "id": "b",
+      "text": "To argue that the railways opposed standard time"
+     },
+     {
+      "id": "c",
+      "text": "To explain how the Washington conference worked"
+     },
+     {
+      "id": "d",
+      "text": "To suggest that Canada passed the law first"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The 35-year gap and the mention of resistance show that acceptance was slow.",
+    "option_notes": {
+     "b": "The railways adopted standard time. They did not oppose it.",
+     "c": "The conference chose a meridian. It did not pass laws.",
+     "d": "Canadian law is not discussed."
+    },
+    "evidence": [
+     "Many people initially resisted what they called railroad time"
+    ],
+    "subskill": "rhetorical_purpose"
+   }
+  ]
+ },
+ {
+  "id": "mb-rd-cw-l",
+  "task": "complete_words",
+  "title": "How much water we need",
+  "topic": "Health",
+  "level": "B1",
+  "subskills": [
+   "word_forms",
+   "spelling",
+   "context_clues"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "text": "Water makes up more than half of the human body. We lose water every day when we bre[athe], sweat and use the bathroom, so we need to rep[lace] it regularly. Many people bel[ieve] that everyone should drink exactly eight glasses a day, but this ru[le] is too simple. The amount you ne[ed] depends on your size, the wea[ther] and how active you are. Food also contains water; fruit and veg[etables] are especially good sour[ces]. A good sign that you are drin[king] enough is that you rarely feel thir[sty]."
+  },
+  "explanations": [
+   "A verb in a list with 'sweat' and 'use': breathe (the verb ends in -e, unlike the noun 'breath').",
+   "After 'need to', a base verb meaning to put back what was lost: replace.",
+   "The plural subject 'Many people' with the present simple: believe (i before e).",
+   "'This ___' refers back to 'eight glasses a day', a guideline: rule.",
+   "'The amount you ___' needs a verb: need.",
+   "A noun in a list of things the amount depends on: weather.",
+   "A plural noun paired with 'fruit': vegetables.",
+   "A plural noun after 'especially good': sources.",
+   "The present continuous after 'you are': drinking.",
+   "An adjective for the feeling of needing water: thirsty."
+  ]
+ },
+ {
+  "id": "mb-rd-dl-l",
+  "task": "daily_life",
+  "title": "Borrowing a camera",
+  "topic": "Campus life",
+  "level": "B1",
+  "subskills": [
+   "detail",
+   "scanning",
+   "required_action"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "format": "messages",
+   "text": "Jonas (9:40 a.m.): Hey Amira, can I borrow your camera for the photography assignment? Mine stopped working.\nAmira (9:52 a.m.): Sure, but I need it back by Thursday night. I'm using it at my sister's graduation on Friday.\nJonas (9:53 a.m.): No problem. My photos are due Wednesday.\nAmira (9:55 a.m.): The battery is low, so take the charger too. It's in the blue bag on my desk.\nJonas (9:56 a.m.): Thanks! I'll pick it up after my 11 o'clock class.",
+   "heading": "Messages"
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Why does Jonas want to borrow the camera?",
+    "options": [
+     {
+      "id": "a",
+      "text": "His own camera is broken."
+     },
+     {
+      "id": "b",
+      "text": "He is going to a graduation."
+     },
+     {
+      "id": "c",
+      "text": "He lost his charger."
+     },
+     {
+      "id": "d",
+      "text": "Amira asked him to take photos."
+     }
+    ],
+    "answer": "a",
+    "explanation": "Jonas says his camera stopped working.",
+    "option_notes": {
+     "b": "Amira is going to the graduation.",
+     "c": "The charger belongs to Amira's camera, and nothing was lost.",
+     "d": "The photos are for Jonas's own assignment."
+    },
+    "evidence": [
+     "Mine stopped working."
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q2",
+    "prompt": "When does Amira need the camera back?",
+    "options": [
+     {
+      "id": "a",
+      "text": "On Wednesday"
+     },
+     {
+      "id": "b",
+      "text": "By Thursday night"
+     },
+     {
+      "id": "c",
+      "text": "After 11 o'clock"
+     },
+     {
+      "id": "d",
+      "text": "On Friday morning"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Amira needs it back by Thursday night because she will use it on Friday.",
+    "option_notes": {
+     "a": "Wednesday is when Jonas's photos are due.",
+     "c": "Eleven o'clock is the time of Jonas's class.",
+     "d": "She will use it on Friday, so she needs it before then."
+    },
+    "evidence": [
+     "I need it back by Thursday night"
+    ],
+    "subskill": "scanning"
+   },
+   {
+    "id": "q3",
+    "prompt": "What does Amira tell Jonas to do?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Buy a new battery"
+     },
+     {
+      "id": "b",
+      "text": "Take the charger as well"
+     },
+     {
+      "id": "c",
+      "text": "Bring the camera to the graduation"
+     },
+     {
+      "id": "d",
+      "text": "Meet her after class"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Because the battery is low, she tells him to take the charger too.",
+    "option_notes": {
+     "a": "She mentions the battery is low, but she does not ask him to buy one.",
+     "c": "She is taking the camera to the graduation herself.",
+     "d": "Jonas, not Amira, mentions his class."
+    },
+    "evidence": [
+     "take the charger too"
+    ],
+    "subskill": "required_action"
+   }
+  ]
+ },
+ {
+  "id": "mb-rd-ac-l",
+  "task": "academic_passage",
+  "title": "Why some animals hibernate",
+  "topic": "Biology",
+  "level": "B2",
+  "subskills": [
+   "main_idea",
+   "detail",
+   "vocabulary",
+   "inference"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "format": "article",
+   "text": "When winter comes, food becomes hard to find for many animals. Some birds solve this problem by flying to warmer places. Other animals, such as ground squirrels and some bats, stay where they are and hibernate.\n\nHibernation is much more than a long sleep. A hibernating ground squirrel lowers its body temperature from about 37 degrees Celsius to just a few degrees above freezing. Its heart, which normally beats more than two hundred times a minute, slows to fewer than ten beats. By reducing its activity this much, the animal uses very little energy and can survive for months on the fat it stored in autumn.\n\nSurprisingly, hibernating animals do not stay cold the whole winter. Every week or two, they warm up for about a day before cooling down again. These periods of warming use a large share of the animal's stored energy, and scientists are still not sure why they happen. One idea is that the animals need them to repair their bodies or to sleep properly, since true sleep may not be possible at very low temperatures.",
+   "heading": "Surviving the Winter"
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the passage mainly about?",
+    "options": [
+     {
+      "id": "a",
+      "text": "How birds survive the winter"
+     },
+     {
+      "id": "b",
+      "text": "How hibernation helps animals survive when food is hard to find"
+     },
+     {
+      "id": "c",
+      "text": "Why ground squirrels store food"
+     },
+     {
+      "id": "d",
+      "text": "How scientists measure heart rates"
+     }
+    ],
+    "answer": "b",
+    "explanation": "The passage explains how hibernating animals save energy through the winter.",
+    "option_notes": {
+     "a": "Birds are mentioned only as a contrast.",
+     "c": "Squirrels store fat in their bodies, and food storage is not discussed.",
+     "d": "Heart rate is one detail of hibernation."
+    },
+    "evidence": [
+     "By reducing its activity this much, the animal uses very little energy and can survive for months on the fat it stored in autumn."
+    ],
+    "subskill": "main_idea"
+   },
+   {
+    "id": "q2",
+    "prompt": "What happens to a ground squirrel's heart rate during hibernation?",
+    "options": [
+     {
+      "id": "a",
+      "text": "It rises above two hundred beats a minute."
+     },
+     {
+      "id": "b",
+      "text": "It falls to fewer than ten beats a minute."
+     },
+     {
+      "id": "c",
+      "text": "It stays the same."
+     },
+     {
+      "id": "d",
+      "text": "It stops completely."
+     }
+    ],
+    "answer": "b",
+    "explanation": "The heart slows from more than two hundred beats to fewer than ten.",
+    "option_notes": {
+     "a": "Two hundred is the normal rate before hibernation.",
+     "c": "The passage describes a dramatic change.",
+     "d": "The heart slows down but keeps beating."
+    },
+    "evidence": [
+     "slows to fewer than ten beats"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "The word 'share' in paragraph 3 is closest in meaning to",
+    "options": [
+     {
+      "id": "a",
+      "text": "part"
+     },
+     {
+      "id": "b",
+      "text": "gift"
+     },
+     {
+      "id": "c",
+      "text": "copy"
+     },
+     {
+      "id": "d",
+      "text": "loss"
+     }
+    ],
+    "answer": "a",
+    "explanation": "A large share of the stored energy means a large part of it.",
+    "option_notes": {
+     "b": "Nothing is given to anyone.",
+     "c": "Nothing is copied.",
+     "d": "The energy is used, but 'share' itself means a portion."
+    },
+    "evidence": [
+     "These periods of warming use a large share of the animal's stored energy"
+    ],
+    "subskill": "vocabulary"
+   },
+   {
+    "id": "q4",
+    "prompt": "What do hibernating animals do every week or two?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Wake up to find food"
+     },
+     {
+      "id": "b",
+      "text": "Warm up for about a day"
+     },
+     {
+      "id": "c",
+      "text": "Move to a warmer place"
+     },
+     {
+      "id": "d",
+      "text": "Store more fat"
+     }
+    ],
+    "answer": "b",
+    "explanation": "They warm up for about a day before cooling down again.",
+    "option_notes": {
+     "a": "Finding food is not mentioned.",
+     "c": "They stay where they are.",
+     "d": "Fat is stored in autumn."
+    },
+    "evidence": [
+     "Every week or two, they warm up for about a day before cooling down again."
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q5",
+    "prompt": "What can be inferred about the warming periods?",
+    "options": [
+     {
+      "id": "a",
+      "text": "They probably serve an important purpose, since they use a lot of energy."
+     },
+     {
+      "id": "b",
+      "text": "They happen only at the end of winter."
+     },
+     {
+      "id": "c",
+      "text": "They allow the animal to eat."
+     },
+     {
+      "id": "d",
+      "text": "They are caused by warm weather."
+     }
+    ],
+    "answer": "a",
+    "explanation": "An animal living on stored fat would not spend so much energy without a good reason.",
+    "option_notes": {
+     "b": "They happen every week or two throughout the winter.",
+     "c": "Eating is not mentioned.",
+     "d": "The weather is not given as a cause."
+    },
+    "evidence": [
+     "These periods of warming use a large share of the animal's stored energy"
+    ],
+    "subskill": "inference"
+   }
+  ]
+ },
+ {
+  "id": "mb-rd-cw-u",
+  "task": "complete_words",
+  "title": "Microplastics",
+  "topic": "Environmental science",
+  "level": "C1",
+  "subskills": [
+   "word_forms",
+   "spelling",
+   "collocations"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "text": "Microplastics are plastic fragments smaller than five millimeters, and they have now been found almost everywhere scientists have looked. Some are manu[factured] at this size, such as the beads once added to face wash, but most result from the grad[ual] breakdown of larger items. Sunlight, waves and fric[tion] slowly fragment bottles and bags into ever smaller pie[ces]. Their small size allows them to trav[el] long distances in wind and water, and they have been det[ected] in remote mountain snow. Researchers are now inves[tigating] whether these particles pose a thr[eat] to human health, but meas[uring] exposure accurately remains diff[icult]."
+  },
+  "explanations": [
+   "The passive 'are ___ at this size' needs a past participle: manufactured.",
+   "An adjective before the noun 'breakdown': gradual.",
+   "A noun in a list of physical forces with 'sunlight' and 'waves': friction.",
+   "'Ever smaller ___' needs a plural noun: pieces (i before e).",
+   "After 'allows them to', a base verb: travel.",
+   "The present perfect passive 'have been ___': detected.",
+   "The present continuous 'are now ___': investigating.",
+   "'Pose a threat' is a fixed collocation meaning to be a danger.",
+   "A gerund as the subject of 'remains': measuring.",
+   "An adjective after the linking verb 'remains': difficult."
+  ]
+ },
+ {
+  "id": "mb-rd-dl-u",
+  "task": "daily_life",
+  "title": "Conference travel grants",
+  "topic": "Graduate study",
+  "level": "C1",
+  "subskills": [
+   "purpose",
+   "implied_meaning",
+   "detail"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "format": "email",
+   "text": "Graduate students presenting at an academic conference may apply for a travel grant of up to $800 per academic year. Following a review of last year's applications, two changes take effect immediately.\n\nFirst, applications must now be submitted at least six weeks before the conference begins. Late applications will not be considered, even if the conference itself was announced at short notice.\n\nSecond, grants will cover registration and transportation only. Accommodation costs are no longer eligible, because most departments now offer separate housing support. Students whose departments do not provide such support should contact us directly before applying.",
+   "heading": "From: Office of Graduate Studies | Subject: Conference travel grants"
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Why was this email sent?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To announce new rules for an existing grant"
+     },
+     {
+      "id": "b",
+      "text": "To invite students to present at a conference"
+     },
+     {
+      "id": "c",
+      "text": "To increase the amount of travel funding"
+     },
+     {
+      "id": "d",
+      "text": "To explain how departments provide housing support"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The email announces two changes to a grant that already exists.",
+    "option_notes": {
+     "b": "Students are not invited to present anything.",
+     "c": "The maximum amount stays at $800.",
+     "d": "Departmental housing support is mentioned only as the reason for one change."
+    },
+    "evidence": [
+     "two changes take effect immediately"
+    ],
+    "subskill": "purpose"
+   },
+   {
+    "id": "q2",
+    "prompt": "A student learns about a conference only four weeks before it begins. What can be inferred?",
+    "options": [
+     {
+      "id": "a",
+      "text": "The student can apply because the conference was announced late."
+     },
+     {
+      "id": "b",
+      "text": "The student cannot receive a travel grant for it."
+     },
+     {
+      "id": "c",
+      "text": "The student should contact the department first."
+     },
+     {
+      "id": "d",
+      "text": "The student will receive only accommodation support."
+     }
+    ],
+    "answer": "b",
+    "explanation": "Applications must arrive six weeks ahead, with no exception for short-notice conferences.",
+    "option_notes": {
+     "a": "Short notice is explicitly not an exception.",
+     "c": "Contacting the office is only for students without housing support.",
+     "d": "Accommodation is no longer covered at all."
+    },
+    "evidence": [
+     "Late applications will not be considered, even if the conference itself was announced at short notice."
+    ],
+    "subskill": "implied_meaning"
+   },
+   {
+    "id": "q3",
+    "prompt": "Which students are asked to contact the office before applying?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Students presenting at more than one conference"
+     },
+     {
+      "id": "b",
+      "text": "Students whose departments do not offer housing support"
+     },
+     {
+      "id": "c",
+      "text": "Students who missed the six-week deadline"
+     },
+     {
+      "id": "d",
+      "text": "Students who need help with registration"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Students without departmental housing support should contact the office directly.",
+    "option_notes": {
+     "a": "Multiple conferences are not discussed.",
+     "c": "Late applications are simply not considered.",
+     "d": "Registration is covered by the grant, and no help is offered."
+    },
+    "evidence": [
+     "Students whose departments do not provide such support should contact us directly before applying."
+    ],
+    "subskill": "detail"
+   }
+  ]
+ },
+ {
+  "id": "mb-rd-ac-u",
+  "task": "academic_passage",
+  "title": "When expectations cause symptoms",
+  "topic": "Medicine",
+  "level": "C1",
+  "subskills": [
+   "main_idea",
+   "detail",
+   "vocabulary",
+   "inference",
+   "rhetorical_purpose"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "format": "article",
+   "text": "Most people have heard of the placebo effect: patients who receive an inactive pill often report feeling better simply because they expect to. Less widely known is its opposite, the nocebo effect, in which negative expectations produce real symptoms. In clinical trials, a substantial proportion of participants who receive a sugar pill report side effects such as headaches or fatigue, and these complaints often mirror the warnings listed for the active drug being tested.\n\nThe nocebo effect complicates the ethics of informed consent. Doctors are obliged to tell patients about the possible side effects of a treatment, yet describing those effects in detail may make them more likely to occur. Some researchers have therefore proposed contextualized consent, in which risks are explained accurately but framed in terms of how many patients do not experience them, for instance by noting that ninety-five percent of patients have no headaches rather than that five percent do.\n\nCritics caution that such framing could slide into manipulation if it is used to downplay serious risks. Supporters respond that every explanation is framed in some way; the choice is not between framing and neutrality, but between framing that is thoughtful and framing that is accidental.",
+   "heading": "The Nocebo Effect"
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the passage mainly about?",
+    "options": [
+     {
+      "id": "a",
+      "text": "A phenomenon caused by negative expectations and the ethical questions it raises"
+     },
+     {
+      "id": "b",
+      "text": "Why sugar pills are used in clinical trials"
+     },
+     {
+      "id": "c",
+      "text": "How doctors can eliminate side effects"
+     },
+     {
+      "id": "d",
+      "text": "Why the placebo effect is stronger than the nocebo effect"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The passage defines the nocebo effect and then discusses its consequences for informed consent.",
+    "option_notes": {
+     "b": "Sugar pills appear as a detail of clinical trials.",
+     "c": "The passage discusses how risks are described, not eliminating side effects.",
+     "d": "The two effects are not compared in strength."
+    },
+    "evidence": [
+     "The nocebo effect complicates the ethics of informed consent."
+    ],
+    "subskill": "main_idea"
+   },
+   {
+    "id": "q2",
+    "prompt": "What do some participants who take a sugar pill report?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Side effects similar to those listed for the real drug"
+     },
+     {
+      "id": "b",
+      "text": "Faster recovery than patients taking the real drug"
+     },
+     {
+      "id": "c",
+      "text": "That they knew the pill was inactive"
+     },
+     {
+      "id": "d",
+      "text": "That they had no expectations"
+     }
+    ],
+    "answer": "a",
+    "explanation": "Their complaints often match the warnings for the drug being tested.",
+    "option_notes": {
+     "b": "Recovery speed is not discussed.",
+     "c": "Nothing suggests they knew which pill they received.",
+     "d": "The effect depends on their expectations."
+    },
+    "evidence": [
+     "these complaints often mirror the warnings listed for the active drug being tested"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "The word 'mirror' in paragraph 1 is closest in meaning to",
+    "options": [
+     {
+      "id": "a",
+      "text": "reflect"
+     },
+     {
+      "id": "b",
+      "text": "reverse"
+     },
+     {
+      "id": "c",
+      "text": "exceed"
+     },
+     {
+      "id": "d",
+      "text": "conceal"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The complaints resemble, or reflect, the listed warnings.",
+    "option_notes": {
+     "b": "A mirror image matches what it shows. It does not reverse the meaning here.",
+     "c": "Nothing suggests the complaints are greater than the warnings.",
+     "d": "The complaints are reported, not hidden."
+    },
+    "evidence": [
+     "these complaints often mirror the warnings listed for the active drug being tested"
+    ],
+    "subskill": "vocabulary"
+   },
+   {
+    "id": "q4",
+    "prompt": "Why might describing side effects in detail be a problem?",
+    "options": [
+     {
+      "id": "a",
+      "text": "It takes too long during an appointment."
+     },
+     {
+      "id": "b",
+      "text": "It may increase the chance that patients experience those effects."
+     },
+     {
+      "id": "c",
+      "text": "It is not required by law."
+     },
+     {
+      "id": "d",
+      "text": "It may cause doctors to prescribe fewer drugs."
+     }
+    ],
+    "answer": "b",
+    "explanation": "Detailed descriptions may make the effects more likely, which is the nocebo effect.",
+    "option_notes": {
+     "a": "Time is not mentioned.",
+     "c": "Doctors are described as obliged to inform patients.",
+     "d": "Prescribing decisions are not discussed."
+    },
+    "evidence": [
+     "describing those effects in detail may make them more likely to occur"
+    ],
+    "subskill": "inference"
+   },
+   {
+    "id": "q5",
+    "prompt": "Why does the author give the example of ninety-five percent of patients?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To illustrate how a risk can be described accurately but framed positively"
+     },
+     {
+      "id": "b",
+      "text": "To show that headaches are a rare side effect of all drugs"
+     },
+     {
+      "id": "c",
+      "text": "To argue that doctors exaggerate risks"
+     },
+     {
+      "id": "d",
+      "text": "To prove that contextualized consent eliminates the nocebo effect"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The example shows the same fact stated in terms of patients who are not affected.",
+    "option_notes": {
+     "b": "The figure is an illustration, not a claim about all drugs.",
+     "c": "The passage does not accuse doctors of exaggerating.",
+     "d": "The passage presents a proposal and its critics. It proves nothing."
+    },
+    "evidence": [
+     "by noting that ninety-five percent of patients have no headaches rather than that five percent do"
+    ],
+    "subskill": "rhetorical_purpose"
+   }
+  ]
+ }
+]

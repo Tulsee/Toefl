@@ -1,0 +1,1175 @@
+[
+ {
+  "id": "ma-rd-cw-r",
+  "task": "complete_words",
+  "title": "How rivers shape valleys",
+  "topic": "Earth science",
+  "level": "B2",
+  "subskills": [
+   "word_forms",
+   "spelling",
+   "context_clues",
+   "agreement"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "text": "Rivers are among the most powerful forces that shape the land. Over thousands of years, flowing water car[ries] sand and stones downstream, and these mat[erials] slowly wear away the riverbed. In mountain areas, where the slo[pe] is steep, rivers cut deep, nar[row] valleys with a V shape. Further down[stream], the land becomes flatter and the water mo[ves] more slowly. There, the river beg[ins] to drop the sediment it has col[lected], creating wide plains that are of[ten] very good for far[ming]."
+  },
+  "explanations": [
+   "Singular subject 'flowing water' takes a present-tense verb with -s, and 'carry' changes y to i: carries.",
+   "'These ___' refers back to 'sand and stones', so a plural noun is needed: materials.",
+   "'Where the ___ is steep' needs a noun for the angle of the land: slope.",
+   "Paired with 'deep' before 'valleys', an adjective meaning not wide: narrow.",
+   "'Further ___' contrasts with 'mountain areas' and repeats the earlier word 'downstream'.",
+   "Singular subject 'the water' with the present simple: moves.",
+   "'The river ___ to drop' needs a present-tense verb followed by an infinitive: begins.",
+   "Present perfect after 'has' needs the past participle: collected.",
+   "An adverb of frequency between 'are' and 'very good': often.",
+   "After the preposition 'for', a gerund naming an activity on plains: farming."
+  ]
+ },
+ {
+  "id": "ma-rd-dl-r1",
+  "task": "daily_life",
+  "title": "Bike share maintenance week",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "purpose",
+   "required_action",
+   "implied_meaning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "format": "notice",
+   "text": "From Monday, October 14, to Friday, October 18, all Campus Bike Share stations will be closed while the bicycles receive their annual safety inspection. Bikes cannot be rented during this period, and any bike still checked out at 8:00 a.m. on Monday must be returned to the station next to the Student Union, the only station that will accept returns.\n\nMembers with an annual pass will automatically have one week added to the end of their membership. Members with a monthly pass can request a partial refund through the Transportation Office website before October 31.\n\nThe free campus shuttle will run every ten minutes instead of every twenty minutes during maintenance week.",
+   "heading": "Campus Bike Share: Maintenance Week"
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the main purpose of the notice?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To explain a temporary suspension of a campus service"
+     },
+     {
+      "id": "b",
+      "text": "To announce that the bike-share program is ending"
+     },
+     {
+      "id": "c",
+      "text": "To ask members to inspect their own bicycles"
+     },
+     {
+      "id": "d",
+      "text": "To introduce a new shuttle route"
+     }
+    ],
+    "answer": "a",
+    "explanation": "Everything in the notice follows from a one-week closure for the annual inspection: returns, compensation and extra shuttles.",
+    "option_notes": {
+     "b": "The closure lasts only from October 14 to 18.",
+     "c": "The service inspects the bicycles. Members are not asked to do anything to them.",
+     "d": "The shuttle runs more often. No new route is mentioned."
+    },
+    "evidence": [
+     "all Campus Bike Share stations will be closed while the bicycles receive their annual safety inspection"
+    ],
+    "subskill": "purpose"
+   },
+   {
+    "id": "q2",
+    "prompt": "A student still has a rented bike on Monday morning. What should the student do?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Return it to any station before Friday"
+     },
+     {
+      "id": "b",
+      "text": "Keep it until the inspection is finished"
+     },
+     {
+      "id": "c",
+      "text": "Return it to the station next to the Student Union"
+     },
+     {
+      "id": "d",
+      "text": "Contact the Transportation Office for a refund"
+     }
+    ],
+    "answer": "c",
+    "explanation": "Bikes still checked out on Monday morning must go to the one station that accepts returns, next to the Student Union.",
+    "option_notes": {
+     "a": "Only one station will accept returns.",
+     "b": "Bikes still checked out on Monday 'must be returned'.",
+     "d": "Refunds are for monthly pass holders and have nothing to do with returning a bike."
+    },
+    "evidence": [
+     "must be returned to the station next to the Student Union, the only station that will accept returns"
+    ],
+    "subskill": "required_action"
+   },
+   {
+    "id": "q3",
+    "prompt": "What can be inferred about members who have a monthly pass?",
+    "options": [
+     {
+      "id": "a",
+      "text": "They will receive an extra week automatically."
+     },
+     {
+      "id": "b",
+      "text": "They must take action to receive compensation."
+     },
+     {
+      "id": "c",
+      "text": "They can continue to rent bikes during the inspection."
+     },
+     {
+      "id": "d",
+      "text": "They will be charged for the shuttle."
+     }
+    ],
+    "answer": "b",
+    "explanation": "Annual members are compensated automatically, but monthly members 'can request' a refund, so they have to act.",
+    "option_notes": {
+     "a": "The automatic extra week is for annual pass holders.",
+     "c": "No bikes can be rented during the inspection.",
+     "d": "The shuttle is described as free."
+    },
+    "evidence": [
+     "Members with a monthly pass can request a partial refund through the Transportation Office website before October 31."
+    ],
+    "subskill": "implied_meaning"
+   }
+  ]
+ },
+ {
+  "id": "ma-rd-dl-r2",
+  "task": "daily_life",
+  "title": "Moving the study session",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "scanning",
+   "implied_meaning",
+   "detail"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "format": "messages",
+   "text": "Hana (6:05 p.m.): The library just emailed. Our study room for tomorrow is cancelled because of a fire drill.\nOmar (6:07 p.m.): Seriously? The midterm is on Thursday. Can we book another room?\nHana (6:09 p.m.): Everything in the library is full. The business school has rooms, but you need a business student to book them.\nLucia (6:12 p.m.): My roommate is a business student. I'll ask her to reserve one for 4 to 6.\nOmar (6:13 p.m.): Perfect. I'll bring the practice problems from last year.\nHana (6:15 p.m.): Thanks, both. I'll tell the professor's assistant where we'll be, since she wanted to join for the first hour.",
+   "heading": "Group chat: Economics 101 study group"
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Why does the group need a new room?",
+    "options": [
+     {
+      "id": "a",
+      "text": "The library room was too small."
+     },
+     {
+      "id": "b",
+      "text": "Their booking was cancelled because of a planned event."
+     },
+     {
+      "id": "c",
+      "text": "The midterm was moved to tomorrow."
+     },
+     {
+      "id": "d",
+      "text": "Lucia forgot to reserve a room."
+     }
+    ],
+    "answer": "b",
+    "explanation": "Hana says the library cancelled the room because of a fire drill, which is a planned event.",
+    "option_notes": {
+     "a": "The size of the room is never mentioned.",
+     "c": "The midterm is on Thursday. Nothing says it was moved.",
+     "d": "The library cancelled the booking. Nobody forgot anything."
+    },
+    "evidence": [
+     "Our study room for tomorrow is cancelled because of a fire drill."
+    ],
+    "subskill": "scanning"
+   },
+   {
+    "id": "q2",
+    "prompt": "Why is Lucia able to help?",
+    "options": [
+     {
+      "id": "a",
+      "text": "She knows someone who is allowed to book the rooms."
+     },
+     {
+      "id": "b",
+      "text": "She works at the business school."
+     },
+     {
+      "id": "c",
+      "text": "She has last year's practice problems."
+     },
+     {
+      "id": "d",
+      "text": "She can contact the professor's assistant."
+     }
+    ],
+    "answer": "a",
+    "explanation": "Only business students can book the rooms, and Lucia's roommate is one.",
+    "option_notes": {
+     "b": "Her roommate is the business student. Lucia's own connection to the school is not mentioned.",
+     "c": "Omar will bring the practice problems.",
+     "d": "Hana will contact the assistant."
+    },
+    "evidence": [
+     "My roommate is a business student. I'll ask her to reserve one for 4 to 6."
+    ],
+    "subskill": "implied_meaning"
+   },
+   {
+    "id": "q3",
+    "prompt": "What will Hana probably do next?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Book a room at the library"
+     },
+     {
+      "id": "b",
+      "text": "Send the practice problems to the group"
+     },
+     {
+      "id": "c",
+      "text": "Let the professor's assistant know the new location"
+     },
+     {
+      "id": "d",
+      "text": "Ask the library to cancel the fire drill"
+     }
+    ],
+    "answer": "c",
+    "explanation": "Hana says she will tell the assistant where the group will be.",
+    "option_notes": {
+     "a": "Hana says everything in the library is full.",
+     "b": "Omar is bringing the practice problems.",
+     "d": "Nothing suggests the drill can be changed."
+    },
+    "evidence": [
+     "I'll tell the professor's assistant where we'll be"
+    ],
+    "subskill": "detail"
+   }
+  ]
+ },
+ {
+  "id": "ma-rd-ac-r",
+  "task": "academic_passage",
+  "title": "How cats domesticated themselves",
+  "topic": "Biology",
+  "level": "B2",
+  "subskills": [
+   "main_idea",
+   "detail",
+   "vocabulary",
+   "inference",
+   "rhetorical_purpose"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "format": "article",
+   "text": "Most domestic animals were deliberately bred by people for a purpose: dogs for hunting and guarding, cattle for meat and milk. Cats appear to be an exception. Genetic studies suggest that the ancestors of house cats were wildcats from the Near East that began living near human settlements around ten thousand years ago, when people first started storing grain.\n\nStored grain attracted mice, and mice attracted wildcats. Cats that tolerated people found an easy supply of food, while farmers benefited from having fewer pests. Over many generations, the bolder cats left more offspring near villages, and the population gradually changed. In other words, people did not so much capture cats as allow them to stay.\n\nThis history helps explain why cats differ from many other domestic animals. Their genes have changed far less from those of their wild relatives than dogs' genes have changed from wolves'. Many cats can still survive without human help, and for thousands of years people did little to control which cats bred with which. Distinct breeds, such as the Persian or the Siamese, are mostly the product of the last two centuries, when people began selecting cats for their appearance.",
+   "heading": "How Cats Domesticated Themselves"
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the passage mainly about?",
+    "options": [
+     {
+      "id": "a",
+      "text": "How cats came to live with people largely through their own behavior"
+     },
+     {
+      "id": "b",
+      "text": "Why farmers in the Near East preferred cats to dogs"
+     },
+     {
+      "id": "c",
+      "text": "How modern cat breeds were developed"
+     },
+     {
+      "id": "d",
+      "text": "Why mice became a problem in early villages"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The passage explains that cats approached settlements for food and were allowed to stay, unlike animals bred deliberately.",
+    "option_notes": {
+     "b": "Dogs appear only as a contrast. No preference is described.",
+     "c": "Breeds are mentioned only at the end, as a recent development.",
+     "d": "Mice are part of the explanation, not the main topic."
+    },
+    "evidence": [
+     "people did not so much capture cats as allow them to stay"
+    ],
+    "subskill": "main_idea"
+   },
+   {
+    "id": "q2",
+    "prompt": "According to the passage, what first brought wildcats close to human settlements?",
+    "options": [
+     {
+      "id": "a",
+      "text": "People offered them food"
+     },
+     {
+      "id": "b",
+      "text": "Mice that were drawn to stored grain"
+     },
+     {
+      "id": "c",
+      "text": "Shelter from larger predators"
+     },
+     {
+      "id": "d",
+      "text": "Farmers who captured them for hunting"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Grain attracted mice, and the mice attracted wildcats.",
+    "option_notes": {
+     "a": "The cats found their own food: the mice.",
+     "c": "Predators and shelter are not mentioned.",
+     "d": "The passage says people did not capture cats."
+    },
+    "evidence": [
+     "Stored grain attracted mice, and mice attracted wildcats."
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "The word 'tolerated' in paragraph 2 is closest in meaning to",
+    "options": [
+     {
+      "id": "a",
+      "text": "feared"
+     },
+     {
+      "id": "b",
+      "text": "accepted the presence of"
+     },
+     {
+      "id": "c",
+      "text": "depended on"
+     },
+     {
+      "id": "d",
+      "text": "avoided"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Cats that tolerated people stayed near them and benefited, so the word means accepted their presence.",
+    "option_notes": {
+     "a": "Fearful cats would stay away, but these cats lived near people.",
+     "c": "The cats depended on the mice, not on the people.",
+     "d": "This is the opposite meaning."
+    },
+    "evidence": [
+     "Cats that tolerated people found an easy supply of food"
+    ],
+    "subskill": "vocabulary"
+   },
+   {
+    "id": "q4",
+    "prompt": "What can be inferred about bolder cats in early villages?",
+    "options": [
+     {
+      "id": "a",
+      "text": "They were usually captured by farmers."
+     },
+     {
+      "id": "b",
+      "text": "They had an advantage over shyer cats near settlements."
+     },
+     {
+      "id": "c",
+      "text": "They were the ancestors of Persian cats only."
+     },
+     {
+      "id": "d",
+      "text": "They caused damage to stored grain."
+     }
+    ],
+    "answer": "b",
+    "explanation": "Bolder cats left more offspring near villages, so boldness was an advantage there.",
+    "option_notes": {
+     "a": "This contradicts the idea that people did not capture cats.",
+     "c": "Breeds are recent. No link to particular early cats is made.",
+     "d": "Mice, not cats, were the threat to the grain."
+    },
+    "evidence": [
+     "the bolder cats left more offspring near villages"
+    ],
+    "subskill": "inference"
+   },
+   {
+    "id": "q5",
+    "prompt": "Why does the author compare cats' genes with dogs' genes?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To show that cats remain closer to their wild ancestors"
+     },
+     {
+      "id": "b",
+      "text": "To argue that dogs were domesticated more recently than cats"
+     },
+     {
+      "id": "c",
+      "text": "To explain why cats are better hunters than dogs"
+     },
+     {
+      "id": "d",
+      "text": "To suggest that wolves and wildcats are closely related"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The comparison shows how little cats have changed from wildcats, supporting the claim that cats are an exception.",
+    "option_notes": {
+     "b": "No date is given for the domestication of dogs.",
+     "c": "Hunting ability is not compared.",
+     "d": "The comparison is cat with wildcat and dog with wolf, not wolf with wildcat."
+    },
+    "evidence": [
+     "Their genes have changed far less from those of their wild relatives than dogs' genes have changed from wolves'."
+    ],
+    "subskill": "rhetorical_purpose"
+   }
+  ]
+ },
+ {
+  "id": "ma-rd-cw-l",
+  "task": "complete_words",
+  "title": "Why we yawn",
+  "topic": "Human biology",
+  "level": "B1",
+  "subskills": [
+   "word_forms",
+   "spelling",
+   "context_clues"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "text": "Everyone yawns, but scientists still do not fully understand why. One popular idea is that yawning hel[ps] to cool the brain. When we yawn, we take in a lar[ge] amount of air, and this may low[er] the temperature of the blood that flo[ws] to the head. Yawning is also conta[gious]. If you see another per[son] yawn, you will prob[ably] do the same within a few min[utes]. Some res[earchers] believe this shows that we natu[rally] copy the people around us."
+  },
+  "explanations": [
+   "The singular subject 'yawning' needs a verb with -s: helps.",
+   "'A ___ amount' needs an adjective of size: large.",
+   "'May' is followed by a base verb. To 'lower' the temperature means to make it less.",
+   "'The blood that ___' is singular, so the verb takes -s: flows.",
+   "The next sentence explains the word: yawning spreads from person to person, so it is contagious.",
+   "'Another' is followed by a singular noun: person.",
+   "An adverb that shows something is likely: probably.",
+   "'Within a few ___' needs a plural time word: minutes.",
+   "'Some ___ believe' needs a plural noun for people who study a topic: researchers.",
+   "An adverb before the verb 'copy': naturally."
+  ]
+ },
+ {
+  "id": "ma-rd-dl-l",
+  "task": "daily_life",
+  "title": "Meal plan update",
+  "topic": "Campus life",
+  "level": "B1",
+  "subskills": [
+   "purpose",
+   "detail",
+   "scanning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "format": "email",
+   "text": "Dear Student,\n\nNext semester, all first-year students living on campus will receive the Standard meal plan, which includes fourteen meals per week. In past years, students could choose between three plans, but many first-year students chose the smallest plan and later ran out of meals before the end of the term.\n\nIf you have a medical or religious diet, you may still apply for a different plan. Please complete the Special Diet form on the Dining Services website by December 1. Your request will be reviewed by our nutrition team, and you will receive an answer within two weeks.\n\nBest wishes,\nDining Services",
+   "heading": "From: Dining Services | Subject: Your meal plan next semester"
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Why is Dining Services changing the meal plans?",
+    "options": [
+     {
+      "id": "a",
+      "text": "The smallest plan has become too expensive."
+     },
+     {
+      "id": "b",
+      "text": "Many students in the past did not have enough meals."
+     },
+     {
+      "id": "c",
+      "text": "Students asked for more choices."
+     },
+     {
+      "id": "d",
+      "text": "The dining hall will serve fewer meals."
+     }
+    ],
+    "answer": "b",
+    "explanation": "Students who chose the smallest plan ran out of meals, so everyone now gets the Standard plan.",
+    "option_notes": {
+     "a": "Price is not mentioned.",
+     "c": "The change gives students fewer choices, not more.",
+     "d": "Nothing suggests the dining hall will serve fewer meals."
+    },
+    "evidence": [
+     "many first-year students chose the smallest plan and later ran out of meals before the end of the term"
+    ],
+    "subskill": "purpose"
+   },
+   {
+    "id": "q2",
+    "prompt": "Who may apply for a different plan?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Students who live off campus"
+     },
+     {
+      "id": "b",
+      "text": "Students who prefer the smallest plan"
+     },
+     {
+      "id": "c",
+      "text": "Students with certain dietary needs"
+     },
+     {
+      "id": "d",
+      "text": "Students who ran out of meals last term"
+     }
+    ],
+    "answer": "c",
+    "explanation": "Only students with a medical or religious diet may apply for a different plan.",
+    "option_notes": {
+     "a": "Students living off campus are not discussed.",
+     "b": "Preferring a smaller plan is not given as a reason to apply.",
+     "d": "Running out of meals explains the change. It is not a condition for applying."
+    },
+    "evidence": [
+     "If you have a medical or religious diet, you may still apply for a different plan."
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "What happens after a student submits the Special Diet form?",
+    "options": [
+     {
+      "id": "a",
+      "text": "The student receives the smallest plan immediately."
+     },
+     {
+      "id": "b",
+      "text": "A team reviews the request."
+     },
+     {
+      "id": "c",
+      "text": "The student must visit the dining hall."
+     },
+     {
+      "id": "d",
+      "text": "The student must pay an extra fee."
+     }
+    ],
+    "answer": "b",
+    "explanation": "The nutrition team reviews each request and answers within two weeks.",
+    "option_notes": {
+     "a": "Requests are reviewed first. Nothing is given immediately.",
+     "c": "No visit is required.",
+     "d": "No fee is mentioned."
+    },
+    "evidence": [
+     "Your request will be reviewed by our nutrition team"
+    ],
+    "subskill": "scanning"
+   }
+  ]
+ },
+ {
+  "id": "ma-rd-ac-l",
+  "task": "academic_passage",
+  "title": "How honeybees cool their hive",
+  "topic": "Biology",
+  "level": "B2",
+  "subskills": [
+   "main_idea",
+   "detail",
+   "rhetorical_purpose",
+   "vocabulary",
+   "inference"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "format": "article",
+   "text": "A honeybee colony must keep the center of its hive at about 35 degrees Celsius, the temperature at which young bees develop best. When the weather is cold, worker bees gather around the developing young and shiver their flight muscles to produce heat.\n\nHot weather presents the opposite problem. On warm days, some workers stand at the entrance of the hive and beat their wings together, pulling cooler air inside and pushing warm air out. If this is not enough, other workers fly out to collect water. They spread thin drops of it over the honeycomb, and as the water evaporates, it carries heat away, much as sweat cools the human body.\n\nInterestingly, not every bee reacts at the same temperature. Some workers start fanning when the hive is only slightly warm, while others wait until it is much hotter. Researchers believe that this variety prevents the colony from overreacting: as the temperature rises, more and more bees join in, so the response grows gradually instead of all at once.",
+   "heading": "Keeping the Hive Comfortable"
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the passage mainly about?",
+    "options": [
+     {
+      "id": "a",
+      "text": "How bees produce honey in hot weather"
+     },
+     {
+      "id": "b",
+      "text": "How a colony controls the temperature of its hive"
+     },
+     {
+      "id": "c",
+      "text": "Why young bees need water"
+     },
+     {
+      "id": "d",
+      "text": "How bees find water on warm days"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Each paragraph describes how bees keep the hive near one temperature: warming, cooling, and how the response is organized.",
+    "option_notes": {
+     "a": "Honey production is not discussed.",
+     "c": "Water is spread on the comb for cooling. It is not given to the young.",
+     "d": "Collecting water is one detail in paragraph 2."
+    },
+    "evidence": [
+     "A honeybee colony must keep the center of its hive at about 35 degrees Celsius"
+    ],
+    "subskill": "main_idea"
+   },
+   {
+    "id": "q2",
+    "prompt": "How do worker bees warm the hive in cold weather?",
+    "options": [
+     {
+      "id": "a",
+      "text": "By beating their wings at the entrance"
+     },
+     {
+      "id": "b",
+      "text": "By spreading water over the honeycomb"
+     },
+     {
+      "id": "c",
+      "text": "By shivering their flight muscles"
+     },
+     {
+      "id": "d",
+      "text": "By moving the young to the entrance"
+     }
+    ],
+    "answer": "c",
+    "explanation": "In cold weather the workers gather around the young and shiver to produce heat.",
+    "option_notes": {
+     "a": "Fanning at the entrance cools the hive.",
+     "b": "Spreading water cools the hive.",
+     "d": "The workers gather around the young. They do not move them."
+    },
+    "evidence": [
+     "shiver their flight muscles to produce heat"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "Why does the author mention sweat?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To compare the bees' method with a familiar way of cooling"
+     },
+     {
+      "id": "b",
+      "text": "To show that bees sweat like humans"
+     },
+     {
+      "id": "c",
+      "text": "To explain why bees need to drink water"
+     },
+     {
+      "id": "d",
+      "text": "To describe a danger to beekeepers"
+     }
+    ],
+    "answer": "a",
+    "explanation": "Sweat is a familiar example of cooling by evaporation, which helps readers understand the bees' method.",
+    "option_notes": {
+     "b": "The bees spread water. They do not sweat.",
+     "c": "The water is spread on the comb, not drunk.",
+     "d": "Beekeepers are not mentioned."
+    },
+    "evidence": [
+     "much as sweat cools the human body"
+    ],
+    "subskill": "rhetorical_purpose"
+   },
+   {
+    "id": "q4",
+    "prompt": "The word 'gradually' in paragraph 3 is closest in meaning to",
+    "options": [
+     {
+      "id": "a",
+      "text": "suddenly"
+     },
+     {
+      "id": "b",
+      "text": "little by little"
+     },
+     {
+      "id": "c",
+      "text": "loudly"
+     },
+     {
+      "id": "d",
+      "text": "randomly"
+     }
+    ],
+    "answer": "b",
+    "explanation": "The text contrasts 'gradually' with 'all at once', so it means little by little.",
+    "option_notes": {
+     "a": "This is the opposite: the text contrasts the word with 'all at once'.",
+     "c": "Sound has nothing to do with the response.",
+     "d": "More bees join as the temperature rises, which is orderly, not random."
+    },
+    "evidence": [
+     "so the response grows gradually instead of all at once"
+    ],
+    "subskill": "vocabulary"
+   },
+   {
+    "id": "q5",
+    "prompt": "What would probably happen if all workers started fanning at exactly the same temperature?",
+    "options": [
+     {
+      "id": "a",
+      "text": "The hive would never become warm enough."
+     },
+     {
+      "id": "b",
+      "text": "The colony's response might be too strong all at once."
+     },
+     {
+      "id": "c",
+      "text": "The young bees would develop faster."
+     },
+     {
+      "id": "d",
+      "text": "Fewer bees would collect water."
+     }
+    ],
+    "answer": "b",
+    "explanation": "The variety in reaction temperatures prevents overreacting. Without it, every bee would respond at once.",
+    "option_notes": {
+     "a": "Fanning cools the hive. The passage does not link it to a failure to warm up.",
+     "c": "Development speed is not connected to fanning.",
+     "d": "Water collection is not discussed in this context."
+    },
+    "evidence": [
+     "Researchers believe that this variety prevents the colony from overreacting"
+    ],
+    "subskill": "inference"
+   }
+  ]
+ },
+ {
+  "id": "ma-rd-cw-u",
+  "task": "complete_words",
+  "title": "Ocean acidification",
+  "topic": "Environmental science",
+  "level": "C1",
+  "subskills": [
+   "word_forms",
+   "spelling",
+   "collocations",
+   "context_clues"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "text": "The oceans absorb roughly a quarter of the carbon dioxide that human activity releases into the atmosphere. Although this abso[rption] slows climate change, it comes at a co[st]. When carbon dioxide dis[solves] in seawater, it forms a weak acid, gradu[ally] lowering the water's pH. This chan[ge] makes it harder for organisms such as corals and oysters to bu[ild] their shells and skeletons, which are com[posed] of calcium carbonate. Because these spe[cies] provide food and shelter for countless others, their dec[line] could ripple through entire mar[ine] ecosystems."
+  },
+  "explanations": [
+   "'This ___' refers back to the verb 'absorb', so the noun is needed: absorption (b changes to p).",
+   "Fixed expression: something 'comes at a cost' when it has a disadvantage.",
+   "Singular subject 'carbon dioxide' with the present simple: dissolves.",
+   "An adverb describing how the pH falls over time: gradually.",
+   "'This ___' summarizes the fall in pH as a noun: change.",
+   "After 'harder for ... to', a base verb is needed: build.",
+   "'Composed of' means made of. The past participle follows 'are'.",
+   "'These ___' refers to corals and oysters as kinds of organisms: species, which has the same singular and plural form.",
+   "A noun after 'their' that is the subject of 'could ripple': decline.",
+   "An adjective meaning 'of the sea' before 'ecosystems': marine."
+  ]
+ },
+ {
+  "id": "ma-rd-dl-u",
+  "task": "daily_life",
+  "title": "Sleep study recruitment",
+  "topic": "Research participation",
+  "level": "C1",
+  "subskills": [
+   "audience",
+   "implied_meaning",
+   "detail"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "format": "email",
+   "text": "The Cognitive Development Lab is recruiting undergraduate volunteers for a study on how sleep affects problem solving. Participants will wear a lightweight activity monitor for seven consecutive nights and complete two 40-minute puzzle sessions in our lab, one before and one after the monitoring week.\n\nTo be eligible, you must be between 18 and 25 and must not currently be taking medication that affects sleep. Because shift work disrupts normal sleep patterns, students who work night shifts unfortunately cannot take part.\n\nParticipants who complete both sessions will receive $60. Those who withdraw after the first session will still receive $20. To sign up, reply to this email with your preferred session times; we will confirm your place within three working days.",
+   "heading": "From: Cognitive Development Lab | Subject: Paid study: participants needed"
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Who is the email primarily intended for?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Students who already take part in sleep research"
+     },
+     {
+      "id": "b",
+      "text": "Undergraduates who might want to join a study"
+     },
+     {
+      "id": "c",
+      "text": "Lab staff who will run the puzzle sessions"
+     },
+     {
+      "id": "d",
+      "text": "Students who work night shifts"
+     }
+    ],
+    "answer": "b",
+    "explanation": "The lab is recruiting undergraduate volunteers and explains how to sign up.",
+    "option_notes": {
+     "a": "The email recruits new participants.",
+     "c": "Staff would not be told eligibility rules and payment.",
+     "d": "Night-shift workers are explicitly excluded."
+    },
+    "evidence": [
+     "The Cognitive Development Lab is recruiting undergraduate volunteers"
+    ],
+    "subskill": "audience"
+   },
+   {
+    "id": "q2",
+    "prompt": "Why are night-shift workers unable to take part?",
+    "options": [
+     {
+      "id": "a",
+      "text": "They could not attend the puzzle sessions."
+     },
+     {
+      "id": "b",
+      "text": "Their sleep patterns would not be typical."
+     },
+     {
+      "id": "c",
+      "text": "They are usually older than 25."
+     },
+     {
+      "id": "d",
+      "text": "They take medication that affects sleep."
+     }
+    ],
+    "answer": "b",
+    "explanation": "Shift work disrupts normal sleep, which would distort a study about sleep.",
+    "option_notes": {
+     "a": "Scheduling is not given as the reason.",
+     "c": "Age is a separate rule and is not linked to shift work.",
+     "d": "The medication rule is a separate condition."
+    },
+    "evidence": [
+     "Because shift work disrupts normal sleep patterns"
+    ],
+    "subskill": "implied_meaning"
+   },
+   {
+    "id": "q3",
+    "prompt": "A participant completes the first session and then decides to stop. What will happen?",
+    "options": [
+     {
+      "id": "a",
+      "text": "The participant will receive nothing."
+     },
+     {
+      "id": "b",
+      "text": "The participant will receive $20."
+     },
+     {
+      "id": "c",
+      "text": "The participant must return the monitor within three days."
+     },
+     {
+      "id": "d",
+      "text": "The participant will receive $60 after the monitoring week."
+     }
+    ],
+    "answer": "b",
+    "explanation": "People who withdraw after the first session still receive $20.",
+    "option_notes": {
+     "a": "Withdrawing after the first session still earns $20.",
+     "c": "No deadline for returning the monitor is given. Three working days is when places are confirmed.",
+     "d": "$60 requires completing both sessions."
+    },
+    "evidence": [
+     "Those who withdraw after the first session will still receive $20."
+    ],
+    "subskill": "detail"
+   }
+  ]
+ },
+ {
+  "id": "ma-rd-ac-u",
+  "task": "academic_passage",
+  "title": "The paradox of choice",
+  "topic": "Psychology",
+  "level": "C1",
+  "subskills": [
+   "main_idea",
+   "detail",
+   "vocabulary",
+   "inference",
+   "rhetorical_purpose"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "format": "article",
+   "text": "Common sense suggests that more options make consumers happier: a shopper who can choose among fifty jams is surely more likely to find the perfect one than a shopper offered six. A widely cited experiment challenged this assumption. When a grocery store displayed twenty-four varieties of jam, more passing customers stopped to look, but far fewer actually bought a jar than when only six varieties were displayed.\n\nPsychologists proposed that large assortments impose hidden costs. Comparing many options demands effort, and the more alternatives there are, the more likely a buyer is to imagine that a better choice was overlooked. This anticipated regret can make people delay a decision or avoid it altogether.\n\nLater research, however, has complicated the picture. Attempts to replicate the jam study have produced inconsistent results, and a review of dozens of experiments concluded that the average effect of large assortments on purchasing is close to zero. The effect appears only under particular conditions, for example when options are hard to compare or when buyers have no clear preferences in advance. Rather than proving that choice is harmful, the research suggests that its effects depend on how the choice is presented.",
+   "heading": "Can Too Much Choice Discourage Buyers?"
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Which statement best expresses the main idea of the passage?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Stores should offer no more than six products of any kind."
+     },
+     {
+      "id": "b",
+      "text": "The idea that too much choice discourages buying holds only in some situations."
+     },
+     {
+      "id": "c",
+      "text": "Consumers are always happier when they have more options."
+     },
+     {
+      "id": "d",
+      "text": "The original jam study was based on false data."
+     }
+    ],
+    "answer": "b",
+    "explanation": "The passage presents a famous finding, then shows that later research limits it to particular conditions.",
+    "option_notes": {
+     "a": "The passage makes no recommendation, and later research questions any general rule.",
+     "c": "The passage begins by questioning this common-sense view.",
+     "d": "Replications were inconsistent. Nobody claims the data were false."
+    },
+    "evidence": [
+     "the research suggests that its effects depend on how the choice is presented"
+    ],
+    "subskill": "main_idea"
+   },
+   {
+    "id": "q2",
+    "prompt": "What happened in the original experiment when twenty-four varieties were displayed?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Fewer people stopped, but more bought jam."
+     },
+     {
+      "id": "b",
+      "text": "More people stopped, but fewer bought jam."
+     },
+     {
+      "id": "c",
+      "text": "Both the number who stopped and the number who bought increased."
+     },
+     {
+      "id": "d",
+      "text": "Customers complained about the variety."
+     }
+    ],
+    "answer": "b",
+    "explanation": "The large display attracted more attention but led to fewer purchases.",
+    "option_notes": {
+     "a": "This reverses the result.",
+     "c": "Purchases fell.",
+     "d": "No complaints are mentioned."
+    },
+    "evidence": [
+     "more passing customers stopped to look, but far fewer actually bought a jar"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "The phrase 'anticipated regret' in paragraph 2 refers to",
+    "options": [
+     {
+      "id": "a",
+      "text": "disappointment felt after returning a product"
+     },
+     {
+      "id": "b",
+      "text": "worry in advance that a decision will turn out to be wrong"
+     },
+     {
+      "id": "c",
+      "text": "the cost of comparing many options"
+     },
+     {
+      "id": "d",
+      "text": "the pleasure of finding the perfect product"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Anticipated regret is imagining, before deciding, that a better option was missed.",
+    "option_notes": {
+     "a": "'Anticipated' means expected in advance, not felt afterwards.",
+     "c": "Effort is mentioned as a separate cost.",
+     "d": "This is the opposite feeling."
+    },
+    "evidence": [
+     "the more likely a buyer is to imagine that a better choice was overlooked"
+    ],
+    "subskill": "vocabulary"
+   },
+   {
+    "id": "q4",
+    "prompt": "What can be inferred about the review of dozens of experiments?",
+    "options": [
+     {
+      "id": "a",
+      "text": "It confirmed that large assortments greatly reduce purchases."
+     },
+     {
+      "id": "b",
+      "text": "It suggests the jam study's result should not be treated as a general rule."
+     },
+     {
+      "id": "c",
+      "text": "It found that buyers prefer stores with few options."
+     },
+     {
+      "id": "d",
+      "text": "It was carried out by the authors of the jam study."
+     }
+    ],
+    "answer": "b",
+    "explanation": "An average effect close to zero means the original result does not hold in general.",
+    "option_notes": {
+     "a": "The average effect was close to zero, not large.",
+     "c": "Store preferences are not reported.",
+     "d": "The authors of the review are not identified."
+    },
+    "evidence": [
+     "concluded that the average effect of large assortments on purchasing is close to zero"
+    ],
+    "subskill": "inference"
+   },
+   {
+    "id": "q5",
+    "prompt": "Why does the author mention options that are 'hard to compare'?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To give an example of a condition under which large assortments can reduce buying"
+     },
+     {
+      "id": "b",
+      "text": "To explain why the jam study could not be replicated"
+     },
+     {
+      "id": "c",
+      "text": "To argue that stores should simplify their labels"
+     },
+     {
+      "id": "d",
+      "text": "To show that buyers usually know their preferences in advance"
+     }
+    ],
+    "answer": "a",
+    "explanation": "Options that are hard to compare are given as an example of the particular conditions in which the effect appears.",
+    "option_notes": {
+     "b": "It describes when the effect appears, not why replications failed.",
+     "c": "No recommendation about labels is made.",
+     "d": "The condition mentioned is having no clear preferences."
+    },
+    "evidence": [
+     "The effect appears only under particular conditions"
+    ],
+    "subskill": "rhetorical_purpose"
+   }
+  ]
+ }
+]

@@ -13,7 +13,7 @@ class NoRedirect(HTTPRedirectHandler):
         return None
 
 
-def ask(model: str, instructions: str, prompt: dict, schema: dict) -> dict:
+def ask(model: str, instructions: str, prompt: dict, schema: dict, timeout: float = 180) -> dict:
     body = json.dumps({
         "model": model,
         "stream": False,
@@ -24,7 +24,7 @@ def ask(model: str, instructions: str, prompt: dict, schema: dict) -> dict:
     }).encode("utf-8")
     request = Request("http://127.0.0.1:11434/api/chat", data=body, headers={"Content-Type": "application/json"})
     # An environment proxy must never receive prompts or learner responses.
-    with build_opener(ProxyHandler({}), NoRedirect()).open(request, timeout=180) as response:
+    with build_opener(ProxyHandler({}), NoRedirect()).open(request, timeout=timeout) as response:
         raw = response.read(MAX_MODEL_RESPONSE + 1)
     if len(raw) > MAX_MODEL_RESPONSE:
         raise ValueError("The local model response exceeded the size limit.")

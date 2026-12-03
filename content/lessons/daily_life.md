@@ -29,6 +29,18 @@ Short real-world texts (notices, emails, text messages, schedules) with question
 - **Too strong:** the text says *may* or *some*, but the option says *must* or *all*.
 - **Opposite:** the text says something is *not* needed, and the option says it is.
 
+## Skills this task tests
+
+Practice results and your mistake list use these skill names.
+
+- **Purpose.** Say in a few words why the text was written: to inform, remind, warn, invite or ask for action.
+- **Audience.** Work out who the text is for: all students, new residents, club members or staff. Questions often ask who would benefit.
+- **Detail.** Find one specific fact (a date, place, price or rule), then match it to an option that says the same thing in different words.
+- **Scanning.** Move your eyes quickly to numbers, names, headings and bold words instead of reading every line.
+- **Implied meaning.** Answer what the text suggests but does not state. Choose the option the text supports, not one that only sounds reasonable.
+- **Required action.** Find what the reader must do and by when. Look for *please*, *must*, *should*, *by Friday* and *reply to*.
+- **Vocabulary in context.** Work out a word's meaning from the sentence around it, even when you know another meaning.
+
 ## Practice plan
 
 These sets are short, so do two in a row in Practice mode. Check every question's highlighted evidence: you should be able to point to the sentence that proves the answer. In Test mode, aim for about 50 seconds per question.

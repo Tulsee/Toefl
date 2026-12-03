@@ -1,0 +1,14 @@
+{
+  "id": "practice-skills",
+  "title": "Skill practice extension",
+  "version": "0.1.0",
+  "profile": "2026-01-21",
+  "description": "Original draft practice that fills skill gaps left after the full mocks reserved their groups. Editorial review pending.",
+  "license": "Original content. All rights reserved by the project owner.",
+  "files": [
+    "groups/reading.json",
+    "groups/listening.json",
+    "groups/writing.json",
+    "groups/speaking.json"
+  ]
+}

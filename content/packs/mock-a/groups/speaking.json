@@ -1,0 +1,139 @@
+[
+ {
+  "id": "ma-sp-lr",
+  "task": "listen_repeat",
+  "title": "The campus information desk",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "accurate_recall",
+   "function_words",
+   "phrasing",
+   "inflections"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "scenario": "You are training as a volunteer at the campus information desk. Your supervisor is explaining your duties.",
+   "voice": "female",
+   "intro": "Listen and repeat each sentence exactly as you hear it."
+  },
+  "items": [
+   {
+    "id": "s1",
+    "text": "Thank you for volunteering this semester.",
+    "seconds": 8
+   },
+   {
+    "id": "s2",
+    "text": "Visitors often ask for directions to the library.",
+    "seconds": 8
+   },
+   {
+    "id": "s3",
+    "text": "Campus maps are kept in the drawer under the desk.",
+    "seconds": 9
+   },
+   {
+    "id": "s4",
+    "text": "If you don't know an answer, please ask a staff member.",
+    "seconds": 10
+   },
+   {
+    "id": "s5",
+    "text": "Lost items should be labeled and placed in the gray box.",
+    "seconds": 10
+   },
+   {
+    "id": "s6",
+    "text": "During the first week of classes, the desk is usually very busy in the mornings.",
+    "seconds": 11
+   },
+   {
+    "id": "s7",
+    "text": "Before you leave at the end of your shift, make sure the computer is turned off and the door is locked.",
+    "seconds": 12
+   }
+  ]
+ },
+ {
+  "id": "ma-sp-iv",
+  "task": "interview",
+  "title": "Free time and wellbeing",
+  "topic": "Student life",
+  "level": "B2",
+  "subskills": [
+   "direct_answers",
+   "reasoning",
+   "elaboration",
+   "fluency"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "scenario": "You are taking part in a university study about how students balance study and free time. An interviewer will ask you four questions.",
+   "voice": "male",
+   "intro": "Answer each question as fully as you can. You have 45 seconds for each answer."
+  },
+  "items": [
+   {
+    "id": "q1",
+    "text": "To start, what do you usually do to relax after a long day of classes?",
+    "seconds": 45,
+    "tip": "Name one activity and say briefly why it helps you."
+   },
+   {
+    "id": "q2",
+    "text": "Do you think students today have more free time or less free time than students twenty years ago? Why?",
+    "seconds": 45,
+    "tip": "Choose one side, then give a reason and a concrete example."
+   },
+   {
+    "id": "q3",
+    "text": "Some universities require students to take a physical education course. Do you think that's a good idea?",
+    "seconds": 45,
+    "tip": "State your opinion first, then explain who benefits and how."
+   },
+   {
+    "id": "q4",
+    "text": "If your university could change one thing to improve students' wellbeing, what should it be?",
+    "seconds": 45,
+    "tip": "Propose one specific change and explain the effect you expect."
+   }
+  ],
+  "samples": [
+   {
+    "item_id": "q2",
+    "level": 5,
+    "text": "I'd say students today have less real free time, even if their schedules look similar. The main reason is that we're always connected. Twenty years ago, when you left the library, you were finished for the day. Now group chats and course platforms send notifications late into the evening, so even a free evening often includes answering messages about assignments. For example, last week I planned to watch a movie with friends, but I spent half the time replying to my project group. So the hours may be the same, but they're much less restful.",
+    "commentary": "Answers directly, gives a clear reason, contrasts past and present, and supports the point with a personal example before summarizing. Natural pace and linking ('The main reason is', 'For example', 'So')."
+   },
+   {
+    "item_id": "q2",
+    "level": 3,
+    "text": "I think less free time. Because now students have many homework and also they have job. And the phone, always the phone, we use it all the time. So I think before, students had more time. Yes.",
+    "commentary": "Gives an opinion with some reasons, but they are listed rather than developed, and there is no specific example. Grammar errors ('many homework') and hesitation reduce clarity, though the main idea is understandable."
+   },
+   {
+    "item_id": "q4",
+    "level": 5,
+    "text": "If I could change one thing, I'd ask the university to move all exams out of the final weekend before holidays. At the moment, many students have three exams in two days and then travel home immediately, so they arrive exhausted and often get sick. Spreading the exams over a full week would give people time to sleep and prepare properly. I think the effect would be better results and healthier students, and it wouldn't cost the university anything except some planning.",
+    "commentary": "Proposes one specific, realistic change, explains the current problem with detail, and states the expected effect. Well organized and fluent, with accurate vocabulary ('exhausted', 'spreading')."
+   },
+   {
+    "item_id": "q4",
+    "level": 3,
+    "text": "Maybe more places to relax. Like a room where you can sleep or rest. Because students are tired, they study a lot. I think it is good for the health.",
+    "commentary": "Offers a relevant idea, but the proposal is vague and the effect is only stated briefly. Short, simple sentences and limited elaboration."
+   }
+  ]
+ }
+]

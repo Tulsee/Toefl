@@ -1,0 +1,1175 @@
+[
+ {
+  "id": "mc-rd-cw-r",
+  "task": "complete_words",
+  "title": "Volcanoes and climate",
+  "topic": "Earth science",
+  "level": "B2",
+  "subskills": [
+   "word_forms",
+   "spelling",
+   "collocations",
+   "agreement"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "text": "Large volcanic eruptions can affect the climate of the entire planet. When a volcano eru[pts], it can send tiny par[ticles] of sulfur high into the atmo[sphere]. There, they for[m] a thin layer that reflects sunlight back into space, which co[ols] the Earth's surface. In 1815, the erup[tion] of Mount Tambora in Indonesia was so pow[erful] that the following year became kno[wn] as the year without a sum[mer]. Crops fai[led] across Europe and North America."
+  },
+  "explanations": [
+   "The singular subject 'a volcano' with the present simple: erupts.",
+   "'Tiny ___ of sulfur' needs a plural noun for very small pieces: particles.",
+   "The layer of air around the Earth: atmosphere (spelled with ph).",
+   "After the subject 'they', a present-tense verb meaning create: form.",
+   "'Which' refers to the whole process, so the verb is singular: cools.",
+   "A noun after 'the' and before 'of Mount Tambora': eruption.",
+   "'So ___ that' needs an adjective: powerful.",
+   "'Became known as' is a fixed phrase for a name something is given.",
+   "'The year without a ___' names a season: summer (double m).",
+   "The past simple matches '1815' and 'the following year': failed."
+  ]
+ },
+ {
+  "id": "mc-rd-dl-r1",
+  "task": "daily_life",
+  "title": "Spring career fair",
+  "topic": "Careers",
+  "level": "B2",
+  "subskills": [
+   "purpose",
+   "detail",
+   "implied_meaning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "format": "notice",
+   "text": "The Spring Career Fair will take place on Wednesday, March 12, from 11:00 a.m. to 4:00 p.m. in the Riverside Gym. More than 80 employers will attend, including engineering firms, hospitals and non-profit organizations.\n\nStudents should register in advance on the Career Services website. Registered students can enter through the north door without waiting in line; others will be asked to complete a paper form at the main entrance.\n\nWe recommend bringing several printed copies of your résumé. If you would like feedback on your résumé before the fair, Career Services offers 20-minute reviews every afternoon this week. Business attire is encouraged but not required.",
+   "heading": "Spring Career Fair: Information for Students"
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the purpose of the notice?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To help students prepare for an event"
+     },
+     {
+      "id": "b",
+      "text": "To advertise jobs at a hospital"
+     },
+     {
+      "id": "c",
+      "text": "To recruit employers for the fair"
+     },
+     {
+      "id": "d",
+      "text": "To announce that the fair has moved"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The notice gives the date, registration steps and preparation advice for the fair.",
+    "option_notes": {
+     "b": "Hospitals are listed as one type of employer attending.",
+     "c": "The notice is addressed to students, not employers.",
+     "d": "No change of location is mentioned."
+    },
+    "evidence": [
+     "Students should register in advance on the Career Services website."
+    ],
+    "subskill": "purpose"
+   },
+   {
+    "id": "q2",
+    "prompt": "What is the advantage of registering in advance?",
+    "options": [
+     {
+      "id": "a",
+      "text": "A free résumé review"
+     },
+     {
+      "id": "b",
+      "text": "Avoiding the line at the entrance"
+     },
+     {
+      "id": "c",
+      "text": "Meeting employers before 11:00 a.m."
+     },
+     {
+      "id": "d",
+      "text": "Not needing to bring a résumé"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Registered students enter through the north door without waiting.",
+    "option_notes": {
+     "a": "Résumé reviews are offered to all students this week.",
+     "c": "The fair starts at 11:00 a.m. for everyone.",
+     "d": "Everyone is advised to bring résumés."
+    },
+    "evidence": [
+     "Registered students can enter through the north door without waiting in line"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "What can be inferred about students who do not wear business clothes?",
+    "options": [
+     {
+      "id": "a",
+      "text": "They will not be allowed in."
+     },
+     {
+      "id": "b",
+      "text": "They can still attend the fair."
+     },
+     {
+      "id": "c",
+      "text": "They must register at the main entrance."
+     },
+     {
+      "id": "d",
+      "text": "They will receive feedback from Career Services."
+     }
+    ],
+    "answer": "b",
+    "explanation": "Business attire is encouraged but not required, so other clothing is acceptable.",
+    "option_notes": {
+     "a": "Business attire is not required.",
+     "c": "Registration depends on signing up online, not on clothing.",
+     "d": "Feedback is about résumés, not clothing."
+    },
+    "evidence": [
+     "Business attire is encouraged but not required."
+    ],
+    "subskill": "implied_meaning"
+   }
+  ]
+ },
+ {
+  "id": "mc-rd-dl-r2",
+  "task": "daily_life",
+  "title": "Food bank shift update",
+  "topic": "Volunteering",
+  "level": "B2",
+  "subskills": [
+   "detail",
+   "required_action",
+   "scanning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "format": "email",
+   "text": "Hi everyone,\n\nThank you for signing up for this Saturday's shift at the campus food bank. Because a large donation is arriving early, the shift will now start at 8:00 a.m. instead of 9:00 a.m. It will still end at noon.\n\nIf the earlier start doesn't work for you, please reply by Thursday so I can find a replacement. You are welcome to arrive at 9:00 if you can only come later, but please let me know.\n\nWe'll be moving heavy boxes, so wear closed shoes. Gloves will be provided.\n\nThanks,\nPriya",
+   "heading": "From: Food Bank Volunteer Coordinator | Subject: Saturday shift update"
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Why has the start time changed?",
+    "options": [
+     {
+      "id": "a",
+      "text": "A delivery is arriving earlier than usual."
+     },
+     {
+      "id": "b",
+      "text": "The food bank will close at noon."
+     },
+     {
+      "id": "c",
+      "text": "Fewer volunteers signed up."
+     },
+     {
+      "id": "d",
+      "text": "The coordinator is busy at 9:00."
+     }
+    ],
+    "answer": "a",
+    "explanation": "A large donation is arriving early, so the shift starts an hour earlier.",
+    "option_notes": {
+     "b": "The shift always ended at noon. That has not changed.",
+     "c": "Volunteer numbers are not mentioned.",
+     "d": "The coordinator's schedule is not mentioned."
+    },
+    "evidence": [
+     "Because a large donation is arriving early"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q2",
+    "prompt": "What should a volunteer do if they cannot arrive at 8:00?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Find their own replacement"
+     },
+     {
+      "id": "b",
+      "text": "Tell the coordinator"
+     },
+     {
+      "id": "c",
+      "text": "Arrive at noon"
+     },
+     {
+      "id": "d",
+      "text": "Cancel the shift online"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Volunteers should reply by Thursday or let Priya know if they will come at 9:00.",
+    "option_notes": {
+     "a": "Priya will find the replacement herself.",
+     "c": "The shift ends at noon.",
+     "d": "No online cancellation is mentioned."
+    },
+    "evidence": [
+     "please reply by Thursday so I can find a replacement"
+    ],
+    "subskill": "required_action"
+   },
+   {
+    "id": "q3",
+    "prompt": "What will the food bank provide?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Closed shoes"
+     },
+     {
+      "id": "b",
+      "text": "Gloves"
+     },
+     {
+      "id": "c",
+      "text": "Breakfast"
+     },
+     {
+      "id": "d",
+      "text": "Boxes for donations"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Volunteers must wear their own closed shoes, but gloves will be provided.",
+    "option_notes": {
+     "a": "Volunteers must wear their own shoes.",
+     "c": "Food for volunteers is not mentioned.",
+     "d": "The boxes are what volunteers will move."
+    },
+    "evidence": [
+     "Gloves will be provided."
+    ],
+    "subskill": "scanning"
+   }
+  ]
+ },
+ {
+  "id": "mc-rd-ac-r",
+  "task": "academic_passage",
+  "title": "Where the Moon came from",
+  "topic": "Astronomy",
+  "level": "B2",
+  "subskills": [
+   "main_idea",
+   "detail",
+   "vocabulary",
+   "inference",
+   "rhetorical_purpose"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "format": "article",
+   "text": "For centuries, the origin of the Moon puzzled scientists. One early idea was that the Moon had been captured by Earth's gravity as it passed nearby. Another proposed that Earth was once spinning so fast that a piece broke off. Neither explanation, however, could account for all the evidence.\n\nWhen astronauts brought back samples of moon rock in the late 1960s and early 1970s, researchers discovered that the rocks were chemically very similar to rocks from Earth's outer layer, but contained almost no water or other substances that evaporate easily. These findings suggested that the Moon formed from Earth's material under extremely hot conditions.\n\nToday, most scientists accept the giant impact hypothesis. According to this model, about 4.5 billion years ago an object roughly the size of Mars collided with the young Earth. The collision threw enormous amounts of melted and vaporized rock into orbit, and this material gradually came together to form the Moon. Computer simulations show that such an impact could explain both the Moon's composition and the unusual speed at which the Earth and Moon rotate together.",
+   "heading": "The Origin of the Moon"
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the passage mainly about?",
+    "options": [
+     {
+      "id": "a",
+      "text": "How scientists came to explain where the Moon came from"
+     },
+     {
+      "id": "b",
+      "text": "Why Earth spins faster than other planets"
+     },
+     {
+      "id": "c",
+      "text": "How astronauts collected moon rocks"
+     },
+     {
+      "id": "d",
+      "text": "Why there is no water on the Moon"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The passage moves from early ideas, to evidence from moon rocks, to the theory accepted today.",
+    "option_notes": {
+     "b": "Earth's spin is mentioned as part of an early idea.",
+     "c": "Collecting rocks is one detail.",
+     "d": "The lack of water is one piece of evidence."
+    },
+    "evidence": [
+     "Today, most scientists accept the giant impact hypothesis."
+    ],
+    "subskill": "main_idea"
+   },
+   {
+    "id": "q2",
+    "prompt": "What did researchers find about moon rocks?",
+    "options": [
+     {
+      "id": "a",
+      "text": "They were very different from Earth rocks."
+     },
+     {
+      "id": "b",
+      "text": "They were similar to Earth rocks but lacked substances that evaporate easily."
+     },
+     {
+      "id": "c",
+      "text": "They contained large amounts of water."
+     },
+     {
+      "id": "d",
+      "text": "They came from Mars."
+     }
+    ],
+    "answer": "b",
+    "explanation": "The rocks matched Earth's outer layer but had almost no water.",
+    "option_notes": {
+     "a": "They were chemically very similar.",
+     "c": "They contained almost no water.",
+     "d": "Mars is used only to describe the size of the impacting object."
+    },
+    "evidence": [
+     "contained almost no water or other substances that evaporate easily"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "The phrase 'account for' in paragraph 1 is closest in meaning to",
+    "options": [
+     {
+      "id": "a",
+      "text": "pay for"
+     },
+     {
+      "id": "b",
+      "text": "explain"
+     },
+     {
+      "id": "c",
+      "text": "count"
+     },
+     {
+      "id": "d",
+      "text": "ignore"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Neither idea could explain all the evidence.",
+    "option_notes": {
+     "a": "This is a different meaning of the phrase that does not fit evidence.",
+     "c": "Evidence is not being counted.",
+     "d": "This is the opposite meaning."
+    },
+    "evidence": [
+     "could account for all the evidence"
+    ],
+    "subskill": "vocabulary"
+   },
+   {
+    "id": "q4",
+    "prompt": "Why did the lack of water in moon rocks suggest extreme heat?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Heat would have made water evaporate."
+     },
+     {
+      "id": "b",
+      "text": "Water cannot exist in space."
+     },
+     {
+      "id": "c",
+      "text": "Hot rocks are heavier than cold rocks."
+     },
+     {
+      "id": "d",
+      "text": "Mars has no water."
+     }
+    ],
+    "answer": "a",
+    "explanation": "Substances that evaporate easily would have been driven off at very high temperatures.",
+    "option_notes": {
+     "b": "The passage makes no such claim.",
+     "c": "Weight is not discussed.",
+     "d": "Mars's water is not mentioned."
+    },
+    "evidence": [
+     "These findings suggested that the Moon formed from Earth's material under extremely hot conditions."
+    ],
+    "subskill": "inference"
+   },
+   {
+    "id": "q5",
+    "prompt": "Why does the author mention computer simulations?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To show that the impact model fits key evidence"
+     },
+     {
+      "id": "b",
+      "text": "To prove that the Moon is moving away from Earth"
+     },
+     {
+      "id": "c",
+      "text": "To explain how astronauts landed on the Moon"
+     },
+     {
+      "id": "d",
+      "text": "To argue that the capture idea was correct"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The simulations show that an impact could explain the Moon's composition and the system's rotation.",
+    "option_notes": {
+     "b": "The Moon's movement away from Earth is not discussed.",
+     "c": "Landings are not discussed.",
+     "d": "The capture idea is one that could not explain the evidence."
+    },
+    "evidence": [
+     "Computer simulations show that such an impact could explain both the Moon's composition"
+    ],
+    "subskill": "rhetorical_purpose"
+   }
+  ]
+ },
+ {
+  "id": "mc-rd-cw-l",
+  "task": "complete_words",
+  "title": "Learning an instrument",
+  "topic": "Music",
+  "level": "B1",
+  "subskills": [
+   "word_forms",
+   "spelling",
+   "context_clues"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "text": "Learning to play a musical instrument takes time and patience. Many beginners prac[tice|tise] for hours on the first day and then give up when progress is sl[ow]. Teachers usually rec[ommend] short sessions every day ins[tead] of long ones once a week. It also hel[ps] to set small goals, such as lea[rning] one new song each month. Playing with oth[er] people can make practice more enjo[yable], and it teaches you to lis[ten] carefully. Most imp[ortantly], beginners should not be afraid of making mistakes."
+  },
+  "explanations": [
+   "The plural subject 'Many beginners' with the present simple: practice (British spelling 'practise' is also accepted).",
+   "An adjective after 'is' describing progress: slow.",
+   "The plural subject 'Teachers' with the present simple: recommend (one c, double m).",
+   "Fixed phrase meaning rather than: instead of.",
+   "'It also ___' with the singular subject 'it': helps.",
+   "After 'such as', a gerund phrase: learning.",
+   "'With ___ people' needs 'other' before a plural noun.",
+   "An adjective after 'more': enjoyable.",
+   "'Teaches you to' + base verb: listen (the t is silent).",
+   "'Most ___' introduces the key point: importantly."
+  ]
+ },
+ {
+  "id": "mc-rd-dl-l",
+  "task": "daily_life",
+  "title": "Lost and found",
+  "topic": "Campus life",
+  "level": "B1",
+  "subskills": [
+   "detail",
+   "required_action",
+   "scanning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "format": "notice",
+   "text": "Have you lost something on campus? Items found in the Student Center are kept at the information desk on the first floor for 30 days.\n\nTo collect an item, you must show your student ID and describe the item. Phones, wallets and keys are kept in a locked cabinet, so a staff member will need to help you.\n\nItems that are not collected after 30 days are given to a local charity. Water bottles and umbrellas are kept for only one week.",
+   "heading": "Student Center Lost and Found"
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Where are found items kept?",
+    "options": [
+     {
+      "id": "a",
+      "text": "In the library"
+     },
+     {
+      "id": "b",
+      "text": "At the information desk in the Student Center"
+     },
+     {
+      "id": "c",
+      "text": "At a local charity"
+     },
+     {
+      "id": "d",
+      "text": "In the campus police office"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Items found in the Student Center are kept at its first-floor information desk.",
+    "option_notes": {
+     "a": "The library is not mentioned.",
+     "c": "Items go to charity only if no one collects them.",
+     "d": "The police office is not mentioned."
+    },
+    "evidence": [
+     "are kept at the information desk on the first floor for 30 days"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q2",
+    "prompt": "What must students do to collect an item?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Pay a small fee"
+     },
+     {
+      "id": "b",
+      "text": "Show their ID and describe the item"
+     },
+     {
+      "id": "c",
+      "text": "Fill out an online form"
+     },
+     {
+      "id": "d",
+      "text": "Wait 30 days"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Students must show their student ID and describe the item.",
+    "option_notes": {
+     "a": "No fee is mentioned.",
+     "c": "No online form is mentioned.",
+     "d": "Thirty days is how long items are kept."
+    },
+    "evidence": [
+     "you must show your student ID and describe the item"
+    ],
+    "subskill": "required_action"
+   },
+   {
+    "id": "q3",
+    "prompt": "How long are umbrellas kept?",
+    "options": [
+     {
+      "id": "a",
+      "text": "One day"
+     },
+     {
+      "id": "b",
+      "text": "One week"
+     },
+     {
+      "id": "c",
+      "text": "30 days"
+     },
+     {
+      "id": "d",
+      "text": "Until a charity collects them"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Water bottles and umbrellas are kept for only one week.",
+    "option_notes": {
+     "a": "No item is kept for just one day.",
+     "c": "Thirty days applies to most other items.",
+     "d": "The charity rule applies after 30 days to other items."
+    },
+    "evidence": [
+     "Water bottles and umbrellas are kept for only one week."
+    ],
+    "subskill": "scanning"
+   }
+  ]
+ },
+ {
+  "id": "mc-rd-ac-l",
+  "task": "academic_passage",
+  "title": "How plants know when to flower",
+  "topic": "Botany",
+  "level": "B2",
+  "subskills": [
+   "main_idea",
+   "detail",
+   "vocabulary",
+   "inference",
+   "rhetorical_purpose"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "format": "article",
+   "text": "Many plants flower at the same time every year, even when the weather is unusual. How do they know the season? For many species, the answer is the length of the night.\n\nIn the early twentieth century, two American scientists noticed that a new kind of tobacco plant grew very tall in summer but did not flower. When they moved it into a greenhouse in winter, it flowered. After testing many conditions, they found that the important factor was day length. Plants like this tobacco flower only when days are short, while others, such as spinach, flower only when days are long.\n\nLater experiments showed that what plants really measure is the length of uninterrupted darkness. If a short-day plant is exposed to a flash of light in the middle of a long night, it will not flower, because the night has been broken into two short periods. Growers use this knowledge to control when flowers such as chrysanthemums bloom, so that they can be sold on particular holidays.",
+   "heading": "Counting the Hours of Darkness"
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the passage mainly about?",
+    "options": [
+     {
+      "id": "a",
+      "text": "How plants use the length of the night to decide when to flower"
+     },
+     {
+      "id": "b",
+      "text": "How tobacco is grown in greenhouses"
+     },
+     {
+      "id": "c",
+      "text": "Why spinach grows better in summer"
+     },
+     {
+      "id": "d",
+      "text": "How growers sell flowers on holidays"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The passage explains that many plants time their flowering by measuring night length.",
+    "option_notes": {
+     "b": "The greenhouse is part of one experiment.",
+     "c": "Spinach is one example of a long-day plant.",
+     "d": "Selling flowers is one application."
+    },
+    "evidence": [
+     "For many species, the answer is the length of the night."
+    ],
+    "subskill": "main_idea"
+   },
+   {
+    "id": "q2",
+    "prompt": "What did the scientists notice about the new tobacco plant?",
+    "options": [
+     {
+      "id": "a",
+      "text": "It flowered only in summer."
+     },
+     {
+      "id": "b",
+      "text": "It grew tall in summer but did not flower."
+     },
+     {
+      "id": "c",
+      "text": "It died in the greenhouse."
+     },
+     {
+      "id": "d",
+      "text": "It needed more water than other plants."
+     }
+    ],
+    "answer": "b",
+    "explanation": "The plant grew tall in summer without flowering, then flowered in a winter greenhouse.",
+    "option_notes": {
+     "a": "It flowered in winter, not summer.",
+     "c": "It flowered in the greenhouse.",
+     "d": "Water is not mentioned."
+    },
+    "evidence": [
+     "grew very tall in summer but did not flower"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "The word 'uninterrupted' in paragraph 3 is closest in meaning to",
+    "options": [
+     {
+      "id": "a",
+      "text": "continuous"
+     },
+     {
+      "id": "b",
+      "text": "dark"
+     },
+     {
+      "id": "c",
+      "text": "natural"
+     },
+     {
+      "id": "d",
+      "text": "short"
+     }
+    ],
+    "answer": "a",
+    "explanation": "Uninterrupted darkness is darkness without a break, which the next sentence illustrates.",
+    "option_notes": {
+     "b": "'Darkness' already means dark. The word describes how long it lasts without a break.",
+     "c": "Whether the darkness is natural is not the point.",
+     "d": "A break makes the periods short. Uninterrupted means the opposite."
+    },
+    "evidence": [
+     "the length of uninterrupted darkness"
+    ],
+    "subskill": "vocabulary"
+   },
+   {
+    "id": "q4",
+    "prompt": "What would probably happen if a grower turned on a light briefly in the middle of the night for a short-day plant?",
+    "options": [
+     {
+      "id": "a",
+      "text": "The plant would flower sooner."
+     },
+     {
+      "id": "b",
+      "text": "The plant would not flower."
+     },
+     {
+      "id": "c",
+      "text": "The plant would grow shorter."
+     },
+     {
+      "id": "d",
+      "text": "The plant would need less water."
+     }
+    ],
+    "answer": "b",
+    "explanation": "A flash of light breaks the long night into two short ones, so the plant will not flower.",
+    "option_notes": {
+     "a": "The passage says the opposite.",
+     "c": "Height is not discussed.",
+     "d": "Water is not discussed."
+    },
+    "evidence": [
+     "it will not flower, because the night has been broken into two short periods"
+    ],
+    "subskill": "inference"
+   },
+   {
+    "id": "q5",
+    "prompt": "Why does the author mention chrysanthemums?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To give a practical use of the research"
+     },
+     {
+      "id": "b",
+      "text": "To show that all flowers bloom on holidays"
+     },
+     {
+      "id": "c",
+      "text": "To compare them with tobacco"
+     },
+     {
+      "id": "d",
+      "text": "To explain why flowers are expensive"
+     }
+    ],
+    "answer": "a",
+    "explanation": "Growers use knowledge of night length to time chrysanthemum blooming for holidays.",
+    "option_notes": {
+     "b": "Only flowers controlled by growers are timed for holidays.",
+     "c": "No comparison with tobacco is made.",
+     "d": "Prices are not discussed."
+    },
+    "evidence": [
+     "Growers use this knowledge to control when flowers such as chrysanthemums bloom"
+    ],
+    "subskill": "rhetorical_purpose"
+   }
+  ]
+ },
+ {
+  "id": "mc-rd-cw-u",
+  "task": "complete_words",
+  "title": "Birdsong in the city",
+  "topic": "Ecology",
+  "level": "C1",
+  "subskills": [
+   "word_forms",
+   "spelling",
+   "collocations",
+   "context_clues"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "text": "Birds that live in cities often sing differently from members of the same species in the countryside. Researchers have found that urban birds fre[quently] sing at a higher pitch, which makes their songs eas[ier] to hear above the low rum[ble] of traffic. Some species also sh[ift] their singing to quieter times of day, beginning before the morning rush ho[ur]. These adjus[tments] appear to help birds attract mates and def[end] territory, but they may come at a cost. Higher-pitched songs do not tra[vel] as far, and a song that is eff[ective] in a noisy street may be less attr[active] to potential partners."
+  },
+  "explanations": [
+   "An adverb of frequency between the subject and the verb: frequently.",
+   "'Makes their songs ___ to hear' needs a comparative adjective: easier (y changes to i).",
+   "'The low ___ of traffic' needs a noun for a deep continuous sound: rumble.",
+   "The plural subject 'Some species' with the present simple: shift, meaning move.",
+   "'Rush hour' is a fixed compound for the busiest traffic time.",
+   "'These ___' refers back to the changes just described: adjustments.",
+   "Parallel with 'attract' after 'help birds': defend.",
+   "'Do not ___ as far' needs a base verb of movement: travel.",
+   "An adjective meaning working well: effective (double f).",
+   "'Less ___ to potential partners' needs an adjective: attractive."
+  ]
+ },
+ {
+  "id": "mc-rd-dl-u",
+  "task": "daily_life",
+  "title": "Summer research fellowships",
+  "topic": "Research funding",
+  "level": "C1",
+  "subskills": [
+   "audience",
+   "implied_meaning",
+   "detail"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "format": "email",
+   "text": "Applications are now open for the Hartley Summer Research Fellowship, which supports undergraduates conducting independent research under faculty supervision. Fellows receive a stipend of $4,000 for ten weeks of full-time work and may not hold another job during that period.\n\nApplicants must submit a two-page project proposal and a letter from a faculty member who has agreed to supervise the project. Letters from teaching assistants will not be accepted. Priority will be given to students who have not previously received university research funding.\n\nThe deadline is February 15. Shortlisted applicants will be invited to a brief interview in early March; the committee does not provide individual feedback on unsuccessful applications.",
+   "heading": "From: Fellowships Office | Subject: Summer research fellowships"
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Who would benefit most from this email?",
+    "options": [
+     {
+      "id": "a",
+      "text": "A graduate student looking for a teaching position"
+     },
+     {
+      "id": "b",
+      "text": "An undergraduate planning a research project for the summer"
+     },
+     {
+      "id": "c",
+      "text": "A professor looking for a summer job"
+     },
+     {
+      "id": "d",
+      "text": "A student who already has a full-time summer job"
+     }
+    ],
+    "answer": "b",
+    "explanation": "The fellowship supports undergraduates doing independent summer research.",
+    "option_notes": {
+     "a": "The fellowship is for undergraduates, and it does not fund teaching.",
+     "c": "Professors supervise. They do not apply.",
+     "d": "Fellows may not hold another job."
+    },
+    "evidence": [
+     "supports undergraduates conducting independent research under faculty supervision"
+    ],
+    "subskill": "audience"
+   },
+   {
+    "id": "q2",
+    "prompt": "A student received a university research grant last year. What can be inferred?",
+    "options": [
+     {
+      "id": "a",
+      "text": "The student may not apply."
+     },
+     {
+      "id": "b",
+      "text": "The student may be at a disadvantage."
+     },
+     {
+      "id": "c",
+      "text": "The student will automatically be shortlisted."
+     },
+     {
+      "id": "d",
+      "text": "The student must submit a longer proposal."
+     }
+    ],
+    "answer": "b",
+    "explanation": "Priority goes to students without previous funding, so this student is less favored but still eligible.",
+    "option_notes": {
+     "a": "Previous funding affects priority, not eligibility.",
+     "c": "Previous funding gives no advantage.",
+     "d": "Proposal length is the same for everyone."
+    },
+    "evidence": [
+     "Priority will be given to students who have not previously received university research funding."
+    ],
+    "subskill": "implied_meaning"
+   },
+   {
+    "id": "q3",
+    "prompt": "Which of the following would NOT meet the application requirements?",
+    "options": [
+     {
+      "id": "a",
+      "text": "A two-page proposal"
+     },
+     {
+      "id": "b",
+      "text": "A letter from a supervising professor"
+     },
+     {
+      "id": "c",
+      "text": "A letter from a teaching assistant"
+     },
+     {
+      "id": "d",
+      "text": "A proposal submitted on February 10"
+     }
+    ],
+    "answer": "c",
+    "explanation": "Letters must come from a faculty member, and letters from teaching assistants are not accepted.",
+    "option_notes": {
+     "a": "A two-page proposal is required.",
+     "b": "A letter from a supervising faculty member is required.",
+     "d": "February 10 is before the deadline."
+    },
+    "evidence": [
+     "Letters from teaching assistants will not be accepted."
+    ],
+    "subskill": "detail"
+   }
+  ]
+ },
+ {
+  "id": "mc-rd-ac-u",
+  "task": "academic_passage",
+  "title": "Rising test scores",
+  "topic": "Psychology",
+  "level": "C1",
+  "subskills": [
+   "main_idea",
+   "detail",
+   "reference",
+   "vocabulary",
+   "rhetorical_purpose"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "format": "article",
+   "text": "During the twentieth century, average scores on intelligence tests rose steadily in many countries, by roughly three points per decade. Because tests are periodically re-standardized so that the average score remains 100, the increase was hidden until the political scientist James Flynn compared raw scores across generations. The trend now bears his name.\n\nThe gains are too rapid to be explained by genetic change, which operates over many generations. Proposed explanations instead point to the environment: better nutrition, smaller families, more years of schooling, and a cultural shift toward abstract thinking. Flynn himself emphasized the last of these. He argued that modern people have become accustomed to classifying objects and reasoning about hypothetical situations, precisely the skills that many test items reward, whereas earlier generations focused on concrete, practical problems.\n\nMore recently, several countries, including Norway and Denmark, have reported a slowdown or even a reversal of the trend among people born after the mid-1970s. Because these data come from military conscription tests taken by nearly all young men, they are unusually representative. The reversal appears within families as well, with younger brothers scoring lower than older ones, which suggests that environmental rather than demographic factors are responsible.",
+   "heading": "The Flynn Effect"
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the passage mainly about?",
+    "options": [
+     {
+      "id": "a",
+      "text": "A long-term rise in test scores, its possible causes, and a recent reversal"
+     },
+     {
+      "id": "b",
+      "text": "Why intelligence tests are unfair to older generations"
+     },
+     {
+      "id": "c",
+      "text": "How military conscription tests are designed"
+     },
+     {
+      "id": "d",
+      "text": "Why genetic change explains rising intelligence"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The passage describes the rise, discusses explanations, and reports a recent reversal.",
+    "option_notes": {
+     "b": "Fairness to older generations is not the topic.",
+     "c": "Conscription tests are a data source, not the topic.",
+     "d": "The passage says genetic change cannot explain the gains."
+    },
+    "evidence": [
+     "average scores on intelligence tests rose steadily in many countries"
+    ],
+    "subskill": "main_idea"
+   },
+   {
+    "id": "q2",
+    "prompt": "Why was the rise in scores not noticed for a long time?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Tests were re-standardized to keep the average at 100."
+     },
+     {
+      "id": "b",
+      "text": "Few people took intelligence tests."
+     },
+     {
+      "id": "c",
+      "text": "Scores rose too slowly to measure."
+     },
+     {
+      "id": "d",
+      "text": "Flynn kept his findings secret."
+     }
+    ],
+    "answer": "a",
+    "explanation": "Re-standardizing kept the average at 100, which hid the increase until raw scores were compared.",
+    "option_notes": {
+     "b": "The number of test takers is not given as a reason.",
+     "c": "Three points per decade is described as steady and measurable.",
+     "d": "Flynn revealed the trend."
+    },
+    "evidence": [
+     "Because tests are periodically re-standardized so that the average score remains 100, the increase was hidden"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "Which explanation did Flynn consider most important?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Better nutrition"
+     },
+     {
+      "id": "b",
+      "text": "Smaller families"
+     },
+     {
+      "id": "c",
+      "text": "A cultural shift toward abstract thinking"
+     },
+     {
+      "id": "d",
+      "text": "More years of schooling"
+     }
+    ],
+    "answer": "c",
+    "explanation": "'The last of these' refers to the cultural shift toward abstract thinking, the final item in the list.",
+    "option_notes": {
+     "a": "Nutrition is the first item in the list.",
+     "b": "Smaller families is the second item.",
+     "d": "Schooling is the third item."
+    },
+    "evidence": [
+     "Flynn himself emphasized the last of these."
+    ],
+    "subskill": "reference"
+   },
+   {
+    "id": "q4",
+    "prompt": "The word 'precisely' in paragraph 2 is closest in meaning to",
+    "options": [
+     {
+      "id": "a",
+      "text": "exactly"
+     },
+     {
+      "id": "b",
+      "text": "rarely"
+     },
+     {
+      "id": "c",
+      "text": "partly"
+     },
+     {
+      "id": "d",
+      "text": "carefully"
+     }
+    ],
+    "answer": "a",
+    "explanation": "These are exactly the skills that test items reward.",
+    "option_notes": {
+     "b": "The sentence stresses a close match, not rarity.",
+     "c": "The match is described as exact, not partial.",
+     "d": "'Carefully' is another meaning of 'precise' that does not fit here."
+    },
+    "evidence": [
+     "precisely the skills that many test items reward"
+    ],
+    "subskill": "vocabulary"
+   },
+   {
+    "id": "q5",
+    "prompt": "Why does the author mention that younger brothers score lower than older ones?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To support the view that the reversal has environmental causes"
+     },
+     {
+      "id": "b",
+      "text": "To show that conscription tests are biased against younger men"
+     },
+     {
+      "id": "c",
+      "text": "To argue that intelligence is mainly inherited"
+     },
+     {
+      "id": "d",
+      "text": "To explain why tests are re-standardized"
+     }
+    ],
+    "answer": "a",
+    "explanation": "Brothers share family background, so a difference between them points to environmental factors.",
+    "option_notes": {
+     "b": "Bias is not suggested.",
+     "c": "The comparison points away from inherited or demographic explanations.",
+     "d": "Re-standardization is discussed in paragraph 1."
+    },
+    "evidence": [
+     "which suggests that environmental rather than demographic factors are responsible"
+    ],
+    "subskill": "rhetorical_purpose"
+   }
+  ]
+ }
+]

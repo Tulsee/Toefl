@@ -31,6 +31,15 @@ Speakers often don't say exactly what they mean:
 - **Yes/No confusion:** *Do you mind…?* → "No, go ahead" means yes.
 - **Related but not a reply:** it's on the same topic but doesn't respond to what was said.
 
+## Skills this task tests
+
+Practice results and your mistake list use these skill names.
+
+- **Intent.** Identify what the speaker wants: information, help, permission or a reaction.
+- **Register.** Match the formality and tone. An understated complaint (*I can't say I'm thrilled*) needs an apology, not cheerful agreement.
+- **Indirect requests.** Hear a request inside a statement or a question (*It's cold in here*; *Would you mind…?*).
+- **Conversational function.** Recognise offers, invitations, compliments and suggestions, and give the reply that completes the exchange.
+
 ## Practice plan
 
 Do four items at a time in Practice mode. After each one, replay the audio and say the speaker's meaning in plain words. Make a list of idioms and polite phrases that catch you out.

@@ -95,6 +95,19 @@ MIGRATIONS: list[str] = [
         profile TEXT NOT NULL
     );
     """,
+    """
+    CREATE TABLE draft_job (
+        id TEXT PRIMARY KEY,
+        task TEXT NOT NULL,
+        level TEXT NOT NULL,
+        topic TEXT NOT NULL,
+        status TEXT NOT NULL CHECK (status IN ('running', 'ready', 'failed')),
+        detail TEXT,
+        created_at TEXT NOT NULL,
+        finished_at TEXT
+    );
+    CREATE UNIQUE INDEX draft_job_single_active ON draft_job((1)) WHERE status='running';
+    """,
 ]
 
 DEFAULT_SETTINGS: dict[str, Any] = {

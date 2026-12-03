@@ -1,0 +1,139 @@
+[
+ {
+  "id": "mc-sp-lr",
+  "task": "listen_repeat",
+  "title": "Lab safety orientation",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "accurate_recall",
+   "function_words",
+   "phrasing",
+   "inflections"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "scenario": "You are starting work as a lab assistant. The lab manager is giving you safety instructions.",
+   "voice": "male",
+   "intro": "Listen and repeat each sentence exactly as you hear it."
+  },
+  "items": [
+   {
+    "id": "s1",
+    "text": "Welcome to the chemistry teaching lab.",
+    "seconds": 8
+   },
+   {
+    "id": "s2",
+    "text": "Always wear safety glasses when you enter the lab.",
+    "seconds": 8
+   },
+   {
+    "id": "s3",
+    "text": "The first aid kit is on the wall next to the sink.",
+    "seconds": 9
+   },
+   {
+    "id": "s4",
+    "text": "Never leave an experiment running without someone watching it.",
+    "seconds": 10
+   },
+   {
+    "id": "s5",
+    "text": "Broken glass should go in the yellow box, not in the trash.",
+    "seconds": 10
+   },
+   {
+    "id": "s6",
+    "text": "If a chemical spills on your skin, rinse it with water for at least fifteen minutes.",
+    "seconds": 11
+   },
+   {
+    "id": "s7",
+    "text": "Before you leave at night, check that the gas is turned off and that all the windows are closed.",
+    "seconds": 12
+   }
+  ]
+ },
+ {
+  "id": "mc-sp-iv",
+  "task": "interview",
+  "title": "Preparing for a career",
+  "topic": "Careers",
+  "level": "C1",
+  "subskills": [
+   "direct_answers",
+   "reasoning",
+   "elaboration",
+   "grammar_vocabulary"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "scenario": "You are taking part in a study about how students prepare for their future careers. An interviewer will ask you four questions.",
+   "voice": "female",
+   "intro": "Answer each question as fully as you can. You have 45 seconds for each answer."
+  },
+  "items": [
+   {
+    "id": "q1",
+    "text": "To begin, what kind of job would you like to have in ten years?",
+    "seconds": 45,
+    "tip": "Name the job and give one reason it appeals to you."
+   },
+   {
+    "id": "q2",
+    "text": "What is one skill you've developed outside the classroom that you think will help you in the future?",
+    "seconds": 45,
+    "tip": "Describe where you developed it and how it would be useful."
+   },
+   {
+    "id": "q3",
+    "text": "Some people believe that students should choose a major based on job opportunities rather than personal interest. What do you think?",
+    "seconds": 45,
+    "tip": "Take a position, then support it with a reason and an example; consider the other side briefly."
+   },
+   {
+    "id": "q4",
+    "text": "Do you think universities should require all students to complete an internship before graduating? Why or why not?",
+    "seconds": 45,
+    "tip": "Give a clear answer, explain the main benefit or problem, and suggest a condition or alternative."
+   }
+  ],
+  "samples": [
+   {
+    "item_id": "q3",
+    "level": 5,
+    "text": "I think personal interest should come first, but it shouldn't be the only factor. If you choose a major purely for job prospects, you might spend four years studying something you don't care about, and that usually shows in your grades and motivation. My cousin, for example, studied accounting because it seemed safe, but he switched to graphic design after two years because he was miserable. On the other hand, it's sensible to check what careers a major can lead to. So my view is: follow your interest, but choose a version of it that has realistic opportunities.",
+    "commentary": "Answers with a clear but balanced position, develops it with a reason, a concrete example and a counterpoint, and ends with a precise conclusion. Fluent and well organized, with accurate, varied language."
+   },
+   {
+    "item_id": "q3",
+    "level": 3,
+    "text": "I think interest is more important. If you don't like your major, it is very boring and difficult. But job is also important because you need money. So both is important, I think.",
+    "commentary": "Gives an opinion and a reason, and mentions the other side, but there is no example and the conclusion contradicts the opening. Grammar errors ('both is') and limited vocabulary, though understandable."
+   },
+   {
+    "item_id": "q4",
+    "level": 5,
+    "text": "I'd support it, with one condition. An internship is often the first time students see how their field actually works, and that experience can confirm their choice or save them from a career they'd dislike. However, many students can't afford to work for free, so a requirement would only be fair if internships were paid or if universities counted part-time jobs and research projects as alternatives. With that flexibility, I think the requirement would benefit everyone.",
+    "commentary": "States a clear position immediately, explains the main benefit, identifies a fairness problem and proposes a condition, as the tip suggests. Well structured and fluent."
+   },
+   {
+    "item_id": "q4",
+    "level": 3,
+    "text": "Yes, I think internship is good. Students can learn about real work. And they can find job after. But some students are busy, so maybe it is difficult.",
+    "commentary": "Answers directly with a simple benefit and a brief concern, but neither is developed and no alternative is suggested. Short sentences with some grammar errors."
+   }
+  ]
+ }
+]

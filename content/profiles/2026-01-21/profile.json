@@ -25,72 +25,84 @@
       "section": "reading", "name": "Complete the Words",
       "short": "Fill in the missing letters of words in a short passage.",
       "skills": ["Word forms", "Spelling", "Agreement", "Collocations", "Context clues"],
+      "subskills": {"word_forms": "Word forms", "spelling": "Spelling", "agreement": "Agreement", "collocations": "Collocations", "context_clues": "Context clues"},
       "drill_groups": 1, "timing": {"per_group": 180}
     },
     "daily_life": {
       "section": "reading", "name": "Read in Daily Life",
       "short": "Notices, messages and schedules: find purpose, details and implied meaning.",
-      "skills": ["Purpose", "Audience", "Scanning", "Implied meaning"],
+      "skills": ["Purpose", "Audience", "Detail", "Scanning", "Implied meaning", "Required action", "Vocabulary in context"],
+      "subskills": {"purpose": "Purpose", "audience": "Audience", "detail": "Detail", "scanning": "Scanning", "implied_meaning": "Implied meaning", "required_action": "Required action", "vocabulary": "Vocabulary in context"},
       "drill_groups": 2, "timing": {"per_item": 50}
     },
     "academic_passage": {
       "section": "reading", "name": "Read an Academic Passage",
       "short": "A short academic text with main idea, detail, inference and vocabulary questions.",
       "skills": ["Main idea", "Detail", "Inference", "Reference", "Vocabulary in context", "Rhetorical purpose"],
+      "subskills": {"main_idea": "Main idea", "detail": "Detail", "inference": "Inference", "reference": "Reference", "vocabulary": "Vocabulary in context", "rhetorical_purpose": "Rhetorical purpose"},
       "drill_groups": 1, "timing": {"per_item": 80}
     },
     "choose_response": {
       "section": "listening", "name": "Listen and Choose a Response",
       "short": "Hear one line and choose the reply that fits the speaker's intent.",
       "skills": ["Intent", "Register", "Indirect requests", "Conversational function"],
+      "subskills": {"intent": "Intent", "register": "Register", "indirect_requests": "Indirect requests", "conversational_function": "Conversational function"},
       "drill_groups": 4, "timing": {"per_item": 20}
     },
     "conversation": {
       "section": "listening", "name": "Listen to a Conversation",
       "short": "A campus conversation: goals, problems, solutions and next steps.",
-      "skills": ["Speaker goals", "Problem and solution", "Attitude", "Inferred meaning", "Next steps"],
+      "skills": ["Speaker goals", "Problem and solution", "Attitude", "Inferred meaning", "Next steps", "Detail"],
+      "subskills": {"speaker_goals": "Speaker goals", "problem_solution": "Problem and solution", "attitude": "Attitude", "inferred_meaning": "Inferred meaning", "next_steps": "Next steps", "detail": "Detail"},
       "drill_groups": 1, "timing": {"per_item": 30}
     },
     "announcement": {
       "section": "listening", "name": "Listen to an Announcement",
       "short": "Campus and class announcements: purpose, logistics and required action.",
       "skills": ["Purpose", "Logistics", "Exceptions", "Required action"],
+      "subskills": {"purpose": "Purpose", "logistics": "Logistics", "exceptions": "Exceptions", "required_action": "Required action"},
       "drill_groups": 1, "timing": {"per_item": 30}
     },
     "academic_talk": {
       "section": "listening", "name": "Listen to an Academic Talk",
       "short": "A short lecture: gist, organization, examples and implied meaning.",
-      "skills": ["Gist", "Organization", "Supporting examples", "Implied meaning"],
+      "skills": ["Gist", "Organization", "Supporting examples", "Implied meaning", "Detail"],
+      "subskills": {"gist": "Gist", "organization": "Organization", "supporting_examples": "Supporting examples", "implied_meaning": "Implied meaning", "detail": "Detail"},
       "drill_groups": 1, "timing": {"per_item": 30}
     },
     "build_sentence": {
       "section": "writing", "name": "Build a Sentence",
       "short": "Put word groups in order to make a correct reply.",
       "skills": ["Word order", "Questions", "Clauses", "Modifiers", "Agreement"],
+      "subskills": {"word_order": "Word order", "questions": "Questions", "clauses": "Clauses", "modifiers": "Modifiers", "agreement": "Agreement"},
       "drill_groups": 5, "timing": {"per_item": 40}
     },
     "email": {
       "section": "writing", "name": "Write an Email",
       "short": "Write an email that covers every requirement in the right tone. 7 minutes.",
       "skills": ["Addressing requirements", "Purpose", "Tone and register", "Organization", "Clarity"],
+      "subskills": {"addressing_requirements": "Addressing requirements", "purpose": "Purpose", "tone_register": "Tone and register", "organization": "Organization", "clarity": "Clarity"},
       "drill_groups": 1, "timing": {"per_group": 420}
     },
     "academic_discussion": {
       "section": "writing", "name": "Write for an Academic Discussion",
       "short": "Add your view to a class discussion with clear support. 10 minutes.",
       "skills": ["Clear position", "Relevant support", "Examples", "Cohesion", "Engaging with others"],
+      "subskills": {"clear_position": "Clear position", "relevant_support": "Relevant support", "examples": "Examples", "cohesion": "Cohesion", "engaging_with_others": "Engaging with others"},
       "drill_groups": 1, "timing": {"per_group": 600}
     },
     "listen_repeat": {
       "section": "speaking", "name": "Listen and Repeat",
       "short": "Repeat sentences exactly, one at a time, in a single scenario.",
       "skills": ["Accurate recall", "Function words", "Inflections", "Phrasing and stress", "Intelligibility"],
+      "subskills": {"accurate_recall": "Accurate recall", "function_words": "Function words", "inflections": "Inflections", "phrasing": "Phrasing and stress", "intelligibility": "Intelligibility"},
       "drill_groups": 1, "timing": {"overhead_per_item": 8}
     },
     "interview": {
       "section": "speaking", "name": "Take an Interview",
       "short": "Answer four questions, from personal experience to broader opinion. 45 seconds each.",
       "skills": ["Direct answers", "Reasoning", "Elaboration", "Fluency", "Grammar and vocabulary"],
+      "subskills": {"direct_answers": "Direct answers", "reasoning": "Reasoning", "elaboration": "Elaboration", "fluency": "Fluency", "grammar_vocabulary": "Grammar and vocabulary"},
       "drill_groups": 1, "timing": {"overhead_per_item": 12}
     }
   },

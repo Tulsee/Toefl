@@ -20,7 +20,7 @@ type StartArgs =
   | { kind: "drill"; task: TaskId; mode: Mode; skill?: string; level?: string; unseen_only?: boolean }
   | { kind: "generated" }
   | { kind: "section"; section: SectionId }
-  | { kind: "form"; form_id: string };
+  | { kind: "form" | "practice_form"; form_id: string };
 
 /** Create a session on the server and open the player. */
 export function useStartSession() {
@@ -31,6 +31,7 @@ export function useStartSession() {
     onSuccess: ({ id }) => {
       void qc.invalidateQueries({ queryKey: ["dashboard"] });
       void qc.invalidateQueries({ queryKey: ["practice-filters"] });
+      void qc.invalidateQueries({ queryKey: ["tests"] });
       navigate(`/session/${id}`);
     },
   });

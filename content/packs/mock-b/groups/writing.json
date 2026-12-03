@@ -1,0 +1,686 @@
+[
+ {
+  "id": "mb-wr-bs-01",
+  "task": "build_sentence",
+  "title": "Weekend plans",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "clauses"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Friend",
+   "context": "What are you doing this weekend?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "I'm going"
+     },
+     {
+      "id": "c2",
+      "text": "to visit"
+     },
+     {
+      "id": "c3",
+      "text": "my cousin"
+     },
+     {
+      "id": "c4",
+      "text": "who lives"
+     },
+     {
+      "id": "c5",
+      "text": "near the coast"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": ".",
+    "explanation": "'Going to' + base verb describes a plan. 'Who lives near the coast' is a relative clause that follows the noun it describes."
+   }
+  ]
+ },
+ {
+  "id": "mb-wr-bs-02",
+  "task": "build_sentence",
+  "title": "The new café",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "clauses"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Classmate",
+   "context": "Have you tried the new café on campus?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "Not yet,"
+     },
+     {
+      "id": "c2",
+      "text": "but"
+     },
+     {
+      "id": "c3",
+      "text": "I've heard"
+     },
+     {
+      "id": "c4",
+      "text": "that the coffee"
+     },
+     {
+      "id": "c5",
+      "text": "is excellent"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": ".",
+    "explanation": "'Not yet' answers first. The present perfect 'I've heard' introduces a that-clause reporting what others say."
+   }
+  ]
+ },
+ {
+  "id": "mb-wr-bs-03",
+  "task": "build_sentence",
+  "title": "Unsure about the due date",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "questions"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Classmate",
+   "context": "I'm not sure when the essay is due.",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "Why don't"
+     },
+     {
+      "id": "c2",
+      "text": "you"
+     },
+     {
+      "id": "c3",
+      "text": "ask"
+     },
+     {
+      "id": "c4",
+      "text": "the professor"
+     },
+     {
+      "id": "c5",
+      "text": "after class"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": "?",
+    "explanation": "'Why don't you + base verb' makes a suggestion. The subject 'you' follows the auxiliary 'don't' in a question."
+   }
+  ]
+ },
+ {
+  "id": "mb-wr-bs-04",
+  "task": "build_sentence",
+  "title": "Sitting in front",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "clauses",
+   "word_order"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Professor",
+   "context": "Why do you always sit in the front row?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "It's easier"
+     },
+     {
+      "id": "c2",
+      "text": "for me"
+     },
+     {
+      "id": "c3",
+      "text": "to concentrate"
+     },
+     {
+      "id": "c4",
+      "text": "when I"
+     },
+     {
+      "id": "c5",
+      "text": "can see the board"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": ".",
+    "explanation": "'It's easier for me to + verb' puts the real subject at the end. 'When' introduces a time clause."
+   }
+  ]
+ },
+ {
+  "id": "mb-wr-bs-05",
+  "task": "build_sentence",
+  "title": "Editing the report",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "agreement",
+   "clauses"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Teammate",
+   "context": "Who is going to edit the final report?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "Mia"
+     },
+     {
+      "id": "c2",
+      "text": "has agreed"
+     },
+     {
+      "id": "c3",
+      "text": "to edit it"
+     },
+     {
+      "id": "c4",
+      "text": "since she's"
+     },
+     {
+      "id": "c5",
+      "text": "the best writer"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": ".",
+    "explanation": "The singular subject 'Mia' takes 'has'. 'Agree' is followed by an infinitive, and 'since' gives the reason."
+   }
+  ]
+ },
+ {
+  "id": "mb-wr-bs-06",
+  "task": "build_sentence",
+  "title": "The printer",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "word_order"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Librarian",
+   "context": "Is something wrong with the printer?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "It keeps"
+     },
+     {
+      "id": "c2",
+      "text": "saying"
+     },
+     {
+      "id": "c3",
+      "text": "that the paper"
+     },
+     {
+      "id": "c4",
+      "text": "is stuck"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+     ]
+    ],
+    "end": ".",
+    "explanation": "'Keep' + gerund describes a repeated action: keeps saying. The that-clause reports the message."
+   }
+  ]
+ },
+ {
+  "id": "mb-wr-bs-07",
+  "task": "build_sentence",
+  "title": "Vocabulary quizzes",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "word_order",
+   "modifiers"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Classmate",
+   "context": "How do you prepare for vocabulary quizzes?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "I write"
+     },
+     {
+      "id": "c2",
+      "text": "each new word"
+     },
+     {
+      "id": "c3",
+      "text": "on a card"
+     },
+     {
+      "id": "c4",
+      "text": "and review"
+     },
+     {
+      "id": "c5",
+      "text": "the cards"
+     },
+     {
+      "id": "c6",
+      "text": "every morning"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5",
+      "c6"
+     ]
+    ],
+    "end": ".",
+    "explanation": "Two verbs share one subject: 'I write ... and review ...'. The time phrase 'every morning' goes at the end."
+   }
+  ]
+ },
+ {
+  "id": "mb-wr-bs-08",
+  "task": "build_sentence",
+  "title": "The experiment",
+  "topic": "Campus life",
+  "level": "C1",
+  "subskills": [
+   "clauses"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Professor",
+   "context": "Did the experiment work?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "Not exactly."
+     },
+     {
+      "id": "c2",
+      "text": "The results"
+     },
+     {
+      "id": "c3",
+      "text": "were"
+     },
+     {
+      "id": "c4",
+      "text": "different from"
+     },
+     {
+      "id": "c5",
+      "text": "what we expected"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": ".",
+    "explanation": "'Different from' is followed by a noun clause, 'what we expected', which uses statement word order."
+   }
+  ]
+ },
+ {
+  "id": "mb-wr-bs-09",
+  "task": "build_sentence",
+  "title": "Arriving late",
+  "topic": "Campus life",
+  "level": "C1",
+  "subskills": [
+   "clauses",
+   "agreement"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Teaching assistant",
+   "context": "Why did you arrive late to the lab?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "The bus"
+     },
+     {
+      "id": "c2",
+      "text": "I usually take"
+     },
+     {
+      "id": "c3",
+      "text": "was"
+     },
+     {
+      "id": "c4",
+      "text": "twenty minutes"
+     },
+     {
+      "id": "c5",
+      "text": "late"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": ".",
+    "explanation": "The reduced relative clause 'I usually take' describes 'the bus'. The main verb 'was' agrees with 'the bus'."
+   }
+  ]
+ },
+ {
+  "id": "mb-wr-bs-10",
+  "task": "build_sentence",
+  "title": "The music building",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "word_order",
+   "modifiers"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "speaker": "Visitor",
+   "context": "Could you tell me where the music building is?",
+   "respondent": "You"
+  },
+  "items": [
+   {
+    "id": "s1",
+    "chunks": [
+     {
+      "id": "c1",
+      "text": "It's"
+     },
+     {
+      "id": "c2",
+      "text": "right behind"
+     },
+     {
+      "id": "c3",
+      "text": "the library,"
+     },
+     {
+      "id": "c4",
+      "text": "next to"
+     },
+     {
+      "id": "c5",
+      "text": "the parking lot"
+     }
+    ],
+    "answers": [
+     [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    ],
+    "end": ".",
+    "explanation": "'Right' strengthens the preposition 'behind'. The second location phrase follows the comma."
+   }
+  ]
+ },
+ {
+  "id": "mb-wr-em",
+  "task": "email",
+  "title": "A room for the chess tournament",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "addressing_requirements",
+   "purpose",
+   "clarity",
+   "tone_register"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "scenario": "You are the president of the university chess club. The club booked a classroom for its annual tournament next Saturday, but you have just learned that 40 people have registered, and the room holds only 25.",
+   "recipient": "Mr. Bennett, room bookings manager",
+   "subject": "Larger room for Saturday's chess tournament",
+   "requirements": [
+    "Explain the situation",
+    "Describe what kind of room you need",
+    "Suggest how you could help make the change easier"
+   ]
+  },
+  "samples": [
+   {
+    "level": 5,
+    "text": "Dear Mr. Bennett,\n\nI am writing on behalf of the university chess club about our booking of Room 118 for our annual tournament next Saturday, from 9 a.m. to 5 p.m. We have just closed registration, and 40 players have signed up, but the room only seats 25.\n\nWe would need a room that can hold around 45 people, with enough tables for 20 games at once. Ideally it would be on the ground floor, since several players use wheelchairs, but we are flexible about the building.\n\nTo make the change easier, our volunteers can set up and put away all the tables ourselves, and we would be happy to start at 10 a.m. if that frees up a larger room. Of course, we will release Room 118 as soon as a new room is confirmed.\n\nThank you very much for your help.\n\nSincerely,\nDaniel Kim\nPresident, University Chess Club",
+    "commentary": "Explains the situation with precise details (room, numbers, times), describes the room needed in concrete terms, and offers two practical ways to help. The tone is courteous and businesslike. Organization follows the requirements, and the language is accurate and varied."
+   },
+   {
+    "level": 3,
+    "text": "Dear Mr. Bennett,\n\nOur chess club have a tournament on Saturday. The room is small for us because many people want to come.\n\nWe need bigger room please. Maybe 40 or 50 people.\n\nWe can help you with the tables. Thank you.\n\nDaniel",
+    "commentary": "Covers each requirement briefly, but key details are missing (which room, how many seats, when). The offer of help is vague. Grammar errors ('club have', 'need bigger room') are noticeable, and the very short sentences sound abrupt for a request to staff."
+   }
+  ]
+ },
+ {
+  "id": "mb-wr-ad",
+  "task": "academic_discussion",
+  "title": "Recording lectures",
+  "topic": "Education",
+  "level": "C1",
+  "subskills": [
+   "clear_position",
+   "relevant_support",
+   "engaging_with_others",
+   "cohesion"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise mock content (AI-assisted draft)",
+   "created": "2026-12-03"
+  },
+  "stimulus": {
+   "course": "Education",
+   "professor": {
+    "name": "Dr. Morales",
+    "text": "Some universities have started recording every lecture and posting the videos online for enrolled students. Supporters say this helps students review difficult material and supports those who are sick or have jobs. Critics argue that it lowers attendance and reduces the interaction that makes classes valuable. Should universities record all lectures? Why or why not?"
+   },
+   "posts": [
+    {
+     "name": "Leila",
+     "text": "Yes. I work twenty hours a week, and when I've had to miss a class, recordings have saved me. Students are adults; they can decide how to learn best."
+    },
+    {
+     "name": "Tom",
+     "text": "I'm not convinced. In my biology class last year, half the students stopped coming once videos were posted, and the discussions became really quiet. Recordings should be available only for students with a documented reason."
+    }
+   ]
+  },
+  "samples": [
+   {
+    "level": 5,
+    "text": "I think universities should record all lectures, but Tom's experience shows that recording alone isn't enough. Leila makes the strongest point: students who work or get sick shouldn't fall behind simply because they couldn't be in the room, and asking them to document every absence, as Tom suggests, would create extra stress and paperwork. At the same time, the drop in attendance Tom describes is real, and I think it happens when a class offers nothing beyond the lecture itself. If part of each session were spent on discussion or problem-solving that isn't recorded, students would still have a reason to attend. In other words, recordings should support the class, not replace it, and that depends on how professors design their sessions.",
+    "commentary": "Takes a clear position and engages critically with both classmates, accepting one point from each and rejecting Tom's proposed restriction with a reason. Offers an original, concrete solution. Cohesion is strong ('At the same time', 'In other words'), and language is precise and varied."
+   },
+   {
+    "level": 3,
+    "text": "In my opinion, universities should record lectures. Leila is right because some students have job. If they miss class they can watch video. Tom say students don't come to class, but I think this is their choice. Recording is useful for review before exam too.",
+    "commentary": "Gives a clear opinion and refers to both classmates, with one additional reason. Ideas are listed rather than developed, and the response to Tom is brief. Errors in verb agreement and articles ('Tom say', 'have job') are frequent but do not block meaning."
+   }
+  ]
+ }
+]

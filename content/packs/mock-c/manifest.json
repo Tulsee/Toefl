@@ -1,0 +1,14 @@
+{
+  "id": "mock-c",
+  "title": "Mock test C: reserved questions",
+  "version": "0.1.0",
+  "profile": "2026-01-21",
+  "description": "Original draft questions reserved for Mock test C. They never appear in practice. Editorial review pending.",
+  "license": "Original content. All rights reserved by the project owner.",
+  "files": [
+    "groups/reading.json",
+    "groups/listening.json",
+    "groups/writing.json",
+    "groups/speaking.json"
+  ]
+}

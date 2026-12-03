@@ -2,6 +2,7 @@ import { BookOpen, Clock, GraduationCap, Play, Timer } from "lucide-react";
 import { useQuery } from "@tanstack/react-query";
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import { DraftQueue } from "../components/DraftQueue";
 import { Button, Card, cx, FullPageSpinner, PageHeader, Pill, Segmented, SectionIcon } from "../components/ui";
 import { api } from "../lib/api";
 import { pct, relativeDay } from "../lib/format";
@@ -27,6 +28,7 @@ export function Practice() {
   return (
     <div>
       <PageHeader title="Practice" subtitle="Pick a task to drill. Practice mode explains every answer straight away; test mode is timed, like the real exam." />
+      <DraftQueue tasks={boot.data.profile.tasks} />
       {(filter === "all" || filter === "writing") && (
         <Card className="mb-5 flex flex-wrap items-center justify-between gap-3 p-4">
           <div>

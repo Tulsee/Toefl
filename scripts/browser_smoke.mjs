@@ -71,7 +71,9 @@ try {
     `--user-data-dir=${join(scratch, "browser")}`, `--remote-debugging-port=${debugPort}`, url]);
   const target = await waitFor("the browser tab", async () => {
     const result = await http(`http://127.0.0.1:${debugPort}/json/list`);
-    return result?.ok && (await result.json()).find((entry) => entry.type === "page");
+    return result?.ok && (await result.json()).find(
+      (entry) => entry.type === "page" && entry.url.startsWith(`${url}/`),
+    );
   });
   connection = new WebSocket(target.webSocketDebuggerUrl);
   await new Promise((resolve, reject) => {

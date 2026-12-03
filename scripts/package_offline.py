@@ -39,22 +39,21 @@ def copy_runtime(runtime: Path, include_transcription: bool) -> None:
               for package in tomllib.loads((SERVICE / "uv.lock").read_text(encoding="utf-8"))["package"]}
     packages = runtime / "packages"
     checked = set()
-    queue = [(item, True) for item in project["project"]["dependencies"]]
+    queue = list(project["project"]["dependencies"])
     if include_transcription:
-        queue.append(("faster-whisper", False))
+        queue.extend(project["project"]["optional-dependencies"]["asr"])
     while queue:
-        item, pinned = queue.pop()
-        requirement = Requirement(item)
+        requirement = Requirement(queue.pop())
         if requirement.marker and not requirement.marker.evaluate({"extra": ""}):
             continue
         dist = metadata.distribution(requirement.name)
         name = requirement.name.lower().replace("_", "-")
-        if (pinned and locked.get(name) != dist.version) or not requirement.specifier.contains(dist.version):
+        if locked.get(name) != dist.version or not requirement.specifier.contains(dist.version):
             raise ValueError(f"{name} {dist.version} does not match the bundle requirements.")
         if name in checked:
             continue
         checked.add(name)
-        queue.extend((dep, pinned) for dep in dist.requires or [])
+        queue.extend(dist.requires or [])
         for entry in dist.files or []:
             path = Path(*entry.parts)
             if ".." in path.parts or "__pycache__" in path.parts or path.suffix == ".pyc":
@@ -85,7 +84,7 @@ def verify_inputs(omit_unrendered_drafts: bool) -> set[str]:
             if isinstance(group, (content.RepeatGroup, content.InterviewGroup)):
                 names = [f"{group.id}__{item.id}" for item in group.items]
             for name in names:
-                if not (pack.path / "audio" / f"{name}.wav").is_file():
+                if content.audio_ref(pack.pack_id, name, group) is None:
                     if omit_unrendered_drafts and group.id not in reserved and group.review_state != "reviewed":
                         omitted.add(group.id)
                         break
@@ -125,7 +124,7 @@ def build(destination: Path, include_transcription: bool, omit_unrendered_drafts
         copy_runtime(root / "python", include_transcription)
         shutil.copy2(ROOT / "README.md", root / "README.md")
         for script in ("backup_data.py", "draft_content.py", "generate_audio.py", "tts_sapi.ps1", "validate_content.py",
-                       "launch_bundle.py"):
+                       "launch_bundle.py", "get_speech_model.py"):
             target = root / "scripts" / script
             target.parent.mkdir(exist_ok=True)
             shutil.copy2(ROOT / "scripts" / script, target)

@@ -1,69 +1,232 @@
-# Bandwise: TOEFL iBT (2026 format) preparation
+<div align="center">
 
-A local web app for preparing for the TOEFL iBT format introduced on 21 January 2026. It covers all twelve task types, timed and adaptive tests, answer explanations, rubric-based self-marking for writing and speaking, and progress tracking. It runs entirely on your computer: no account, no internet needed after setup, and your data never leaves the machine.
+<img src="docs/assets/banner.svg" alt="Bandwise: TOEFL iBT preparation for the 2026 format, running entirely on your computer" width="100%">
 
+<br/>
+
+![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-SQLite-009688?logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06B6D4?logo=tailwindcss&logoColor=white)
+<br/>
+![Offline](https://img.shields.io/badge/runs-100%25%20offline-10b981)
+![No account](https://img.shields.io/badge/account-not%20needed-10b981)
+![Tests](https://img.shields.io/badge/backend%20tests-56%20passing-10b981)
+![Review](https://img.shields.io/badge/independent%20review-0%20of%20214%20sets-f59e0b)
+
+**[Quick start](#quick-start)** · **[Screenshots](#screenshots)** · **[The test](#the-test-at-a-glance)** · **[Features](#features)** · **[How it works](#how-it-works)** · **[Content](#content-status)** · **[Developers](#for-developers)** · **[Roadmap](#roadmap)**
+
+</div>
+
+---
+
+**Bandwise** is a study app for the TOEFL iBT format introduced on **21 January 2026**. It covers all twelve task types and runs adaptive, timed tests in the real section order. After you finish, it explains every answer with highlighted evidence, and it lets you mark your own writing and speaking against a rubric. It shows what to practise next.
+
+It runs **entirely on your computer**. There's no account and no cloud, nothing is sent anywhere, and after setup it needs no internet connection.
+
+> [!NOTE]
 > TOEFL® and TOEFL iBT® are registered trademarks of ETS. This product is not endorsed or approved by ETS. "Bandwise" is a working name; check trademark availability before any public launch.
 
-## Quick start (Windows)
+<a id="quick-start"></a>
+## 🚀 Quick start
 
-1. Install the two prerequisites (once):
-   - **uv** (Python manager): `winget install --id=astral-sh.uv -e`
-   - **Node.js LTS**: `winget install OpenJS.NodeJS.LTS`
-2. Double-click **`setup.bat`**. It installs dependencies, builds the web app, checks the content and renders the audio with the built-in Windows voices (about a minute).
-3. Double-click **`start.bat`**. The app opens at <http://127.0.0.1:8765>. Close the window or press Ctrl+C to stop.
+| Step | What to do | What happens |
+| :---: | --- | --- |
+| **1** | Install **uv** and **Node.js LTS** once:<br/>`winget install --id=astral-sh.uv -e`<br/>`winget install OpenJS.NodeJS.LTS` | The two tools Bandwise is built with |
+| **2** | Double-click **`setup.bat`** | Installs dependencies, builds the app, checks the content and records the audio with the Windows voices (about a minute) |
+| **3** | Double-click **`start.bat`** | Opens Bandwise at <http://127.0.0.1:8765>. Close the window or press <kbd>Ctrl</kbd>+<kbd>C</kbd> to stop. |
+
+> [!TIP]
+> To transcribe your speaking answers on your own computer, run this once while online:
+> `uv run --project services/local_api python scripts/get_speech_model.py`. This is the only download Bandwise needs after setup.
 
 For development, **`dev.bat`** runs the API with auto-reload and the web app with hot reload on <http://localhost:5173>.
 
-## What's inside
+<a id="screenshots"></a>
+## 🖼️ Screenshots
 
-| Area | Features |
-| --- | --- |
-| Onboarding | Name, goal band, exam date, speaker and microphone check, choice of diagnostic or free exploration |
-| Practice | All 12 tasks in guided or timed mode, section tests, difficulty and subskill filters, and local sentence generation |
-| Tests | Adaptive starting diagnostic, three full-length timed practice mocks, reviewed benchmarks when eligible, and official score history |
-| Review | Highlighted evidence, option-by-option notes, time-aligned listening transcripts, model audio vs. your recording, level samples with commentary |
-| Feedback | Rubric self-marking, task-aware writing checks that quote your own sentences, and optional local Speaking transcription |
-| Progress | Accuracy by task and section, recent accuracy, streak, recommendations, readiness evidence (diagnostic, timed sections, mocks) |
-| Learn | Searchable handbook and task guides, plus a searchable source catalog with offline summaries |
-| Mistakes | Recent missed answers, supporting evidence, links to explanations, and fresh practice for the same subskill when available |
-| Data | JSON history export, full backup and restore with recordings, and progress reset |
+<p align="center">
+  <img src="docs/screenshots/dashboard.png" alt="Home page with recommendations, accuracy, study streak and test readiness" width="100%">
+  <br/>
+  <sub><b>Home</b>: what to practise next, chosen from your accuracy, your self-marks and the tasks you haven't tried yet.</sub>
+</p>
 
-Design choices that matter for a commercial product:
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/session.png" alt="A timed Academic Passage drill with the passage beside the questions">
+      <br/><sub><b>Timed practice</b>: the passage sits beside the questions, and the timer keeps running if you reload.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/review.png" alt="Review of a reading drill showing the learner's answer, the correct answer, explanations and highlighted evidence">
+      <br/><sub><b>Review</b>: your answer, the correct one, why each option is right or wrong, and the evidence highlighted in the passage.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/practice.png" alt="Practice page with every task grouped by section, with difficulty and subskill filters">
+      <br/><sub><b>Practice</b>: every task, grouped by section, with difficulty and subskill filters and a practice or test mode.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/tests.png" alt="Tests page with the adaptive diagnostic and full-length practice mocks">
+      <br/><sub><b>Tests</b>: an adaptive starting diagnostic and three full-length mocks, each about 80 minutes.</sub>
+    </td>
+  </tr>
+</table>
 
-- **No fake score predictions.** Practice results are reported as accuracy and self-marks, never as an estimated band.
-- **Answer keys never reach the browser before submission.** The API sends a public view during a test and the full review only afterwards.
-- **Server-side deadlines.** Timers survive reloads; an abandoned timed part is submitted automatically.
-- **Saving that holds up.** Answers are idempotent and ordered, with debounced typing, retry and backoff, and a flush on submit and on tab close.
-- **Accessibility.** Keyboard-operable sentence builder, labelled inputs, focus rings, `aria-live` save status, reduced visual noise.
+<p align="center"><sub>The screenshots show a demo learner's practice in a throwaway data folder.</sub></p>
 
-## Project layout
+<a id="the-test-at-a-glance"></a>
+## 🧭 The test at a glance
+
+| | Section | Tasks | On test day | In Bandwise |
+| :---: | --- | --- | :---: | --- |
+| 🟦 | **Reading** | Complete the Words · Read in Daily Life · Read an Academic Passage | up to 30 min | Marked automatically, two-stage adaptive, evidence highlighted in review |
+| 🟪 | **Listening** | Listen and Choose a Response · Listen to a Conversation · Listen to an Announcement · Listen to an Academic Talk | up to 29 min | Marked automatically and adaptive, with offline audio and transcripts synced to the audio |
+| 🟧 | **Writing** | Build a Sentence · Write an Email · Write for an Academic Discussion | 23 min | Sentences marked automatically; emails and discussion posts marked by you against a rubric, with sample answers at each level |
+| 🟩 | **Speaking** | Listen and Repeat · Take an Interview | 8 min | Record in the browser, compare with model audio, mark yourself against a rubric, optionally transcribe offline |
+
+<a id="features"></a>
+## ✨ Features
+
+| | Area | What you get |
+| :---: | --- | --- |
+| 👋 | **Onboarding** | Name, goal band, exam date, a speaker and microphone check, then the diagnostic or free exploration |
+| 🎯 | **Practice** | All 12 tasks in guided or timed mode, section tests, difficulty and subskill filters, and new sentence drills made on your computer |
+| ⏱️ | **Tests** | An adaptive starting diagnostic, three full-length timed mocks, and official score history |
+| 🔍 | **Review** | Highlighted evidence, a note on every option, listening transcripts synced to the audio, model audio beside your recording, and sample answers with comments |
+| 📝 | **Feedback** | Rubric self-marking, experimental writing checks that quote your own sentences, and optional offline speaking transcription |
+| 📈 | **Progress** | Accuracy by task and section, a study streak, recommendations, and readiness evidence from the diagnostic, timed sections and mocks |
+| 📚 | **Learn** | A searchable handbook, a guide for each task that names the skills it tests, and a source catalog that works offline |
+| 🔁 | **Mistakes** | Recent wrong answers with their evidence and explanations, plus new practice for the same skill |
+| 💾 | **Your data** | JSON history export, full backup and restore including recordings, and progress reset |
+
+### Principles
+
+- 🚫 **No made-up band scores.** Practice results show as accuracy and self-marks, never as an estimated band.
+- 🔒 **Answers stay hidden until you finish.** The browser gets a question-only view during a test and the full review afterwards. Build a Sentence pieces get new hidden ids in every session, so the page source can't reveal the order.
+- ⏳ **Deadlines live on the server.** Timers survive reloads, and an abandoned timed part is submitted automatically.
+- 💽 **Answers save reliably.** Each answer is saved once, in order, with retries and backoff, and is saved again when you submit or close the tab.
+- ♿ **Accessible.** The sentence builder works with the keyboard, inputs have labels, focus is visible, and save status is announced to screen readers.
+
+<a id="how-it-works"></a>
+## ⚙️ How it works
+
+```mermaid
+flowchart LR
+  subgraph device["💻 Your computer: no account, no cloud"]
+    direction LR
+    UI["🖥️ Browser<br/>React 19 · Vite · Tailwind"]
+    API["⚙️ Local service<br/>FastAPI · 127.0.0.1:8765"]
+    DB[("🗄️ SQLite<br/>answers · recordings · history")]
+    PACKS["📦 Content packs<br/>validated at start-up"]
+    AUDIO["🔊 Audio<br/>recorded with Windows voices"]
+    ASR["🎙️ Faster Whisper<br/>optional"]
+    LLM["🤖 Ollama<br/>optional drafting"]
+    UI <--> API
+    API <--> DB
+    PACKS --> API
+    AUDIO --> API
+    API -. "transcribe a recording" .-> ASR
+    API -. "draft new questions" .-> LLM
+  end
+  style device fill:#f8fafc,stroke:#cbd5e1,color:#0f172a
+  classDef core fill:#eef2ff,stroke:#6366f1,color:#1e1b4b
+  classDef store fill:#f8fafc,stroke:#64748b,color:#0f172a
+  classDef optional fill:#ecfdf5,stroke:#10b981,color:#064e3b,stroke-dasharray:4 3
+  class UI,API core
+  class DB,PACKS,AUDIO store
+  class ASR,LLM optional
+```
+
+### A full mock, step by step
+
+Reading and Listening are **two-stage adaptive**: your first module decides whether you get the lower or upper second module, as on the real test. Writing and Speaking use the full task mix.
+
+```mermaid
+flowchart LR
+  subgraph R["Reading · about 27 min"]
+    R1["Module 1"] --> RU["Upper module 2"]
+    R1 --> RL["Lower module 2"]
+  end
+  subgraph L["Listening · about 22 min"]
+    L1["Module 1"] --> LU["Upper module 2"]
+    L1 --> LL["Lower module 2"]
+  end
+  subgraph W["Writing · 23 min"]
+    W1["10 Build a Sentence<br/>1 email · 1 discussion"]
+  end
+  subgraph S["Speaking · about 6 min"]
+    S1["7 Listen and Repeat<br/>4-question interview"]
+  end
+  RU --> L1
+  RL --> L1
+  LU --> W1
+  LL --> W1
+  W1 --> S1
+  S1 --> REV["🔓 Review unlocks<br/>evidence · explanations · self-marking"]
+  style R fill:#eff6ff,stroke:#3b82f6,color:#1e3a8a
+  style L fill:#f5f3ff,stroke:#8b5cf6,color:#4c1d95
+  style W fill:#fff7ed,stroke:#f97316,color:#7c2d12
+  style S fill:#ecfdf5,stroke:#10b981,color:#064e3b
+  classDef step fill:#ffffff,stroke:#cbd5e1,color:#0f172a
+  classDef finish fill:#0f172a,stroke:#0f172a,color:#ffffff
+  class R1,RU,RL,L1,LU,LL,W1,S1 step
+  class REV finish
+```
+
+<a id="content-status"></a>
+## 📦 Content status
+
+| Pack | Sets | Used for |
+| --- | :---: | --- |
+| `starter-practice` | 22 | Practice across all 12 tasks |
+| `pilot-extension` | 4 | More practice sets |
+| `practice-skills` | 13 | Practice for every skill that the mocks' own sets would otherwise leave without practice |
+| `diagnostic-a` | 16 | The starting diagnostic only |
+| `mock-a` · `mock-b` · `mock-c` | 53 each | One full mock each, with both adaptive routes and different topics |
+| **Total** | **214** | **557 scored questions** · 39 practice sets · 175 reserved for tests |
+
+> [!IMPORTANT]
+> All questions are original **AI-assisted drafts**, and the app labels them as drafts. **None has had an independent review yet.**
+> The three mocks pass every structural check, and you can take them now as **full practice mocks**. A mock counts toward readiness only when every set on both routes has an approved review. If you open a mock for practice, keep a different one unopened for a future benchmark.
+
+<a id="for-developers"></a>
+## 🛠️ For developers
+
+<details>
+<summary><b>Project layout</b></summary>
 
 ```
 apps/web/                 React 19 + Vite 8 + Tailwind 4 front end
   src/pages/              Dashboard, Practice, Learn, Tests, History, Review, Settings, Welcome, SessionPlayer
   src/tasks/              One renderer per task family (cloze, reading, listening, sentence, writing, speaking)
-  src/review/             Review and self-marking components
+  src/review/             Review, self-marking and writing/speaking feedback
   src/brand.ts            Product name and legal line (rebrand here)
 services/local_api/       FastAPI + SQLite service (also serves the built web app)
-  app/content.py          Content schema, editorial checks, public/review views
-  app/sessions.py         Exam engine: sessions, deadlines, adaptive routing, marking, review
+  app/content.py          Content schema, editorial checks, review records, families, public/review views
+  app/sessions.py         Exam engine: sessions, seeds, deadlines, adaptive routing, marking, review
+  app/inventory.py        Route capacity, practice pool, subskill coverage and release gates
+  app/coaching.py         Writing checks and local speech transcription
   app/progress.py         Dashboard and recommendations
   tests/                  pytest suite
 content/
-  profiles/2026-01-21/    Exam profile: sections, tasks, timing, routing threshold, ETS sources
-  packs/starter-practice/ 22 practice sets across all 12 tasks
-  packs/pilot-extension/  4 more practice sets
-  packs/practice-skills/  13 practice sets that cover every subskill outside the mocks
-  packs/diagnostic-a/     16 reserved sets used only by the diagnostic
-  packs/mock-a, -b, -c/   53 reserved sets each, used only by the three full mocks
-  benchmarks/             Test forms (diagnostic-a, mock-a, mock-b, mock-c)
+  profiles/2026-01-21/    Exam profile: sections, tasks, subskills, timing, routing threshold, ETS sources
+  packs/                  Question packs (see Content status)
+  benchmarks/             Test forms: diagnostic-a, mock-a, mock-b, mock-c
   rubrics/                Practice rubrics (email, discussion, interview, listen and repeat)
   handbook/, lessons/     Learning content (Markdown)
-scripts/                  setup/start, content validation, offline audio rendering
+scripts/                  Setup/start, validation, audio, drafting, transcription checks, packaging, backup
+docs/                     README banner and screenshots
 data/                     Your local database and recordings (git-ignored)
 ```
 
-## Useful commands
+</details>
+
+<details>
+<summary><b>Useful commands</b></summary>
 
 ```powershell
 # Back-end tests
@@ -82,13 +245,27 @@ uv run --project services/local_api python scripts/generate_audio.py
 
 # Front-end type check and production build
 cd apps/web; npm run typecheck; npm run build
+
+# Browser smoke test (Microsoft Edge, or set BANDWISE_TEST_BROWSER to another Chromium)
+node scripts/browser_smoke.mjs
 ```
 
-## Adding content
+</details>
 
-Each content pack is a folder in `content/packs/<id>/` with a `manifest.json` and group files in JSON. On startup the service validates answer keys, evidence quotes, chunk orders, timing windows, duplicate IDs and subskill names (each task's vocabulary is in the exam profile). Increment a group's `revision` when you change it so old attempts retain their original questions and answers. An invalid update leaves the previously active groups in place. Run `validate_content.py` while writing content to see validation errors and counts for editorial review and missing distractor explanations.
+<details>
+<summary><b>Adding and reviewing content</b></summary>
 
-The bundled questions are original **AI-assisted drafts** and are labelled as such in review. The short diagnostic uses drafts and helps choose what to study. On **Tests**, the three full forms (`mock-a`, `mock-b`, `mock-c`) are available as timed practice. Benchmark eligibility requires an approved review for every group across both adaptive branches. If you open a form in practice, reserve a different form for a future benchmark. Reviewers should solve each item independently, verify its key and distractors, and listen to its audio. Record the decision on the group.
+Each content pack is a folder in `content/packs/<id>/` with a `manifest.json` and group files in JSON. On startup the service checks:
+- answer keys and evidence quotes;
+- the order of Build a Sentence pieces and timing windows;
+- duplicate IDs;
+- subskill names (each task's vocabulary is in the exam profile).
+
+An invalid update leaves the previously active groups in place. Run `validate_content.py` while writing content to see errors, review counts and missing distractor explanations.
+
+Increment a group's `revision` when you change it, so earlier attempts keep their original questions and answers.
+
+Reviewers should solve each item before looking at the key, check the key and distractors, and listen to the audio. Then record the decision on the group:
 
 ```json
 "review_state": "reviewed",
@@ -96,33 +273,54 @@ The bundled questions are original **AI-assisted drafts** and are labelled as su
              "attempted_before_key": true, "notes": "Key and distractors verified; audio checked."}]
 ```
 
-`reviewed` requires an approval for the current revision with `attempted_before_key: true`. Editing a group and bumping its revision sends it back for review. Audio rendering uses revision-specific filenames for new clips so earlier attempts can replay their own prompts. Existing clips can also be reused when their timing metadata matches the script. Groups can share a stimulus `family`. The validator rejects a family, or a near-duplicate stimulus (word-trigram overlap of 0.35 or more), that is split between a mock and practice or between two mocks.
+The rules for review and duplicates:
+- **Approval:** `reviewed` requires an approval for the current revision with `attempted_before_key: true`. Editing a group and bumping its revision sends it back for review.
+- **Audio:** new clips get file names that include the revision, so earlier attempts can replay their own prompts. An existing clip is reused when its timing data matches the script.
+- **Families:** groups can share a stimulus `family`. The validator rejects a family that is split between a mock and practice, or between two mocks.
+- **Near-duplicates:** it also rejects a near-duplicate stimulus split the same way. A near-duplicate is one whose three-word sequences overlap by 35% or more.
 
-**Practice → Generate practice** builds up to five new indirect-question sentence exercises per request from a local template. The current template has 32 distinct subject and question combinations. Generated items remain draft practice, with their keys and explanations stored locally.
+**Practice → Generate practice** builds up to five new indirect-question sentence exercises per request from a local template with 32 distinct combinations. Generated items stay draft practice, and their keys stay on your computer.
 
-### Drafting across all task types
+</details>
 
-Open **Practice → Draft new questions with a local model** to request and track one staged draft at a time. Set `BANDWISE_DRAFT_MODEL` before launching to use an installed local Ollama model other than the default. Staged packs stay under `draft-packs/` in the Bandwise data directory until reviewed and imported.
+<details>
+<summary><b>Drafting questions with a local model (Ollama)</b></summary>
 
-With Ollama running on this computer and a model already installed, run:
+Open **Practice → Draft new questions with a local model** to request and track one staged draft at a time. Set `BANDWISE_DRAFT_MODEL` before launching to use an installed Ollama model other than the default. Staged packs stay under `draft-packs/` in the data folder until someone reviews and imports them.
+
+From the command line, with Ollama running and a model installed:
 
 ```powershell
 uv run --project services/local_api python scripts/draft_content.py academic_talk water-study --topic "Managing urban rainwater" --level C1 --count 2
 ```
 
-The command validates the schema, answer references, evidence and duplicate candidates, then stages accepted groups in `data/draft-packs/`. Every attempt is logged to `data/draft-packs/attempts.jsonl`. `scripts/draft_batch.py --run` drafts one group per task type and summarises acceptance and the most common rejection reasons; see REMAINING_WORK.md for the results with `qwen3.5:4b`. Review the text, keys, ambiguity and difficulty before copying the pack to `content/packs/`. For Listening and Speaking packs, run `scripts/generate_audio.py`, listen to each prompt, and check the timing files. Use `scripts/validate_content.py --target pilot` for the three-mock pilot gate, or `--target public` for the full release gates. [Ollama chat and structured output](https://docs.ollama.com/api/chat)
+The command validates the schema, answer references, evidence and possible duplicates, then stages accepted groups in `data/draft-packs/`. Every attempt is logged to `data/draft-packs/attempts.jsonl`. `scripts/draft_batch.py --run` drafts one group per task type and summarises how many were accepted and the most common reasons for rejection. [REMAINING_WORK.md](REMAINING_WORK.md) has the results with `qwen3.5:4b`.
 
-### Optional local transcription
+Before copying a staged pack to `content/packs/`, review its text, keys, ambiguity and difficulty. For Listening and Speaking packs, run `scripts/generate_audio.py`, listen to each prompt and check the timing files. [Ollama chat and structured output](https://docs.ollama.com/api/chat)
 
-Writing revision feedback runs without an AI model. `setup.bat` installs Faster Whisper (the service's `asr` extra; run `uv sync --project services/local_api --extra asr` if you sync by hand, since a plain `uv sync` removes it). Download a model once, which is the only online step:
+</details>
+
+<details>
+<summary><b>Offline speaking transcription (Faster Whisper)</b></summary>
+
+`setup.bat` installs Faster Whisper (the service's `asr` extra). If you sync by hand, run `uv sync --project services/local_api --extra asr`, because a plain `uv sync` removes it. Download a model once:
 
 ```powershell
 uv run --project services/local_api python scripts/get_speech_model.py   # models/faster-whisper-base.en
 ```
 
-`start.bat`, `dev.bat` and the portable build use a model in `models/` automatically; `BANDWISE_WHISPER_MODEL_DIR` overrides it. In Speaking review, select **Transcribe recording locally**. Bandwise decodes the recording itself, opens the model from disk, flags uncertain segments and treats "fifteen" and "15" as the same word. A damaged or empty recording gets a clear message instead of a transcript. `scripts/asr_check.py` replays clean, fast, noisy, quiet, silent, very short and damaged clips through the same code. Transcripts and revision feedback leave rubric scores and official score history separate. [Faster Whisper](https://github.com/SYSTRAN/faster-whisper)
+`start.bat`, `dev.bat` and the portable build find a model in `models/` automatically; `BANDWISE_WHISPER_MODEL_DIR` overrides it. In Speaking review, select **Transcribe recording locally**. Bandwise:
+- decodes the recording itself and opens the model from disk;
+- flags uncertain segments;
+- treats "fifteen" and "15" as the same word;
+- gives a clear message for a damaged or empty recording instead of a transcript.
 
-### Portable Windows build
+`scripts/asr_check.py` sends clean, fast, noisy, quiet, silent, very short and damaged clips through the same code. Transcripts never change rubric scores or official score history. [Faster Whisper](https://github.com/SYSTRAN/faster-whisper)
+
+</details>
+
+<details>
+<summary><b>Portable Windows build</b></summary>
 
 Build the frontend and render the audio on the development machine, then run:
 
@@ -130,11 +328,16 @@ Build the frontend and render the audio on the development machine, then run:
 uv run --project services/local_api python scripts/package_offline.py data/releases/Bandwise-Windows-x64.zip --include-transcription
 ```
 
-Extract the zip and open **Start Bandwise.bat**. The portable build includes the Python runtime, pinned backend dependencies, built pages and practice audio. For a starter build only, `--omit-unrendered-drafts` can exclude unreserved drafts whose audio has yet to be rendered. The bundle records excluded IDs in `BUILD.json`. Model weights are set up separately. Run `node scripts/browser_smoke.mjs` with Microsoft Edge or set `BANDWISE_TEST_BROWSER` to another installed Chromium executable.
+Extract the zip and open **Start Bandwise.bat**. The portable build includes the Python runtime, pinned backend dependencies, the built pages and the practice audio. Model weights are set up separately.
 
-## Full backup and restore
+For a starter build only, `--omit-unrendered-drafts` leaves out unreserved drafts whose audio hasn't been rendered yet. `BUILD.json` lists any IDs left out.
 
-Stop Bandwise before creating or restoring a backup. A full backup includes the SQLite database, saved question revisions, and recordings. Use a new archive name and restore into a new directory.
+</details>
+
+<details>
+<summary><b>Full backup and restore</b></summary>
+
+Stop Bandwise before creating or restoring a backup. A full backup includes the SQLite database, saved question revisions and recordings. Use a new archive name, and restore into a new folder.
 
 ```powershell
 uv run --project services/local_api python scripts/backup_data.py backup data data/bandwise-backup.zip
@@ -143,12 +346,36 @@ $env:BANDWISE_DATA_DIR = (Resolve-Path data/recovered-data).Path
 .\start.bat
 ```
 
-Use trusted Bandwise backups. Keep the usual `data/` directory for your original local history.
+Only restore backups made by Bandwise that you trust. Keep the usual `data/` folder for your original history.
 
-## Roadmap
+</details>
 
-- Independently review the bank, starting with the three full mocks, so the pilot gate can pass
-- Test transcription with real microphones and voices, and keep improving local drafting (most small-model drafts still need editing)
-- Collect independent human ratings to validate any future automated task marks. A practice-to-official band estimate also needs an external calibration dataset.
-- Higher-quality neural voices (e.g. Kokoro) behind the existing audio job format
-- Packaging as a desktop installer; accounts and sync only if needed for a hosted version
+### Documentation
+
+| Document | What it covers |
+| --- | --- |
+| [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md) | The product plan and release gates |
+| [TECH_PLAN_AND_FEASIBILITY.md](TECH_PLAN_AND_FEASIBILITY.md) | Architecture and feasibility |
+| [IMPLEMENTATION_REPORT.md](IMPLEMENTATION_REPORT.md) | What has been built and how |
+| [REMAINING_WORK.md](REMAINING_WORK.md) | What's left, especially the parts that need people |
+
+<a id="roadmap"></a>
+## 🗺️ Roadmap
+
+- [x] All 12 task types with guided and timed practice, section tests and a mistakes queue
+- [x] Adaptive starting diagnostic and three full-length mocks with both routes
+- [x] Offline audio, offline speech transcription, and full backup and restore
+- [x] Content checks: review records, stimulus families and near-duplicate detection
+- [ ] **Independent review** of all 214 sets, starting with the 159 mock sets
+- [ ] Transcription tests with real microphones and voices, and a run on a clean offline machine
+- [ ] More reliable writing checks (today's matching is pattern-based and can quote the wrong sentence)
+- [ ] Human-marked responses before any automatic task mark, and real score data before any band estimate
+- [ ] Better local drafting (most small-model drafts still need editing)
+- [ ] Higher-quality neural voices (for example Kokoro), and a desktop installer
+
+---
+
+<div align="center">
+<sub>Built to run on your own computer. Your answers and recordings stay there.</sub><br/>
+<sub>TOEFL® and TOEFL iBT® are registered trademarks of ETS. This product is not endorsed or approved by ETS.</sub>
+</div>

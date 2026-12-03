@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc">
+  <title id="title">Bandwise</title>
+  <desc id="desc">TOEFL iBT preparation for the 2026 format. Reading, Listening, Writing and Speaking, running entirely on your computer.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.62" stop-color="#1e1b4b"/>
+      <stop offset="1" stop-color="#312e81"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.18" r="0.62">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.045"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.35"/>
+    </linearGradient>
+    <mask id="barfade"><rect x="840" y="40" width="400" height="260" fill="url(#fade)"/></mask>
+  </defs>
+
+  <rect width="1280" height="340" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="340" rx="24" fill="url(#grid)"/>
+  <rect width="1280" height="340" rx="24" fill="url(#glow)"/>
+
+  <!-- Logo: the app's favicon, scaled -->
+  <g transform="translate(72 64)">
+    <rect width="76" height="76" rx="19" fill="#0b1120" stroke="#ffffff" stroke-opacity="0.14"/>
+    <g transform="translate(2 2) scale(2.25)">
+      <rect x="7" y="17" width="4.5" height="8" rx="1.6" fill="#a5b4fc"/>
+      <rect x="13.75" y="12" width="4.5" height="13" rx="1.6" fill="#818cf8"/>
+      <rect x="20.5" y="7" width="4.5" height="18" rx="1.6" fill="#ffffff"/>
+    </g>
+  </g>
+
+  <g font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="172" y="122" font-size="58" font-weight="700" fill="#ffffff" letter-spacing="-1">Bandwise</text>
+    <text x="74" y="194" font-size="27" font-weight="600" fill="#c7d2fe">TOEFL iBT preparation for the 2026 format</text>
+    <text x="74" y="230" font-size="18" fill="#94a3b8">All 12 task types · adaptive tests · runs entirely on your computer</text>
+
+    <!-- Section pills in the app's section colours -->
+    <g font-size="15" font-weight="600">
+      <rect x="72" y="258" width="112" height="34" rx="17" fill="#3b82f6" fill-opacity="0.18" stroke="#3b82f6" stroke-opacity="0.6"/>
+      <circle cx="91" cy="275" r="4.5" fill="#60a5fa"/>
+      <text x="103" y="280" fill="#bfdbfe">Reading</text>
+
+      <rect x="196" y="258" width="128" height="34" rx="17" fill="#8b5cf6" fill-opacity="0.18" stroke="#8b5cf6" stroke-opacity="0.6"/>
+      <circle cx="215" cy="275" r="4.5" fill="#a78bfa"/>
+      <text x="227" y="280" fill="#ddd6fe">Listening</text>
+
+      <rect x="336" y="258" width="110" height="34" rx="17" fill="#f97316" fill-opacity="0.18" stroke="#f97316" stroke-opacity="0.6"/>
+      <circle cx="355" cy="275" r="4.5" fill="#fb923c"/>
+      <text x="367" y="280" fill="#fed7aa">Writing</text>
+
+      <rect x="458" y="258" width="122" height="34" rx="17" fill="#10b981" fill-opacity="0.18" stroke="#10b981" stroke-opacity="0.6"/>
+      <circle cx="477" cy="275" r="4.5" fill="#34d399"/>
+      <text x="489" y="280" fill="#a7f3d0">Speaking</text>
+    </g>
+  </g>
+
+  <!-- Rising bands: the four sections climbing toward a goal line -->
+  <g mask="url(#barfade)">
+    <rect x="880" y="218" width="52" height="74" rx="12" fill="#3b82f6"/>
+    <rect x="952" y="178" width="52" height="114" rx="12" fill="#8b5cf6"/>
+    <rect x="1024" y="134" width="52" height="158" rx="12" fill="#f97316"/>
+    <rect x="1096" y="92" width="52" height="200" rx="12" fill="#10b981"/>
+    <rect x="1168" y="60" width="52" height="232" rx="12" fill="#ffffff" fill-opacity="0.9"/>
+  </g>
+  <line x1="864" y1="118" x2="1236" y2="118" stroke="#c7d2fe" stroke-opacity="0.7" stroke-width="2" stroke-dasharray="7 7"/>
+  <text x="864" y="106" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#c7d2fe" fill-opacity="0.85" letter-spacing="1.5">YOUR GOAL BAND</text>
+</svg>

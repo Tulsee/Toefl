@@ -1,24 +1,6 @@
+ data
+
 <div align="center">
-
-<img src="docs/assets/banner.svg" alt="Bandwise: TOEFL iBT preparation for the 2026 format, running entirely on your computer" width="100%">
-
-<br/>
-
-![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-SQLite-009688?logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06B6D4?logo=tailwindcss&logoColor=white)
-<br/>
-![Offline](https://img.shields.io/badge/runs-100%25%20offline-10b981)
-![No account](https://img.shields.io/badge/account-not%20needed-10b981)
-![Tests](https://img.shields.io/badge/backend%20tests-56%20passing-10b981)
-![Review](https://img.shields.io/badge/independent%20review-0%20of%20214%20sets-f59e0b)
-
-**[Quick start](#quick-start)** · **[Screenshots](#screenshots)** · **[The test](#the-test-at-a-glance)** · **[Features](#features)** · **[How it works](#how-it-works)** · **[Content](#content-status)** · **[Developers](#for-developers)** · **[Roadmap](#roadmap)**
-
-</div>
 
 ---
 
@@ -30,21 +12,23 @@ It runs **entirely on your computer**. There's no account and no cloud, nothing 
 > TOEFL® and TOEFL iBT® are registered trademarks of ETS. This product is not endorsed or approved by ETS. "Bandwise" is a working name; check trademark availability before any public launch.
 
 <a id="quick-start"></a>
+
 ## 🚀 Quick start
 
-| Step | What to do | What happens |
-| :---: | --- | --- |
-| **1** | Install **uv** and **Node.js LTS** once:<br/>`winget install --id=astral-sh.uv -e`<br/>`winget install OpenJS.NodeJS.LTS` | The two tools Bandwise is built with |
-| **2** | Double-click **`setup.bat`** | Installs dependencies, builds the app, checks the content and records the audio with the Windows voices (about a minute) |
-| **3** | Double-click **`start.bat`** | Opens Bandwise at <http://127.0.0.1:8765>. Close the window or press <kbd>Ctrl</kbd>+<kbd>C</kbd> to stop. |
+|    Step    | What to do                                                                                                                  | What happens                                                                                                                     |
+| :---------: | --------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| **1** | Install **uv** and **Node.js LTS** once:`winget install --id=astral-sh.uv -ewinget install OpenJS.NodeJS.LTS` | The two tools Bandwise is built with                                                                                             |
+| **2** | Double-click **`setup.bat`**                                                                                        | Installs dependencies, builds the app, checks the content and records the audio with the Windows voices (about a minute)         |
+| **3** | Double-click **`start.bat`**                                                                                        | Opens Bandwise at [http://127.0.0.1:8765](http://127.0.0.1:8765). Close the window or press <kbd>Ctrl</kbd>+<kbd>C</kbd> to stop. |
 
 > [!TIP]
 > To transcribe your speaking answers on your own computer, run this once while online:
 > `uv run --project services/local_api python scripts/get_speech_model.py`. This is the only download Bandwise needs after setup.
 
-For development, **`dev.bat`** runs the API with auto-reload and the web app with hot reload on <http://localhost:5173>.
+For development, **`dev.bat`** runs the API with auto-reload and the web app with hot reload on [http://localhost:5173](http://localhost:5173).
 
 <a id="screenshots"></a>
+
 ## 🖼️ Screenshots
 
 <p align="center">
@@ -79,29 +63,31 @@ For development, **`dev.bat`** runs the API with auto-reload and the web app wit
 <p align="center"><sub>The screenshots show a demo learner's practice in a throwaway data folder.</sub></p>
 
 <a id="the-test-at-a-glance"></a>
+
 ## 🧭 The test at a glance
 
-| | Section | Tasks | On test day | In Bandwise |
-| :---: | --- | --- | :---: | --- |
-| 🟦 | **Reading** | Complete the Words · Read in Daily Life · Read an Academic Passage | up to 30 min | Marked automatically, two-stage adaptive, evidence highlighted in review |
-| 🟪 | **Listening** | Listen and Choose a Response · Listen to a Conversation · Listen to an Announcement · Listen to an Academic Talk | up to 29 min | Marked automatically and adaptive, with offline audio and transcripts synced to the audio |
-| 🟧 | **Writing** | Build a Sentence · Write an Email · Write for an Academic Discussion | 23 min | Sentences marked automatically; emails and discussion posts marked by you against a rubric, with sample answers at each level |
-| 🟩 | **Speaking** | Listen and Repeat · Take an Interview | 8 min | Record in the browser, compare with model audio, mark yourself against a rubric, optionally transcribe offline |
+|    | Section             | Tasks                                                                                                               | On test day | In Bandwise                                                                                                                   |
+| :-: | ------------------- | ------------------------------------------------------------------------------------------------------------------- | :----------: | ----------------------------------------------------------------------------------------------------------------------------- |
+| 🟦 | **Reading**   | Complete the Words · Read in Daily Life · Read an Academic Passage                                                | up to 30 min | Marked automatically, two-stage adaptive, evidence highlighted in review                                                      |
+| 🟪 | **Listening** | Listen and Choose a Response · Listen to a Conversation · Listen to an Announcement · Listen to an Academic Talk | up to 29 min | Marked automatically and adaptive, with offline audio and transcripts synced to the audio                                     |
+| 🟧 | **Writing**   | Build a Sentence · Write an Email · Write for an Academic Discussion                                              |    23 min    | Sentences marked automatically; emails and discussion posts marked by you against a rubric, with sample answers at each level |
+| 🟩 | **Speaking**  | Listen and Repeat · Take an Interview                                                                              |    8 min    | Record in the browser, compare with model audio, mark yourself against a rubric, optionally transcribe offline                |
 
 <a id="features"></a>
+
 ## ✨ Features
 
-| | Area | What you get |
-| :---: | --- | --- |
-| 👋 | **Onboarding** | Name, goal band, exam date, a speaker and microphone check, then the diagnostic or free exploration |
-| 🎯 | **Practice** | All 12 tasks in guided or timed mode, section tests, difficulty and subskill filters, and new sentence drills made on your computer |
-| ⏱️ | **Tests** | An adaptive starting diagnostic, three full-length timed mocks, and official score history |
-| 🔍 | **Review** | Highlighted evidence, a note on every option, listening transcripts synced to the audio, model audio beside your recording, and sample answers with comments |
-| 📝 | **Feedback** | Rubric self-marking, experimental writing checks that quote your own sentences, and optional offline speaking transcription |
-| 📈 | **Progress** | Accuracy by task and section, a study streak, recommendations, and readiness evidence from the diagnostic, timed sections and mocks |
-| 📚 | **Learn** | A searchable handbook, a guide for each task that names the skills it tests, and a source catalog that works offline |
-| 🔁 | **Mistakes** | Recent wrong answers with their evidence and explanations, plus new practice for the same skill |
-| 💾 | **Your data** | JSON history export, full backup and restore including recordings, and progress reset |
+|      | Area                 | What you get                                                                                                                                                 |
+| :--: | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|  👋  | **Onboarding** | Name, goal band, exam date, a speaker and microphone check, then the diagnostic or free exploration                                                          |
+|  🎯  | **Practice**   | All 12 tasks in guided or timed mode, section tests, difficulty and subskill filters, and new sentence drills made on your computer                          |
+| ⏱️ | **Tests**      | An adaptive starting diagnostic, three full-length timed mocks, and official score history                                                                   |
+|  🔍  | **Review**     | Highlighted evidence, a note on every option, listening transcripts synced to the audio, model audio beside your recording, and sample answers with comments |
+|  📝  | **Feedback**   | Rubric self-marking, experimental writing checks that quote your own sentences, and optional offline speaking transcription                                  |
+|  📈  | **Progress**   | Accuracy by task and section, a study streak, recommendations, and readiness evidence from the diagnostic, timed sections and mocks                          |
+|  📚  | **Learn**      | A searchable handbook, a guide for each task that names the skills it tests, and a source catalog that works offline                                         |
+|  🔁  | **Mistakes**   | Recent wrong answers with their evidence and explanations, plus new practice for the same skill                                                              |
+|  💾  | **Your data**  | JSON history export, full backup and restore including recordings, and progress reset                                                                        |
 
 ### Principles
 
@@ -112,6 +98,7 @@ For development, **`dev.bat`** runs the API with auto-reload and the web app wit
 - ♿ **Accessible.** The sentence builder works with the keyboard, inputs have labels, focus is visible, and save status is announced to screen readers.
 
 <a id="how-it-works"></a>
+
 ## ⚙️ How it works
 
 ```mermaid
@@ -178,22 +165,24 @@ flowchart LR
 ```
 
 <a id="content-status"></a>
+
 ## 📦 Content status
 
-| Pack | Sets | Used for |
-| --- | :---: | --- |
-| `starter-practice` | 22 | Practice across all 12 tasks |
-| `pilot-extension` | 4 | More practice sets |
-| `practice-skills` | 13 | Practice for every skill that the mocks' own sets would otherwise leave without practice |
-| `diagnostic-a` | 16 | The starting diagnostic only |
-| `mock-a` · `mock-b` · `mock-c` | 53 each | One full mock each, with both adaptive routes and different topics |
-| **Total** | **214** | **557 scored questions** · 39 practice sets · 175 reserved for tests |
+| Pack                                   |     Sets     | Used for                                                                                 |
+| -------------------------------------- | :-----------: | ---------------------------------------------------------------------------------------- |
+| `starter-practice`                   |      22      | Practice across all 12 tasks                                                             |
+| `pilot-extension`                    |       4       | More practice sets                                                                       |
+| `practice-skills`                    |      13      | Practice for every skill that the mocks' own sets would otherwise leave without practice |
+| `diagnostic-a`                       |      16      | The starting diagnostic only                                                             |
+| `mock-a` · `mock-b` · `mock-c` |    53 each    | One full mock each, with both adaptive routes and different topics                       |
+| **Total**                        | **214** | **557 scored questions** · 39 practice sets · 175 reserved for tests             |
 
 > [!IMPORTANT]
 > All questions are original **AI-assisted drafts**, and the app labels them as drafts. **None has had an independent review yet.**
 > The three mocks pass every structural check, and you can take them now as **full practice mocks**. A mock counts toward readiness only when every set on both routes has an approved review. If you open a mock for practice, keep a different one unopened for a future benchmark.
 
 <a id="for-developers"></a>
+
 ## 🛠️ For developers
 
 <details>
@@ -256,6 +245,7 @@ node scripts/browser_smoke.mjs
 <summary><b>Adding and reviewing content</b></summary>
 
 Each content pack is a folder in `content/packs/<id>/` with a `manifest.json` and group files in JSON. On startup the service checks:
+
 - answer keys and evidence quotes;
 - the order of Build a Sentence pieces and timing windows;
 - duplicate IDs;
@@ -274,6 +264,7 @@ Reviewers should solve each item before looking at the key, check the key and di
 ```
 
 The rules for review and duplicates:
+
 - **Approval:** `reviewed` requires an approval for the current revision with `attempted_before_key: true`. Editing a group and bumping its revision sends it back for review.
 - **Audio:** new clips get file names that include the revision, so earlier attempts can replay their own prompts. An existing clip is reused when its timing data matches the script.
 - **Families:** groups can share a stimulus `family`. The validator rejects a family that is split between a mock and practice, or between two mocks.
@@ -286,7 +277,7 @@ The rules for review and duplicates:
 <details>
 <summary><b>Drafting questions with a local model (Ollama)</b></summary>
 
-Open **Practice → Draft new questions with a local model** to request and track one staged draft at a time. Set `BANDWISE_DRAFT_MODEL` before launching to use an installed Ollama model other than the default. Staged packs stay under `draft-packs/` in the data folder until someone reviews and imports them.
+Open **Practice → Draft new questions with a local model** to request one draft at a time. When the job shows **Added to practice**, its questions are available in the practice bank as draft content. You can also find the pack under **Settings → Content**. Set `BANDWISE_DRAFT_MODEL` before launching to use an installed Ollama model other than the default.
 
 From the command line, with Ollama running and a model installed:
 
@@ -310,6 +301,7 @@ uv run --project services/local_api python scripts/get_speech_model.py   # model
 ```
 
 `start.bat`, `dev.bat` and the portable build find a model in `models/` automatically; `BANDWISE_WHISPER_MODEL_DIR` overrides it. In Speaking review, select **Transcribe recording locally**. Bandwise:
+
 - decodes the recording itself and opens the model from disk;
 - flags uncertain segments;
 - treats "fifteen" and "15" as the same word;
@@ -352,20 +344,21 @@ Only restore backups made by Bandwise that you trust. Keep the usual `data/` fol
 
 ### Documentation
 
-| Document | What it covers |
-| --- | --- |
-| [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md) | The product plan and release gates |
-| [TECH_PLAN_AND_FEASIBILITY.md](TECH_PLAN_AND_FEASIBILITY.md) | Architecture and feasibility |
-| [IMPLEMENTATION_REPORT.md](IMPLEMENTATION_REPORT.md) | What has been built and how |
-| [REMAINING_WORK.md](REMAINING_WORK.md) | What's left, especially the parts that need people |
+| Document                                                    | What it covers                                     |
+| ----------------------------------------------------------- | -------------------------------------------------- |
+| [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md)             | The product plan and release gates                 |
+| [TECH_PLAN_AND_FEASIBILITY.md](TECH_PLAN_AND_FEASIBILITY.md) | Architecture and feasibility                       |
+| [IMPLEMENTATION_REPORT.md](IMPLEMENTATION_REPORT.md)         | What has been built and how                        |
+| [REMAINING_WORK.md](REMAINING_WORK.md)                       | What's left, especially the parts that need people |
 
 <a id="roadmap"></a>
+
 ## 🗺️ Roadmap
 
-- [x] All 12 task types with guided and timed practice, section tests and a mistakes queue
-- [x] Adaptive starting diagnostic and three full-length mocks with both routes
-- [x] Offline audio, offline speech transcription, and full backup and restore
-- [x] Content checks: review records, stimulus families and near-duplicate detection
+- [X] All 12 task types with guided and timed practice, section tests and a mistakes queue
+- [X] Adaptive starting diagnostic and three full-length mocks with both routes
+- [X] Offline audio, offline speech transcription, and full backup and restore
+- [X] Content checks: review records, stimulus families and near-duplicate detection
 - [ ] **Independent review** of all 214 sets, starting with the 159 mock sets
 - [ ] Transcription tests with real microphones and voices, and a run on a clean offline machine
 - [ ] More reliable writing checks (today's matching is pattern-based and can quote the wrong sentence)

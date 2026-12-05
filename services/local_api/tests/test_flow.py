@@ -48,12 +48,18 @@ def test_resource_catalog_available_locally(client):
     assert all(entry["links"] and entry["guidance"] for entry in entries)
 
 
-def test_local_draft_queue_stages_output_without_importing_it(client, monkeypatch):
+def test_local_draft_queue_imports_into_practice(client, monkeypatch):
     import json
+    from contextlib import closing
     from pathlib import Path
     from types import SimpleNamespace
 
-    from app import draft_jobs
+    from app import content, db, draft_jobs, sessions
+
+    example = next(group for pack in content.load_all_packs() for group in pack.groups
+                   if group.task == "academic_talk")
+    draft = example.model_dump(mode="json")
+    draft.update(id="test-auto-draft", family=None, level="C1", review_state="draft", reviews=[])
 
     def run(command, **kwargs):
         task, pack_id = command[2:4]
@@ -61,7 +67,9 @@ def test_local_draft_queue_stages_output_without_importing_it(client, monkeypatc
         assert kwargs["timeout"] == 900
         dest = Path(kwargs["env"]["BANDWISE_DATA_DIR"]) / "draft-packs" / pack_id
         dest.mkdir(parents=True)
-        (dest / "manifest.json").write_text(json.dumps({"id": pack_id}), encoding="utf-8")
+        manifest = {"id": pack_id, "files": ["groups.json"]}
+        (dest / "manifest.json").write_text(json.dumps(manifest), encoding="utf-8")
+        (dest / "groups.json").write_text(json.dumps([draft]), encoding="utf-8")
         return SimpleNamespace(returncode=0, stderr="")
 
     monkeypatch.setattr(draft_jobs.subprocess, "run", run)
@@ -71,7 +79,19 @@ def test_local_draft_queue_stages_output_without_importing_it(client, monkeypatc
     job_id = response.json()["id"]
     jobs = client.get("/api/drafts").json()
     assert next(job for job in jobs if job["id"] == job_id)["status"] == "ready"
-    assert not any(pack["id"] == job_id for pack in client.get("/api/content/status").json()["packs"])
+    assert next(pack for pack in client.get("/api/content/status").json()["packs"] if pack["id"] == job_id)["groups"] == 1
+    assert client.post("/api/content/reload", headers=HEADERS).is_success
+    with closing(db.connect()) as conn:
+        assert any(row["id"] == draft["id"] for row in sessions.practice_candidates(conn, "academic_talk", "C1"))
+        assert content.get_group(conn, draft["id"], draft["revision"])[0].review_state == "draft"
+        conn.execute("UPDATE draft_job SET detail='Draft staged for review.' WHERE id=?", (job_id,))
+        conn.execute("DELETE FROM task_group WHERE pack_id=?", (job_id,))
+        conn.execute("DELETE FROM content_pack WHERE id=?", (job_id,))
+        draft_jobs.recover(conn)
+        assert any(row["id"] == draft["id"] for row in sessions.practice_candidates(conn, "academic_talk", "C1"))
+        assert conn.execute("SELECT detail FROM draft_job WHERE id=?", (job_id,)).fetchone()["detail"] == (
+            "Added to the practice question bank."
+        )
 
 
 def test_coaching_uses_only_submitted_writing(client):

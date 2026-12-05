@@ -30,8 +30,7 @@ async def lifespan(_: FastAPI):
     conn = db.connect()
     try:
         db.migrate(conn)
-        draft_jobs.recover(conn)
-        report = content.sync_content(conn)
+        report = draft_jobs.recover(conn)
         log.info("Content: %s active groups from %s", report["active_groups"], ", ".join(report["imported"]) or "no packs")
         for skipped in report["skipped"]:
             log.warning("Pack %s was not imported: %s", skipped["id"], "; ".join(skipped["errors"][:3]))

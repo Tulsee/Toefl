@@ -722,7 +722,6 @@ def family_errors(groups: dict[str, tuple[Any, str]], reserved_by: dict[str, str
 
 def sync_content(conn: sqlite3.Connection) -> dict[str, Any]:
     """Import valid packs atomically. A pack with errors keeps its previous version active."""
-    packs = load_all_packs()
     forms = load_forms()
     reserved: set[str] = set()
     for form in forms:
@@ -730,12 +729,23 @@ def sync_content(conn: sqlite3.Connection) -> dict[str, Any]:
     imported, skipped = [], []
     now = db.iso(db.utcnow())
     with db.tx(conn):
-        present_packs = {pack.pack_id for pack in packs}
+        packs = {pack.pack_id: pack for pack in load_all_packs()}
+        draft_jobs = conn.execute("SELECT id, status FROM draft_job WHERE status IN ('running', 'ready') ORDER BY id")
+        ready_drafts = set()
+        for job in draft_jobs:
+            pack_id = job["id"]
+            if job["status"] == "ready":
+                # Imported drafts live in the database and survive restoring a data backup.
+                ready_drafts.add(pack_id)
+            manifest = config.DATA_DIR / "draft-packs" / pack_id / "manifest.json"
+            if pack_id not in packs and manifest.is_file():
+                packs[pack_id] = load_pack(manifest)
+        present_packs = packs.keys() | ready_drafts
         stored_packs = conn.execute("SELECT id FROM content_pack").fetchall()
         for row in stored_packs:
             if row["id"] not in present_packs:
                 conn.execute("UPDATE task_group SET active = 0 WHERE pack_id = ?", (row["id"],))
-        for pack in packs:
+        for pack in packs.values():
             revised_groups = []
             if not pack.errors:
                 for group in pack.groups:

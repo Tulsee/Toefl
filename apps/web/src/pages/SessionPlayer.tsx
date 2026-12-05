@@ -572,7 +572,7 @@ function ActivePart({
         <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
           <div>
             <div className={cx("text-xs font-semibold tracking-wider uppercase", SECTION[group.section].text)}>{TASK_NAMES[group.task]}</div>
-            {group.origin === "template" && group.review_state !== "reviewed" && (
+            {(group.origin === "template" || group.origin === "generated") && group.review_state !== "reviewed" && (
               <p className="mt-1 text-xs font-semibold text-amber-800">Generated practice draft</p>
             )}
             <p className="mt-0.5 text-[15px] font-medium text-slate-700">{DIRECTIONS[group.task]}</p>

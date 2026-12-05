@@ -1,5 +1,5 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { api } from "../lib/api";
 import { TASK_NAMES } from "../lib/sections";
 import type { TaskId, TaskInfo } from "../lib/types";
@@ -24,6 +24,14 @@ export function DraftQueue({ tasks }: { tasks: TaskInfo[] }) {
     queryFn: () => api.get<DraftJob[]>("/drafts"),
     refetchInterval: (query) => query.state.data?.some((job) => job.status === "running") ? 2500 : false,
   });
+  const latestReady = jobs.data?.find((job) => job.status === "ready")?.id;
+  useEffect(() => {
+    if (!latestReady) return;
+    void cache.invalidateQueries({ queryKey: ["practice-filters"] });
+    void cache.invalidateQueries({ queryKey: ["content-status"] });
+    void cache.invalidateQueries({ queryKey: ["bootstrap"] });
+  }, [cache, latestReady]);
+
   const request = useMutation({
     mutationFn: () => api.post<{ id: string }>("/drafts", { task, level, topic }),
     onSuccess: () => {
@@ -38,7 +46,7 @@ export function DraftQueue({ tasks }: { tasks: TaskInfo[] }) {
     <Card className="mb-5 p-4">
       <details>
         <summary className="cursor-pointer font-semibold text-slate-900">Draft new questions with a local model</summary>
-        <p className="mt-2 text-sm text-slate-600">Choose any task type. Ollama must be running with an installed model. Accepted drafts wait for review before joining your question bank.</p>
+        <p className="mt-2 text-sm text-slate-600">Keep Ollama running with an installed model. New drafts enter your practice question bank automatically.</p>
         <form className="mt-4 grid gap-3 sm:grid-cols-[1fr_7rem] lg:grid-cols-[1fr_7rem_1fr_auto]"
           onSubmit={(event) => {
             event.preventDefault();
@@ -70,11 +78,11 @@ export function DraftQueue({ tasks }: { tasks: TaskInfo[] }) {
           {(jobs.data ?? []).map((job) => (
             <li className="flex flex-wrap items-start gap-x-3 gap-y-1 py-2 text-sm text-slate-700" key={job.id}>
               <Pill tone={job.status === "ready" ? "emerald" : job.status === "failed" ? "amber" : "slate"}>
-                {job.status === "ready" ? "Staged" : job.status === "failed" ? "Failed" : "Generating"}
+                {job.status === "ready" ? "Added to practice" : job.status === "failed" ? "Failed" : "Generating"}
               </Pill>
               <span>{TASK_NAMES[job.task]} · {job.level} · {job.topic}</span>
               <span className="basis-full text-xs text-slate-500">
-                {job.status === "ready" ? `Open draft-packs/${job.id} in the Bandwise data folder to review the pack.`
+                {job.status === "ready" ? "Available as draft content in practice for this task."
                   : job.detail ?? "Local drafting may take several minutes. You can continue studying."}
               </span>
             </li>

@@ -115,6 +115,32 @@ try {
 
   await waitFor("the home page", () => has("Browser Test"));
   console.log("Loaded local app");
+  const { userAgent } = await cdp("Browser.getVersion");
+  const { identifier: installGuard } = await cdp("Page.addScriptToEvaluateOnNewDocument", {
+    source: "window.addEventListener('beforeinstallprompt', (event) => { if (event.isTrusted) event.stopImmediatePropagation(); });",
+  });
+  const androidAgent = "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/140.0 Mobile Safari/537.36";
+  await cdp("Emulation.setUserAgentOverride", { userAgent: androidAgent });
+  await goto("/");
+  await waitFor("the Android install button", () => has("Install Bandwise"));
+  await click("Install Bandwise");
+  await waitFor("the Android shortcut instructions", () => has("Install and create shortcut"));
+  assert.equal(await has("Create shortcut"), true);
+  await cdp("Emulation.setUserAgentOverride", { userAgent: "Mozilla/5.0 (iPhone; CPU iPhone OS 26_0 like Mac OS X) AppleWebKit/605.1.15 Mobile Safari/604.1" });
+  await goto("/");
+  await waitFor("the iPhone install button", () => has("Install Bandwise"));
+  await click("Install Bandwise");
+  await waitFor("the iPhone shortcut instructions", () => has("Open as Web App"));
+  await cdp("Emulation.setUserAgentOverride", { userAgent: androidAgent });
+  await goto("/");
+  await waitFor("the install button before the native prompt", () => has("Install Bandwise"));
+  assert.equal(await evaluate(`window.dispatchEvent(Object.assign(new Event("beforeinstallprompt", { cancelable: true }), {
+    prompt: async () => ({ outcome: "accepted" }),
+  }))`), false);
+  await click("Install Bandwise");
+  await waitFor("the install button to hide after acceptance", async () => !(await has("Install Bandwise")));
+  await cdp("Page.removeScriptToEvaluateOnNewDocument", { identifier: installGuard });
+  await cdp("Emulation.setUserAgentOverride", { userAgent });
   await goto("/learn/resources");
   await waitFor("the offline source catalog", () => has("Resource catalog"));
   await cdp("Emulation.setDeviceMetricsOverride", { width: 1280, height: 800, deviceScaleFactor: 1, mobile: false });

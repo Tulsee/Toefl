@@ -19,7 +19,7 @@ It runs **entirely on your computer**. There's no account and no cloud, nothing 
 | :---------: | --------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
 | **1** | Install **uv** and **Node.js LTS** once:`winget install --id=astral-sh.uv -ewinget install OpenJS.NodeJS.LTS` | The two tools Bandwise is built with                                                                                             |
 | **2** | Double-click **`setup.bat`**                                                                                        | Installs dependencies, builds the app, checks the content and records the audio with the Windows voices (about a minute)         |
-| **3** | Double-click **`start.bat`**                                                                                        | Opens Bandwise at [http://127.0.0.1:8765](http://127.0.0.1:8765). Close the window or press <kbd>Ctrl</kbd>+<kbd>C</kbd> to stop. |
+| **3** | Double-click **`start.bat`**                                                                                        | Opens Bandwise at [http://127.0.0.1:8765](http://127.0.0.1:8765). Double-click **`stop.bat`** when you're done. |
 
 > [!TIP]
 > To transcribe your speaking answers on your own computer, run this once while online:
@@ -33,9 +33,13 @@ For development, **`dev.bat`** runs the API with auto-reload and the web app wit
 2. Close Bandwise if it is already running, then double-click **`start-lan.bat`** on the laptop.
 3. On the phone, open the address printed as **Open on your phone**, including `http://` and the port. Keep Bandwise running on the laptop.
 
+To put Bandwise on your phone’s home screen, tap **Install Bandwise** on Bandwise Home. Use your browser’s install prompt if it appears. Over the Wi-Fi HTTP address, the button can show how to add a shortcut through the browser menu.
+
 Both devices use the laptop’s study content and progress. Devices on the selected subnet can open the same profile while LAN mode is running. If the phone cannot connect, check that Windows Firewall allows inbound TCP on port 8765 for the local subnet and that the phone is on the main Wi-Fi network. The phone can read lessons and play available audio. Mobile browser microphone recording requires HTTPS.
 
 To select a specific adapter, run `start-lan.bat -LanAddress 192.168.1.10` with the laptop’s IPv4 address. The usual **`start.bat`** starts in laptop-only mode.
+
+**`stop.bat`** stops either mode, including when Bandwise is running in the background. If you started on a custom port, use that same port when stopping, for example `stop.bat -Port 8766`.
 
 <a id="screenshots"></a>
 

@@ -1,6 +1,7 @@
 import { ArrowRight, ArrowUpRight, CalendarDays, CircleCheck, ClipboardCheck, Flame, Play, Sparkles, Target, Trophy } from "lucide-react";
 import { Link } from "react-router-dom";
 import { DailyPractice } from "../components/DailyPractice";
+import { InstallButton } from "../components/InstallButton";
 import { Button, ButtonLink, Card, cx, ErrorState, FullPageSpinner, ProgressBar, SectionBadge, SectionIcon, StatCard } from "../components/ui";
 import { daysUntil, greeting, pct, relativeDay } from "../lib/format";
 import { useDashboard, useStartSession } from "../lib/hooks";
@@ -36,9 +37,12 @@ export function Dashboard() {
             )}
           </p>
         </div>
-        <ButtonLink to="/practice" variant="secondary">
-          Browse all practice <ArrowRight className="size-4" />
-        </ButtonLink>
+        <div className="flex flex-wrap gap-2">
+          <InstallButton />
+          <ButtonLink to="/practice" variant="secondary">
+            Browse all practice <ArrowRight className="size-4" />
+          </ButtonLink>
+        </div>
       </div>
 
       <DailyPractice plan={d.daily_practice} />

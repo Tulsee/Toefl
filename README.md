@@ -27,6 +27,16 @@ It runs **entirely on your computer**. There's no account and no cloud, nothing 
 
 For development, **`dev.bat`** runs the API with auto-reload and the web app with hot reload on [http://localhost:5173](http://localhost:5173).
 
+### Open Bandwise on your phone
+
+1. Connect the laptop and phone to the same trusted Wi-Fi network.
+2. Close Bandwise if it is already running, then double-click **`start-lan.bat`** on the laptop.
+3. On the phone, open the address printed as **Open on your phone**, including `http://` and the port. Keep Bandwise running on the laptop.
+
+Both devices use the laptop’s study content and progress. Devices on the selected subnet can open the same profile while LAN mode is running. If the phone cannot connect, check that Windows Firewall allows inbound TCP on port 8765 for the local subnet and that the phone is on the main Wi-Fi network. The phone can read lessons and play available audio. Mobile browser microphone recording requires HTTPS.
+
+To select a specific adapter, run `start-lan.bat -LanAddress 192.168.1.10` with the laptop’s IPv4 address. The usual **`start.bat`** starts in laptop-only mode.
+
 <a id="screenshots"></a>
 
 ## 🖼️ Screenshots

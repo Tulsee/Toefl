@@ -8,6 +8,7 @@ import re
 import sqlite3
 from contextlib import asynccontextmanager
 from datetime import date
+from ipaddress import ip_address
 from pathlib import Path
 from typing import Any, Iterator, Literal
 from urllib.parse import urlparse
@@ -46,13 +47,26 @@ app = FastAPI(title=f"{config.APP_NAME} local API", version=config.APP_VERSION, 
 
 @app.middleware("http")
 async def local_only(request: Request, call_next):
-    """Refuse requests from other hosts and cross-site writes (the API only listens on loopback)."""
+    """Allow the configured hosts and limit LAN requests to the selected subnet."""
     host = (request.headers.get("host") or "").rsplit(":", 1)[0].strip("[]")
-    if host not in config.ALLOWED_HOSTS:
+    lan = config.LAN_INTERFACE
+    lan_host = str(lan.ip) if lan else None
+    if host not in config.ALLOWED_HOSTS and host != lan_host:
         return JSONResponse({"detail": {"code": "forbidden_host", "message": "Forbidden host."}}, status_code=403)
+    if lan:
+        try:
+            peer = ip_address(request.client.host) if request.client else None
+        except ValueError:
+            peer = None
+        if peer is None or (not peer.is_loopback and peer not in lan.network):
+            return JSONResponse({"detail": {"code": "forbidden_network", "message": "Connect to the same local network."}},
+                                status_code=403)
     if request.method not in ("GET", "HEAD", "OPTIONS") and request.url.path.startswith("/api/"):
         origin = request.headers.get("origin")
-        if origin and urlparse(origin).hostname not in config.ALLOWED_HOSTS:
+        if origin and (
+            origin != f"http://{request.headers['host']}" if host == lan_host
+            else urlparse(origin).hostname not in config.ALLOWED_HOSTS
+        ):
             return JSONResponse({"detail": {"code": "forbidden_origin", "message": "Forbidden origin."}},
                                 status_code=403)
         if request.headers.get("x-bandwise") != "1":

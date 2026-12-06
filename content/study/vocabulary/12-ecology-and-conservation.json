@@ -1,0 +1,511 @@
+{
+  "id": "ecology-and-conservation",
+  "title": "Ecology and conservation",
+  "description": "Words for living communities, animal behavior and conservation.",
+  "words": [
+    {
+      "word": "adaptation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a feature that helps an organism survive in its environment",
+      "example": "Thick fur is an adaptation to cold winters."
+    },
+    {
+      "word": "algae",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "simple organisms that use light to make food, often found in water",
+      "example": "Algae turned the pond green."
+    },
+    {
+      "word": "amphibian",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an animal such as a frog that typically develops in water and breathes air as an adult",
+      "example": "The frog is an amphibian common near the marsh."
+    },
+    {
+      "word": "arboreal",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "living mainly in trees",
+      "example": "Arboreal mammals rarely come to the ground."
+    },
+    {
+      "word": "biodiversity",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the variety of living things in a place",
+      "example": "The two forests have similar levels of biodiversity."
+    },
+    {
+      "word": "biomass",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the total mass of living material in a given area",
+      "example": "The study estimates the biomass of the grassland."
+    },
+    {
+      "word": "biome",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a major ecological region defined by climate and typical life",
+      "example": "Low rainfall shapes the desert biome."
+    },
+    {
+      "word": "botany",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the scientific study of plants",
+      "example": "She became interested in botany during a forest survey."
+    },
+    {
+      "word": "burrow",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a hole or tunnel dug by an animal",
+      "example": "The rabbit retreated into its burrow."
+    },
+    {
+      "word": "camouflage",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "coloring or a covering that makes something hard to see",
+      "example": "The insect's camouflage resembles a dead leaf."
+    },
+    {
+      "word": "canopy",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the upper layer formed by tree branches and leaves",
+      "example": "Some birds spend most of their lives in the canopy."
+    },
+    {
+      "word": "carnivore",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an animal that eats mainly other animals",
+      "example": "The lynx is a carnivore that hunts at night."
+    },
+    {
+      "word": "colonize",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to establish a population in a new place",
+      "example": "Mosses can colonize bare rock."
+    },
+    {
+      "word": "compost",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "decayed organic material used to improve soil",
+      "example": "The gardener spread compost around the young trees."
+    },
+    {
+      "word": "conifer",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a tree or shrub that typically produces cones",
+      "example": "The spruce is a common mountain conifer."
+    },
+    {
+      "word": "conservation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "protection of natural resources or wildlife",
+      "example": "The new park supports the conservation of grassland birds."
+    },
+    {
+      "word": "corridor",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a strip of habitat linking larger habitat areas",
+      "example": "Deer use the wooded corridor to cross the valley."
+    },
+    {
+      "word": "deciduous",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "shedding leaves during a particular season each year",
+      "example": "The oak is a deciduous tree."
+    },
+    {
+      "word": "deforestation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the large-scale loss or removal of forest",
+      "example": "Deforestation increased runoff into nearby streams."
+    },
+    {
+      "word": "detritus",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "dead organic matter such as fallen leaves",
+      "example": "Beetles feed on detritus on the forest floor."
+    },
+    {
+      "word": "dispersal",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the spread of individuals or seeds from their source",
+      "example": "Wind assists the dispersal of maple seeds."
+    },
+    {
+      "word": "diurnal",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "active mainly during the day",
+      "example": "The lizard is diurnal and often basks in sunlight."
+    },
+    {
+      "word": "eclosion",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the emergence of an insect from an egg or pupal case",
+      "example": "The team recorded the time of eclosion for each moth."
+    },
+    {
+      "word": "endemic",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "native to and restricted to a particular region",
+      "example": "The orchid is endemic to the island."
+    },
+    {
+      "word": "estivation",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a period of inactivity during hot or dry conditions",
+      "example": "Some snails enter estivation in summer."
+    },
+    {
+      "word": "evergreen",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "keeping green leaves throughout the year",
+      "example": "Evergreen shrubs provide shelter in winter."
+    },
+    {
+      "word": "extinction",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the disappearance of a species when its last member dies",
+      "example": "Habitat loss brought the bird close to extinction."
+    },
+    {
+      "word": "feral",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "living wild after descent from domesticated animals",
+      "example": "Feral goats damaged the island's vegetation."
+    },
+    {
+      "word": "filament",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a thin threadlike structure",
+      "example": "The microscope revealed each filament of the alga."
+    },
+    {
+      "word": "flagellum",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a whiplike structure that can propel a cell",
+      "example": "The alga uses a flagellum to move through water."
+    },
+    {
+      "word": "foliage",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the leaves of a tree or other plant",
+      "example": "Dense foliage shades the stream."
+    },
+    {
+      "word": "forage",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to search for food",
+      "example": "The birds forage along the shoreline."
+    },
+    {
+      "word": "fungus",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an organism such as a mushroom, mold or yeast",
+      "example": "A fungus decomposes wood on the forest floor."
+    },
+    {
+      "word": "germinate",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to start growing from a seed or spore",
+      "example": "The seeds germinate after the first rain."
+    },
+    {
+      "word": "herbivore",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an animal that mainly eats plants",
+      "example": "The deer is a herbivore that browses on young shoots."
+    },
+    {
+      "word": "hibernation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a prolonged inactive state that saves energy in cold seasons",
+      "example": "The animal stores fat before hibernation."
+    },
+    {
+      "word": "indigenous",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "originating naturally in a particular place",
+      "example": "The cedar is indigenous to the area."
+    },
+    {
+      "word": "invasive",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "spreading outside its native range and causing harm",
+      "example": "An invasive grass displaced several local plants."
+    },
+    {
+      "word": "invertebrate",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "an animal without a backbone",
+      "example": "The octopus is an invertebrate."
+    },
+    {
+      "word": "larva",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an immature stage of an animal before it changes into an adult",
+      "example": "The larva lives in water before becoming a dragonfly."
+    },
+    {
+      "word": "lichen",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a close association of a fungus and a photosynthetic partner",
+      "example": "A pale lichen covered the tree trunk."
+    },
+    {
+      "word": "macrophyte",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "an aquatic plant large enough to see without magnification",
+      "example": "The lake's most common macrophyte is a pondweed."
+    },
+    {
+      "word": "marsh",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a wetland dominated by grasses or similar plants",
+      "example": "Herons hunt in the marsh."
+    },
+    {
+      "word": "metamorphosis",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a major change of form during an animal's development",
+      "example": "A caterpillar undergoes metamorphosis inside a chrysalis."
+    },
+    {
+      "word": "microhabitat",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the small-scale surroundings used by an organism",
+      "example": "A damp log provides a microhabitat for beetles."
+    },
+    {
+      "word": "mutualism",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "an association that benefits both species involved",
+      "example": "The exchange between the tree and the fungus is an example of mutualism."
+    },
+    {
+      "word": "nectar",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a sugary liquid produced by flowers",
+      "example": "The hummingbird feeds on nectar."
+    },
+    {
+      "word": "niche",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the role and environmental requirements of a species",
+      "example": "The two birds occupy a similar ecological niche."
+    },
+    {
+      "word": "nocturnal",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "active mainly at night",
+      "example": "The nocturnal owl hunts after dark."
+    },
+    {
+      "word": "omnivore",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an animal that eats both plant and animal material",
+      "example": "The raccoon is an adaptable omnivore."
+    },
+    {
+      "word": "overgraze",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to feed on vegetation faster than it can recover",
+      "example": "Too many cattle can overgraze the pasture."
+    },
+    {
+      "word": "parasite",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an organism that benefits by living on or in a host at the host's expense",
+      "example": "The tick is a parasite that feeds on blood."
+    },
+    {
+      "word": "pathway",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a route along which something moves or develops",
+      "example": "The ditch provides a pathway for runoff."
+    },
+    {
+      "word": "perennial",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "living for more than two growing seasons",
+      "example": "The garden includes several perennial herbs."
+    },
+    {
+      "word": "photosynthesis",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the process of using light to make sugars from water and carbon dioxide",
+      "example": "Cloudy weather slowed photosynthesis in the experiment."
+    },
+    {
+      "word": "plankton",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "organisms that drift in water",
+      "example": "Whales feed on some forms of plankton."
+    },
+    {
+      "word": "pollen",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "tiny grains produced by seed plants that contain male reproductive cells or their precursors",
+      "example": "Bees carry pollen between flowers."
+    },
+    {
+      "word": "population",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "members of a species living in a particular area",
+      "example": "The island's seal population is growing."
+    },
+    {
+      "word": "predation",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the process of one animal hunting and eating another",
+      "example": "Dense vegetation helps small fish avoid predation."
+    },
+    {
+      "word": "reforestation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the reestablishment of trees on previously forested land",
+      "example": "Reforestation reduced erosion on the hillside."
+    },
+    {
+      "word": "refuge",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a place that provides shelter or safety",
+      "example": "The wetlands provide a refuge for migrating birds."
+    },
+    {
+      "word": "riparian",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "relating to land along a river or stream",
+      "example": "Riparian trees shade the channel."
+    },
+    {
+      "word": "scavenger",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an animal that eats dead animals or discarded food",
+      "example": "The vulture acts as a scavenger."
+    },
+    {
+      "word": "seedling",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a young plant grown from a seed",
+      "example": "Each seedling was measured weekly."
+    },
+    {
+      "word": "shrub",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a woody plant usually shorter than a tree with several stems",
+      "example": "A thorny shrub grows along the path."
+    },
+    {
+      "word": "spore",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a reproductive cell or structure that can develop into a new organism",
+      "example": "A fungal spore landed on the leaf."
+    },
+    {
+      "word": "succession",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the gradual change in an ecological community over time",
+      "example": "After the fire, succession began with fast-growing plants."
+    },
+    {
+      "word": "symbiosis",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a close association between organisms of different species",
+      "example": "The paper describes symbiosis between corals and algae."
+    },
+    {
+      "word": "transpiration",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the loss of water vapor from a plant, mainly through leaves",
+      "example": "Stomata help regulate transpiration."
+    },
+    {
+      "word": "vegetation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the plant life of an area",
+      "example": "Native vegetation helps hold the soil in place."
+    },
+    {
+      "word": "vertebrate",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an animal with a backbone",
+      "example": "The trout is a freshwater vertebrate."
+    },
+    {
+      "word": "wetland",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "land covered or saturated with water for substantial periods",
+      "example": "The restored wetland attracts many waterbirds."
+    }
+  ]
+}

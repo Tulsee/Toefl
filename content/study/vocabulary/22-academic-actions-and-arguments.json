@@ -1,0 +1,462 @@
+{
+  "id": "academic-actions-and-arguments",
+  "title": "Academic actions and arguments",
+  "description": "Verbs for developing an argument, discussing evidence and describing analytical work.",
+  "words": [
+    {
+      "word": "abstract away",
+      "pos": "phrasal verb",
+      "level": "C1",
+      "meaning": "to leave out details to focus on what matters for a particular purpose",
+      "example": "The model helps us abstract away from each rider's exact route."
+    },
+    {
+      "word": "adduce",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to present evidence or reasons in support of a claim",
+      "example": "The historian could adduce three letters to support the argument."
+    },
+    {
+      "word": "advocate",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to publicly support a policy or idea",
+      "example": "Several researchers advocate longer observation periods."
+    },
+    {
+      "word": "align",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to bring into agreement or arrange to match",
+      "example": "These goals align with the department's priorities."
+    },
+    {
+      "word": "allege",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to claim something without proving it",
+      "example": "The authors allege that records were removed."
+    },
+    {
+      "word": "amplify",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to increase the strength or effect of something",
+      "example": "In this calculation, rounding can amplify the difference between the projections."
+    },
+    {
+      "word": "annotate",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to add explanatory notes to a text or image",
+      "example": "Students annotate the source before discussing it."
+    },
+    {
+      "word": "anticipate",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to expect something and consider it in advance",
+      "example": "The introduction should anticipate readers' questions."
+    },
+    {
+      "word": "append",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to add something at the end",
+      "example": "Please append the raw data to the report."
+    },
+    {
+      "word": "articulate",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to express an idea clearly in words",
+      "example": "The speaker will articulate the goals of the project."
+    },
+    {
+      "word": "ascertain",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to find something out with certainty",
+      "example": "The team tried to ascertain when the pipe failed."
+    },
+    {
+      "word": "assert",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to state something firmly",
+      "example": "The authors assert that the change was intentional."
+    },
+    {
+      "word": "attest",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to provide evidence or formal confirmation",
+      "example": "Three records attest to the owner's presence in town."
+    },
+    {
+      "word": "bolster",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to strengthen or support",
+      "example": "The second survey could bolster the argument."
+    },
+    {
+      "word": "categorize",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to arrange things into groups",
+      "example": "The researchers categorize responses by topic."
+    },
+    {
+      "word": "characterize",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to describe the distinctive features of something",
+      "example": "The study aims to characterize the behavior of these materials."
+    },
+    {
+      "word": "cite",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to identify or quote a source as evidence",
+      "example": "Please cite the source of any specific claim."
+    },
+    {
+      "word": "clarify",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to make something easier to understand",
+      "example": "A second example may clarify the distinction."
+    },
+    {
+      "word": "classify",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to arrange according to shared features",
+      "example": "We classify the samples by texture."
+    },
+    {
+      "word": "compare",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to examine things to find similarities or differences",
+      "example": "The report will compare three bus routes."
+    },
+    {
+      "word": "concede",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to admit that a point is true or reasonable",
+      "example": "The authors concede that the sample is small."
+    },
+    {
+      "word": "condense",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to shorten while keeping the main content",
+      "example": "I will condense the findings into one page."
+    },
+    {
+      "word": "conjecture",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to suggest an explanation based on incomplete information",
+      "example": "We can only conjecture about why the name changed."
+    },
+    {
+      "word": "construe",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to interpret something in a particular way",
+      "example": "Some readers may construe the remark as criticism."
+    },
+    {
+      "word": "contextualize",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to place information in circumstances that help explain it",
+      "example": "The chapter uses old maps to contextualize the changes."
+    },
+    {
+      "word": "contrast",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to compare in order to show differences",
+      "example": "The essay will contrast the two approaches."
+    },
+    {
+      "word": "counter",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to respond to or oppose an argument",
+      "example": "One example is enough to counter that general claim."
+    },
+    {
+      "word": "critically",
+      "pos": "adverb",
+      "level": "B2",
+      "meaning": "by carefully judging strengths and weaknesses",
+      "example": "Read the evidence critically before drawing a conclusion."
+    },
+    {
+      "word": "debunk",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to show that a widely held belief is false",
+      "example": "New measurements helped debunk the myth."
+    },
+    {
+      "word": "defer",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to delay an action until later",
+      "example": "The team agreed to defer the final decision."
+    },
+    {
+      "word": "define",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to state the exact meaning of a term",
+      "example": "The essay should define capacity in the first paragraph."
+    },
+    {
+      "word": "delimit",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to set or mark the boundaries of something",
+      "example": "The first paragraph should delimit the scope of the review."
+    },
+    {
+      "word": "diagnostic",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "used to identify a problem or condition",
+      "example": "A diagnostic exercise showed which topics the class should review."
+    },
+    {
+      "word": "differentiate",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to recognize or show how things differ",
+      "example": "The test can differentiate between the two materials."
+    },
+    {
+      "word": "discount",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to regard something as less important or unlikely",
+      "example": "The researchers could not discount the effect of rain."
+    },
+    {
+      "word": "discriminate",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to detect a difference between things",
+      "example": "The device can discriminate between very similar tones."
+    },
+    {
+      "word": "disentangle",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to separate things that are difficult to distinguish",
+      "example": "The study tries to disentangle income from education."
+    },
+    {
+      "word": "document",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to record information or provide evidence",
+      "example": "Field notes document changes in the shoreline."
+    },
+    {
+      "word": "elaborate",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to add details or explain in greater depth",
+      "example": "Could you elaborate on the second reason?"
+    },
+    {
+      "word": "elicit",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to draw out a response or information",
+      "example": "The question was designed to elicit specific examples."
+    },
+    {
+      "word": "elucidate",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to make a difficult idea clear",
+      "example": "The diagram helps elucidate the process."
+    },
+    {
+      "word": "enumerate",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to list things one by one",
+      "example": "The checklist will enumerate the required documents."
+    },
+    {
+      "word": "equate",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to treat two things as equal or the same",
+      "example": "The author warns against trying to equate price with quality."
+    },
+    {
+      "word": "establish",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to show something to be true through evidence",
+      "example": "The photographs establish when construction began."
+    },
+    {
+      "word": "exemplify",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to be a typical example of something",
+      "example": "These sentences exemplify the major patterns."
+    },
+    {
+      "word": "explicate",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to explain the meaning of a text or idea in detail",
+      "example": "The commentary will explicate the poem's final image."
+    },
+    {
+      "word": "formulate",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to express an idea or plan in a clear, organized way",
+      "example": "Students formulate a question before collecting data."
+    },
+    {
+      "word": "frame",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to present an issue in a particular way",
+      "example": "The authors frame the problem as a question of access."
+    },
+    {
+      "word": "highlight",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to draw attention to an important point",
+      "example": "The chart will highlight the busiest hours."
+    },
+    {
+      "word": "identify",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to recognize or name something",
+      "example": "Can you identify the writer's main claim?"
+    },
+    {
+      "word": "integrate",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to combine parts so that they work together",
+      "example": "The final report will integrate notes from both teams."
+    },
+    {
+      "word": "interrogate",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to examine an idea or assumption closely",
+      "example": "The essay will interrogate the notion of a neutral narrator."
+    },
+    {
+      "word": "itemize",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to list individual items and their details",
+      "example": "Please itemize each expense on the form."
+    },
+    {
+      "word": "justify",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to give good reasons for an action or belief",
+      "example": "Explain how the data justify your conclusion."
+    },
+    {
+      "word": "map out",
+      "pos": "phrasal verb",
+      "level": "B2",
+      "meaning": "to plan or show something in detail",
+      "example": "The team will map out its next steps."
+    },
+    {
+      "word": "model",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to represent a process or system so it can be studied",
+      "example": "The class will model water flow through the soil."
+    },
+    {
+      "word": "outline",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to describe the main points or stages",
+      "example": "The first page should outline the main argument."
+    },
+    {
+      "word": "posit",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to propose an idea as a basis for reasoning",
+      "example": "The authors posit that travel costs influence attendance."
+    },
+    {
+      "word": "qualify",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to limit or add conditions to a statement",
+      "example": "The researchers qualify their claim by naming two exceptions."
+    },
+    {
+      "word": "reconcile",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to bring apparently conflicting facts or ideas into agreement",
+      "example": "The writer tries to reconcile the different accounts."
+    },
+    {
+      "word": "reiterate",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to state something again for emphasis",
+      "example": "At the end, the speaker will reiterate the main point."
+    },
+    {
+      "word": "synthesize",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to combine information or ideas into a coherent whole",
+      "example": "Your task is to synthesize findings from three studies."
+    },
+    {
+      "word": "trace",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to follow the development or origin of something",
+      "example": "The chapter will trace the history of the term."
+    },
+    {
+      "word": "unpack",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to examine the separate ideas contained in something complicated",
+      "example": "The discussion will unpack the author's assumptions."
+    },
+    {
+      "word": "unsubstantiated",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "not supported by sufficient evidence",
+      "example": "The editor removed the unsubstantiated claim."
+    }
+  ]
+}

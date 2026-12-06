@@ -1,0 +1,443 @@
+{
+  "id": "noun-phrases-and-reference",
+  "title": "Noun phrases and reference",
+  "description": "Choose determiners, quantities and pronouns that make people and things easy to identify.",
+  "topics": [
+    {
+      "id": "few-little-and-quantity",
+      "title": "Few, a few, little and a little",
+      "level": "B1",
+      "summary": "The noun type determines the quantifier, and the article a changes the emphasis.",
+      "rules": [
+        {
+          "rule": "Use few or a few with a plural countable noun. A few means some, while few emphasizes a small or insufficient number.",
+          "examples": [
+            "A few visitors stayed for the tour.",
+            "Few visitors saw the rare map."
+          ]
+        },
+        {
+          "rule": "Use little or a little with an uncountable noun. A little means some, while little emphasizes a small or insufficient amount.",
+          "examples": [
+            "We have a little time before class.",
+            "There is little information about the earliest building."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "We have a few time before the bus comes.",
+          "right": "We have a little time before the bus comes.",
+          "why": "Time is uncountable here."
+        },
+        {
+          "wrong": "Few applicant met the deadline.",
+          "right": "Few applicants met the deadline.",
+          "why": "After few, use a plural countable noun."
+        }
+      ],
+      "remember": "Few counts items. Little measures an amount. A few and a little emphasize that some are available."
+    },
+    {
+      "id": "many-much-and-enough",
+      "title": "Many, much and enough",
+      "level": "B1",
+      "summary": "Match many and much to the noun type and place enough where it modifies the intended word.",
+      "rules": [
+        {
+          "rule": "Use many with plural countable nouns and much with uncountable nouns. A lot of works with both.",
+          "examples": [
+            "How many chairs do we need?",
+            "We haven't got much space.",
+            "There are a lot of chairs in the hall."
+          ]
+        },
+        {
+          "rule": "Use enough before a noun for a sufficient quantity and after an adjective for a sufficient degree.",
+          "examples": [
+            "We have enough paper.",
+            "The projector is bright enough for this room."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "How much chairs are free?",
+          "right": "How many chairs are free?",
+          "why": "Chairs is a plural countable noun."
+        },
+        {
+          "wrong": "The screen is enough large for this room.",
+          "right": "The screen is large enough for this room.",
+          "why": "Enough follows the adjective large."
+        }
+      ],
+      "remember": "Use enough before nouns and after adjectives."
+    },
+    {
+      "id": "each-every-all",
+      "title": "Each, every and all",
+      "level": "B1",
+      "summary": "Each and every refer to individual members. All can refer to a whole group or amount.",
+      "practice": {
+        "task": "build_sentence",
+        "skill": "agreement"
+      },
+      "rules": [
+        {
+          "rule": "Use each for individual members and every for the full set viewed member by member. Both take a singular noun and verb.",
+          "examples": [
+            "Each student receives a folder.",
+            "Every student needs an ID."
+          ]
+        },
+        {
+          "rule": "Use all with plural countable nouns or uncountable nouns. Before a pronoun, use all of.",
+          "examples": [
+            "All students need an ID.",
+            "All the equipment is ready.",
+            "All of them arrived on time."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "Every students has a folder.",
+          "right": "Every student has a folder.",
+          "why": "Every is followed by a singular countable noun."
+        },
+        {
+          "wrong": "All them arrived early.",
+          "right": "All of them arrived early.",
+          "why": "Use all of before an object pronoun."
+        }
+      ],
+      "remember": "Use each or every with a singular noun and all with a plural or uncountable noun."
+    },
+    {
+      "id": "both-either-neither",
+      "title": "Both, either and neither",
+      "level": "B1",
+      "summary": "Refer to two options by including both, allowing either or excluding both with neither.",
+      "rules": [
+        {
+          "rule": "Use both with plural nouns. Use either or neither before a singular countable noun.",
+          "examples": [
+            "Both rooms are available.",
+            "Either room will work.",
+            "Neither room has a projector."
+          ]
+        },
+        {
+          "rule": "Before a pronoun or a noun phrase starting with the or a possessive, use either of or neither of.",
+          "examples": [
+            "Either of them can lead the group.",
+            "Neither of the two rooms has a window."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "Both room are available.",
+          "right": "Both rooms are available.",
+          "why": "Both refers to two rooms, so use the plural noun."
+        },
+        {
+          "wrong": "Either them can help.",
+          "right": "Either of them can help.",
+          "why": "Use either of before an object pronoun."
+        }
+      ],
+      "remember": "Either allows one of two options. Neither excludes both options."
+    },
+    {
+      "id": "other-another-and-the-other",
+      "title": "Other, another and the other",
+      "level": "B1",
+      "summary": "Choose forms for additional possibilities, different things or the remaining member of a known pair.",
+      "rules": [
+        {
+          "rule": "Use another with a singular countable noun to mean one more or a different one. Use other before a plural or uncountable noun when the reference is general.",
+          "examples": [
+            "Let's try another route.",
+            "Are there other routes to the station?",
+            "Do you have other information on the change?"
+          ]
+        },
+        {
+          "rule": "Use the other for the remaining member of two and the others for the remaining members of a known group.",
+          "examples": [
+            "One printer is busy. The other is free.",
+            "Two volunteers stayed. The others went home."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "We need another chairs.",
+          "right": "We need another chair.",
+          "why": "Another directly precedes a singular countable noun in this pattern."
+        },
+        {
+          "wrong": "I have two keys. One opens the lab, and other opens the office.",
+          "right": "I have two keys. One opens the lab, and the other opens the office.",
+          "why": "The other identifies the remaining key from a known pair."
+        }
+      ],
+      "remember": "Another takes one countable item. Other can introduce plural or uncountable nouns."
+    },
+    {
+      "id": "reflexive-and-reciprocal-pronouns",
+      "title": "Reflexive and reciprocal pronouns",
+      "level": "B2",
+      "summary": "Use reflexive pronouns for actions directed back at the subject and each other for actions exchanged between people.",
+      "rules": [
+        {
+          "rule": "Use a reflexive pronoun when the object refers back to the same person or thing as the subject. Use by with a reflexive pronoun to mean alone.",
+          "examples": [
+            "She introduced herself to the group.",
+            "I assembled the desk by myself."
+          ]
+        },
+        {
+          "rule": "Use each other or one another for actions people direct toward others in the group.",
+          "examples": [
+            "The two teams helped each other.",
+            "The neighbors agreed to lend tools to one another."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "She introduced her to the group, mentioning her own name and role.",
+          "right": "She introduced herself to the group, mentioning her own name and role.",
+          "why": "The person introduced is the subject herself."
+        },
+        {
+          "wrong": "The two students exchanged notes with themselves.",
+          "right": "The two students exchanged notes with each other.",
+          "why": "Each person gave notes to the other."
+        }
+      ],
+      "remember": "Ask whether the action returns to the same person or passes between people."
+    },
+    {
+      "id": "generic-reference",
+      "title": "Talking about a group or kind in general",
+      "level": "B2",
+      "summary": "Plural countable nouns and uncountable nouns often take no article when they describe a whole class or substance in general.",
+      "rules": [
+        {
+          "rule": "Use a bare plural or uncountable noun to make a general statement.",
+          "examples": [
+            "Journals often require peer review.",
+            "Clean water is essential to health."
+          ]
+        },
+        {
+          "rule": "Use the when a phrase or the prior context identifies particular members or a particular amount.",
+          "examples": [
+            "The journals on this shelf are open access.",
+            "The water in this tank is for the experiment."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "A equipment is expensive to ship.",
+          "right": "Equipment is expensive to ship.",
+          "why": "Equipment is uncountable. Use it without an article for a general statement."
+        },
+        {
+          "wrong": "A journals on this shelf are open access.",
+          "right": "The journals on this shelf are open access.",
+          "why": "Journals is plural, and on this shelf identifies a specific set."
+        }
+      ],
+      "remember": "Ask whether the noun refers to a type in general or to particular examples."
+    },
+    {
+      "id": "compound-nouns-and-measurements",
+      "title": "Compound nouns and measurement modifiers",
+      "level": "B2",
+      "summary": "Nouns can modify other nouns, and measurement modifiers normally use a singular unit.",
+      "practice": {
+        "task": "build_sentence",
+        "skill": "modifiers"
+      },
+      "rules": [
+        {
+          "rule": "The final noun is usually the head of an open compound, so add any plural ending to that noun.",
+          "examples": [
+            "The library has two study rooms.",
+            "The test centers open at eight."
+          ]
+        },
+        {
+          "rule": "In a measurement modifier before a noun, use a singular unit and normally join the parts with hyphens. After the noun and verb, use the ordinary plural unit.",
+          "examples": [
+            "We took a three-hour train ride.",
+            "The train ride took three hours."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "We booked a three-hours tour.",
+          "right": "We booked a three-hour tour.",
+          "why": "Use the singular unit hour inside the compound modifier."
+        },
+        {
+          "wrong": "The lab has two computers rooms.",
+          "right": "The lab has two computer rooms.",
+          "why": "Room is the head noun. Computer describes the type of room."
+        }
+      ],
+      "remember": "The head noun carries the plural. A measurement unit stays singular before the head noun."
+    },
+    {
+      "id": "measure-words-for-uncountables",
+      "title": "Units for uncountable nouns",
+      "level": "B1",
+      "summary": "Countable unit words let you specify amounts of uncountable things such as advice, research and equipment.",
+      "rules": [
+        {
+          "rule": "Use a suitable unit expression when you need to count something uncountable.",
+          "examples": [
+            "She offered two pieces of advice.",
+            "The engineer bought a piece of equipment."
+          ]
+        },
+        {
+          "rule": "For materials and food, the unit can describe the container, weight or portion. Pluralize the unit when necessary.",
+          "examples": [
+            "We bought two liters of milk.",
+            "He cut three slices of bread."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "She gave me an advice.",
+          "right": "She gave me a piece of advice.",
+          "why": "Advice is uncountable. Piece supplies a countable unit."
+        },
+        {
+          "wrong": "We bought three bottle of juice.",
+          "right": "We bought three bottles of juice.",
+          "why": "The number three requires the plural unit bottles."
+        }
+      ],
+      "remember": "Count the unit and keep the material or idea in its usual form."
+    },
+    {
+      "id": "one-and-ones",
+      "title": "One and ones to avoid repetition",
+      "level": "B1",
+      "summary": "One and ones can replace a countable noun that listeners can identify from the context.",
+      "rules": [
+        {
+          "rule": "Use one or ones with a description to distinguish between examples of a countable thing.",
+          "examples": [
+            "Which folder do you need? The blue one.",
+            "Which boxes can we move? The empty ones."
+          ]
+        },
+        {
+          "rule": "For an uncountable amount, repeat the noun or use a suitable pronoun such as some or it.",
+          "examples": [
+            "We have some paper if you need it.",
+            "Do you need water? I brought some."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "The red markers are dry, but the black one still work.",
+          "right": "The red markers are dry, but the black ones still work.",
+          "why": "Ones stands for plural markers."
+        },
+        {
+          "wrong": "Do you need some water? I brought one.",
+          "right": "Do you need some water? I brought some.",
+          "why": "Water is uncountable here. Some refers to an unspecified amount."
+        }
+      ],
+      "remember": "Use one for a countable singular, ones for a countable plural and some for an unspecified amount."
+    },
+    {
+      "id": "amounts-fractions-and-agreement",
+      "title": "Agreement with amounts and fractions",
+      "level": "B2",
+      "summary": "An amount can function as a single unit, while a fraction or percentage usually agrees with what it measures.",
+      "practice": {
+        "task": "build_sentence",
+        "skill": "agreement"
+      },
+      "rules": [
+        {
+          "rule": "Use a singular verb when a sum, distance or duration is treated as one total.",
+          "examples": [
+            "Ten dollars is enough for lunch.",
+            "Two hours is too long to wait."
+          ]
+        },
+        {
+          "rule": "With a percentage or fraction followed by of, the verb usually agrees with the noun naming the whole or group.",
+          "examples": [
+            "Half of the equipment is new.",
+            "Thirty percent of the students are taking the bus."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "Ten dollars are enough for the fare.",
+          "right": "Ten dollars is enough for the fare.",
+          "why": "The sentence treats ten dollars as a single amount."
+        },
+        {
+          "wrong": "Half of the participants is ready.",
+          "right": "Half of the participants are ready.",
+          "why": "The fraction describes plural participants."
+        }
+      ],
+      "remember": "Treat a total as one amount and check the noun after of for a percentage."
+    },
+    {
+      "id": "possessive-with-gerunds",
+      "title": "Possessives before gerunds in formal writing",
+      "level": "C1",
+      "summary": "A possessive before an -ing form can place emphasis on the action, especially in formal prose.",
+      "rules": [
+        {
+          "rule": "A possessive can mark the person or thing performing an action expressed by an -ing form.",
+          "examples": [
+            "We appreciated your arriving early.",
+            "Her leaving changed our plans."
+          ]
+        },
+        {
+          "rule": "After a perception verb, use an object pronoun or noun for the person you observe doing something.",
+          "examples": [
+            "I saw her leaving the building.",
+            "We heard the neighbors moving furniture."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "I saw her's leaving the building.",
+          "right": "I saw her leaving the building.",
+          "why": "Saw takes the object pronoun her in this perception pattern."
+        },
+        {
+          "wrong": "Her's leaving early delayed the vote.",
+          "right": "Her leaving early delayed the vote.",
+          "why": "Use the possessive determiner her before the -ing form."
+        }
+      ],
+      "remember": "Use a possessive when the whole -ing phrase names an action and formal clarity matters."
+    }
+  ]
+}

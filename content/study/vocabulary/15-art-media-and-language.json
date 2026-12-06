@@ -1,0 +1,511 @@
+{
+  "id": "art-media-and-language",
+  "title": "Art, media and language",
+  "description": "Words for creative work, public communication and the structure of language.",
+  "words": [
+    {
+      "word": "abstract",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "using shapes or colors without realistically depicting objects",
+      "example": "The exhibition includes abstract paintings."
+    },
+    {
+      "word": "aesthetic",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "relating to beauty or artistic appearance",
+      "example": "The architect balanced cost with aesthetic considerations."
+    },
+    {
+      "word": "allegory",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a story whose figures and events carry a further meaning",
+      "example": "The novel is an allegory about political power."
+    },
+    {
+      "word": "alliteration",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the repetition of initial sounds in nearby words",
+      "example": "The poet uses alliteration to emphasize the line."
+    },
+    {
+      "word": "ambiguity",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the possibility of more than one interpretation",
+      "example": "The headline's ambiguity led to a misunderstanding."
+    },
+    {
+      "word": "animation",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "images shown in sequence to create the appearance of movement",
+      "example": "The animation shows how waves travel."
+    },
+    {
+      "word": "anthology",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a collection of works such as poems or stories",
+      "example": "The anthology features writers from six countries."
+    },
+    {
+      "word": "antonym",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a word with an opposite meaning to another",
+      "example": "Warm is an antonym of cool in this sentence."
+    },
+    {
+      "word": "archetype",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "an original or typical model of a character or idea",
+      "example": "The wise guide is a familiar archetype."
+    },
+    {
+      "word": "audience",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "the people who watch, listen to or read something",
+      "example": "The audience applauded after the lecture."
+    },
+    {
+      "word": "autobiography",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a book someone writes about their own life",
+      "example": "Her autobiography describes her years at sea."
+    },
+    {
+      "word": "ballad",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a song or poem that tells a story",
+      "example": "The ballad tells of a voyage across the ocean."
+    },
+    {
+      "word": "broadcast",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to send a program to a public audience",
+      "example": "The station will broadcast the debate tonight."
+    },
+    {
+      "word": "calligraphy",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the art of producing decorative handwriting",
+      "example": "The museum displayed examples of Persian calligraphy."
+    },
+    {
+      "word": "caption",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a short text accompanying an image or video",
+      "example": "The caption identifies the people in the photograph."
+    },
+    {
+      "word": "cinematography",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the art and technique of making moving images",
+      "example": "The film won an award for its cinematography."
+    },
+    {
+      "word": "citation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a reference identifying the source of information",
+      "example": "Add a citation after the quotation."
+    },
+    {
+      "word": "collage",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "art made by attaching pieces of different materials to a surface",
+      "example": "The children made a collage from old magazines."
+    },
+    {
+      "word": "commentary",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "spoken or written explanation of an event or work",
+      "example": "The broadcast included commentary by two historians."
+    },
+    {
+      "word": "composition",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the arrangement of parts in a work of art",
+      "example": "The composition draws the eye toward the doorway."
+    },
+    {
+      "word": "connotation",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "an additional association suggested by a word",
+      "example": "The word stubborn often carries a negative connotation."
+    },
+    {
+      "word": "context",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "surrounding information that helps explain something",
+      "example": "Use the context to guess the word's meaning."
+    },
+    {
+      "word": "copyright",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "legal protection controlling the copying and use of creative work",
+      "example": "The photographer retains copyright in the image."
+    },
+    {
+      "word": "critique",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a detailed evaluation of a work or idea",
+      "example": "Her critique considered both the strengths and weaknesses of the film."
+    },
+    {
+      "word": "curator",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a person who cares for and interprets a collection",
+      "example": "The curator selected twelve pieces for the show."
+    },
+    {
+      "word": "denotation",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the literal or primary meaning of a word",
+      "example": "The lesson distinguishes denotation from connotation."
+    },
+    {
+      "word": "depict",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to represent someone or something in words or images",
+      "example": "The murals depict life along the river."
+    },
+    {
+      "word": "dialect",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a variety of a language associated with a region or group",
+      "example": "Each valley has a distinctive dialect."
+    },
+    {
+      "word": "dialogue",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "conversation between characters or people",
+      "example": "The opening dialogue introduces both children."
+    },
+    {
+      "word": "documentary",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a film or program presenting factual material",
+      "example": "We watched a documentary about coral reefs."
+    },
+    {
+      "word": "editorial",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an article expressing the opinion of an editor or publication",
+      "example": "The editorial argued for longer library hours."
+    },
+    {
+      "word": "elegy",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a poem expressing sorrow, often for someone who died",
+      "example": "The poet wrote an elegy for her teacher."
+    },
+    {
+      "word": "etymology",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the study or history of a word's origins",
+      "example": "The dictionary gives the etymology of the term."
+    },
+    {
+      "word": "exhibition",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a public display of objects or artworks",
+      "example": "The exhibition opens at the museum tomorrow."
+    },
+    {
+      "word": "figurative",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "using an expression in a nonliteral way",
+      "example": "In the phrase a flood of questions, flood has a figurative meaning."
+    },
+    {
+      "word": "font",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a particular style of lettering used in writing or printing",
+      "example": "The designer chose a larger font for the labels."
+    },
+    {
+      "word": "genre",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a category of art, writing or music with shared features",
+      "example": "Historical fiction is her favorite genre."
+    },
+    {
+      "word": "hyperbole",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "deliberate exaggeration used for effect",
+      "example": "Calling the short wait an eternity is hyperbole."
+    },
+    {
+      "word": "idiom",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a fixed expression whose meaning may differ from its individual words",
+      "example": "Break the ice is an idiom about easing social tension."
+    },
+    {
+      "word": "illustrator",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an artist who makes pictures for a text",
+      "example": "The illustrator drew the birds shown in the guide."
+    },
+    {
+      "word": "imagery",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "language that evokes sensory experiences",
+      "example": "The poet uses imagery of snow and wind."
+    },
+    {
+      "word": "intonation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the rise and fall of the voice in speech",
+      "example": "Changing the intonation can turn some statements into questions."
+    },
+    {
+      "word": "irony",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a contrast between what is said or expected and what actually happens",
+      "example": "The ending relies on dramatic irony."
+    },
+    {
+      "word": "lexicon",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the vocabulary of a language, person or field",
+      "example": "The survey documented the maritime lexicon of the region."
+    },
+    {
+      "word": "literal",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "using the basic or exact meaning of words",
+      "example": "A literal translation misses the humor."
+    },
+    {
+      "word": "manuscript",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a handwritten document or a text before publication",
+      "example": "The author sent the manuscript to an editor."
+    },
+    {
+      "word": "metaphor",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a figure of speech that describes one thing in terms of another",
+      "example": "Calling time a river is a metaphor."
+    },
+    {
+      "word": "montage",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a sequence or arrangement made by combining separate images",
+      "example": "A short montage shows the town through four seasons."
+    },
+    {
+      "word": "morphology",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the study of the structure and forms of words",
+      "example": "English morphology includes the study of prefixes and suffixes."
+    },
+    {
+      "word": "motif",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "an element that recurs in a work",
+      "example": "The window is a recurring motif in the novel."
+    },
+    {
+      "word": "mural",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a large painting on a wall or ceiling",
+      "example": "The mural shows scenes from local history."
+    },
+    {
+      "word": "narrative",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an account of connected events",
+      "example": "The film builds its narrative around a lost letter."
+    },
+    {
+      "word": "orthography",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the conventional writing and spelling system of a language",
+      "example": "English orthography preserves traces of older pronunciations."
+    },
+    {
+      "word": "palette",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the range of colors used in a work",
+      "example": "The artist chose a palette of cool blues and grays."
+    },
+    {
+      "word": "phoneme",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a sound category that can distinguish words in a language",
+      "example": "The first phoneme differs in the words bat and pat."
+    },
+    {
+      "word": "phonology",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the study of how sounds are organized in a language",
+      "example": "Her research examines the phonology of regional dialects."
+    },
+    {
+      "word": "portrait",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a picture representing a person",
+      "example": "A portrait of the founder hangs near the entrance."
+    },
+    {
+      "word": "prose",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "ordinary written language without a regular verse structure",
+      "example": "The author wrote the introduction in prose."
+    },
+    {
+      "word": "protagonist",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the main character in a story",
+      "example": "The protagonist returns to her village in the final chapter."
+    },
+    {
+      "word": "language register",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a style of language suited to a particular context",
+      "example": "The speaker used a formal language register in the interview."
+    },
+    {
+      "word": "rhetoric",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the study or use of persuasive language",
+      "example": "The course examines the rhetoric of public speeches."
+    },
+    {
+      "word": "satire",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "criticism expressed through humor or exaggeration",
+      "example": "The play is a satire of office life."
+    },
+    {
+      "word": "sculpture",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "three-dimensional artwork",
+      "example": "The stone sculpture stands outside the library."
+    },
+    {
+      "word": "semantics",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the study of meaning in language",
+      "example": "In semantics, students examine how sentence meaning is built."
+    },
+    {
+      "word": "simile",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a comparison using like or as",
+      "example": "The first line contains a simile comparing fog to a blanket."
+    },
+    {
+      "word": "stanza",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a group of lines forming a unit in a poem",
+      "example": "The poem has four lines in each stanza."
+    },
+    {
+      "word": "subtext",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "an underlying meaning that is left unstated",
+      "example": "The polite conversation has an anxious subtext."
+    },
+    {
+      "word": "synonym",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a word with a similar meaning to another word",
+      "example": "Rapid is a synonym for fast."
+    },
+    {
+      "word": "syntax",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the way words are organized into phrases and sentences",
+      "example": "The two languages differ in syntax."
+    },
+    {
+      "word": "typography",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the design and arrangement of printed or displayed text",
+      "example": "The magazine uses bold typography for its headlines."
+    },
+    {
+      "word": "vernacular",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the everyday speech of a community",
+      "example": "The author wrote the dialogue in the local vernacular."
+    },
+    {
+      "word": "verse",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "writing arranged in lines with deliberate rhythm or poetic form",
+      "example": "The playwright wrote much of the dialogue in verse."
+    }
+  ]
+}

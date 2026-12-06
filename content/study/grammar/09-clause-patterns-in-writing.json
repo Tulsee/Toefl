@@ -1,0 +1,467 @@
+{
+  "id": "clause-patterns-in-writing",
+  "title": "Clause patterns in writing",
+  "description": "Connect ideas and control emphasis in academic discussion, emails and sentence-building practice.",
+  "topics": [
+    {
+      "id": "purpose-clauses",
+      "title": "Expressing purpose with to, in order to and so that",
+      "level": "B1",
+      "summary": "Purpose expressions explain why an action was taken and can identify who should benefit.",
+      "practice": {
+        "task": "build_sentence",
+        "skill": "clauses"
+      },
+      "rules": [
+        {
+          "rule": "Use to or in order to plus a base verb when the same person performs the main action and pursues the purpose.",
+          "examples": [
+            "I left early to catch the bus.",
+            "She opened the file in order to check the figures."
+          ]
+        },
+        {
+          "rule": "Use so that with a subject and a finite verb to express an intended outcome.",
+          "examples": [
+            "I left the door open so that the students could enter.",
+            "Speak slowly so that everyone can follow."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "I went to the library for to print the essay.",
+          "right": "I went to the library to print the essay.",
+          "why": "Use to plus the base verb to state the purpose."
+        },
+        {
+          "wrong": "I sent the map so that find the entrance.",
+          "right": "I sent the map so that you could find the entrance.",
+          "why": "After so that, supply a subject and a finite verb."
+        }
+      ],
+      "remember": "Use a to-infinitive for a shared subject and so that when the purpose needs its own subject."
+    },
+    {
+      "id": "result-with-so-and-such",
+      "title": "Result with so and such",
+      "level": "B2",
+      "summary": "Both patterns introduce a result, and the words they modify determine which one to choose.",
+      "rules": [
+        {
+          "rule": "Use so before an adjective or adverb, followed by a that-clause naming the result.",
+          "examples": [
+            "The room was so quiet that I could hear the clock.",
+            "They spoke so quickly that we missed a few details."
+          ]
+        },
+        {
+          "rule": "Use such before a noun phrase. With a singular countable noun, place a or an after such.",
+          "examples": [
+            "It was such a quiet room that I could hear the clock.",
+            "They gave such clear instructions that everyone finished early."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "It was so a clear example that we all understood.",
+          "right": "It was such a clear example that we all understood.",
+          "why": "A clear example is a noun phrase, so choose such."
+        },
+        {
+          "wrong": "The lecture was such long that we missed the bus.",
+          "right": "The lecture was so long that we missed the bus.",
+          "why": "Long is an adjective here, so use so."
+        }
+      ],
+      "remember": "Use so with an adjective or adverb. Use such with a noun phrase."
+    },
+    {
+      "id": "concessive-clauses-even-though-and-even-if",
+      "title": "Even though and even if",
+      "level": "B2",
+      "summary": "Even though introduces a fact that contrasts with the main idea. Even if introduces a possible or hypothetical condition.",
+      "practice": {
+        "task": "build_sentence",
+        "skill": "clauses"
+      },
+      "rules": [
+        {
+          "rule": "Use even though with a subject and finite verb to acknowledge a fact.",
+          "examples": [
+            "Even though the room was cold, we stayed for the whole talk.",
+            "She completed the course even though she was working full time."
+          ]
+        },
+        {
+          "rule": "Use even if for a condition whose outcome leaves the main statement unchanged.",
+          "examples": [
+            "I'll go for a walk even if it rains tomorrow.",
+            "Even if the printer is free, you'll need your access card."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "Even though the heavy rain, we stayed for the match.",
+          "right": "Even though it was raining heavily, we stayed for the match.",
+          "why": "Even though introduces a clause with a subject and a verb."
+        },
+        {
+          "wrong": "I will attend even if the bus will be late tomorrow.",
+          "right": "I will attend even if the bus is late tomorrow.",
+          "why": "Use a present form in this possible future condition."
+        }
+      ],
+      "remember": "Use even though for a known fact and even if for an outcome that holds regardless of a condition."
+    },
+    {
+      "id": "reduced-relative-clauses",
+      "title": "Reduced relative clauses",
+      "level": "B2",
+      "summary": "Use a participle directly after a noun to describe who acts or what receives an action.",
+      "practice": {
+        "task": "build_sentence",
+        "skill": "modifiers"
+      },
+      "rules": [
+        {
+          "rule": "Use an -ing form for an active description that can be understood from context.",
+          "examples": [
+            "Students waiting outside can enter now.",
+            "The path leading to the lake is closed."
+          ]
+        },
+        {
+          "rule": "Use a past participle when the noun receives the action.",
+          "examples": [
+            "The files attached to this message contain the raw data.",
+            "Applications submitted after noon will be reviewed tomorrow."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "The parcels deliver yesterday are in the office.",
+          "right": "The parcels delivered yesterday are in the office.",
+          "why": "The parcels received the action, so use the past participle delivered."
+        },
+        {
+          "wrong": "The students waited outside can enter now.",
+          "right": "The students waiting outside can enter now.",
+          "why": "Use an -ing modifier after students because can enter is already the main verb."
+        }
+      ],
+      "remember": "An -ing form usually describes an active relationship. A past participle usually describes a passive relationship."
+    },
+    {
+      "id": "appositives-and-commas",
+      "title": "Appositives and comma placement",
+      "level": "B2",
+      "summary": "An appositive noun phrase renames or identifies the noun beside it.",
+      "practice": {
+        "task": "build_sentence",
+        "skill": "modifiers"
+      },
+      "rules": [
+        {
+          "rule": "Set off an extra appositive with commas when its removal leaves the intended person or thing clear.",
+          "examples": [
+            "Mira Patel, the project leader, will open the session.",
+            "The library, a former railway station, reopened in May."
+          ]
+        },
+        {
+          "rule": "Omit commas when the appositive is necessary to identify which person or thing is meant.",
+          "examples": [
+            "The poet Langston Hughes wrote the poem.",
+            "The course Introduction to Statistics meets on Mondays."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "Mira Patel, the project leader will open the session.",
+          "right": "Mira Patel, the project leader, will open the session.",
+          "why": "The extra appositive needs a closing comma before the main verb."
+        },
+        {
+          "wrong": "The novel, Beloved won an award.",
+          "right": "The novel Beloved won an award.",
+          "why": "The title identifies the novel and belongs with the noun phrase."
+        }
+      ],
+      "remember": "Use paired commas when the appositive adds extra information. Keep identifying information attached."
+    },
+    {
+      "id": "whoever-whatever-whichever",
+      "title": "Whoever, whatever and whichever",
+      "level": "C1",
+      "summary": "These words can introduce clauses that refer to any person, thing or choice meeting a condition.",
+      "practice": {
+        "task": "build_sentence",
+        "skill": "clauses"
+      },
+      "rules": [
+        {
+          "rule": "Use whoever for any person who fits the description. The whole clause can be the subject or object of a sentence.",
+          "examples": [
+            "Whoever finishes first can collect the keys.",
+            "The receptionist will help whoever is next."
+          ]
+        },
+        {
+          "rule": "Use whatever for anything that fits. Use whichever when choosing among a set of options.",
+          "examples": [
+            "Take whatever supplies you need.",
+            "Both appointment times work for me, so choose whichever suits you."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "Whoever does arrive first can they collect the keys.",
+          "right": "Whoever arrives first can collect the keys.",
+          "why": "The whoever-clause is the subject of can collect. The main verb follows that clause."
+        },
+        {
+          "wrong": "Both routes are open. Take whichever do you prefer.",
+          "right": "Both routes are open. Take whichever you prefer.",
+          "why": "Whichever introduces the object of take, so use statement order inside its clause."
+        }
+      ],
+      "remember": "Whoever refers to a person, whatever to a thing, and whichever to a choice among options."
+    },
+    {
+      "id": "subjunctive-after-recommendations",
+      "title": "Subjunctive after recommendations and requirements",
+      "level": "C1",
+      "summary": "Formal recommendations and demands can use the base verb in a that-clause.",
+      "practice": {
+        "task": "build_sentence",
+        "skill": "clauses"
+      },
+      "rules": [
+        {
+          "rule": "In formal English, a clause stating a request, proposal or requirement can use the base form after that.",
+          "examples": [
+            "The board requires that each member sign the form.",
+            "We recommend that she speak first."
+          ]
+        },
+        {
+          "rule": "Use be as the base form when the clause needs a passive or a linking verb. Place not before the base verb for the negative form.",
+          "examples": [
+            "The director requested that the file be sent today.",
+            "They insisted that the equipment not be moved."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "We recommend that she to speak first.",
+          "right": "We recommend that she speak first.",
+          "why": "A subjunctive that-clause uses the bare base verb."
+        },
+        {
+          "wrong": "The board requires that the room to be locked after five.",
+          "right": "The board requires that the room be locked after five.",
+          "why": "Use the base form be in the passive recommendation."
+        }
+      ],
+      "remember": "After recommend that or require that, the base form also works when the subject is he, she or it."
+    },
+    {
+      "id": "cleft-sentences",
+      "title": "Cleft sentences with it and what",
+      "level": "C1",
+      "summary": "A cleft divides a message into two clauses so one part receives special focus.",
+      "practice": {
+        "task": "build_sentence",
+        "skill": "clauses"
+      },
+      "rules": [
+        {
+          "rule": "Use it is or it was before the focused information, followed by a clause with that or, for people, who.",
+          "examples": [
+            "It was the late bus that caused the delay.",
+            "It was my neighbor who found the keys."
+          ]
+        },
+        {
+          "rule": "Use a what-clause followed by be to highlight the item or action under discussion. Keep statement order within the what-clause.",
+          "examples": [
+            "What we need is another copy.",
+            "What surprised me was the quick reply."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "It was the late bus caused the delay.",
+          "right": "It was the late bus that caused the delay.",
+          "why": "The it-cleft requires a clause marker here."
+        },
+        {
+          "wrong": "What do we need is another example.",
+          "right": "What we need is another example.",
+          "why": "This what-clause is part of a statement and uses subject before verb."
+        }
+      ],
+      "remember": "Use it was X that for a focused item, or what we need is X for a focused answer."
+    },
+    {
+      "id": "tag-questions",
+      "title": "Tag questions",
+      "level": "B1",
+      "summary": "A short question attached to a statement checks information or invites agreement.",
+      "practice": {
+        "task": "build_sentence",
+        "skill": "questions"
+      },
+      "rules": [
+        {
+          "rule": "Use a negative tag after an affirmative statement and an affirmative tag after a negative statement in the usual confirmation pattern.",
+          "examples": [
+            "You are ready, aren't you?",
+            "She hasn't called, has she?"
+          ]
+        },
+        {
+          "rule": "Use do, does or did if the statement has a simple main verb without an auxiliary. Match the tag pronoun to the subject.",
+          "examples": [
+            "The meeting starts at noon, doesn't it?",
+            "They sent the files, didn't they?"
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "The shop opens at nine, isn't it?",
+          "right": "The shop opens at nine, doesn't it?",
+          "why": "The simple present main verb opens takes does in the tag."
+        },
+        {
+          "wrong": "They haven't signed in, haven't they?",
+          "right": "They haven't signed in, have they?",
+          "why": "A negative statement normally takes an affirmative confirmation tag."
+        }
+      ],
+      "remember": "Match the auxiliary and subject pronoun, then use the opposite polarity for an ordinary confirmation tag."
+    },
+    {
+      "id": "connectors-of-condition",
+      "title": "Unless, as long as and in case",
+      "level": "B2",
+      "summary": "Conditional expressions can name an exception, a required condition or a reason for taking a precaution.",
+      "practice": {
+        "task": "build_sentence",
+        "skill": "clauses"
+      },
+      "rules": [
+        {
+          "rule": "Use unless to give an exception and as long as to name a condition that must be satisfied.",
+          "examples": [
+            "The event will go ahead unless the hall closes.",
+            "You may borrow the book as long as you return it by Friday."
+          ]
+        },
+        {
+          "rule": "Use in case to explain why someone takes a precaution against a possibility.",
+          "examples": [
+            "Take a sweater in case it gets cold.",
+            "I saved a copy in case the first file disappeared."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "Call me unless you need help.",
+          "right": "Call me if you need help.",
+          "why": "Unless means except if. The call is wanted when help is needed."
+        },
+        {
+          "wrong": "I took an umbrella in case of it rained.",
+          "right": "I took an umbrella in case it rained.",
+          "why": "Use in case with a clause and in case of with a noun phrase."
+        }
+      ],
+      "remember": "Use in case for a precaution before you know what will happen."
+    },
+    {
+      "id": "negative-questions",
+      "title": "Negative questions for checking expectations",
+      "level": "B2",
+      "summary": "Contracted negative questions often check an expectation or express surprise.",
+      "practice": {
+        "task": "build_sentence",
+        "skill": "questions"
+      },
+      "rules": [
+        {
+          "rule": "Use a contracted negative auxiliary followed by the subject and verb in a direct question.",
+          "examples": [
+            "Didn't you receive the notice?",
+            "Isn't the library open today?"
+          ]
+        },
+        {
+          "rule": "In short answers, yes confirms the positive fact and no confirms the negative fact.",
+          "examples": [
+            "Didn't they submit the form? Yes, they did.",
+            "Isn't the room free? No, it isn't."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "Didn't you received the notice?",
+          "right": "Didn't you receive the notice?",
+          "why": "Did already carries the past tense, so use the base form receive."
+        },
+        {
+          "wrong": "Isn't open the library today?",
+          "right": "Isn't the library open today?",
+          "why": "Place the subject the library immediately after isn't."
+        }
+      ],
+      "remember": "Put the contracted negative auxiliary before the subject in a direct negative question."
+    },
+    {
+      "id": "ellipsis-with-auxiliaries",
+      "title": "Avoiding repetition with auxiliary verbs",
+      "level": "B2",
+      "summary": "An auxiliary can stand for an understood verb phrase when the surrounding sentence makes the meaning clear.",
+      "rules": [
+        {
+          "rule": "If the original clause contains an auxiliary or modal, repeat the appropriate auxiliary or modal for the new subject or tense.",
+          "examples": [
+            "Nora can attend, and I can too.",
+            "Lena has finished, but her classmates haven't."
+          ]
+        },
+        {
+          "rule": "Use do, does or did to stand for a simple present or past verb phrase with no other auxiliary.",
+          "examples": [
+            "Mia reads on the train, and I do too.",
+            "We expected the bus to arrive early, and it did."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "Jana can attend, and I do too.",
+          "right": "Jana can attend, and I can too.",
+          "why": "Repeat can because the understood phrase is can attend."
+        },
+        {
+          "wrong": "Ana finished early, and I did finished too.",
+          "right": "Ana finished early, and I did too.",
+          "why": "Did already stands for finished early."
+        }
+      ],
+      "remember": "Keep the matching auxiliary and leave the understood verb phrase unstated."
+    }
+  ]
+}

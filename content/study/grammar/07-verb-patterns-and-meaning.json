@@ -1,0 +1,448 @@
+{
+  "id": "verb-patterns-and-meaning",
+  "title": "Verb patterns and meaning",
+  "description": "Build on basic tenses with patterns for habits, uncertainty, advice and events in time.",
+  "topics": [
+    {
+      "id": "present-perfect-continuous",
+      "title": "Present perfect continuous",
+      "level": "B2",
+      "summary": "Use this form for ongoing or recently repeated activities connected to the present.",
+      "rules": [
+        {
+          "rule": "Use have or has been with the -ing form to emphasize an activity continuing up to now.",
+          "pattern": "have/has + been + verb-ing",
+          "examples": [
+            "I have been working on this essay since Monday.",
+            "How long has she been studying here?"
+          ]
+        },
+        {
+          "rule": "The simple form can emphasize a finished result, while the continuous can emphasize activity with a present effect. Stative verbs such as know usually take the simple form.",
+          "examples": [
+            "I have revised three chapters.",
+            "My sleeves are wet because I have been washing dishes.",
+            "I have known Ana for five years."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "The team has been completed two surveys.",
+          "right": "The team has completed two surveys.",
+          "why": "The two completed surveys are a result, so use the present perfect simple."
+        },
+        {
+          "wrong": "I have been knowing him for a year.",
+          "right": "I have known him for a year.",
+          "why": "Know normally describes a state and takes the simple form."
+        }
+      ],
+      "remember": "Use how long for a process and how many for a count of completed results."
+    },
+    {
+      "id": "past-perfect-continuous",
+      "title": "Past perfect continuous",
+      "level": "B2",
+      "summary": "Look back from a past event to an earlier activity or continuing cause.",
+      "rules": [
+        {
+          "rule": "Use had been and an -ing form to emphasize the duration of an activity before a past reference point.",
+          "pattern": "had + been + verb-ing",
+          "examples": [
+            "They had been waiting for an hour when the doors opened.",
+            "By noon, we had been working for four hours."
+          ]
+        },
+        {
+          "rule": "Use the continuous form for a past activity that explains an observed effect. Use the simple past perfect for a completed result.",
+          "examples": [
+            "The pavement was wet because it had been raining.",
+            "He had completed the form before the interview began."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "When the bus arrived, they have been waiting for twenty minutes.",
+          "right": "When the bus arrived, they had been waiting for twenty minutes.",
+          "why": "The time of the bus's arrival sets a past reference point."
+        },
+        {
+          "wrong": "She had been wait for an hour when the office opened.",
+          "right": "She had been waiting for an hour when the office opened.",
+          "why": "After had been, the continuous form requires an -ing verb."
+        }
+      ],
+      "remember": "Set a past reference point before choosing had been doing."
+    },
+    {
+      "id": "future-continuous-and-perfect",
+      "title": "Future continuous and future perfect",
+      "level": "B2",
+      "summary": "Describe an activity in progress at a future time or a result completed by a deadline.",
+      "rules": [
+        {
+          "rule": "Use will be and the -ing form for an activity in progress at a stated future time.",
+          "pattern": "will + be + verb-ing",
+          "examples": [
+            "At ten tomorrow, I will be taking my exam.",
+            "This time on Friday, they will be traveling."
+          ]
+        },
+        {
+          "rule": "Use will have and a past participle for something expected to be completed by a future point.",
+          "pattern": "will + have + past participle",
+          "examples": [
+            "By Friday, we will have finished all the interviews.",
+            "The bus will have left by the time we get there."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "At nine tomorrow, I will be attend a class.",
+          "right": "At nine tomorrow, I will be attending a class.",
+          "why": "After will be, use the -ing form to describe an activity in progress."
+        },
+        {
+          "wrong": "By Friday, she will have wrote the report.",
+          "right": "By Friday, she will have written the report.",
+          "why": "After will have, use written, the past participle of write."
+        }
+      ],
+      "remember": "Use will be doing for an activity at a future time and will have done for a result by then."
+    },
+    {
+      "id": "stative-and-dynamic-verbs",
+      "title": "Stative and dynamic verbs",
+      "level": "B2",
+      "summary": "A verb may describe a state or an action, and its meaning affects whether it can be continuous.",
+      "rules": [
+        {
+          "rule": "Use a simple tense for states such as knowing, owning and belonging.",
+          "examples": [
+            "I know the answer.",
+            "This key belongs to the lab technician."
+          ]
+        },
+        {
+          "rule": "Some verbs can describe either a state or an activity. Think can mean hold an opinion or actively consider something. Have can express possession or an experience.",
+          "examples": [
+            "I think this is the correct room.",
+            "I am thinking about taking another course.",
+            "She has a bicycle.",
+            "She is having lunch."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "I am owning the bike.",
+          "right": "I own the bike.",
+          "why": "Own describes a continuing state of possession."
+        },
+        {
+          "wrong": "This book is belonging to the library.",
+          "right": "This book belongs to the library.",
+          "why": "Belong describes a state, so it normally takes a simple tense."
+        }
+      ],
+      "remember": "Check what the verb means in the sentence before choosing an -ing form."
+    },
+    {
+      "id": "past-modals-and-deduction",
+      "title": "Past modals for deduction",
+      "level": "B2",
+      "summary": "Use must have, may have and can't have to express different degrees of certainty about the past.",
+      "rules": [
+        {
+          "rule": "Use must have when evidence points strongly to a past conclusion.",
+          "pattern": "must + have + past participle",
+          "examples": [
+            "The lights are off. They must have closed early.",
+            "The ground is wet. It must have rained overnight."
+          ]
+        },
+        {
+          "rule": "Use may have, might have or could have for possibilities. Use can't have for a conclusion you think is impossible.",
+          "examples": [
+            "She might have missed the email.",
+            "They can't have taken the train because the line was closed."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "She must has left already.",
+          "right": "She must have left already.",
+          "why": "A modal is followed by the bare form have."
+        },
+        {
+          "wrong": "The box is empty. Someone might have took the adapter.",
+          "right": "The box is empty. Someone might have taken the adapter.",
+          "why": "The structure requires the past participle taken."
+        }
+      ],
+      "remember": "Choose the modal for your degree of certainty and follow it with have and a past participle."
+    },
+    {
+      "id": "past-modals-criticism",
+      "title": "Past modals for advice and regret",
+      "level": "B2",
+      "summary": "Use should have and shouldn't have to evaluate decisions after an event.",
+      "rules": [
+        {
+          "rule": "Use should have for an action that would have been advisable. Use shouldn't have for an action you now consider a mistake.",
+          "examples": [
+            "I should have asked for a receipt.",
+            "We shouldn't have ignored the warning."
+          ]
+        },
+        {
+          "rule": "Use didn't need to when there was no obligation. Use needn't have when an unnecessary action actually happened.",
+          "examples": [
+            "I didn't need to print a copy, so I left it online.",
+            "I needn't have printed a copy. The office already had one."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "I should have went to the earlier lecture.",
+          "right": "I should have gone to the earlier lecture.",
+          "why": "After should have, use the past participle gone."
+        },
+        {
+          "wrong": "I shouldn't had shared the draft.",
+          "right": "I shouldn't have shared the draft.",
+          "why": "After shouldn't, use the bare form have."
+        }
+      ],
+      "remember": "Should have plus a past participle often names a missed action you now recommend."
+    },
+    {
+      "id": "wish-and-if-only",
+      "title": "Wish and if only",
+      "level": "B2",
+      "summary": "The verb form after wish shows whether the speaker imagines a different present or regrets a past event.",
+      "rules": [
+        {
+          "rule": "Use wish with a past form for a present situation you want to be different. Use could to wish for an ability or possibility.",
+          "examples": [
+            "I wish I lived closer to campus.",
+            "If only we could stay for the entire workshop."
+          ]
+        },
+        {
+          "rule": "Use wish or if only with the past perfect to express regret about an earlier event.",
+          "pattern": "wish/if only + subject + had + past participle",
+          "examples": [
+            "I wish I had kept the receipt.",
+            "If only we had checked the timetable."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "I wish I live closer to campus.",
+          "right": "I wish I lived closer to campus.",
+          "why": "Use lived for an imagined change to the present situation."
+        },
+        {
+          "wrong": "I wish I had took better notes.",
+          "right": "I wish I had taken better notes.",
+          "why": "The past perfect uses had plus the past participle taken."
+        }
+      ],
+      "remember": "Use past forms for an imagined present and past perfect forms for a past regret."
+    },
+    {
+      "id": "causative-have-get-and-make",
+      "title": "Causative have, get and make",
+      "level": "B2",
+      "summary": "Use these patterns to describe arranging, persuading or requiring someone to act.",
+      "rules": [
+        {
+          "rule": "Use have or get with a thing and a past participle when you arrange for work to be done.",
+          "pattern": "have/get + object + past participle",
+          "examples": [
+            "She had her laptop repaired.",
+            "We got the poster printed on Friday."
+          ]
+        },
+        {
+          "rule": "Use get with a person and a to-infinitive. Use have or make with a person and a bare infinitive in an active clause.",
+          "examples": [
+            "They got a technician to fix the projector.",
+            "I had the technician check the cable.",
+            "The instructor made us repeat the exercise."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "I had my car repair yesterday.",
+          "right": "I had my car repaired yesterday.",
+          "why": "The car receives the action, so use the past participle."
+        },
+        {
+          "wrong": "The teacher made us to revise the introduction.",
+          "right": "The teacher made us revise the introduction.",
+          "why": "In the active pattern, make takes a person followed by the bare infinitive."
+        }
+      ],
+      "remember": "Use get someone to do, make someone do or have something done."
+    },
+    {
+      "id": "reporting-verbs-and-complements",
+      "title": "Reporting verb patterns",
+      "level": "B2",
+      "summary": "Reporting can express an offer, suggestion or warning, and the verb determines the form that follows.",
+      "rules": [
+        {
+          "rule": "Use suggest or recommend with an -ing form or a that-clause.",
+          "examples": [
+            "She suggested meeting earlier.",
+            "He recommended that we take the bus."
+          ]
+        },
+        {
+          "rule": "Use advise, remind or tell with a person and a to-infinitive. Use offer with a to-infinitive when the subject will act.",
+          "examples": [
+            "The notice reminded us to sign in.",
+            "They offered to wait outside."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "She suggested us to leave early.",
+          "right": "She suggested that we leave early.",
+          "why": "Suggest allows a that-clause or an -ing form."
+        },
+        {
+          "wrong": "He reminded to bring my card.",
+          "right": "He reminded me to bring my card.",
+          "why": "Remind needs the person being reminded before the to-infinitive."
+        }
+      ],
+      "remember": "Learn the reporting verb and the form it takes as a single pattern."
+    },
+    {
+      "id": "separable-phrasal-verbs",
+      "title": "Separable and inseparable phrasal verbs",
+      "level": "B2",
+      "summary": "The position of an object depends on the verb pattern and whether the object is a pronoun.",
+      "practice": {
+        "task": "build_sentence",
+        "skill": "word_order"
+      },
+      "rules": [
+        {
+          "rule": "With a separable phrasal verb, an object noun can usually go before or after the particle. Put a personal object pronoun before the particle.",
+          "examples": [
+            "Please turn off the lights.",
+            "Please turn the lights off.",
+            "Please turn them off."
+          ]
+        },
+        {
+          "rule": "With inseparable combinations such as look after and run into, keep the object after the particle or preposition.",
+          "examples": [
+            "Can you look after the children?",
+            "I ran into her at the cafe."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "Please turn off it.",
+          "right": "Please turn it off.",
+          "why": "The pronoun goes before off in turn off."
+        },
+        {
+          "wrong": "She looks her brother after on Fridays.",
+          "right": "She looks after her brother on Fridays.",
+          "why": "Look after keeps its object after after."
+        }
+      ],
+      "remember": "Check whether the verb separates, then put short object pronouns before a separable particle."
+    },
+    {
+      "id": "no-future-will-in-time-clauses",
+      "title": "Present tenses in future time clauses",
+      "level": "B2",
+      "summary": "A clause with when, before or as soon as often uses a present tense to talk about the future.",
+      "practice": {
+        "task": "build_sentence",
+        "skill": "clauses"
+      },
+      "rules": [
+        {
+          "rule": "Use the present simple in a future time clause with when, after, before, until or as soon as.",
+          "examples": [
+            "I will email you when the grades are available.",
+            "Please wait here until the door opens."
+          ]
+        },
+        {
+          "rule": "Use the present perfect in the time clause to emphasize that the first action must be complete.",
+          "examples": [
+            "I will call you once I have finished the interview.",
+            "After we have checked every answer, we can submit the form."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "I will call when I will arrive.",
+          "right": "I will call when I arrive.",
+          "why": "The when-clause gives the time of the future call and takes the present simple."
+        },
+        {
+          "wrong": "Maya will join us as soon as she will have finished class.",
+          "right": "Maya will join us as soon as she has finished class.",
+          "why": "The present perfect marks completion of the earlier action."
+        }
+      ],
+      "remember": "Put will in the main clause when a time clause simply states when it happens."
+    },
+    {
+      "id": "modals-permission-and-obligation",
+      "title": "Permission, obligation and lack of obligation",
+      "level": "B1",
+      "summary": "May, can, must and have to express different kinds of rules and choices.",
+      "rules": [
+        {
+          "rule": "Use can or may for permission. Use must or have to to express a requirement.",
+          "examples": [
+            "You may borrow two books.",
+            "All visitors must sign in.",
+            "I have to renew my card this week."
+          ]
+        },
+        {
+          "rule": "Use mustn't for a prohibition. Use don't have to or needn't when a choice is allowed.",
+          "examples": [
+            "You mustn't bring food into the lab.",
+            "You don't have to attend the optional review."
+          ]
+        }
+      ],
+      "confusions": [
+        {
+          "wrong": "You mustn't bring a notebook because we will provide one if you need it.",
+          "right": "You don't have to bring a notebook because we will provide one if you need it.",
+          "why": "The intended meaning is that a notebook is optional."
+        },
+        {
+          "wrong": "She must to show her ID.",
+          "right": "She must show her ID.",
+          "why": "Must is followed by a bare infinitive."
+        }
+      ],
+      "remember": "Mustn't forbids an action. Don't have to makes it optional."
+    }
+  ]
+}

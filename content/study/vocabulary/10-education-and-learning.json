@@ -1,0 +1,511 @@
+{
+  "id": "education-and-learning",
+  "title": "Education and learning",
+  "description": "Vocabulary for classrooms, learning strategies, academic programs and assessment.",
+  "words": [
+    {
+      "word": "achievement",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "something accomplished through effort",
+      "example": "Completing the course was a major achievement."
+    },
+    {
+      "word": "aptitude",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a natural ability to learn a skill",
+      "example": "Nora showed an aptitude for languages."
+    },
+    {
+      "word": "assignment",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a piece of work given to a student",
+      "example": "The assignment asks for two examples."
+    },
+    {
+      "word": "attendance",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "the act of being present",
+      "example": "Regular attendance is required in the lab."
+    },
+    {
+      "word": "bilingual",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "able to use two languages",
+      "example": "Bilingual children may switch languages midconversation."
+    },
+    {
+      "word": "certificate",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a document proving completion or qualification",
+      "example": "Students earn a certificate after the workshop."
+    },
+    {
+      "word": "cohort",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a group that starts a program together",
+      "example": "The first cohort graduated last May."
+    },
+    {
+      "word": "comprehension",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the ability to understand something",
+      "example": "The exercise measures reading comprehension."
+    },
+    {
+      "word": "curriculum",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the subjects and content taught in a program",
+      "example": "The new curriculum includes statistics."
+    },
+    {
+      "word": "discipline",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a field of study",
+      "example": "Linguistics is a discipline with several branches."
+    },
+    {
+      "word": "dissertation",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a long research project for a degree",
+      "example": "Her dissertation examines migration patterns."
+    },
+    {
+      "word": "elective",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a course chosen by a student",
+      "example": "Photography is a popular elective."
+    },
+    {
+      "word": "feedback",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "comments intended to improve performance",
+      "example": "The tutor gave feedback on my introduction."
+    },
+    {
+      "word": "fellowship",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "funding or a position for advanced study",
+      "example": "The fellowship covers a year of fieldwork."
+    },
+    {
+      "word": "fluency",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the ability to use a language smoothly",
+      "example": "Daily conversation can improve fluency."
+    },
+    {
+      "word": "graduate",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to complete a program and receive a degree",
+      "example": "I plan to graduate in June."
+    },
+    {
+      "word": "instruction",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the act or process of teaching",
+      "example": "The course combines video instruction with discussion."
+    },
+    {
+      "word": "internship",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a period of supervised work experience",
+      "example": "His internship introduced him to museum work."
+    },
+    {
+      "word": "literacy",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the ability to read and write",
+      "example": "The program promotes adult literacy."
+    },
+    {
+      "word": "mentor",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an experienced person who guides someone",
+      "example": "My mentor helps me plan independent projects."
+    },
+    {
+      "word": "module",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a unit within a course",
+      "example": "The final module covers survey design."
+    },
+    {
+      "word": "numeracy",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the ability to understand and work with numbers",
+      "example": "The game builds numeracy through simple puzzles."
+    },
+    {
+      "word": "pedagogy",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the theory and practice of teaching",
+      "example": "The book explores the pedagogy of science."
+    },
+    {
+      "word": "portfolio",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a collection of work showing skills",
+      "example": "Include three designs in your portfolio."
+    },
+    {
+      "word": "qualification",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a credential or ability needed for a position",
+      "example": "An accounting qualification is required for the position."
+    },
+    {
+      "word": "recall",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to bring information back to mind",
+      "example": "Can you recall the name of the river?"
+    },
+    {
+      "word": "recite",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to say learned material aloud",
+      "example": "The students recite the poem from memory."
+    },
+    {
+      "word": "remedial",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "intended to improve weak skills",
+      "example": "The college offers remedial writing classes."
+    },
+    {
+      "word": "rubric",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a guide that lists grading standards",
+      "example": "Read the rubric before drafting your essay."
+    },
+    {
+      "word": "scholarship",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "money awarded to support study",
+      "example": "A scholarship helped pay for her books."
+    },
+    {
+      "word": "seminar",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a class centered on discussion",
+      "example": "The seminar meets on Fridays."
+    },
+    {
+      "word": "undergraduate",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a student working toward a first degree",
+      "example": "As an undergraduate, Mina worked in a lab."
+    },
+    {
+      "word": "workload",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the amount of work someone must do",
+      "example": "I reduced my workload by dropping one course."
+    },
+    {
+      "word": "accreditation",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "formal recognition that standards are met",
+      "example": "The nursing program received accreditation last year."
+    },
+    {
+      "word": "admission",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "permission to enter a school or program",
+      "example": "Admission requires an English test."
+    },
+    {
+      "word": "alumnus",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a male former student or graduate",
+      "example": "An alumnus funded the new theater."
+    },
+    {
+      "word": "apprenticeship",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "training while working under a skilled person",
+      "example": "The apprenticeship combines paid work with classes."
+    },
+    {
+      "word": "authoritative",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "reliable because it comes from an expert",
+      "example": "The textbook is an authoritative guide to grammar."
+    },
+    {
+      "word": "credential",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "documented evidence of a qualification",
+      "example": "Employers can verify the credential online."
+    },
+    {
+      "word": "deduction",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a conclusion drawn from known facts",
+      "example": "Her deduction relied on the dates in the letter."
+    },
+    {
+      "word": "enrichment",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "activities that deepen or broaden learning",
+      "example": "Chess is offered as an enrichment activity."
+    },
+    {
+      "word": "enunciate",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to pronounce each word clearly",
+      "example": "The instructor asked us to enunciate each syllable."
+    },
+    {
+      "word": "excerpt",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a short passage taken from a longer work",
+      "example": "We read an excerpt from the novel."
+    },
+    {
+      "word": "handout",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a printed or digital sheet given to a group",
+      "example": "The handout lists ten discussion questions."
+    },
+    {
+      "word": "immersion",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "learning through extensive exposure to a language",
+      "example": "The school offers an immersion program in French."
+    },
+    {
+      "word": "induction",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "reasoning from particular cases toward a general claim",
+      "example": "By induction, the students proposed a general rule."
+    },
+    {
+      "word": "lecture",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a talk that teaches a subject",
+      "example": "The lecture covered ancient trade routes."
+    },
+    {
+      "word": "memorize",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to learn something so it can be recalled",
+      "example": "I use flashcards to memorize new terms."
+    },
+    {
+      "word": "notation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a system of written signs",
+      "example": "Musical notation shows the pitch of each note."
+    },
+    {
+      "word": "paraphrase",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to express an idea in different words",
+      "example": "Try to paraphrase the speaker's main argument."
+    },
+    {
+      "word": "plagiarism",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "presenting someone else's work as your own",
+      "example": "Copying a passage without credit is plagiarism."
+    },
+    {
+      "word": "placement",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "assignment to a suitable level or position",
+      "example": "Your test score determines course placement."
+    },
+    {
+      "word": "proficiency",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a high degree of skill",
+      "example": "The exam measures proficiency in English."
+    },
+    {
+      "word": "pronunciation",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "the way a word is spoken",
+      "example": "Check the pronunciation before you record your answer."
+    },
+    {
+      "word": "punctual",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "arriving or happening at the expected time",
+      "example": "Please be punctual for the oral exam."
+    },
+    {
+      "word": "retention",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the ability to keep information in memory",
+      "example": "Short review sessions improved retention."
+    },
+    {
+      "word": "revise",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to improve or correct a draft",
+      "example": "I will revise the final paragraph tonight."
+    },
+    {
+      "word": "scaffold",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to support learning in stages",
+      "example": "Teachers scaffold the task with outlines and examples."
+    },
+    {
+      "word": "self-paced",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "completed at a speed chosen by the learner",
+      "example": "The self-paced course has no weekly deadlines."
+    },
+    {
+      "word": "specialization",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a subject within a wider field on which someone focuses",
+      "example": "Her specialization is medieval history."
+    },
+    {
+      "word": "stipend",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a fixed payment to help cover expenses",
+      "example": "The stipend pays for meals and transport."
+    },
+    {
+      "word": "supplement",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to add something that improves or completes a resource",
+      "example": "I supplement the textbook with free videos."
+    },
+    {
+      "word": "timetable",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a schedule showing times of classes or events",
+      "example": "The revised timetable moves chemistry to Monday."
+    },
+    {
+      "word": "tutorial",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a session or guide for learning a specific skill",
+      "example": "The tutorial explains how to cite a journal article."
+    },
+    {
+      "word": "underperform",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to do less well than expected",
+      "example": "Students may underperform when instructions are unclear."
+    },
+    {
+      "word": "vocational",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "related to training for a particular occupation",
+      "example": "The college runs a vocational course in carpentry."
+    },
+    {
+      "word": "waiver",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an official decision to remove a requirement",
+      "example": "She received a waiver for the application fee."
+    },
+    {
+      "word": "workshop",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a session involving practical activities",
+      "example": "The writing workshop includes peer review."
+    },
+    {
+      "word": "deferral",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a formal delay to a later date",
+      "example": "The applicant requested a deferral until next fall."
+    },
+    {
+      "word": "matriculate",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to become formally enrolled at a college",
+      "example": "The new students matriculate in September."
+    },
+    {
+      "word": "registrar",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an official responsible for student records",
+      "example": "The registrar mailed the official transcript."
+    },
+    {
+      "word": "valedictorian",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a top graduate chosen to give a farewell speech",
+      "example": "The valedictorian spoke about her classmates."
+    }
+  ]
+}

@@ -1,0 +1,511 @@
+{
+  "id": "earth-and-weather",
+  "title": "Earth and weather",
+  "description": "Terms for geology, landforms, water and atmospheric conditions.",
+  "words": [
+    {
+      "word": "aquifer",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a layer of rock or sediment that holds groundwater",
+      "example": "The village draws water from a shallow aquifer."
+    },
+    {
+      "word": "altitude",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "height above sea level",
+      "example": "Snow lasts longer at high altitude."
+    },
+    {
+      "word": "arid",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "extremely dry because of little rainfall",
+      "example": "Few trees grow in the arid valley."
+    },
+    {
+      "word": "avalanche",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a mass of snow or rock sliding down a slope",
+      "example": "An avalanche closed the mountain road."
+    },
+    {
+      "word": "basalt",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a dark rock formed when lava cools",
+      "example": "The island's cliffs are made of basalt."
+    },
+    {
+      "word": "basin",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a low area drained by a river or enclosed by higher land",
+      "example": "Streams in the basin flow into one lake."
+    },
+    {
+      "word": "bedrock",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "solid rock beneath soil or loose material",
+      "example": "The builders anchored the bridge in bedrock."
+    },
+    {
+      "word": "boulder",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a very large rock",
+      "example": "A boulder blocked the trail."
+    },
+    {
+      "word": "canyon",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a deep valley with steep sides",
+      "example": "The river carved a narrow canyon."
+    },
+    {
+      "word": "cavern",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a large cave or chamber underground",
+      "example": "A stream runs through the limestone cavern."
+    },
+    {
+      "word": "circulation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "movement along a recurring path",
+      "example": "Ocean circulation carries heat around the planet."
+    },
+    {
+      "word": "coastal",
+      "pos": "adjective",
+      "level": "B1",
+      "meaning": "near or connected with the coast",
+      "example": "Coastal towns face rising flood risks."
+    },
+    {
+      "word": "condensation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the change from gas into liquid",
+      "example": "Condensation formed on the cold window."
+    },
+    {
+      "word": "confluence",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the place where two rivers join",
+      "example": "The city lies at the confluence of two rivers."
+    },
+    {
+      "word": "continental",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "relating to a continent or its interior",
+      "example": "Continental ice sheets once covered the region."
+    },
+    {
+      "word": "crater",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a bowl-shaped opening caused by an impact or eruption",
+      "example": "The crater filled with rainwater."
+    },
+    {
+      "word": "crust",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the solid outer layer of the Earth",
+      "example": "Some minerals are common in Earth's crust."
+    },
+    {
+      "word": "delta",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "land formed from sediment where a river enters a larger body of water",
+      "example": "Rice farms spread across the river delta."
+    },
+    {
+      "word": "downpour",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a short period of very heavy rain",
+      "example": "A sudden downpour flooded the entrance."
+    },
+    {
+      "word": "drainage",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the removal or flow of excess water",
+      "example": "Better drainage keeps the playing field dry."
+    },
+    {
+      "word": "epicenter",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the point on Earth's surface directly above an earthquake's origin",
+      "example": "The closest village lay ten kilometers from the epicenter."
+    },
+    {
+      "word": "estuary",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the tidal part of a river where freshwater mixes with seawater",
+      "example": "Juvenile fish shelter in the estuary."
+    },
+    {
+      "word": "fault",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a break in rock along which movement has occurred",
+      "example": "The earthquake happened along a deep fault."
+    },
+    {
+      "word": "fissure",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a long narrow opening in a surface",
+      "example": "Steam escaped through a fissure in the rock."
+    },
+    {
+      "word": "foothill",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a low hill near the base of a mountain",
+      "example": "They camped on a foothill below the snow line."
+    },
+    {
+      "word": "forecast",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a prediction of future conditions",
+      "example": "The forecast calls for snow tomorrow."
+    },
+    {
+      "word": "freshwater",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "containing or living in water with little salt",
+      "example": "The lake supports several freshwater fish."
+    },
+    {
+      "word": "frost",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "small ice crystals that form on a cold surface",
+      "example": "Frost covered the grass before sunrise."
+    },
+    {
+      "word": "geothermal",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "relating to heat from inside the Earth",
+      "example": "The town uses geothermal heat in its pools."
+    },
+    {
+      "word": "glacier",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a large mass of ice that slowly moves over land",
+      "example": "The glacier has retreated since the photographs were taken."
+    },
+    {
+      "word": "granite",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a hard rock formed by slowly cooling magma underground",
+      "example": "The steps were carved from granite."
+    },
+    {
+      "word": "groundwater",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "water held in soil and rock below the surface",
+      "example": "The wells tap groundwater beneath the fields."
+    },
+    {
+      "word": "hail",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "small balls of ice that fall during storms",
+      "example": "Hail damaged crops in the valley."
+    },
+    {
+      "word": "hemisphere",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "one of the halves of a planet or sphere",
+      "example": "January is a summer month in the Southern Hemisphere."
+    },
+    {
+      "word": "humidity",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the amount of water vapor in the air",
+      "example": "High humidity made the room feel warmer."
+    },
+    {
+      "word": "hurricane",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a powerful tropical storm with very strong winds",
+      "example": "The hurricane damaged the coastal road."
+    },
+    {
+      "word": "igneous",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "formed when molten rock cools",
+      "example": "Basalt is an igneous rock."
+    },
+    {
+      "word": "inland",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "away from the coast",
+      "example": "Inland villages receive less rain during summer."
+    },
+    {
+      "word": "lagoon",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a shallow body of water partly separated from a larger body",
+      "example": "A reef protects the lagoon from large waves."
+    },
+    {
+      "word": "landslide",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the movement of rock or soil down a slope",
+      "example": "A landslide buried part of the highway."
+    },
+    {
+      "word": "latitude",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "distance north or south of the equator measured in degrees",
+      "example": "The town lies at a latitude of forty degrees north."
+    },
+    {
+      "word": "longitude",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "distance east or west of a reference meridian measured in degrees",
+      "example": "The receiver records latitude and longitude."
+    },
+    {
+      "word": "magma",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "molten rock beneath Earth's surface",
+      "example": "Magma rose through cracks in the crust."
+    },
+    {
+      "word": "meander",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to follow a winding course",
+      "example": "The river continues to meander across the plain."
+    },
+    {
+      "word": "metamorphic",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "changed from existing rock by heat, pressure or fluids",
+      "example": "Marble is a metamorphic rock."
+    },
+    {
+      "word": "meteorology",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the scientific study of weather and the atmosphere",
+      "example": "She studied meteorology before becoming a forecaster."
+    },
+    {
+      "word": "monsoon",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a seasonal change in wind patterns often associated with heavy rain",
+      "example": "The summer monsoon brings rain to the rice fields."
+    },
+    {
+      "word": "oasis",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a place with water and vegetation in a desert",
+      "example": "Travelers stopped to rest near the oasis."
+    },
+    {
+      "word": "outcrop",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "rock that is exposed at the surface",
+      "example": "Fossils were visible in the outcrop."
+    },
+    {
+      "word": "permafrost",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "ground that remains frozen for at least two years",
+      "example": "Thawing permafrost can damage roads."
+    },
+    {
+      "word": "plateau",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an area of high, relatively flat land",
+      "example": "The road climbs onto a broad plateau."
+    },
+    {
+      "word": "precipitation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "water that falls from the atmosphere as rain, snow or other forms",
+      "example": "Most precipitation falls between May and August."
+    },
+    {
+      "word": "quarry",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a place where stone is taken from the ground",
+      "example": "The quarry supplied stone for the bridge."
+    },
+    {
+      "word": "reservoir",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a natural or artificial place where water is stored",
+      "example": "The reservoir provides water to three towns."
+    },
+    {
+      "word": "ridge",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a long narrow raised area of land",
+      "example": "The hikers followed the ridge to the summit."
+    },
+    {
+      "word": "runoff",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "water that flows over land after rain or snowmelt",
+      "example": "Grass slows runoff during heavy storms."
+    },
+    {
+      "word": "salinity",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the amount of dissolved salt in water or soil",
+      "example": "Rain lowers the surface salinity of the bay."
+    },
+    {
+      "word": "seismic",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "relating to earthquakes or vibrations in the Earth",
+      "example": "Sensors recorded seismic activity near the volcano."
+    },
+    {
+      "word": "silt",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "fine particles carried or left by water",
+      "example": "The flood left a thin layer of silt."
+    },
+    {
+      "word": "slope",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a surface that rises or falls at an angle",
+      "example": "The slope faces south and receives more sun."
+    },
+    {
+      "word": "strait",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a narrow waterway between two larger bodies of water",
+      "example": "Ships must pass through a narrow strait."
+    },
+    {
+      "word": "stratum",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a single layer of rock or soil",
+      "example": "The lowest stratum contains marine fossils."
+    },
+    {
+      "word": "summit",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the highest point of a mountain",
+      "example": "We reached the summit at dawn."
+    },
+    {
+      "word": "tectonic",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "relating to the structure or movement of Earth's crust",
+      "example": "Tectonic plates move very slowly."
+    },
+    {
+      "word": "temperate",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "having a moderate climate",
+      "example": "Oaks thrive in many temperate regions."
+    },
+    {
+      "word": "tributary",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a river or stream that flows into a larger river",
+      "example": "The north fork is a tributary of the main river."
+    },
+    {
+      "word": "tundra",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a cold, treeless region with low-growing vegetation",
+      "example": "Mosses grow on the tundra."
+    },
+    {
+      "word": "turbulence",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "irregular movement in a fluid such as air or water",
+      "example": "The flight encountered turbulence over the mountains."
+    },
+    {
+      "word": "vent",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an opening through which gas or liquid escapes",
+      "example": "Steam rises from a volcanic vent."
+    },
+    {
+      "word": "watershed",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "an area of land that drains into a common body of water",
+      "example": "The forest protects the city's watershed."
+    },
+    {
+      "word": "brackish",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "somewhat salty from a mix of fresh water and seawater",
+      "example": "The reeds tolerate brackish water."
+    },
+    {
+      "word": "sedimentary",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "formed as deposited material builds up and hardens",
+      "example": "Sandstone is a sedimentary rock."
+    }
+  ]
+}

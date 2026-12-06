@@ -86,7 +86,7 @@ For development, **`dev.bat`** runs the API with auto-reload and the web app wit
 |  📝  | **Feedback**   | Rubric self-marking, experimental writing checks that quote your own sentences, and optional offline speaking transcription                                  |
 |  📈  | **Progress**   | Accuracy by task and section, a study streak, recommendations, and readiness evidence from the diagnostic, timed sections and mocks                          |
 |  📚  | **Learn**      | A searchable handbook, a guide for each task that names the skills it tests, and a source catalog that works offline                                         |
-|  🔤  | **Vocabulary & Grammar** | A word list of 266 TOEFL words with meanings, examples, synonyms and word families, flashcards that remember the words you know, 35 grammar topics with rules and the mistakes learners make most, and vocabulary and grammar drills |
+|  🔤  | **Vocabulary & Grammar** | 1,304 vocabulary entries across 24 themes, with definitions, example sentences and flashcards that track the words you know. The grammar book covers 71 topics with rules and common mistakes. The app also includes vocabulary and grammar drills. |
 |  🔁  | **Mistakes**   | Recent wrong answers with their evidence and explanations, plus new practice for the same skill                                                              |
 |  💾  | **Your data**  | JSON history export, full backup and restore including recordings, and progress reset                                                                        |
 

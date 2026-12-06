@@ -1,0 +1,511 @@
+{
+  "id": "government-and-public-life",
+  "title": "Government and public life",
+  "description": "Vocabulary for civic institutions, public decisions and community participation.",
+  "words": [
+    {
+      "word": "advocacy",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "public support for an idea or cause",
+      "example": "Her advocacy helped improve access to the library."
+    },
+    {
+      "word": "amendment",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a formal change to a law or document",
+      "example": "The committee approved an amendment to the proposal."
+    },
+    {
+      "word": "arbitration",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "settlement of a dispute by an agreed independent decision maker",
+      "example": "The contract sends unresolved disputes to arbitration."
+    },
+    {
+      "word": "assembly",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a group of people meeting for a common purpose",
+      "example": "The local assembly voted on the transport plan."
+    },
+    {
+      "word": "audit",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an official examination of records or processes",
+      "example": "The audit found several accounting errors."
+    },
+    {
+      "word": "autonomy",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the freedom to govern or make decisions independently",
+      "example": "The local offices were granted greater autonomy."
+    },
+    {
+      "word": "ballot",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a paper or electronic form used to vote",
+      "example": "Three candidates appeared on the ballot."
+    },
+    {
+      "word": "bureaucracy",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a system of administration with many formal procedures",
+      "example": "The new form was designed to reduce bureaucracy."
+    },
+    {
+      "word": "bylaw",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a rule made by a local authority or organization",
+      "example": "The bylaw limits building height near the park."
+    },
+    {
+      "word": "cabinet",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a group of senior government ministers or advisers",
+      "example": "The cabinet discussed the budget on Monday."
+    },
+    {
+      "word": "candidate",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a person seeking election or appointment",
+      "example": "Each candidate answered questions from residents."
+    },
+    {
+      "word": "charter",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a formal document establishing rights or purposes",
+      "example": "The city charter defines the duties of the mayor."
+    },
+    {
+      "word": "citizenship",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the status of being a citizen of a country",
+      "example": "Applicants must meet residency conditions for citizenship."
+    },
+    {
+      "word": "civic",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "relating to a community or its citizens",
+      "example": "The class encourages civic participation."
+    },
+    {
+      "word": "coalition",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "groups working together for a shared objective",
+      "example": "A coalition of neighborhood groups supported the park."
+    },
+    {
+      "word": "commission",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a group given an official duty",
+      "example": "A commission reviewed the county's polling sites."
+    },
+    {
+      "word": "committee",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a group appointed to perform a task or make decisions",
+      "example": "The committee meets once a month."
+    },
+    {
+      "word": "compliance",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the act of following a rule or requirement",
+      "example": "Regular inspections check compliance with safety rules."
+    },
+    {
+      "word": "constituency",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the people represented by an elected official or their district",
+      "example": "The representative held meetings across her constituency."
+    },
+    {
+      "word": "constitution",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the basic rules and principles of a government or organization",
+      "example": "The constitution sets out the powers of the legislature."
+    },
+    {
+      "word": "consultation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a process of asking for advice or opinions before deciding",
+      "example": "Public consultation began before designs were finalized."
+    },
+    {
+      "word": "decree",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a binding order issued by an authority",
+      "example": "The decree changed eligibility for the program."
+    },
+    {
+      "word": "delegate",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to give someone responsibility for a task",
+      "example": "The chair can delegate routine decisions to a deputy."
+    },
+    {
+      "word": "deliberation",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "careful consideration or discussion before deciding",
+      "example": "The panel reached a decision after hours of deliberation."
+    },
+    {
+      "word": "diplomacy",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the management of relations through negotiation",
+      "example": "The agreement followed months of diplomacy."
+    },
+    {
+      "word": "disclosure",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the act of making information known",
+      "example": "The rules require disclosure of campaign donations."
+    },
+    {
+      "word": "district",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "an area with particular boundaries or a common purpose",
+      "example": "The library serves the entire district."
+    },
+    {
+      "word": "electorate",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "all the people entitled to vote in an election",
+      "example": "More than half the electorate voted."
+    },
+    {
+      "word": "embassy",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the official office of one country in another",
+      "example": "She applied for the visa through the embassy."
+    },
+    {
+      "word": "endorsement",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a public statement of support or approval",
+      "example": "The candidate received the union's endorsement."
+    },
+    {
+      "word": "enforce",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to make sure a rule is followed",
+      "example": "The housing office will enforce the new limits."
+    },
+    {
+      "word": "entitlement",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a right to receive something under a rule or law",
+      "example": "The notice explains each employee's leave entitlement."
+    },
+    {
+      "word": "federal",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "relating to a central government that shares powers with regional governments",
+      "example": "Federal funding helped rebuild the bridge."
+    },
+    {
+      "word": "forum",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a place or event for public discussion",
+      "example": "Residents raised the issue at a public forum."
+    },
+    {
+      "word": "franchise",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the right to vote",
+      "example": "The reform extended the franchise to younger adults."
+    },
+    {
+      "word": "governance",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the way an institution is directed and held accountable",
+      "example": "The board approved changes to university governance."
+    },
+    {
+      "word": "grievance",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a complaint about unfair treatment",
+      "example": "Employees can file a grievance in writing."
+    },
+    {
+      "word": "hearing",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an official meeting to consider evidence or views",
+      "example": "The council scheduled a public hearing for Tuesday."
+    },
+    {
+      "word": "impartial",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "fair and independent of personal preference",
+      "example": "An impartial panel reviewed the complaint."
+    },
+    {
+      "word": "incumbent",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the person currently holding an official position",
+      "example": "The incumbent announced plans to run again."
+    },
+    {
+      "word": "initiative",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a new plan intended to address a problem",
+      "example": "The initiative will expand evening bus service."
+    },
+    {
+      "word": "intervention",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "action taken to influence an outcome",
+      "example": "Early intervention helped keep the mediation process on track."
+    },
+    {
+      "word": "jurisdiction",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the legal authority to act or the area it covers",
+      "example": "The dispute falls within the court's jurisdiction."
+    },
+    {
+      "word": "legislation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "laws or the process of making them",
+      "example": "The proposed legislation would change parking rules."
+    },
+    {
+      "word": "legislature",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a group with the power to make laws",
+      "example": "The legislature debated the education budget."
+    },
+    {
+      "word": "liaison",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "communication or cooperation between groups",
+      "example": "The role involves liaison with neighborhood organizations."
+    },
+    {
+      "word": "lobby",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to try to influence officials about an issue",
+      "example": "Residents lobby for safer street crossings."
+    },
+    {
+      "word": "mandate",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "official authority or instruction to do something",
+      "example": "The agency has a mandate to monitor air quality."
+    },
+    {
+      "word": "mediation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a process in which a neutral person helps parties reach agreement",
+      "example": "The neighbors resolved their disagreement through mediation."
+    },
+    {
+      "word": "municipal",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "relating to the government of a city or town",
+      "example": "The municipal library opens at nine."
+    },
+    {
+      "word": "nominate",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to formally propose someone for a position or award",
+      "example": "Members can nominate one candidate each."
+    },
+    {
+      "word": "ordinance",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a local law or regulation",
+      "example": "A local ordinance protects the historic market."
+    },
+    {
+      "word": "oversight",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "supervision intended to ensure proper conduct",
+      "example": "The project lacked financial oversight."
+    },
+    {
+      "word": "petition",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a formal written request supported by signatures",
+      "example": "Students signed a petition for longer library hours."
+    },
+    {
+      "word": "platform",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the policies or positions a candidate or party promotes",
+      "example": "Affordable housing was central to her platform."
+    },
+    {
+      "word": "polling",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the collection of opinions or votes",
+      "example": "Polling suggested support for a new park."
+    },
+    {
+      "word": "ratify",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to approve an agreement formally",
+      "example": "Both councils must ratify the contract."
+    },
+    {
+      "word": "referendum",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a direct vote by the public on a specific proposal",
+      "example": "The city held a referendum on the transit plan."
+    },
+    {
+      "word": "regulation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an official rule controlling an activity",
+      "example": "A new regulation protects public access to the beach."
+    },
+    {
+      "word": "representation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the act of speaking or acting for others",
+      "example": "The changes increased student representation on the board."
+    },
+    {
+      "word": "resolution",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a formal decision adopted by a group",
+      "example": "The council passed a resolution to protect the archive."
+    },
+    {
+      "word": "sanction",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an official penalty for breaking a rule",
+      "example": "The league imposed a sanction for repeated violations."
+    },
+    {
+      "word": "scrutiny",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "close and careful examination",
+      "example": "The budget came under public scrutiny."
+    },
+    {
+      "word": "sovereignty",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "supreme authority over a state or territory",
+      "example": "The agreement recognized the island's sovereignty."
+    },
+    {
+      "word": "stakeholder",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a person or group affected by a decision",
+      "example": "Each stakeholder could comment on the draft."
+    },
+    {
+      "word": "statute",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a written law passed by a legislative body",
+      "example": "The statute specifies how records must be stored."
+    },
+    {
+      "word": "testimony",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a formal statement given as evidence",
+      "example": "The committee heard testimony from local residents."
+    },
+    {
+      "word": "transparency",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "openness about decisions and how they are made",
+      "example": "Publishing the minutes improved transparency."
+    },
+    {
+      "word": "treaty",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a formal agreement between countries",
+      "example": "The two countries signed a trade treaty."
+    },
+    {
+      "word": "tribunal",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a body that decides legal or official disputes",
+      "example": "The tribunal heard an appeal from the tenant."
+    },
+    {
+      "word": "turnout",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the number or proportion of people who attend or vote",
+      "example": "Voter turnout rose during the local election."
+    },
+    {
+      "word": "veto",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the power to reject an official decision or proposal",
+      "example": "The mayor threatened to use her veto."
+    }
+  ]
+}

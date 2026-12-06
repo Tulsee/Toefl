@@ -1,0 +1,511 @@
+{
+  "id": "history-and-archaeology",
+  "title": "History and archaeology",
+  "description": "Terms for historical periods, material evidence and the study of past societies.",
+  "words": [
+    {
+      "word": "abdicate",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to give up a throne or high office formally",
+      "example": "The king chose to abdicate after the crisis."
+    },
+    {
+      "word": "ancestry",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a person's family descent",
+      "example": "The records helped her trace her ancestry."
+    },
+    {
+      "word": "annals",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "historical records arranged by year",
+      "example": "The flood appears in the town's annals."
+    },
+    {
+      "word": "antiquity",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the distant past, particularly the ancient world",
+      "example": "The harbor was a trading center in antiquity."
+    },
+    {
+      "word": "apogee",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the highest point of development or success",
+      "example": "The port reached its apogee in the seventeenth century."
+    },
+    {
+      "word": "archaeologist",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a specialist who studies the past through material remains",
+      "example": "The archaeologist recorded the location of each pot."
+    },
+    {
+      "word": "armistice",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "an agreement to stop fighting",
+      "example": "The armistice took effect at noon."
+    },
+    {
+      "word": "artisan",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a skilled worker who makes things by hand",
+      "example": "A local artisan repaired the carved doors."
+    },
+    {
+      "word": "ascendancy",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a position of power or growing influence",
+      "example": "The merchant families gained ascendancy through trade."
+    },
+    {
+      "word": "bequest",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "money or property left to someone in a will",
+      "example": "A bequest paid for the museum's first gallery."
+    },
+    {
+      "word": "chronicle",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a record of events in the order they happened",
+      "example": "The chronicle describes three severe winters."
+    },
+    {
+      "word": "chronology",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the arrangement of events in time order",
+      "example": "The historian used letters to reconstruct the chronology."
+    },
+    {
+      "word": "citadel",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a fortress protecting a town or city",
+      "example": "The citadel overlooks the river crossing."
+    },
+    {
+      "word": "clay",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "fine earth that can be shaped when wet and hardened",
+      "example": "The jar was made from local clay."
+    },
+    {
+      "word": "coinage",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the coins used or issued in a place or period",
+      "example": "Silver coinage circulated widely through the region."
+    },
+    {
+      "word": "commemorate",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to honor the memory of a person or event",
+      "example": "The plaque was installed to commemorate the opening."
+    },
+    {
+      "word": "conquest",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the taking of control of a place by force",
+      "example": "The conquest changed who controlled the trading roads."
+    },
+    {
+      "word": "contemporary",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "existing or living in the same period",
+      "example": "Few contemporary accounts mention the earthquake."
+    },
+    {
+      "word": "cremation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the burning of a dead body as part of funeral arrangements",
+      "example": "The burial site contained evidence of cremation."
+    },
+    {
+      "word": "decipher",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to work out the meaning of a code or unclear writing",
+      "example": "It took years to decipher the inscription."
+    },
+    {
+      "word": "deposition",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the process by which material is laid down",
+      "example": "Repeated deposition left distinct layers on the valley floor."
+    },
+    {
+      "word": "descendant",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a person related by descent to an earlier family member",
+      "example": "A descendant of the builder attended the ceremony."
+    },
+    {
+      "word": "diaspora",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a population spread away from its ancestral homeland",
+      "example": "Letters link the diaspora to relatives in the port."
+    },
+    {
+      "word": "dynasty",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a series of rulers from the same family",
+      "example": "The dynasty controlled the valley for two centuries."
+    },
+    {
+      "word": "earthwork",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a structure made by moving or shaping soil",
+      "example": "A low earthwork marks the former boundary."
+    },
+    {
+      "word": "effigy",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a sculpture or model representing a person",
+      "example": "A stone effigy lies above the tomb."
+    },
+    {
+      "word": "epitaph",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "words written in memory of a dead person, often on a grave",
+      "example": "The epitaph names the person's trade."
+    },
+    {
+      "word": "excavate",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to uncover by carefully digging",
+      "example": "The team plans to excavate a second trench."
+    },
+    {
+      "word": "facsimile",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "an exact-looking copy of an original document or image",
+      "example": "Visitors can examine a facsimile of the map."
+    },
+    {
+      "word": "foundry",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a place where metal is melted and cast into objects",
+      "example": "The foundry produced the town's iron railings."
+    },
+    {
+      "word": "fragment",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a small part broken off from a larger object",
+      "example": "A fragment of the bowl still showed painted lines."
+    },
+    {
+      "word": "genealogy",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the study or record of family descent",
+      "example": "The family genealogy reaches back four generations."
+    },
+    {
+      "word": "guild",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an association of people in the same trade",
+      "example": "The bakers' guild set standards for loaves."
+    },
+    {
+      "word": "heir",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a person entitled to inherit property or a title",
+      "example": "The youngest daughter became the heir to the estate."
+    },
+    {
+      "word": "historiography",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the study of how history is written and interpreted",
+      "example": "The seminar examines the historiography of migration."
+    },
+    {
+      "word": "hoard",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a collection of valuable objects hidden or stored together",
+      "example": "Workers uncovered a hoard of silver coins."
+    },
+    {
+      "word": "iconography",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the images and symbols characteristic of a work or tradition",
+      "example": "Scholars compared the iconography of the two temples."
+    },
+    {
+      "word": "inscription",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "words carved, written or marked on an object",
+      "example": "The inscription names the donor."
+    },
+    {
+      "word": "irrigation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "supplying water to crops or land through managed channels or equipment",
+      "example": "Ancient irrigation made farming possible in the valley."
+    },
+    {
+      "word": "kiln",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an oven used to bake clay or other materials at high temperatures",
+      "example": "The pottery hardened in the kiln."
+    },
+    {
+      "word": "lineage",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a line of descent from an ancestor",
+      "example": "The documents trace the lineage of the ruling family."
+    },
+    {
+      "word": "lithic",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "relating to stone, especially stone tools",
+      "example": "The site yielded many lithic artifacts."
+    },
+    {
+      "word": "manor",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a large country house or the estate attached to it",
+      "example": "The manor appears on the earliest map."
+    },
+    {
+      "word": "mausoleum",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a building containing a tomb or tombs",
+      "example": "A marble mausoleum stands beside the chapel."
+    },
+    {
+      "word": "medieval",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "relating to the Middle Ages",
+      "example": "A medieval wall survives near the harbor."
+    },
+    {
+      "word": "megalith",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a very large stone used in a prehistoric structure",
+      "example": "The largest megalith weighs several tons."
+    },
+    {
+      "word": "migration",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the movement of people or animals from one place to another",
+      "example": "The letters describe migration from the countryside."
+    },
+    {
+      "word": "mint",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a place where coins are made",
+      "example": "The mint supplied coins for the entire kingdom."
+    },
+    {
+      "word": "monastery",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a place where a religious community of monks lives",
+      "example": "The monastery preserved several early manuscripts."
+    },
+    {
+      "word": "monument",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a structure built to remember a person or event",
+      "example": "A monument marks the site of the first station."
+    },
+    {
+      "word": "mosaic",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a picture or pattern made from small pieces set together",
+      "example": "The mosaic contains small pieces of blue glass."
+    },
+    {
+      "word": "neolithic",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "relating to the later Stone Age, often associated with early farming",
+      "example": "The museum displays Neolithic pottery."
+    },
+    {
+      "word": "nomadic",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "moving from place to place without a permanent settlement",
+      "example": "The region supported nomadic herding communities."
+    },
+    {
+      "word": "obelisk",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a tall four-sided monument that narrows to a point",
+      "example": "An obelisk stands at the center of the square."
+    },
+    {
+      "word": "oral history",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "recorded memories and observations of people who experienced past events",
+      "example": "Her oral history documents life in the mining town."
+    },
+    {
+      "word": "patronage",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "support, often financial, provided by an influential person",
+      "example": "The composer depended on royal patronage."
+    },
+    {
+      "word": "periodization",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the division of history into periods for study",
+      "example": "The chapter questions a common periodization of the region's history."
+    },
+    {
+      "word": "prehistoric",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "dating from before a society's written records",
+      "example": "Prehistoric tools were found near the lake."
+    },
+    {
+      "word": "provenance",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the documented origin or ownership history of an object",
+      "example": "The museum could verify the painting's provenance."
+    },
+    {
+      "word": "reign",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the period during which a monarch rules",
+      "example": "The bridge was built during her reign."
+    },
+    {
+      "word": "relic",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an object surviving from an earlier period",
+      "example": "The iron key is a relic of the original building."
+    },
+    {
+      "word": "repatriation",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the return of people or objects to their country of origin",
+      "example": "The museum approved the repatriation of several objects."
+    },
+    {
+      "word": "ruin",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the remains of a building or structure",
+      "example": "The stone ruin stands on a windy ridge."
+    },
+    {
+      "word": "scribe",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a person who copies documents by hand",
+      "example": "A scribe copied the agreement onto parchment."
+    },
+    {
+      "word": "settlement",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a place where people establish a community",
+      "example": "A small settlement grew near the spring."
+    },
+    {
+      "word": "shard",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a broken piece of glass, pottery or another hard material",
+      "example": "A blue shard lay beside the hearth."
+    },
+    {
+      "word": "stratigraphy",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the study of layers and their order at a site",
+      "example": "The team used stratigraphy to establish which wall was older."
+    },
+    {
+      "word": "succession crisis",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a conflict or uncertainty over who should take power next",
+      "example": "The ruler's sudden death caused a succession crisis."
+    },
+    {
+      "word": "textile",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a material made by weaving, knitting or a similar process",
+      "example": "Dry sand helped preserve the ancient textile."
+    },
+    {
+      "word": "tomb",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a structure or chamber where someone is buried",
+      "example": "The tomb was carved into the rock."
+    },
+    {
+      "word": "transcribe",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to make a written copy or record of something",
+      "example": "The researcher will transcribe the handwritten letters."
+    },
+    {
+      "word": "vestige",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a surviving trace of something that mostly disappeared",
+      "example": "The arch is the last vestige of the old gateway."
+    }
+  ]
+}

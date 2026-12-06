@@ -1,0 +1,511 @@
+{
+  "id": "mathematics-and-data",
+  "title": "Mathematics and data",
+  "description": "Vocabulary for numbers, graphs, probability and measurement.",
+  "words": [
+    {
+      "word": "absolute value",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the distance of a number from zero",
+      "example": "The absolute value of negative five is five."
+    },
+    {
+      "word": "aggregation",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the combination of several quantities or records into a total or group",
+      "example": "Monthly aggregation revealed a seasonal pattern."
+    },
+    {
+      "word": "algorithm",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a series of defined steps for solving a problem",
+      "example": "The algorithm sorts the entries by date."
+    },
+    {
+      "word": "angle",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "the amount of turn between two lines meeting at a point",
+      "example": "The two walls meet at a right angle."
+    },
+    {
+      "word": "approximate",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "close to the true value without being exact",
+      "example": "The sign gives the approximate distance to the summit."
+    },
+    {
+      "word": "arithmetic",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "calculation using numbers",
+      "example": "Basic arithmetic helps students check their totals."
+    },
+    {
+      "word": "asymmetry",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the absence of matching parts on opposite sides",
+      "example": "The diagram highlights the asymmetry of the leaf."
+    },
+    {
+      "word": "average",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "the sum of values divided by the number of values",
+      "example": "The average of six and ten is eight."
+    },
+    {
+      "word": "axis",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a reference line on a graph or a line around which something turns",
+      "example": "Time appears on the horizontal axis."
+    },
+    {
+      "word": "baseline",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a starting measurement used for comparison",
+      "example": "The team recorded a baseline before changing the schedule."
+    },
+    {
+      "word": "calibrate",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to check or adjust an instrument against a known reference",
+      "example": "Use a standard weight to calibrate the scale."
+    },
+    {
+      "word": "categorical",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "placing observations into groups instead of measuring a numeric amount",
+      "example": "Eye color is a categorical variable."
+    },
+    {
+      "word": "coefficient",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a number that multiplies a variable in an expression",
+      "example": "In the expression five x, five is the coefficient."
+    },
+    {
+      "word": "complement",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the outcomes outside a given event in probability",
+      "example": "The complement of rolling a six includes the other five outcomes."
+    },
+    {
+      "word": "composite",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "made up of several components",
+      "example": "The report uses a composite score based on two tests."
+    },
+    {
+      "word": "compound",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "describing interest calculated on both the original money and accumulated interest",
+      "example": "Compound interest increases the balance over time."
+    },
+    {
+      "word": "conditional",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "depending on a stated condition",
+      "example": "The probability is conditional on rain falling that morning."
+    },
+    {
+      "word": "constant",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a quantity that remains unchanged",
+      "example": "In this model, the growth rate is a constant."
+    },
+    {
+      "word": "coordinate",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a value used to locate a point in a system of axes",
+      "example": "The first coordinate gives the horizontal position."
+    },
+    {
+      "word": "cumulative",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "increasing as successive amounts are added",
+      "example": "The graph shows cumulative sales since January."
+    },
+    {
+      "word": "decimal",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a number written using a point to separate whole units from fractions",
+      "example": "Write one half as a decimal."
+    },
+    {
+      "word": "denominator",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the bottom number of a fraction",
+      "example": "In three fifths, five is the denominator."
+    },
+    {
+      "word": "density",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the amount of something per unit of area or volume",
+      "example": "The population density is highest near the station."
+    },
+    {
+      "word": "dimension",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a measurable extent, such as length, width or height",
+      "example": "Check each dimension before ordering the frame."
+    },
+    {
+      "word": "discrete",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "consisting of separate, distinct values",
+      "example": "The number of rooms is a discrete variable."
+    },
+    {
+      "word": "dispersion",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the degree to which measured values spread out",
+      "example": "The second group showed greater dispersion in test scores."
+    },
+    {
+      "word": "equation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a mathematical statement that two expressions are equal",
+      "example": "Solve the equation for the missing value."
+    },
+    {
+      "word": "equivalent",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "equal in value, meaning or effect",
+      "example": "One half is equivalent to two quarters."
+    },
+    {
+      "word": "estimate",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to calculate an approximate value without exact information",
+      "example": "We can estimate the distance using a map."
+    },
+    {
+      "word": "exponent",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a number or expression that indicates a power",
+      "example": "In two cubed, three is the exponent."
+    },
+    {
+      "word": "fraction",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a number representing some part of a whole",
+      "example": "Three quarters is a fraction."
+    },
+    {
+      "word": "frequency",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "how often something occurs in a given period or collection",
+      "example": "The table records the frequency of each response."
+    },
+    {
+      "word": "geometry",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the branch of mathematics dealing with shapes and space",
+      "example": "The students use geometry to calculate the area."
+    },
+    {
+      "word": "histogram",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a chart showing the frequencies of intervals of numeric data",
+      "example": "The histogram shows that most scores were near the center."
+    },
+    {
+      "word": "horizontal",
+      "pos": "adjective",
+      "level": "B1",
+      "meaning": "parallel to a level surface",
+      "example": "Draw a horizontal line across the square."
+    },
+    {
+      "word": "increment",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a small increase or a fixed amount added at each step",
+      "example": "The temperature rose by an increment of one degree."
+    },
+    {
+      "word": "integer",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a whole number, including zero and negative whole numbers",
+      "example": "Negative seven is an integer."
+    },
+    {
+      "word": "intercept",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the point where a plotted line crosses an axis, or its value there",
+      "example": "The vertical intercept represents the initial cost."
+    },
+    {
+      "word": "interval",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a period of time or a range between two limits",
+      "example": "The device records temperatures at a fixed interval of five seconds."
+    },
+    {
+      "word": "likelihood",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the chance that something will happen",
+      "example": "Ice increases the likelihood of delays."
+    },
+    {
+      "word": "logarithm",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the power to which a base must be raised to produce a given number",
+      "example": "The base-ten logarithm of one hundred is two."
+    },
+    {
+      "word": "magnitude",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the size or extent of something",
+      "example": "The larger earthquake had a greater magnitude."
+    },
+    {
+      "word": "matrix",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a rectangular arrangement of numbers or symbols",
+      "example": "The distances were displayed in a matrix."
+    },
+    {
+      "word": "median",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the middle value in ordered data or the mean of the two middle values",
+      "example": "The median income is less affected by extreme values than the mean."
+    },
+    {
+      "word": "mode",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the value occurring most often in a set",
+      "example": "Six is the mode because it appears the most."
+    },
+    {
+      "word": "multiplier",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a number by which another number is multiplied",
+      "example": "The spreadsheet uses a multiplier of twelve to estimate annual costs."
+    },
+    {
+      "word": "negative",
+      "pos": "adjective",
+      "level": "B1",
+      "meaning": "less than zero",
+      "example": "The thermometer recorded a negative temperature."
+    },
+    {
+      "word": "nominal",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "using names or categories without an inherent order",
+      "example": "Preferred color is a nominal variable."
+    },
+    {
+      "word": "normalize",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to transform values to a common scale or reference",
+      "example": "The researchers normalize the scores before combining them."
+    },
+    {
+      "word": "numerator",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the top number of a fraction",
+      "example": "In two thirds, two is the numerator."
+    },
+    {
+      "word": "ordinal",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "showing position in an ordered series",
+      "example": "Survey ratings from poor to excellent are ordinal."
+    },
+    {
+      "word": "outlier",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a value far from most other observations",
+      "example": "One extremely large purchase was an outlier."
+    },
+    {
+      "word": "percentile",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a value below which a stated percentage of observations falls",
+      "example": "Her score was at the ninetieth percentile."
+    },
+    {
+      "word": "perimeter",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the distance around the outside of a shape",
+      "example": "Add the four sides to find the perimeter."
+    },
+    {
+      "word": "perpendicular",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "meeting another line at a right angle",
+      "example": "Draw a line perpendicular to the baseline."
+    },
+    {
+      "word": "precision",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the closeness of repeated measurements to one another",
+      "example": "The scale's precision improved after it was repaired."
+    },
+    {
+      "word": "probability",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a number or estimate expressing the chance of an event",
+      "example": "A fair coin has a probability of one half of landing heads."
+    },
+    {
+      "word": "proportion",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a part considered in relation to a whole",
+      "example": "A large proportion of respondents selected the first option."
+    },
+    {
+      "word": "quadrant",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "one of four regions made by two intersecting axes",
+      "example": "Both coordinates are positive in the first quadrant."
+    },
+    {
+      "word": "randomize",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to assign or arrange by chance",
+      "example": "The teacher will randomize the order of the questions."
+    },
+    {
+      "word": "rate",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a measure of one quantity per unit of another",
+      "example": "The rate was twenty pages per hour."
+    },
+    {
+      "word": "ratio",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a comparison of two quantities by division",
+      "example": "The recipe uses a two-to-one ratio of water to rice."
+    },
+    {
+      "word": "reciprocal",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the number that gives one when multiplied by the original number",
+      "example": "The reciprocal of four is one quarter."
+    },
+    {
+      "word": "regression",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a method for modeling how an outcome relates to other variables",
+      "example": "A regression linked heating costs to outdoor temperature."
+    },
+    {
+      "word": "remainder",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the amount left after division or subtraction",
+      "example": "Dividing seventeen by five gives a remainder of two."
+    },
+    {
+      "word": "rounding",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "reducing the precision of a number to a nearby value",
+      "example": "Rounding to the nearest whole number gives eight."
+    },
+    {
+      "word": "scatterplot",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a chart showing paired numeric observations as points",
+      "example": "The scatterplot shows a positive association."
+    },
+    {
+      "word": "sequence",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a set of items arranged in order",
+      "example": "Each number in the sequence is double the previous number."
+    },
+    {
+      "word": "simulation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a model or imitation used to explore how something behaves",
+      "example": "The simulation reproduced the pattern observed in the lab."
+    },
+    {
+      "word": "statistic",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a number calculated from a set of data",
+      "example": "The median is a useful statistic for these incomes."
+    },
+    {
+      "word": "variance",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a measure of spread based on squared distances from the mean",
+      "example": "One group had a higher variance in travel times."
+    },
+    {
+      "word": "weighted",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "giving some values more influence than others",
+      "example": "The final grade is a weighted average of three assignments."
+    }
+  ]
+}

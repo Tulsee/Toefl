@@ -1,0 +1,511 @@
+{
+  "id": "places-transport-and-housing",
+  "title": "Places, transport and housing",
+  "description": "Vocabulary for notices, travel, housing and the built environment.",
+  "words": [
+    {
+      "word": "address",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "the details identifying the location of a home or building",
+      "example": "Check the address before walking to the interview."
+    },
+    {
+      "word": "aisle",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a passage between rows of seats or shelves",
+      "example": "The train attendant walked down the aisle."
+    },
+    {
+      "word": "annex",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a building or wing added to a larger one",
+      "example": "Late classes meet in the library annex."
+    },
+    {
+      "word": "apartment",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a set of rooms forming a home within a building",
+      "example": "The apartment has two bedrooms."
+    },
+    {
+      "word": "atrium",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a large open central space inside a building",
+      "example": "Visitors gather in the atrium before each tour."
+    },
+    {
+      "word": "awning",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a cover that extends over a window or entrance",
+      "example": "We waited under the awning until the rain stopped."
+    },
+    {
+      "word": "balcony",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a platform projecting from an upper floor",
+      "example": "The room has a small balcony overlooking the courtyard."
+    },
+    {
+      "word": "barrier-free",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "designed to avoid obstacles to access",
+      "example": "The theater has a barrier-free entrance."
+    },
+    {
+      "word": "berth",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a place where a boat is moored",
+      "example": "The ferry returned to its berth before dark."
+    },
+    {
+      "word": "bike rack",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a frame for holding or locking bicycles",
+      "example": "A new bike rack stands beside the library."
+    },
+    {
+      "word": "boarding pass",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a document giving permission to board a plane or other vehicle",
+      "example": "Keep your boarding pass until the gate opens."
+    },
+    {
+      "word": "boulevard",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a wide road, often lined with trees",
+      "example": "The boulevard connects the station to the square."
+    },
+    {
+      "word": "boundary",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a line marking the limit of an area",
+      "example": "A fence marks the boundary of the property."
+    },
+    {
+      "word": "brickwork",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "work made from bricks, or the way the bricks are arranged",
+      "example": "The brickwork above the windows needs repair."
+    },
+    {
+      "word": "bypass",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a road that carries traffic around a place",
+      "example": "Heavy vehicles now use the bypass."
+    },
+    {
+      "word": "carpool",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a group arrangement for sharing car journeys",
+      "example": "The office organized a carpool for the workshop."
+    },
+    {
+      "word": "checkpoint",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a place where people or vehicles stop for inspection",
+      "example": "Show your ticket at the checkpoint."
+    },
+    {
+      "word": "commuter",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "someone who travels regularly between home and work or school",
+      "example": "A commuter can save money with a monthly pass."
+    },
+    {
+      "word": "concourse",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a large open area in a station or public building",
+      "example": "The ticket desk is at the far end of the concourse."
+    },
+    {
+      "word": "condominium",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a home in a building with individually owned units and shared areas",
+      "example": "The couple bought a condominium near the train station."
+    },
+    {
+      "word": "congestion",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a buildup that slows movement, especially of traffic",
+      "example": "Road repairs caused congestion on the main street."
+    },
+    {
+      "word": "courtyard",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an open area partly or fully surrounded by buildings",
+      "example": "Students can eat in the courtyard."
+    },
+    {
+      "word": "crosswalk",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a marked place for people to cross a road",
+      "example": "Use the crosswalk by the east entrance."
+    },
+    {
+      "word": "cul-de-sac",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a street that is closed at one end",
+      "example": "The house is at the end of a quiet cul-de-sac."
+    },
+    {
+      "word": "curb",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the raised edge between a street and its sidewalk",
+      "example": "The bus stopped beside the curb."
+    },
+    {
+      "word": "departure",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "the act or scheduled time of leaving",
+      "example": "The board lists the next departure to Boston."
+    },
+    {
+      "word": "detour",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a route taken to avoid a blocked or closed road",
+      "example": "A marked detour took drivers past the hospital."
+    },
+    {
+      "word": "driveway",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a short private road leading to a house or garage",
+      "example": "Please keep the driveway clear during repairs."
+    },
+    {
+      "word": "easement",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a legal right to use part of another person's property for a particular purpose",
+      "example": "An easement allows the crews to reach the water main."
+    },
+    {
+      "word": "elevator",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a machine that carries people between floors",
+      "example": "The elevator is beside the front desk."
+    },
+    {
+      "word": "embankment",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a raised bank of earth or stone supporting a road or holding back water",
+      "example": "A grassy embankment slopes down toward the tracks."
+    },
+    {
+      "word": "entryway",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the area just inside or outside a building entrance",
+      "example": "Leave wet umbrellas in the entryway."
+    },
+    {
+      "word": "facade",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the front exterior of a building",
+      "example": "Stone columns frame the facade."
+    },
+    {
+      "word": "fare",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "the price of a journey on public transport",
+      "example": "The new fare takes effect on Monday."
+    },
+    {
+      "word": "floor plan",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a drawing showing the arrangement of rooms on one level",
+      "example": "The floor plan shows a door between the two offices."
+    },
+    {
+      "word": "foyer",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an entrance hall in a building",
+      "example": "The hosts checked tickets in the foyer."
+    },
+    {
+      "word": "frontage",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the part of a plot or building facing a road, river or other feature",
+      "example": "The property has wide street frontage."
+    },
+    {
+      "word": "headway",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the time or distance between successive vehicles on a route",
+      "example": "Buses run with a ten-minute headway during peak hours."
+    },
+    {
+      "word": "interchange",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a junction connecting roads at different levels or a place to change routes",
+      "example": "The new interchange connects the highway and the bypass."
+    },
+    {
+      "word": "intersection",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a place where roads meet or cross",
+      "example": "Turn left at the next intersection."
+    },
+    {
+      "word": "itinerary",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a planned route or schedule for a trip",
+      "example": "The itinerary includes two museum visits."
+    },
+    {
+      "word": "landlord",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a person or organization that rents out property",
+      "example": "Ask the landlord about the broken heater."
+    },
+    {
+      "word": "layover",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a waiting period between parts of a journey",
+      "example": "We had a short layover in Denver."
+    },
+    {
+      "word": "loading bay",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a place for loading and unloading vehicles",
+      "example": "The furniture truck stopped at the loading bay."
+    },
+    {
+      "word": "lodging",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a place to stay temporarily",
+      "example": "The tour price includes lodging for three nights."
+    },
+    {
+      "word": "occupancy",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the number of people using a space or the state of being occupied",
+      "example": "The hall has a maximum occupancy of eighty."
+    },
+    {
+      "word": "overpass",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a bridge carrying a road or path over another route",
+      "example": "Pedestrians can cross the highway using the overpass."
+    },
+    {
+      "word": "parcel locker",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a secure compartment for collecting a package",
+      "example": "The pickup code opens the parcel locker."
+    },
+    {
+      "word": "pavement",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a hard surface covering a road, walkway or similar area",
+      "example": "The pavement cracked during the winter."
+    },
+    {
+      "word": "pedestrian",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a person traveling on foot",
+      "example": "The new signal gives each pedestrian more time to cross."
+    },
+    {
+      "word": "permit",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an official document granting permission",
+      "example": "A parking permit is required after five."
+    },
+    {
+      "word": "pickup point",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a place where a person or item can be collected",
+      "example": "The pickup point is outside the station."
+    },
+    {
+      "word": "plaza",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an open public square or area",
+      "example": "A market fills the plaza on Saturdays."
+    },
+    {
+      "word": "premises",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the land and buildings used by an organization or business",
+      "example": "Bicycles must remain outside the premises."
+    },
+    {
+      "word": "ramp",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a sloping surface connecting different levels",
+      "example": "A ramp leads from the sidewalk to the main door."
+    },
+    {
+      "word": "renovate",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to repair and improve a building or room",
+      "example": "The college plans to renovate two dormitories."
+    },
+    {
+      "word": "right of way",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a legal right to pass along a route or to move first in traffic",
+      "example": "At this crosswalk, pedestrians have the right of way."
+    },
+    {
+      "word": "roundabout",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a road junction where traffic moves around a central island",
+      "example": "Take the second exit at the roundabout."
+    },
+    {
+      "word": "shuttle",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a vehicle that regularly goes back and forth between two places",
+      "example": "The airport shuttle leaves every half hour."
+    },
+    {
+      "word": "sidewalk",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a paved path beside a road for people walking",
+      "example": "Keep the sidewalk clear of bicycles."
+    },
+    {
+      "word": "stairwell",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the space in a building that contains the stairs",
+      "example": "The stairwell is closed for painting."
+    },
+    {
+      "word": "suburb",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a residential area on or near the edge of a city",
+      "example": "She moved to a suburb with a direct train connection."
+    },
+    {
+      "word": "tenant",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a person who rents a property",
+      "example": "Each tenant receives a key to the laundry room."
+    },
+    {
+      "word": "toll",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a charge for using a road or bridge",
+      "example": "Drivers pay a toll to cross the bridge."
+    },
+    {
+      "word": "transfer",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to change from one vehicle or route to another",
+      "example": "Passengers transfer to the green line at City Hall."
+    },
+    {
+      "word": "transit",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the movement of people or goods, especially by public transport",
+      "example": "The city increased transit service on weekends."
+    },
+    {
+      "word": "turnstile",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a rotating gate that lets one person through at a time",
+      "example": "Tap your card before pushing through the turnstile."
+    },
+    {
+      "word": "vacancy",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a room, property or position available to be filled",
+      "example": "The hotel had one vacancy that night."
+    },
+    {
+      "word": "vestibule",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a small entrance area between the outside and an interior space",
+      "example": "The vestibule keeps cold air out of the lobby."
+    },
+    {
+      "word": "walkway",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a path intended for people walking",
+      "example": "A covered walkway connects the two buildings."
+    },
+    {
+      "word": "wayfinding",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the process of navigating a place, aided by signs or design",
+      "example": "New signs improved wayfinding in the hospital."
+    },
+    {
+      "word": "zoning",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the use of rules to control how land in different areas may be developed",
+      "example": "The council changed the zoning to allow housing near the station."
+    }
+  ]
+}

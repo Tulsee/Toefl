@@ -55,7 +55,8 @@ def test_word_list_covers_every_vocabulary_drill_word(client):
 
     data = client.get("/api/study/vocabulary").json()
     words = [word for theme in data["themes"] for word in theme["words"]]
-    assert len(words) >= 250 and len(data["themes"]) >= 8
+    assert len(words) >= 1304 and len(data["themes"]) >= 24
+    assert len({word["id"] for word in words}) == len(words)
     assert all(word["meaning"] and word["example"] and word["pos"] for word in words)
     pack = config.CONTENT_DIR / "packs" / "vocabulary-grammar" / "groups" / "vocabulary.json"
     drilled = {item["evidence"][0] for group in json.loads(pack.read_text(encoding="utf-8")) for item in group["items"]}
@@ -84,7 +85,7 @@ def test_known_words_are_saved_and_cleared_by_reset(client):
 def test_grammar_rule_book_lists_rules_and_common_confusions(client):
     categories = client.get("/api/study/grammar").json()["categories"]
     topics = [topic for category in categories for topic in category["topics"]]
-    assert len(categories) >= 6 and len(topics) >= 30
+    assert len(categories) >= 9 and len(topics) >= 71
     assert all(len(topic["rules"]) >= 2 and len(topic["confusions"]) >= 2 and topic["remember"] for topic in topics)
     skills = {topic["practice"]["skill"] for topic in topics if topic.get("practice", {}).get("task") == "build_sentence"}
     assert skills == {"word_order", "questions", "clauses", "modifiers", "agreement"}

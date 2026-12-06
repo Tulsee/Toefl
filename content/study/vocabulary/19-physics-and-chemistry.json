@@ -1,0 +1,511 @@
+{
+  "id": "physics-and-chemistry",
+  "title": "Physics and chemistry",
+  "description": "Words for matter, energy, light and physical processes.",
+  "words": [
+    {
+      "word": "adhesion",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the tendency of different surfaces or substances to stick together",
+      "example": "Adhesion keeps the paint attached to the wall."
+    },
+    {
+      "word": "alloy",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a mixture based on a metal and one or more other elements",
+      "example": "Brass is an alloy of copper and zinc."
+    },
+    {
+      "word": "amplitude",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the maximum displacement of a wave from its resting position",
+      "example": "The louder sound had a greater amplitude."
+    },
+    {
+      "word": "atom",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "the smallest unit retaining the chemical identity of an element",
+      "example": "One oxygen atom can combine with two hydrogen atoms."
+    },
+    {
+      "word": "attraction",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a force that pulls objects or particles toward each other",
+      "example": "Magnetic attraction pulled the clip toward the bar."
+    },
+    {
+      "word": "balance point",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the position at which an object can rest without tipping",
+      "example": "The balance point shifted when weight was added."
+    },
+    {
+      "word": "beam",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a narrow stream of light or other radiation",
+      "example": "A beam of light passed through the prism."
+    },
+    {
+      "word": "boiling point",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the temperature at which a liquid boils at a given pressure",
+      "example": "Water has a lower boiling point at higher elevations."
+    },
+    {
+      "word": "buoyancy",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the upward force exerted by a fluid on an object",
+      "example": "Buoyancy keeps the empty bottle near the surface."
+    },
+    {
+      "word": "catalyst",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a substance that speeds up a reaction without being consumed by it",
+      "example": "The reaction proceeded faster with a catalyst."
+    },
+    {
+      "word": "charge",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a property of matter that determines electrical interaction",
+      "example": "An electron carries a negative charge."
+    },
+    {
+      "word": "cohesion",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the tendency of particles of the same substance to stick together",
+      "example": "Cohesion helps water form droplets."
+    },
+    {
+      "word": "combustion",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a chemical process in which fuel reacts and releases energy",
+      "example": "Combustion converts chemical energy into heat."
+    },
+    {
+      "word": "conductivity",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "how well a material carries heat or electricity",
+      "example": "Copper has high electrical conductivity."
+    },
+    {
+      "word": "convection",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the transfer of heat by the movement of a fluid",
+      "example": "Convection circulates warm air through the room."
+    },
+    {
+      "word": "corrosion",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "slow chemical damage to a material, especially metal",
+      "example": "Salt air can speed up corrosion on a bicycle."
+    },
+    {
+      "word": "crystal",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a solid whose particles form a repeating pattern",
+      "example": "A salt crystal has flat faces."
+    },
+    {
+      "word": "diffraction",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the spreading of waves around an obstacle or through an opening",
+      "example": "Diffraction caused the water waves to fan out."
+    },
+    {
+      "word": "diffusion",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the net spreading of particles from a region of higher concentration",
+      "example": "Diffusion gradually spread the dye through the water."
+    },
+    {
+      "word": "dilute",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to reduce a mixture's concentration by adding solvent",
+      "example": "Add water to dilute the juice."
+    },
+    {
+      "word": "displacement",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a change in position including direction",
+      "example": "The object's displacement was two meters east."
+    },
+    {
+      "word": "ductile",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "able to be stretched into wire without breaking",
+      "example": "Copper is ductile enough to draw into thin wire."
+    },
+    {
+      "word": "elastic",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "able to return to the original shape after being stretched or compressed",
+      "example": "The elastic cord returned to its original length."
+    },
+    {
+      "word": "electrode",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a conductor through which current enters or leaves a material",
+      "example": "The circuit connected to each electrode."
+    },
+    {
+      "word": "electron",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a negatively charged particle in an atom",
+      "example": "The outer electron is relatively easy to remove."
+    },
+    {
+      "word": "element",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a substance made of atoms with the same number of protons",
+      "example": "Iron is an element found in many rocks."
+    },
+    {
+      "word": "equilibrium",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a state in which opposing effects balance",
+      "example": "The hanging sign reached equilibrium when the wind stopped."
+    },
+    {
+      "word": "evaporation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the change from liquid into vapor at the surface",
+      "example": "Evaporation cooled the water in the clay pot."
+    },
+    {
+      "word": "exert",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to apply a force or influence",
+      "example": "The spring can exert a force on the cart."
+    },
+    {
+      "word": "expansion",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an increase in size, volume or extent",
+      "example": "Expansion left too little space between the rails."
+    },
+    {
+      "word": "force",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a push or pull that can change motion",
+      "example": "A stronger force accelerated the cart more quickly."
+    },
+    {
+      "word": "friction",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "resistance to movement between surfaces in contact",
+      "example": "Oil reduces friction between the moving parts."
+    },
+    {
+      "word": "fuel",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a material used to provide energy",
+      "example": "Dry wood was the main fuel for the furnace."
+    },
+    {
+      "word": "fusion",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the joining of light atomic nuclei into heavier ones",
+      "example": "Fusion powers the Sun."
+    },
+    {
+      "word": "insulation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "material or a method that slows the transfer of heat, sound or electricity",
+      "example": "Roof insulation helps keep heat indoors."
+    },
+    {
+      "word": "ion",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an atom or molecule with a net electric charge",
+      "example": "A sodium ion has a positive charge."
+    },
+    {
+      "word": "isotope",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a form of an element with a particular number of neutrons",
+      "example": "Carbon-14 is an isotope of carbon."
+    },
+    {
+      "word": "kinetic",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "relating to motion",
+      "example": "A rolling ball has kinetic energy."
+    },
+    {
+      "word": "lever",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a rigid bar that pivots to move or lift a load",
+      "example": "The mechanic used a lever to lift the lid."
+    },
+    {
+      "word": "luminosity",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the amount of light energy a source emits per unit time",
+      "example": "The two stars differ in luminosity."
+    },
+    {
+      "word": "magnetism",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the physical effects associated with magnetic fields",
+      "example": "The demonstration used iron filings to show magnetism."
+    },
+    {
+      "word": "malleable",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "able to be pressed or hammered into shape without breaking",
+      "example": "Gold is soft and malleable."
+    },
+    {
+      "word": "mixture",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "materials combined without necessarily reacting chemically",
+      "example": "Sand and salt formed a dry mixture."
+    },
+    {
+      "word": "molecule",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a group of atoms held together by chemical bonds",
+      "example": "A water molecule contains three atoms."
+    },
+    {
+      "word": "momentum",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the product of an object's mass and velocity",
+      "example": "The larger cart had more momentum at the same speed."
+    },
+    {
+      "word": "neutralize",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to bring an acidic or alkaline solution closer to neutral",
+      "example": "A base can neutralize an acidic solution."
+    },
+    {
+      "word": "nucleus",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the central core of an atom",
+      "example": "Nearly all the atom's mass is in the nucleus."
+    },
+    {
+      "word": "orbit",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the path an object follows around another under gravity",
+      "example": "The satellite follows an orbit around Earth."
+    },
+    {
+      "word": "oscillation",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a repeating movement or variation around a central point",
+      "example": "The pendulum completed one oscillation every two seconds."
+    },
+    {
+      "word": "oxidation",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "loss of electrons in a chemical process",
+      "example": "Rust results from the oxidation of iron."
+    },
+    {
+      "word": "particle",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a very small piece or unit of matter",
+      "example": "A dust particle scattered the light."
+    },
+    {
+      "word": "pendulum",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a suspended weight that can swing under gravity",
+      "example": "The clock uses a pendulum to keep time."
+    },
+    {
+      "word": "permeability",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "how easily a fluid can pass through a material",
+      "example": "The sand's high permeability allows water to drain quickly."
+    },
+    {
+      "word": "phase",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a physically distinct form or region of matter",
+      "example": "Water vapor is the gaseous phase of water."
+    },
+    {
+      "word": "polymer",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a substance made of molecules containing repeated units",
+      "example": "The flexible cable covering is made from a polymer."
+    },
+    {
+      "word": "porous",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "having small openings that may allow air or water through",
+      "example": "Water drains quickly through porous rock."
+    },
+    {
+      "word": "pressure",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "force applied over a unit of area",
+      "example": "The narrow heel puts more pressure on the floor."
+    },
+    {
+      "word": "prism",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a transparent solid used to bend or separate light",
+      "example": "The prism split the beam into several colors."
+    },
+    {
+      "word": "propagate",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to spread or move outward as a wave or signal",
+      "example": "Sound can propagate through water."
+    },
+    {
+      "word": "radiation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "energy transmitted as waves or particles",
+      "example": "The shield reduced exposure to ultraviolet radiation."
+    },
+    {
+      "word": "rarefaction",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a region of lower pressure in a wave moving through a medium",
+      "example": "Each rarefaction is followed by a region of higher pressure."
+    },
+    {
+      "word": "refraction",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the change in direction of a wave as its speed changes between regions",
+      "example": "Refraction makes the straw appear bent in water."
+    },
+    {
+      "word": "resonance",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a strong vibration when driving occurs near a natural frequency",
+      "example": "Resonance made the tuning fork vibrate strongly."
+    },
+    {
+      "word": "solute",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the substance dissolved in a solution",
+      "example": "Sugar is the solute in the syrup."
+    },
+    {
+      "word": "spectroscopy",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the study of how matter interacts with radiation across wavelengths",
+      "example": "Astronomers use spectroscopy to identify elements in stars."
+    },
+    {
+      "word": "sublimation",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the direct change from a solid into a gas",
+      "example": "Dry ice disappears through sublimation."
+    },
+    {
+      "word": "surface tension",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the tendency of a liquid surface to resist stretching or disruption",
+      "example": "Surface tension helps a small insect stand on water."
+    },
+    {
+      "word": "thermal",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "relating to heat",
+      "example": "The roof has a thermal barrier."
+    },
+    {
+      "word": "torque",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the turning effect of a force",
+      "example": "The long handle allowed the mechanic to apply more torque."
+    },
+    {
+      "word": "velocity",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the speed of an object in a specified direction",
+      "example": "The cart's velocity was two meters per second toward the door."
+    },
+    {
+      "word": "viscosity",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a fluid's resistance to flow",
+      "example": "Honey has a higher viscosity than water."
+    },
+    {
+      "word": "wavelength",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the distance between corresponding points on successive waves",
+      "example": "Red light has a longer wavelength than blue light."
+    }
+  ]
+}

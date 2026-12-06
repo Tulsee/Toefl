@@ -1,0 +1,511 @@
+{
+  "id": "business-and-finance",
+  "title": "Business and finance",
+  "description": "Terms for markets, employment, budgeting and trade.",
+  "words": [
+    {
+      "word": "accounting",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the recording and reporting of financial transactions",
+      "example": "Good accounting helps the shop track its costs."
+    },
+    {
+      "word": "acquisition",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the purchase of a company or asset",
+      "example": "The acquisition gave the firm access to new markets."
+    },
+    {
+      "word": "asset",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "something owned that has economic value",
+      "example": "The building is the firm's most valuable asset."
+    },
+    {
+      "word": "auction",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a sale in which buyers compete by placing bids",
+      "example": "The paintings were sold at an auction."
+    },
+    {
+      "word": "backlog",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a collection of unfinished work or orders",
+      "example": "The factory hired extra staff to clear its backlog."
+    },
+    {
+      "word": "bankruptcy",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a legal process for handling debts that cannot be paid",
+      "example": "The retailer filed for bankruptcy."
+    },
+    {
+      "word": "bargain",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "something bought at a lower price than expected",
+      "example": "The used desk was a bargain."
+    },
+    {
+      "word": "benchmark",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a standard against which performance is measured",
+      "example": "The city uses regional wages as a benchmark."
+    },
+    {
+      "word": "bond",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an investment that generally pays interest on borrowed money",
+      "example": "The city issued a bond to fund the new bridge."
+    },
+    {
+      "word": "broker",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a person who arranges transactions for others",
+      "example": "A broker helped the farmers find buyers."
+    },
+    {
+      "word": "capital",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "money or property used to support a business",
+      "example": "The firm raised capital to build a second factory."
+    },
+    {
+      "word": "cartel",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a group that cooperates to control prices or supply",
+      "example": "The investigation found that the companies had formed a cartel."
+    },
+    {
+      "word": "collateral",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "property offered as security for a loan",
+      "example": "The bank accepted the equipment as collateral."
+    },
+    {
+      "word": "commissioner",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an official in charge of a public function",
+      "example": "The trade commissioner met with local exporters."
+    },
+    {
+      "word": "contractor",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a person or company hired to do work under a contract",
+      "example": "The contractor repaired the office roof."
+    },
+    {
+      "word": "creditor",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a person or organization owed money",
+      "example": "Each creditor received a payment schedule."
+    },
+    {
+      "word": "currency",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the money used in a country or region",
+      "example": "Exchange your currency before the trip."
+    },
+    {
+      "word": "deficit",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the amount by which spending exceeds income",
+      "example": "A fall in sales left the club with a deficit."
+    },
+    {
+      "word": "demand",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "the desire backed by ability to buy goods or services",
+      "example": "Demand for umbrellas rose during the rainy season."
+    },
+    {
+      "word": "depreciation",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a decrease in an asset's value over time",
+      "example": "The company records annual depreciation on its vehicles."
+    },
+    {
+      "word": "deregulation",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the removal or reduction of government controls",
+      "example": "After deregulation, new firms entered the market."
+    },
+    {
+      "word": "dividend",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a share of company earnings paid to shareholders",
+      "example": "The board approved a dividend for this quarter."
+    },
+    {
+      "word": "downturn",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a period of reduced economic or business activity",
+      "example": "The downturn reduced demand for new homes."
+    },
+    {
+      "word": "earnings",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "money received from work or business activity",
+      "example": "The workers reported higher earnings this year."
+    },
+    {
+      "word": "embargo",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "an official ban on trade with a place or in particular goods",
+      "example": "The embargo halted imports of certain goods."
+    },
+    {
+      "word": "entrepreneur",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "someone who starts and runs a business",
+      "example": "The entrepreneur opened a shop near the campus."
+    },
+    {
+      "word": "equity",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the value of ownership after subtracting what is owed",
+      "example": "Rising home prices increased the owner's equity."
+    },
+    {
+      "word": "expenditure",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "money spent on a purpose",
+      "example": "Travel was the club's largest expenditure."
+    },
+    {
+      "word": "export",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a good or service sold abroad",
+      "example": "Coffee is the region's main agricultural export."
+    },
+    {
+      "word": "fiscal",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "relating to public revenue, spending or financial years",
+      "example": "The agency released its fiscal plan in April."
+    },
+    {
+      "word": "forecasting",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "making predictions about future conditions",
+      "example": "Sales forecasting helps the warehouse manage stock."
+    },
+    {
+      "word": "franchisee",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a person or company allowed to run a business under another company's brand",
+      "example": "The franchisee opened two locations in the city."
+    },
+    {
+      "word": "freight",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "goods transported by truck, train, ship or plane",
+      "example": "Rail carries much of the region's freight."
+    },
+    {
+      "word": "wholesale",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "involving the sale of goods in large quantities to retailers",
+      "example": "The bakery buys flour at wholesale prices."
+    },
+    {
+      "word": "hire",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to give someone a job",
+      "example": "The store plans to hire another cashier."
+    },
+    {
+      "word": "household",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "the people living together in one home",
+      "example": "Each household received one survey."
+    },
+    {
+      "word": "import",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a good or service bought from abroad",
+      "example": "Tea became an expensive import."
+    },
+    {
+      "word": "index",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a number tracking changes in a group of measurements",
+      "example": "The price index rose in April."
+    },
+    {
+      "word": "insolvent",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "unable to pay debts when they are due",
+      "example": "The company became insolvent after losing its main customer."
+    },
+    {
+      "word": "installment",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "one of several partial payments",
+      "example": "The first installment is due next Friday."
+    },
+    {
+      "word": "insurance",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "protection against financial loss in exchange for payments",
+      "example": "Renters can buy insurance to cover their belongings."
+    },
+    {
+      "word": "interest",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "money paid for borrowing or earned by saving",
+      "example": "The bank charges interest on the loan."
+    },
+    {
+      "word": "inventory",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the goods a business currently has in stock",
+      "example": "The shop checks its inventory each month."
+    },
+    {
+      "word": "invoice",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a document listing goods or services and the amount due",
+      "example": "The printer emailed an invoice for the order."
+    },
+    {
+      "word": "lease",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a contract allowing use of property for a period",
+      "example": "The cafe signed a five-year lease."
+    },
+    {
+      "word": "levy",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "an official charge or tax",
+      "example": "The council introduced a levy on vacant buildings."
+    },
+    {
+      "word": "liability",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a debt or other financial obligation",
+      "example": "The loan appears as a liability in the accounts."
+    },
+    {
+      "word": "liquidity",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the availability of cash or assets easily converted into cash",
+      "example": "The owner sold investments to improve liquidity."
+    },
+    {
+      "word": "margin",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the difference between a selling price and cost, often expressed as a percentage of sales",
+      "example": "The store earns a small margin on each book."
+    },
+    {
+      "word": "merger",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the joining of two companies or organizations",
+      "example": "The merger created a larger regional carrier."
+    },
+    {
+      "word": "mortgage",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a loan secured by property",
+      "example": "They applied for a mortgage to buy a flat."
+    },
+    {
+      "word": "negotiate",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to discuss terms in order to reach agreement",
+      "example": "The buying team will negotiate a lower price."
+    },
+    {
+      "word": "overhead",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the ongoing costs of running a business",
+      "example": "Sharing office space reduced overhead."
+    },
+    {
+      "word": "payroll",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the total wages a business pays or the list of people paid",
+      "example": "Seasonal staff were added to the payroll."
+    },
+    {
+      "word": "premium",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the amount paid for insurance coverage",
+      "example": "Installing an alarm lowered the insurance premium."
+    },
+    {
+      "word": "procurement",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the process of obtaining goods or services for an organization",
+      "example": "The procurement team ordered new laptops."
+    },
+    {
+      "word": "productivity",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the amount produced relative to the resources used",
+      "example": "A faster machine improved productivity."
+    },
+    {
+      "word": "quota",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a fixed amount allowed or required by a rule",
+      "example": "The agreement sets a quota for sugar imports."
+    },
+    {
+      "word": "rebate",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "money returned after a purchase or payment",
+      "example": "The utility offers a rebate on efficient appliances."
+    },
+    {
+      "word": "retail",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "relating to the sale of goods directly to consumers",
+      "example": "Retail prices rose before the holiday."
+    },
+    {
+      "word": "royalty",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a payment for the use of property or creative work",
+      "example": "The author earns a royalty on each copy sold."
+    },
+    {
+      "word": "solvent",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "able to meet financial obligations",
+      "example": "New investment kept the company solvent."
+    },
+    {
+      "word": "supplier",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a person or company that provides goods or services",
+      "example": "The cafe changed its bread supplier."
+    },
+    {
+      "word": "surplus",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an amount left over when there is more than needed",
+      "example": "The farm donated its surplus to the food bank."
+    },
+    {
+      "word": "tariff",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a tax on goods entering or leaving a country",
+      "example": "A tariff raised the price of imported steel."
+    },
+    {
+      "word": "tender",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a formal offer to supply goods or perform work at a stated price",
+      "example": "The firm submitted a tender for the roof repairs."
+    },
+    {
+      "word": "transaction",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an act of buying, selling or transferring money",
+      "example": "The receipt confirms the transaction."
+    },
+    {
+      "word": "turnover",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the rate at which employees leave and are replaced",
+      "example": "Better training helped reduce staff turnover."
+    },
+    {
+      "word": "venture",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a new activity or business involving uncertainty",
+      "example": "The partners launched a venture selling used books."
+    },
+    {
+      "word": "wage",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "money paid to a worker, often by the hour",
+      "example": "The new contract increased the hourly wage."
+    },
+    {
+      "word": "warehouse",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a large building for storing goods",
+      "example": "The furniture is stored in a warehouse."
+    },
+    {
+      "word": "workforce",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the people available for or engaged in work",
+      "example": "The factory expanded its workforce in July."
+    }
+  ]
+}

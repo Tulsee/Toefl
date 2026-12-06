@@ -105,7 +105,7 @@ try {
     if (value.exceptionDetails) throw new Error(value.exceptionDetails.exception?.description ?? "Page evaluation failed.");
     return value.result.value;
   }
-  const has = (text) => evaluate(`document.body.innerText.includes(${JSON.stringify(text)})`);
+  const has = (text) => evaluate(`document.body?.innerText.includes(${JSON.stringify(text)}) ?? false`);
   const goto = (route) => cdp("Page.navigate", { url: url + route });
   const click = (text) => evaluate(`[...document.querySelectorAll("button")].findLast(
     (button) => button.textContent.trim().includes(${JSON.stringify(text)})
@@ -121,7 +121,8 @@ try {
   await evaluate(`document.querySelector('aside nav a[href="/vocabulary-grammar"]').click()`);
   await waitFor("vocabulary and grammar page from the sidebar", async () => (await evaluate(
     `document.querySelector('aside nav a[href="/vocabulary-grammar"]').getAttribute("aria-current") === "page"`,
-  )) && (await has("Mark as known")) && (await has("brief and clear")));
+  )) && (await has("Mark as known")) && (await has("brief and clear"))
+    && (await has("1304 words")) && (await has("aquifer")));
   await click("Mark as known");
   const oneKnown = () => evaluate(String.raw`/\b1 of \d+ words marked as known/.test(document.body.innerText)`);
   await waitFor("a word marked as known", oneKnown);
@@ -135,7 +136,12 @@ try {
   await waitFor("the next flashcard", () => has("Card 2 of"));
   console.log("Word list, known words and flashcards work");
   await evaluate(`document.querySelector('nav[aria-label="Vocabulary and grammar"] a[href="/vocabulary-grammar/grammar"]').click()`);
-  await waitFor("the grammar rule book", () => has("Subject–verb agreement"));
+  await waitFor("the expanded grammar rule book", async () => (await has("Subject–verb agreement"))
+    && (await has("71 of 71 topics")));
+  await evaluate(`document.querySelector('a[href="/vocabulary-grammar/grammar/present-perfect-continuous"]').click()`);
+  await waitFor("a new grammar topic with examples", () => has("I have been working on this essay since Monday."));
+  await goto("/vocabulary-grammar/grammar");
+  await waitFor("the grammar topic list", () => has("Subject–verb agreement"));
   await evaluate(`document.querySelector('a[href="/vocabulary-grammar/grammar/indirect-questions"]').click()`);
   await waitFor("a grammar topic with its common mistakes", async () => (await has("Where learners get confused"))
     && (await has("Do you know where the library is?")));

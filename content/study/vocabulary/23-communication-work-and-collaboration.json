@@ -1,0 +1,497 @@
+{
+  "id": "communication-work-and-collaboration",
+  "title": "Communication, work and collaboration",
+  "description": "Vocabulary for requests, meetings, teamwork and everyday administration.",
+  "words": [
+    {
+      "word": "absence",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "the state of being away or unavailable",
+      "example": "I will cover the front desk during your absence."
+    },
+    {
+      "word": "acknowledgment",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "confirmation that something was received or noticed",
+      "example": "I received an acknowledgment of my application."
+    },
+    {
+      "word": "adaptable",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "able to adjust to different situations",
+      "example": "An adaptable schedule makes shift changes easier."
+    },
+    {
+      "word": "agenda",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a list of matters to discuss or do",
+      "example": "The first item on the agenda is library access."
+    },
+    {
+      "word": "appointment",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "an arrangement to meet at a particular time",
+      "example": "I have an appointment with my advisor."
+    },
+    {
+      "word": "approve",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to officially accept or authorize",
+      "example": "The director must approve the revised schedule."
+    },
+    {
+      "word": "arrange",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to plan or organize an activity in advance",
+      "example": "Can we arrange a meeting for Thursday?"
+    },
+    {
+      "word": "authorize",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to give official permission for something",
+      "example": "Only a manager can authorize an exchange."
+    },
+    {
+      "word": "briefing",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a meeting or talk giving essential information",
+      "example": "The volunteers attended a safety briefing."
+    },
+    {
+      "word": "capacity",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the maximum number or amount that something can hold",
+      "example": "The meeting room has a capacity of twenty people."
+    },
+    {
+      "word": "circulate",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to pass something among several people",
+      "example": "Please circulate the draft before Friday."
+    },
+    {
+      "word": "clarification",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an explanation that makes something clearer",
+      "example": "The students requested clarification about the deadline."
+    },
+    {
+      "word": "colleague",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "someone who works with you",
+      "example": "My colleague will lead the afternoon session."
+    },
+    {
+      "word": "collaborate",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to work together on an activity",
+      "example": "The two libraries collaborate on summer programs."
+    },
+    {
+      "word": "commitment",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a promise or responsibility that takes time or effort",
+      "example": "A family commitment prevented her from attending."
+    },
+    {
+      "word": "communicate",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to share information, ideas or feelings",
+      "example": "Use the group chat to communicate schedule changes."
+    },
+    {
+      "word": "competence",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the ability to do something well enough",
+      "example": "The trial assignment tests competence with the software."
+    },
+    {
+      "word": "concern",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a worry about a problem or its effects",
+      "example": "Her main concern was the lack of evening buses."
+    },
+    {
+      "word": "concur",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to agree with an opinion or decision",
+      "example": "The reviewers concur with the final recommendation."
+    },
+    {
+      "word": "confer",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to discuss something with another person before deciding",
+      "example": "The director will confer with her team."
+    },
+    {
+      "word": "confidential",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "intended to be kept private",
+      "example": "The interview notes are confidential."
+    },
+    {
+      "word": "consensus",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a general agreement among the members of a group",
+      "example": "The team reached a consensus after a short discussion."
+    },
+    {
+      "word": "contingency",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a possible event that needs to be planned for",
+      "example": "The backup venue covers a weather contingency."
+    },
+    {
+      "word": "convene",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to come together or arrange for people to meet",
+      "example": "The panel will convene on Monday."
+    },
+    {
+      "word": "correspondence",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "written communication such as letters or emails",
+      "example": "Keep a copy of the correspondence about your booking."
+    },
+    {
+      "word": "courteous",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "polite and considerate",
+      "example": "The receptionist was courteous throughout the call."
+    },
+    {
+      "word": "coverage",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "arrangements for someone to perform work when needed",
+      "example": "The supervisor arranged coverage for the evening shift."
+    },
+    {
+      "word": "debrief",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to discuss what happened after an activity",
+      "example": "We will debrief after the open house."
+    },
+    {
+      "word": "decline an invitation",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to say that you will not attend an event",
+      "example": "You can politely decline an invitation by email."
+    },
+    {
+      "word": "deliverable",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a specific result or item that must be provided",
+      "example": "The final deliverable is a two-page report."
+    },
+    {
+      "word": "discretion",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the freedom to decide what to do in a specific situation",
+      "example": "The librarian can use discretion when a book is overdue."
+    },
+    {
+      "word": "draft",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "an early version of a document",
+      "example": "Please send me the first draft on Friday."
+    },
+    {
+      "word": "duplicate",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to make an additional copy or repeat an effort",
+      "example": "Share the notes so no one needs to duplicate the work."
+    },
+    {
+      "word": "escalation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the referral of an issue to someone with more authority",
+      "example": "The procedure explains when escalation to a supervisor is appropriate."
+    },
+    {
+      "word": "extension",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "additional time granted to finish something",
+      "example": "I asked for an extension on the assignment."
+    },
+    {
+      "word": "finalize",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to complete the remaining details of a plan or decision",
+      "example": "We need to finalize the room bookings."
+    },
+    {
+      "word": "follow up",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "meaning": "to take further action after an earlier contact or event",
+      "example": "I will follow up with the coordinator tomorrow."
+    },
+    {
+      "word": "handover",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the transfer of responsibility to another person",
+      "example": "The outgoing coordinator prepared notes for the handover."
+    },
+    {
+      "word": "implementation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the process of putting a plan into effect",
+      "example": "Implementation of the new schedule starts on Monday."
+    },
+    {
+      "word": "inquiry",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a question or request for information",
+      "example": "The office answered my inquiry about the fees."
+    },
+    {
+      "word": "issue",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to formally provide or distribute something",
+      "example": "The office will issue new access cards next week."
+    },
+    {
+      "word": "liaise",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to communicate and cooperate with another group",
+      "example": "The coordinator will liaise with both departments."
+    },
+    {
+      "word": "minutes",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an official written record of a meeting",
+      "example": "The secretary sent the minutes to everyone who attended."
+    },
+    {
+      "word": "negligence",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "failure to take the care reasonably expected",
+      "example": "The review examined whether negligence caused the damage."
+    },
+    {
+      "word": "nomination",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a formal proposal of someone for an award or position",
+      "example": "The department submitted one nomination for the teaching award."
+    },
+    {
+      "word": "obligation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a duty or requirement to do something",
+      "example": "Each team has an obligation to submit a weekly update."
+    },
+    {
+      "word": "onboarding",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the process of introducing a new member to an organization",
+      "example": "New volunteers complete onboarding before their first shift."
+    },
+    {
+      "word": "outreach",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an effort to contact or support people beyond an organization",
+      "example": "The library's outreach brought new readers to the program."
+    },
+    {
+      "word": "override",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to set aside a decision or take control from an automatic system",
+      "example": "Only the administrator can override the default setting."
+    },
+    {
+      "word": "pending",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "waiting for a decision or completion",
+      "example": "My refund request is still pending."
+    },
+    {
+      "word": "permission",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "official or personal agreement allowing an action",
+      "example": "Ask for permission before using the room."
+    },
+    {
+      "word": "persuade",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to make someone agree through reasons or discussion",
+      "example": "The group hopes to persuade the council to keep the bus route."
+    },
+    {
+      "word": "priority",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "something considered more important than other things",
+      "example": "The first priority is replacing the broken lock."
+    },
+    {
+      "word": "proceed",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to continue or begin the next step",
+      "example": "We can proceed once everyone has the form."
+    },
+    {
+      "word": "recommendation",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a suggestion about what should be done",
+      "example": "The report makes one recommendation about opening hours."
+    },
+    {
+      "word": "reschedule",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to move an event to a different time",
+      "example": "Can we reschedule the appointment for next week?"
+    },
+    {
+      "word": "reservation",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "an arrangement to keep a place or item for someone",
+      "example": "The lab requires a reservation for each microscope."
+    },
+    {
+      "word": "resourceful",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "good at finding ways to solve practical problems",
+      "example": "The resourceful organizer found a room at short notice."
+    },
+    {
+      "word": "responsive",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "quick or willing to react appropriately",
+      "example": "The staff were responsive to the student's request."
+    },
+    {
+      "word": "roster",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a list of people and their duties or schedules",
+      "example": "Check the roster to find your assigned shift."
+    },
+    {
+      "word": "safeguard",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to protect something from harm or loss",
+      "example": "The team uses locked cabinets to safeguard records."
+    },
+    {
+      "word": "sponsorship",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "financial or practical support given to an activity",
+      "example": "Local sponsorship paid for the event posters."
+    },
+    {
+      "word": "supervise",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to oversee work or people",
+      "example": "A technician will supervise the students in the lab."
+    },
+    {
+      "word": "tentatively",
+      "pos": "adverb",
+      "level": "B2",
+      "meaning": "in a way that may still change",
+      "example": "The rehearsal is tentatively scheduled for Thursday."
+    },
+    {
+      "word": "time slot",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a period reserved for a particular activity",
+      "example": "Choose a time slot for your presentation."
+    },
+    {
+      "word": "unanimous",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "agreed to by everyone involved",
+      "example": "The committee reached a unanimous decision."
+    },
+    {
+      "word": "update",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "new information about a changing situation",
+      "example": "Please send an update when the repairs are done."
+    },
+    {
+      "word": "volunteer",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a person who offers to do work without pay",
+      "example": "A volunteer greeted visitors at the entrance."
+    },
+    {
+      "word": "withdraw",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to remove yourself or something you submitted",
+      "example": "You can withdraw your application before Friday."
+    },
+    {
+      "word": "workstation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a desk or area set up for one person's work",
+      "example": "Each workstation has a screen and a desk lamp."
+    }
+  ]
+}

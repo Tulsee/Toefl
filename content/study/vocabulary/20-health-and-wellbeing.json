@@ -1,0 +1,511 @@
+{
+  "id": "health-and-wellbeing",
+  "title": "Health and well-being",
+  "description": "General vocabulary for anatomy, healthcare and habits discussed in academic and campus settings.",
+  "words": [
+    {
+      "word": "abdomen",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the part of the body between the chest and pelvis",
+      "example": "The muscles of the abdomen support the trunk."
+    },
+    {
+      "word": "abrasion",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a shallow injury where skin has been scraped off",
+      "example": "The fall left a small abrasion on her knee."
+    },
+    {
+      "word": "acute",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "appearing suddenly or lasting for a short time",
+      "example": "The paper distinguishes acute pain from pain that persists for months."
+    },
+    {
+      "word": "allergy",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "an immune reaction to a substance usually harmless to most people",
+      "example": "The form asks about any food allergy."
+    },
+    {
+      "word": "anatomy",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the study or structure of the body and its parts",
+      "example": "The anatomy course includes detailed diagrams of the hand."
+    },
+    {
+      "word": "antibody",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a protein made by the immune system that binds to a specific target",
+      "example": "The diagram shows an antibody binding to its target."
+    },
+    {
+      "word": "appetite",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a desire to eat",
+      "example": "Exercise often increased his appetite."
+    },
+    {
+      "word": "artery",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a vessel that carries blood away from the heart",
+      "example": "An artery supplies blood to the leg."
+    },
+    {
+      "word": "assessment",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an examination to judge someone's condition or needs",
+      "example": "The appointment begins with a mobility assessment."
+    },
+    {
+      "word": "asthma",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a condition involving inflammation and narrowing of the airways",
+      "example": "The survey asked whether participants had asthma."
+    },
+    {
+      "word": "balanced",
+      "pos": "adjective",
+      "level": "B1",
+      "meaning": "containing a suitable variety of parts or amounts",
+      "example": "The course discusses what makes a diet balanced."
+    },
+    {
+      "word": "benign",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "not cancerous or not harmful in the context described",
+      "example": "The textbook contrasts a benign growth with a cancerous one."
+    },
+    {
+      "word": "cartilage",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "firm, flexible tissue found in joints and other structures",
+      "example": "Cartilage cushions the ends of bones in a joint."
+    },
+    {
+      "word": "chronic",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "lasting for a long time or recurring repeatedly",
+      "example": "The study recruited adults with chronic back pain."
+    },
+    {
+      "word": "cognitive",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "relating to mental processes such as attention, memory and reasoning",
+      "example": "The experiment measured cognitive performance after a break."
+    },
+    {
+      "word": "concussion",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a brain injury caused by a blow or sudden movement",
+      "example": "The athlete missed practice after a concussion."
+    },
+    {
+      "word": "consent",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "permission given voluntarily after receiving relevant information",
+      "example": "Written consent was requested before the interview."
+    },
+    {
+      "word": "consult",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to seek information or advice from someone",
+      "example": "Patients can consult the health center about appointment availability."
+    },
+    {
+      "word": "contagious",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "able to spread from one person to another",
+      "example": "The brochure explains that an allergy is not contagious."
+    },
+    {
+      "word": "deficiency",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a lack of something necessary",
+      "example": "The chart lists symptoms associated with iron deficiency."
+    },
+    {
+      "word": "dehydration",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a state in which the body has too little water",
+      "example": "The study tracked dehydration during prolonged exercise."
+    },
+    {
+      "word": "diagnosis",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "identification of a disease or condition",
+      "example": "The diagnosis was recorded in the confidential notes."
+    },
+    {
+      "word": "digest",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to break down food in the body",
+      "example": "Some people digest milk less easily than others."
+    },
+    {
+      "word": "discomfort",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a feeling of slight pain or unease",
+      "example": "Several participants reported mild discomfort."
+    },
+    {
+      "word": "dizzy",
+      "pos": "adjective",
+      "level": "B1",
+      "meaning": "feeling unsteady or as if the surroundings are spinning",
+      "example": "She felt dizzy after standing up quickly."
+    },
+    {
+      "word": "dose",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a measured amount taken at one time",
+      "example": "The label states the amount in each dose."
+    },
+    {
+      "word": "drowsy",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "sleepy or less alert than usual",
+      "example": "Some participants felt drowsy during the late session."
+    },
+    {
+      "word": "eligibility",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the state of meeting requirements for a service or activity",
+      "example": "The clinic explains eligibility for free appointments on its website."
+    },
+    {
+      "word": "endurance",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the ability to sustain an activity over time",
+      "example": "The training group improved its endurance."
+    },
+    {
+      "word": "epidemic",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the occurrence of illness in a population above the expected level",
+      "example": "The historian studied reports from the epidemic."
+    },
+    {
+      "word": "fatigue",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "extreme tiredness or reduced ability to continue an activity",
+      "example": "The survey asked how often participants experienced fatigue."
+    },
+    {
+      "word": "fitness",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "the state of being physically healthy and able to exercise",
+      "example": "The class offers exercises for different levels of fitness."
+    },
+    {
+      "word": "fracture",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a break in a bone",
+      "example": "The scan showed a small fracture."
+    },
+    {
+      "word": "gait",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the way a person or animal walks",
+      "example": "The researcher recorded each participant's gait."
+    },
+    {
+      "word": "genetic",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "relating to genes or inheritance",
+      "example": "The lecture covered genetic variation in families."
+    },
+    {
+      "word": "hygiene",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "practices that support health and cleanliness",
+      "example": "The posters promote hand hygiene in shared kitchens."
+    },
+    {
+      "word": "immunity",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the ability of the body to resist a particular disease",
+      "example": "The article explains how immunity can develop."
+    },
+    {
+      "word": "inflammation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a protective response that may involve heat, pain or swelling",
+      "example": "The article describes how joints respond to inflammation."
+    },
+    {
+      "word": "injury",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "harm or damage to the body",
+      "example": "The injury prevented her from playing in the match."
+    },
+    {
+      "word": "intake",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the amount taken into the body",
+      "example": "Participants recorded their daily water intake."
+    },
+    {
+      "word": "joint",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a place where two or more bones meet",
+      "example": "The knee is a joint that bends and straightens."
+    },
+    {
+      "word": "ligament",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a band of strong tissue connecting bones at a joint",
+      "example": "The diagram shows a ligament beside the knee."
+    },
+    {
+      "word": "metabolism",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the chemical processes through which the body uses and stores energy and material",
+      "example": "The lecture introduced the role of hormones in metabolism."
+    },
+    {
+      "word": "mobility",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the ability to move freely or easily",
+      "example": "The program evaluated changes in mobility over six weeks."
+    },
+    {
+      "word": "moderate",
+      "pos": "adjective",
+      "level": "B1",
+      "meaning": "of medium amount, degree or intensity",
+      "example": "The group took part in moderate exercise twice a week."
+    },
+    {
+      "word": "nausea",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the feeling of being about to vomit",
+      "example": "Some volunteers reported brief nausea."
+    },
+    {
+      "word": "neuron",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a cell that receives and transmits signals in the nervous system",
+      "example": "The diagram shows signals traveling along a neuron."
+    },
+    {
+      "word": "nutrition",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the process or study of how food supports the body",
+      "example": "The course examines nutrition across the lifespan."
+    },
+    {
+      "word": "obesity",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a condition involving excess body fat that may harm health",
+      "example": "The report examines patterns of obesity in adults."
+    },
+    {
+      "word": "outpatient",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a patient who receives care without staying overnight",
+      "example": "The hospital expanded its outpatient services."
+    },
+    {
+      "word": "oxygenation",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "the process of supplying oxygen to blood or tissue",
+      "example": "The monitor recorded changes in blood oxygenation."
+    },
+    {
+      "word": "posture",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the way someone holds their body while sitting or standing",
+      "example": "The study compared posture before and after changing the desks."
+    },
+    {
+      "word": "prescription",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a written or electronic order for a medicine or treatment",
+      "example": "The pharmacy received the prescription that morning."
+    },
+    {
+      "word": "prevention",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "action taken to stop something from happening",
+      "example": "The workshop focuses on injury prevention."
+    },
+    {
+      "word": "prognosis",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a prediction about how a disease or condition is likely to develop",
+      "example": "The article explains which factors affect prognosis."
+    },
+    {
+      "word": "pulse",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "the rhythmic movement felt in an artery as the heart beats",
+      "example": "The runner checked her pulse after the race."
+    },
+    {
+      "word": "rehabilitation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a process of regaining abilities after an illness or injury",
+      "example": "The center offers rehabilitation after sports injuries."
+    },
+    {
+      "word": "relapse",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a return of illness or symptoms after improvement",
+      "example": "The study monitored participants for signs of relapse."
+    },
+    {
+      "word": "respiration",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the exchange of gases involved in breathing",
+      "example": "The lesson explains how respiration changes during exercise."
+    },
+    {
+      "word": "sedentary",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "involving much sitting and little physical activity",
+      "example": "The survey compared active and sedentary habits."
+    },
+    {
+      "word": "screening",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "checking people for a condition before symptoms appear",
+      "example": "The clinic publishes its screening schedule online."
+    },
+    {
+      "word": "skeletal",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "relating to the bones that form the body's framework",
+      "example": "The museum displayed a skeletal model."
+    },
+    {
+      "word": "sprain",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an injury caused by stretching or tearing a ligament",
+      "example": "She missed practice because of a wrist sprain."
+    },
+    {
+      "word": "stamina",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the ability to sustain physical or mental effort",
+      "example": "Regular walks helped him build stamina."
+    },
+    {
+      "word": "symptom",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a change in how someone feels that may indicate a condition",
+      "example": "The survey asked when each symptom first appeared."
+    },
+    {
+      "word": "tendon",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a tough band of tissue connecting muscle to bone",
+      "example": "A tendon connects the calf muscle to the heel bone."
+    },
+    {
+      "word": "therapeutic",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "intended to help treat a condition or improve health",
+      "example": "The center expanded its therapeutic exercise sessions."
+    },
+    {
+      "word": "tissue",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a group of cells that performs a function in the body",
+      "example": "Muscle tissue contracts to produce movement."
+    },
+    {
+      "word": "trauma",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a serious physical injury or deeply distressing experience",
+      "example": "The survey asked whether emergency staff had received trauma training."
+    },
+    {
+      "word": "vaccination",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "administration of a vaccine to produce protection against a disease",
+      "example": "The museum exhibit traced the history of vaccination."
+    },
+    {
+      "word": "vein",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a blood vessel that carries blood toward the heart",
+      "example": "The diagram shows a vein returning blood from the leg."
+    },
+    {
+      "word": "wellness",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the state or practice of maintaining overall well-being",
+      "example": "The college offers a wellness program for students."
+    }
+  ]
+}

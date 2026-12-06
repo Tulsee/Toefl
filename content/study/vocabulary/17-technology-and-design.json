@@ -1,0 +1,511 @@
+{
+  "id": "technology-and-design",
+  "title": "Technology and design",
+  "description": "Vocabulary for digital tools, engineering, manufacturing and design.",
+  "words": [
+    {
+      "word": "actuator",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a device that converts a signal or energy into movement",
+      "example": "An actuator opens the automatic gate."
+    },
+    {
+      "word": "analog",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "using continuously varying signals or measurements",
+      "example": "The analog clock has moving hands."
+    },
+    {
+      "word": "antenna",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a device used to send or receive radio signals",
+      "example": "The antenna improved the radio's reception."
+    },
+    {
+      "word": "architecture",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the underlying organization of a system",
+      "example": "The software architecture separates storage from display."
+    },
+    {
+      "word": "assemble",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to put the pieces of something together",
+      "example": "Students assemble the model from a kit."
+    },
+    {
+      "word": "automation",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the use of technology to perform work with limited human input",
+      "example": "Automation reduced the time needed to sort parcels."
+    },
+    {
+      "word": "bandwidth",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the capacity of a connection to carry data",
+      "example": "Video calls require more bandwidth than email."
+    },
+    {
+      "word": "battery",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a device that stores chemical energy and supplies electricity",
+      "example": "The battery lasted through the field trip."
+    },
+    {
+      "word": "buffer",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "temporary storage used while data is being transferred or processed",
+      "example": "A larger buffer reduced interruptions in playback."
+    },
+    {
+      "word": "casing",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an outer covering that surrounds a device",
+      "example": "The waterproof casing protected the camera."
+    },
+    {
+      "word": "circuit",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a path through which electric current can flow",
+      "example": "The switch opens the circuit and turns off the lamp."
+    },
+    {
+      "word": "compatible",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "able to work together with another device or system",
+      "example": "The microphone is compatible with the tablet."
+    },
+    {
+      "word": "compile",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to translate source code into another form, often a program a machine can run",
+      "example": "The developers compile the program before testing it."
+    },
+    {
+      "word": "component",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "one of the parts that make up a whole",
+      "example": "A faulty component caused the display to flicker."
+    },
+    {
+      "word": "compress",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to reduce the size of something, such as a digital file",
+      "example": "The app can compress the images before sending them."
+    },
+    {
+      "word": "configuration",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the arrangement or settings of a system",
+      "example": "The technician saved the original configuration."
+    },
+    {
+      "word": "connection",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a link allowing communication or transfer",
+      "example": "The video stopped when the connection failed."
+    },
+    {
+      "word": "console",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a unit through which an operator controls a system",
+      "example": "The operator adjusted the settings at the console."
+    },
+    {
+      "word": "constraint",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a limit that affects what can be done",
+      "example": "Weight was the main constraint in the design."
+    },
+    {
+      "word": "controller",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a device that directs how another device operates",
+      "example": "The controller keeps the fan at a steady speed."
+    },
+    {
+      "word": "conveyor",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a device that moves materials along a fixed route",
+      "example": "The conveyor carries boxes to the packing station."
+    },
+    {
+      "word": "database",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an organized collection of information that can be searched",
+      "example": "The museum stores its records in a database."
+    },
+    {
+      "word": "debug",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to find and correct errors in a program",
+      "example": "The team used simple examples to debug the calculator."
+    },
+    {
+      "word": "default",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "used automatically unless another option is chosen",
+      "example": "The app saves files in the default folder."
+    },
+    {
+      "word": "deploy",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to put a system into use",
+      "example": "The library will deploy the booking system in May."
+    },
+    {
+      "word": "digital",
+      "pos": "adjective",
+      "level": "B1",
+      "meaning": "represented using discrete values, usually binary digits",
+      "example": "The archive scanned its maps into digital files."
+    },
+    {
+      "word": "downtime",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a period when a system is unavailable",
+      "example": "The upgrade caused ten minutes of downtime."
+    },
+    {
+      "word": "efficiency",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the ability to produce a result with little waste",
+      "example": "Better insulation improved the heater's efficiency."
+    },
+    {
+      "word": "encode",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to convert information into a particular format",
+      "example": "The recorder can encode audio in several formats."
+    },
+    {
+      "word": "ergonomic",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "designed to fit the user's body or working needs",
+      "example": "The new chairs have ergonomic back supports."
+    },
+    {
+      "word": "fabricate",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to make something by building or shaping materials",
+      "example": "The workshop can fabricate brackets from sheet metal."
+    },
+    {
+      "word": "filter",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to remove selected items or substances from a mixture or set",
+      "example": "The screen can filter fine particles from the water."
+    },
+    {
+      "word": "firmware",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "software stored in a device to control basic operations",
+      "example": "New firmware improved the camera's battery life."
+    },
+    {
+      "word": "format",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the arrangement or encoding of information",
+      "example": "Save the chart in a format the printer supports."
+    },
+    {
+      "word": "gauge pressure",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "pressure measured relative to atmospheric pressure",
+      "example": "The pump manual lists the maximum gauge pressure."
+    },
+    {
+      "word": "hardware",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "the physical equipment in a computer or other system",
+      "example": "Better hardware shortened the rendering time."
+    },
+    {
+      "word": "interface",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the controls or connection through which systems or people interact",
+      "example": "The app has a simple interface for booking rooms."
+    },
+    {
+      "word": "latency",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a delay between an action and the response",
+      "example": "High latency made the remote discussion awkward."
+    },
+    {
+      "word": "layout",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the arrangement of parts in a space or document",
+      "example": "The lab's new layout leaves room for two desks."
+    },
+    {
+      "word": "malfunction",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a failure to work correctly",
+      "example": "A sensor malfunction interrupted the demonstration."
+    },
+    {
+      "word": "mechanism",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a set of parts that work together to perform a function",
+      "example": "A spring powers the locking mechanism."
+    },
+    {
+      "word": "modular",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "made of units that can be combined or replaced",
+      "example": "The modular shelving can be expanded later."
+    },
+    {
+      "word": "network",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "a set of connected computers, devices or people",
+      "example": "The computers share files over a local network."
+    },
+    {
+      "word": "optimize",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to adjust something so it works as effectively as possible",
+      "example": "The engineers optimized the shape for lower drag."
+    },
+    {
+      "word": "parameter",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a quantity or setting that influences how a system behaves",
+      "example": "The model has a parameter for wind speed."
+    },
+    {
+      "word": "peripheral",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a device connected to a computer to add a function",
+      "example": "A scanner is a common peripheral."
+    },
+    {
+      "word": "pixel",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "one of the tiny elements forming a digital image",
+      "example": "Each pixel in the picture stores a color value."
+    },
+    {
+      "word": "portable",
+      "pos": "adjective",
+      "level": "B1",
+      "meaning": "easy to carry or move",
+      "example": "A portable scanner was used in the archive."
+    },
+    {
+      "word": "prototype",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "an early model built to test a design",
+      "example": "The prototype was lighter than the production model."
+    },
+    {
+      "word": "pseudocode",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "an informal description of a program's steps",
+      "example": "The students outlined their plan in pseudocode."
+    },
+    {
+      "word": "receiver",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a device that picks up a signal",
+      "example": "The receiver lost contact with the weather station."
+    },
+    {
+      "word": "reliability",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the ability to work dependably over time",
+      "example": "Cooling improved the reliability of the equipment."
+    },
+    {
+      "word": "render",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to generate the visible form of an image or page",
+      "example": "The browser can render the chart as an image."
+    },
+    {
+      "word": "retrofit",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to add a new part or feature to an existing structure or device",
+      "example": "The school plans to retrofit the hall with efficient lights."
+    },
+    {
+      "word": "schematic",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a diagram showing the essential arrangement of a system",
+      "example": "The schematic shows where each wire connects."
+    },
+    {
+      "word": "sensor",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a device that detects or measures a physical change",
+      "example": "A sensor records the room's temperature."
+    },
+    {
+      "word": "server",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a computer or program that provides a service to other computers",
+      "example": "The server stores the library's digital catalog."
+    },
+    {
+      "word": "specification",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a detailed statement of requirements or dimensions",
+      "example": "The specification gives the required thickness of the glass."
+    },
+    {
+      "word": "storage",
+      "pos": "noun",
+      "level": "B1",
+      "meaning": "space or equipment for keeping data or materials",
+      "example": "The tablet has enough storage for the recordings."
+    },
+    {
+      "word": "streamline",
+      "pos": "verb",
+      "level": "B2",
+      "meaning": "to make a process simpler and more efficient",
+      "example": "The form was redesigned to streamline registration."
+    },
+    {
+      "word": "synchronize",
+      "pos": "verb",
+      "level": "C1",
+      "meaning": "to make processes or devices operate at the same time",
+      "example": "The team must synchronize the clocks before measuring."
+    },
+    {
+      "word": "telemetry",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "automatic measurement and transmission of readings from a distance",
+      "example": "Telemetry sent the glacier readings to a base station."
+    },
+    {
+      "word": "template",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a model that can be reused to produce similar items",
+      "example": "Use the template to align the labels."
+    },
+    {
+      "word": "terminal",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a device or interface used to interact with a computer system",
+      "example": "The cashier entered the code at a terminal."
+    },
+    {
+      "word": "tolerance",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the amount of variation allowed in a measurement or part",
+      "example": "The pin must fit within a tight tolerance."
+    },
+    {
+      "word": "transducer",
+      "pos": "noun",
+      "level": "C1",
+      "meaning": "a device that converts energy or a signal from one form into another",
+      "example": "A microphone is a transducer that converts sound into an electrical signal."
+    },
+    {
+      "word": "upgrade",
+      "pos": "verb",
+      "level": "B1",
+      "meaning": "to replace something with a higher-quality or newer version",
+      "example": "The college will upgrade the projectors this summer."
+    },
+    {
+      "word": "usability",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "how easily people can use something",
+      "example": "The designer tested usability with first-time visitors."
+    },
+    {
+      "word": "user-friendly",
+      "pos": "adjective",
+      "level": "B1",
+      "meaning": "easy for people to understand and use",
+      "example": "The instructions have a user-friendly layout."
+    },
+    {
+      "word": "utility",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "a program that performs a particular support task",
+      "example": "A backup utility copies the files each evening."
+    },
+    {
+      "word": "virtual",
+      "pos": "adjective",
+      "level": "B2",
+      "meaning": "simulated by a computer or carried out online",
+      "example": "The program offers a virtual tour of the gallery."
+    },
+    {
+      "word": "workflow",
+      "pos": "noun",
+      "level": "B2",
+      "meaning": "the sequence of steps used to complete work",
+      "example": "A shared checklist improved the team's workflow."
+    }
+  ]
+}

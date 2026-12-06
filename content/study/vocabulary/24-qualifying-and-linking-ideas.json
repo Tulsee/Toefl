@@ -1,0 +1,280 @@
+{
+  "id": "qualifying-and-linking-ideas",
+  "title": "Qualifying and linking ideas",
+  "description": "Words and expressions that show degree, likelihood, emphasis or a logical relationship.",
+  "words": [
+    {
+      "word": "admittedly",
+      "pos": "adverb",
+      "level": "C1",
+      "meaning": "used to recognize a point before giving another consideration",
+      "example": "Admittedly, the study covered only one school."
+    },
+    {
+      "word": "accordingly",
+      "pos": "adverb",
+      "level": "B2",
+      "meaning": "in a way that follows from the circumstances",
+      "example": "The bus was canceled, and we adjusted our plans accordingly."
+    },
+    {
+      "word": "albeit",
+      "pos": "conjunction",
+      "level": "C1",
+      "meaning": "a conjunction meaning although, especially before a short phrase",
+      "example": "The project continued, albeit at a slower pace."
+    },
+    {
+      "word": "apparently",
+      "pos": "adverb",
+      "level": "B2",
+      "meaning": "as far as available information suggests",
+      "example": "Apparently, the room had already been reserved."
+    },
+    {
+      "word": "arguably",
+      "pos": "adverb",
+      "level": "C1",
+      "meaning": "used to signal that a case can be made for a claim",
+      "example": "This is arguably the clearest example in the chapter."
+    },
+    {
+      "word": "by comparison",
+      "pos": "linking phrase",
+      "level": "B2",
+      "meaning": "used to discuss a second case in relation to the first",
+      "example": "The north route takes one hour. By comparison, the south route takes forty minutes."
+    },
+    {
+      "word": "by no means",
+      "pos": "adverbial phrase",
+      "level": "B2",
+      "meaning": "not at all or in no way",
+      "example": "The first draft is by no means complete."
+    },
+    {
+      "word": "chiefly",
+      "pos": "adverb",
+      "level": "B2",
+      "meaning": "mainly or for the most part",
+      "example": "The fund is used chiefly for library materials."
+    },
+    {
+      "word": "comparatively",
+      "pos": "adverb",
+      "level": "B2",
+      "meaning": "when compared with other cases",
+      "example": "The smaller workshop was comparatively quiet."
+    },
+    {
+      "word": "conceivably",
+      "pos": "adverb",
+      "level": "C1",
+      "meaning": "used to say that something is possible to imagine",
+      "example": "The second bridge could conceivably open early."
+    },
+    {
+      "word": "decidedly",
+      "pos": "adverb",
+      "level": "C1",
+      "meaning": "clearly and without much doubt",
+      "example": "The revised plan is decidedly simpler."
+    },
+    {
+      "word": "effectively",
+      "pos": "adverb",
+      "level": "B2",
+      "meaning": "in practice or with the stated practical result",
+      "example": "Removing the late bus effectively limited access to evening classes."
+    },
+    {
+      "word": "even so",
+      "pos": "linking phrase",
+      "level": "B2",
+      "meaning": "used to introduce something that is true despite what was said",
+      "example": "The walk took longer than expected. Even so, we arrived on time."
+    },
+    {
+      "word": "evidently",
+      "pos": "adverb",
+      "level": "B2",
+      "meaning": "as can be judged from the available evidence",
+      "example": "The gate was locked. Evidently, the park had already closed."
+    },
+    {
+      "word": "except insofar as",
+      "pos": "conjunction",
+      "level": "C1",
+      "meaning": "except to the degree that a stated condition applies",
+      "example": "The rules are the same for all teams except insofar as regional laws require differences."
+    },
+    {
+      "word": "for the most part",
+      "pos": "adverbial phrase",
+      "level": "B2",
+      "meaning": "mostly or generally",
+      "example": "For the most part, the students completed the form correctly."
+    },
+    {
+      "word": "in all likelihood",
+      "pos": "adverbial phrase",
+      "level": "B2",
+      "meaning": "very probably",
+      "example": "In all likelihood, the results will be ready tomorrow."
+    },
+    {
+      "word": "in any event",
+      "pos": "linking phrase",
+      "level": "B2",
+      "meaning": "whatever happens or whichever explanation is true",
+      "example": "In any event, the meeting needs to end by noon."
+    },
+    {
+      "word": "in essence",
+      "pos": "linking phrase",
+      "level": "B2",
+      "meaning": "when reduced to the main idea or most important feature",
+      "example": "In essence, the two plans have the same goals."
+    },
+    {
+      "word": "in particular",
+      "pos": "adverbial phrase",
+      "level": "B2",
+      "meaning": "used to single out an example or point",
+      "example": "The project improved access to two services in particular."
+    },
+    {
+      "word": "in practice",
+      "pos": "adverbial phrase",
+      "level": "B2",
+      "meaning": "as something actually happens or works",
+      "example": "In practice, most visitors use the side door."
+    },
+    {
+      "word": "in principle",
+      "pos": "adverbial phrase",
+      "level": "B2",
+      "meaning": "as a general idea, before practical details are resolved",
+      "example": "The committee agreed in principle to expand the program."
+    },
+    {
+      "word": "in turn",
+      "pos": "linking phrase",
+      "level": "B2",
+      "meaning": "as a next step or consequence in a chain",
+      "example": "Longer delays can, in turn, raise transport costs."
+    },
+    {
+      "word": "insofar as",
+      "pos": "conjunction",
+      "level": "C1",
+      "meaning": "to the extent that a stated condition applies",
+      "example": "The plan is useful insofar as it addresses the main problem."
+    },
+    {
+      "word": "largely",
+      "pos": "adverb",
+      "level": "B2",
+      "meaning": "mainly or to a great degree",
+      "example": "The decision was largely based on cost."
+    },
+    {
+      "word": "more specifically",
+      "pos": "linking phrase",
+      "level": "B2",
+      "meaning": "used to give a more exact description",
+      "example": "The lesson covers word order, more specifically the position of adverbs."
+    },
+    {
+      "word": "negligible",
+      "pos": "adjective",
+      "level": "C1",
+      "meaning": "so small that it can be ignored for a particular purpose",
+      "example": "At this scale, the difference in weight is negligible."
+    },
+    {
+      "word": "notably",
+      "pos": "adverb",
+      "level": "B2",
+      "meaning": "especially or in a way worth noticing",
+      "example": "Several cities, notably the two nearest the coast, saw higher rainfall."
+    },
+    {
+      "word": "ostensibly",
+      "pos": "adverb",
+      "level": "C1",
+      "meaning": "according to what is claimed or appears true, with some doubt implied",
+      "example": "The renovation was ostensibly for safety, but records showed another purpose."
+    },
+    {
+      "word": "provided that",
+      "pos": "conjunction",
+      "level": "B2",
+      "meaning": "on condition that",
+      "example": "You may borrow the tripod provided that you return it by five."
+    },
+    {
+      "word": "respectively",
+      "pos": "adverb",
+      "level": "B2",
+      "meaning": "in the same order as the things previously named",
+      "example": "Mina and Leo arrived at nine and ten, respectively."
+    },
+    {
+      "word": "roughly",
+      "pos": "adverb",
+      "level": "B1",
+      "meaning": "approximately or without exact measurement",
+      "example": "The trip takes roughly two hours."
+    },
+    {
+      "word": "seemingly",
+      "pos": "adverb",
+      "level": "B2",
+      "meaning": "as it appears, though the appearance may be misleading",
+      "example": "A seemingly minor change created a long delay."
+    },
+    {
+      "word": "to a lesser extent",
+      "pos": "adverbial phrase",
+      "level": "B2",
+      "meaning": "to a smaller degree",
+      "example": "The rain affected the coastal trail and, to a lesser extent, the inland route."
+    },
+    {
+      "word": "to some extent",
+      "pos": "adverbial phrase",
+      "level": "B2",
+      "meaning": "partly or to a limited degree",
+      "example": "The decline can be explained to some extent by changing prices."
+    },
+    {
+      "word": "undoubtedly",
+      "pos": "adverb",
+      "level": "B2",
+      "meaning": "with no reasonable doubt",
+      "example": "The new ramp undoubtedly improves access to the hall."
+    },
+    {
+      "word": "virtually",
+      "pos": "adverb",
+      "level": "B2",
+      "meaning": "almost entirely",
+      "example": "The library was virtually empty after nine."
+    },
+    {
+      "word": "with respect to",
+      "pos": "prepositional phrase",
+      "level": "B2",
+      "meaning": "in relation to a particular subject",
+      "example": "The two plans differ with respect to cost."
+    },
+    {
+      "word": "yet",
+      "pos": "conjunction",
+      "level": "B2",
+      "meaning": "a conjunction introducing a surprising difference or contrast",
+      "example": "The device is small, yet it can record for several hours."
+    }
+  ]
+}

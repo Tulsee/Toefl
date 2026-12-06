@@ -48,6 +48,56 @@ def test_resource_catalog_available_locally(client):
     assert all(entry["links"] and entry["guidance"] for entry in entries)
 
 
+def test_word_list_covers_every_vocabulary_drill_word(client):
+    import json
+
+    from app import config, study
+
+    data = client.get("/api/study/vocabulary").json()
+    words = [word for theme in data["themes"] for word in theme["words"]]
+    assert len(words) >= 250 and len(data["themes"]) >= 8
+    assert all(word["meaning"] and word["example"] and word["pos"] for word in words)
+    pack = config.CONTENT_DIR / "packs" / "vocabulary-grammar" / "groups" / "vocabulary.json"
+    drilled = {item["evidence"][0] for group in json.loads(pack.read_text(encoding="utf-8")) for item in group["items"]}
+    missing = [term for term in drilled if not any(study.word_pattern(w["word"]).match(term) for w in words)]
+    assert not missing, f"drill words missing from the word list: {missing}"
+
+
+def test_known_words_are_saved_and_cleared_by_reset(client):
+    from contextlib import closing
+
+    from app import db, study
+
+    url = "/api/study/vocabulary/known"
+    assert client.put(url, json={"word": "concise", "known": True}).status_code == 403
+    assert client.put(url, json={"word": "concise", "known": True}, headers=HEADERS).json()["known"] == ["concise"]
+    assert client.put(url, json={"word": "account-for", "known": True}, headers=HEADERS).json()["known"] == [
+        "account-for", "concise"]
+    assert client.get("/api/study/vocabulary").json()["known"] == ["account-for", "concise"]
+    assert client.put(url, json={"word": "concise", "known": False}, headers=HEADERS).json()["known"] == ["account-for"]
+    assert client.put(url, json={"word": "not-a-word", "known": True}, headers=HEADERS).status_code == 404
+    with closing(db.connect()) as conn:
+        study.forget_known(conn)
+        assert study.known_words(conn) == []
+
+
+def test_grammar_rule_book_lists_rules_and_common_confusions(client):
+    categories = client.get("/api/study/grammar").json()["categories"]
+    topics = [topic for category in categories for topic in category["topics"]]
+    assert len(categories) >= 6 and len(topics) >= 30
+    assert all(len(topic["rules"]) >= 2 and len(topic["confusions"]) >= 2 and topic["remember"] for topic in topics)
+    skills = {topic["practice"]["skill"] for topic in topics if topic.get("practice", {}).get("task") == "build_sentence"}
+    assert skills == {"word_order", "questions", "clauses", "modifiers", "agreement"}
+
+
+def test_study_examples_must_use_their_word():
+    from app import study
+
+    assert study.word_pattern("analyze").search("The team analyzed the data.")
+    assert study.word_pattern("account for").search("The model accounts for tides.")
+    assert not study.word_pattern("deposit").search("Customers pay a small fee.")
+
+
 def test_local_draft_queue_imports_into_practice(client, monkeypatch):
     import json
     from contextlib import closing

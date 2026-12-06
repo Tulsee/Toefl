@@ -1,0 +1,143 @@
+{
+  "id": "sentence-basics",
+  "title": "Sentence basics",
+  "description": "Word order, agreement, complete sentences and questions. Build a Sentence tests these directly.",
+  "topics": [
+    {
+      "id": "word-order",
+      "title": "Sentence structure and word order",
+      "level": "B1",
+      "summary": "English uses a fixed order: subject, verb, object, then place and time. Most word-order mistakes break this pattern.",
+      "practice": {"task": "build_sentence", "skill": "word_order"},
+      "rules": [
+        {"rule": "A basic English sentence follows the order subject + verb + object. Place and time usually come at the end.", "pattern": "Subject + verb + object + place + time", "examples": ["The courier left your parcel at the front desk this morning.", "We met our advisor in her office yesterday."]},
+        {"rule": "Every clause needs a subject, even when there is no real 'doer'. Use it or there as an empty subject.", "examples": ["It is important to sleep well.", "It is raining again.", "There are two exams this week."]},
+        {"rule": "Place normally comes before time.", "examples": ["I study in the library every evening.", "She arrived at the airport at noon."]},
+        {"rule": "Frequency adverbs (always, usually, often, sometimes, rarely, never) go before the main verb, but after be and after the first auxiliary verb.", "examples": ["She often studies late.", "She is often late.", "She has never missed a class."]},
+        {"rule": "Do not put an adverb or other words between a verb and its object.", "examples": ["He speaks English very well.", "I read the article carefully."]},
+        {"rule": "Verbs like give, send, show, offer and lend can take two objects: give someone something, or give something to someone. Verbs like explain, describe, suggest and say only use the pattern with to.", "pattern": "give + person + thing  |  explain + thing + to + person", "examples": ["She sent me the file. / She sent the file to me.", "Can you explain the rule to me?"]}
+      ],
+      "confusions": [
+        {"wrong": "Is very important to sleep well.", "right": "It is very important to sleep well.", "why": "English always needs a subject. Use the empty subject it."},
+        {"wrong": "He speaks very well English.", "right": "He speaks English very well.", "why": "Keep the verb and its object together; the adverb goes after the object."},
+        {"wrong": "Can you explain me the rule?", "right": "Can you explain the rule to me?", "why": "Explain, describe and suggest cannot be followed directly by the person. Use thing + to + person."},
+        {"wrong": "I go every day to the gym.", "right": "I go to the gym every day.", "why": "Place (to the gym) comes before time (every day)."},
+        {"wrong": "She always is late for class.", "right": "She is always late for class.", "why": "Frequency adverbs come after the verb be."}
+      ],
+      "remember": "S-V-O-P-T: subject, verb, object, place, time."
+    },
+    {
+      "id": "subject-verb-agreement",
+      "title": "Subject–verb agreement",
+      "level": "B1",
+      "summary": "The verb must match its subject: singular with singular, plural with plural. The hard part is finding the real subject.",
+      "practice": {"task": "build_sentence", "skill": "agreement"},
+      "rules": [
+        {"rule": "A singular subject takes a singular verb and a plural subject takes a plural verb. In the present simple, add -s or -es to the verb after he, she, it or a singular noun.", "examples": ["The library opens at eight.", "The libraries open at eight."]},
+        {"rule": "Find the real subject. Ignore phrases between the subject and the verb, such as of ..., with ..., along with ..., as well as ....", "examples": ["The quality of the samples is high.", "The professor, along with her students, is attending the conference."]},
+        {"rule": "Each, every, everyone, everybody, someone, nobody, either and neither take a singular verb.", "examples": ["Each of the students has a locker.", "Everyone needs a library card."]},
+        {"rule": "After there is / there are, the verb agrees with the noun that follows it.", "examples": ["There is a problem with the printer.", "There are several problems with the plan."]},
+        {"rule": "Uncountable nouns take a singular verb: information, advice, equipment, research, news, evidence, homework.", "examples": ["The news is good.", "The equipment was expensive."]},
+        {"rule": "Two subjects joined by and are plural. With or, either ... or and neither ... nor, the verb agrees with the subject closer to it.", "examples": ["Rice and beans are cheap.", "Neither the teacher nor the students were ready.", "Either the students or the teacher is wrong."]},
+        {"rule": "A gerund (-ing) subject or a clause subject is singular.", "examples": ["Reading novels improves your vocabulary.", "What we need is more time."]},
+        {"rule": "The number of + plural noun takes a singular verb. A number of + plural noun means 'several' and takes a plural verb.", "examples": ["The number of applicants has risen.", "A number of applicants have withdrawn."]}
+      ],
+      "confusions": [
+        {"wrong": "One of the students are late.", "right": "One of the students is late.", "why": "The subject is one, not students."},
+        {"wrong": "The informations are on the website.", "right": "The information is on the website.", "why": "Information is uncountable: no plural -s and a singular verb."},
+        {"wrong": "There is many reasons for this.", "right": "There are many reasons for this.", "why": "After there, the verb agrees with the noun that follows: reasons is plural."},
+        {"wrong": "Everyone have a different opinion.", "right": "Everyone has a different opinion.", "why": "Everyone is grammatically singular, even though it refers to many people."},
+        {"wrong": "The list of required books are long.", "right": "The list of required books is long.", "why": "The subject is list. Of required books just describes it."}
+      ],
+      "remember": "Cross out the of ... phrase, then match the verb to the word that is left."
+    },
+    {
+      "id": "complete-sentences",
+      "title": "Complete sentences: fragments, run-ons and comma splices",
+      "level": "B2",
+      "summary": "A sentence needs a subject, a finished verb and a complete thought. Two full sentences cannot be joined with a comma alone.",
+      "practice": {"task": "build_sentence", "skill": "clauses"},
+      "rules": [
+        {"rule": "A complete sentence has a subject and a finite verb (a verb with a tense) and expresses a complete thought.", "examples": ["The lab closes at six.", "Students were waiting outside."]},
+        {"rule": "A dependent clause starting with because, although, when, if, since, unless or which cannot stand alone. Attach it to a main clause.", "examples": ["Because the lab was closed, we went home.", "We went home because the lab was closed."]},
+        {"rule": "Two main clauses cannot be joined by a comma alone (a comma splice). Use a full stop, a semicolon, or a comma plus a coordinating conjunction: for, and, nor, but, or, yet, so (FANBOYS).", "examples": ["The lab was closed, so we went home.", "The lab was closed; we went home.", "The lab was closed. We went home."]},
+        {"rule": "Linking adverbs such as however, therefore, moreover and for example are not conjunctions. Put a full stop or semicolon before them.", "examples": ["The lab was closed; therefore, we went home.", "The lab was closed. However, the library was open."]},
+        {"rule": "An -ing form or a to-infinitive alone is not a finite verb, so it cannot be the only verb in a sentence.", "examples": ["Students waiting outside. (fragment)", "Students were waiting outside. (complete)"]}
+      ],
+      "confusions": [
+        {"wrong": "Because the bus was late. I missed the lecture.", "right": "Because the bus was late, I missed the lecture.", "why": "A because-clause is not a sentence on its own. Join it to the main clause."},
+        {"wrong": "The test was hard, most students passed.", "right": "The test was hard, but most students passed.", "why": "A comma cannot join two full sentences. Add a conjunction or use a semicolon or full stop."},
+        {"wrong": "The room was full, however we found seats.", "right": "The room was full; however, we found seats.", "why": "However is a linking adverb, not a conjunction. It needs a semicolon or full stop before it."},
+        {"wrong": "For example the city of Paris.", "right": "For example, Paris has an excellent metro system.", "why": "There is no verb, so it is a fragment. Write a full sentence after for example."},
+        {"wrong": "The results which surprised everyone.", "right": "The results surprised everyone.", "why": "Which surprised everyone is a relative clause, so the sentence has no main verb. Remove which or add a main verb."}
+      ],
+      "remember": "A comma alone can't join two sentences. Use a full stop, a semicolon, or a comma + FANBOYS."
+    },
+    {
+      "id": "parallel-structure",
+      "title": "Parallel structure",
+      "level": "B2",
+      "summary": "Items in a list or pair must have the same grammatical form. It makes writing clearer and is often tested.",
+      "practice": {"task": "build_sentence", "skill": "word_order"},
+      "rules": [
+        {"rule": "Items in a list must use the same form: all nouns, all -ing forms, all to-infinitives, all clauses.", "examples": ["I like reading, swimming and cooking.", "The job requires speed, accuracy and patience."]},
+        {"rule": "Paired connectors (both ... and, either ... or, neither ... nor, not only ... but also) must be followed by the same type of word.", "examples": ["The course is not only useful but also enjoyable.", "You can either email the office or visit in person."]},
+        {"rule": "Place paired connectors directly before the parts being compared.", "examples": ["He plays not only the piano but also the violin."]},
+        {"rule": "In comparisons, compare like with like. Use that of or those of to avoid comparing different things.", "examples": ["The climate of Spain is warmer than that of Norway.", "Prices in the city are higher than those in the suburbs."]},
+        {"rule": "In a list of verbs, keep the same form. You can repeat to with each verb or use it once.", "examples": ["She wants to plan, to write and to edit the report.", "She wants to plan, write and edit the report."]}
+      ],
+      "confusions": [
+        {"wrong": "She likes hiking, to swim and biking.", "right": "She likes hiking, swimming and biking.", "why": "All three items should be -ing forms."},
+        {"wrong": "The job requires speed, accuracy and being patient.", "right": "The job requires speed, accuracy and patience.", "why": "Speed and accuracy are nouns, so the third item should be a noun too."},
+        {"wrong": "He not only plays the piano but also the violin.", "right": "He plays not only the piano but also the violin.", "why": "Not only and but also should each come before the same kind of word: two nouns here."},
+        {"wrong": "The population of Tokyo is larger than London.", "right": "The population of Tokyo is larger than that of London.", "why": "Compare population with population, not population with a city."}
+      ],
+      "remember": "Line up the items: every part of a list or pair should be the same type of word."
+    },
+    {
+      "id": "questions",
+      "title": "Question forms",
+      "level": "B1",
+      "summary": "Questions put an auxiliary verb before the subject. The big exception: when who or what is the subject, there is no do.",
+      "practice": {"task": "build_sentence", "skill": "questions"},
+      "rules": [
+        {"rule": "Yes/no questions put an auxiliary (be, do, have or a modal) before the subject.", "pattern": "Auxiliary + subject + main verb", "examples": ["Does the shuttle stop here?", "Have you finished the essay?", "Can we bring food into the lab?"]},
+        {"rule": "Wh- questions put the question word first, then the auxiliary, then the subject.", "pattern": "Question word + auxiliary + subject + main verb", "examples": ["Where does the shuttle stop?", "Why did you change your topic?"]},
+        {"rule": "When who, what or which is the subject of the question, use normal statement order and no do, does or did.", "examples": ["Who called you? (Someone called you.)", "What happened at the meeting?", "Which bus goes to campus?"]},
+        {"rule": "After do, does or did, use the base form of the verb.", "examples": ["Did she submit the form?", "Does he work here?"]},
+        {"rule": "In everyday English, prepositions usually go at the end of wh- questions.", "examples": ["Who are you working with?", "What is this book about?"]},
+        {"rule": "Tag questions: a positive sentence takes a negative tag and a negative sentence takes a positive tag. Use the same auxiliary as the sentence.", "examples": ["You're coming, aren't you?", "She didn't call, did she?", "They finished early, didn't they?"]}
+      ],
+      "confusions": [
+        {"wrong": "Where you live?", "right": "Where do you live?", "why": "Wh- questions need an auxiliary (do) before the subject."},
+        {"wrong": "What time the library opens?", "right": "What time does the library open?", "why": "Add does before the subject, and the main verb goes back to its base form."},
+        {"wrong": "Who did tell you that?", "right": "Who told you that?", "why": "Who is the subject here, so use no did and statement word order."},
+        {"wrong": "Does he works here?", "right": "Does he work here?", "why": "Does already shows the third person and present tense; the main verb stays in the base form."},
+        {"wrong": "You finished the essay, didn't you finish?", "right": "You finished the essay, didn't you?", "why": "A tag question is only auxiliary + pronoun."}
+      ],
+      "remember": "QUASM: Question word, Auxiliary, Subject, Main verb."
+    },
+    {
+      "id": "indirect-questions",
+      "title": "Indirect (embedded) questions",
+      "level": "B2",
+      "summary": "When a question sits inside another sentence, it uses statement order: subject before verb, and no do. A favourite Build a Sentence pattern.",
+      "practice": {"task": "build_sentence", "skill": "questions"},
+      "rules": [
+        {"rule": "After phrases like Do you know ..., Could you tell me ..., I wonder ..., I'm not sure ..., the question part uses statement word order and no do, does or did.", "pattern": "Opening phrase + question word + subject + verb", "examples": ["Do you know where the library is?", "Could you tell me when the shuttle leaves?", "I wonder what time the store opens."]},
+        {"rule": "For yes/no questions, use if or whether.", "examples": ["Can you tell me whether the course is full?", "I'm not sure if she received my email."]},
+        {"rule": "The final punctuation follows the opening phrase: use a question mark only if the whole sentence is a question.", "examples": ["I wonder where he went.", "Could you tell me where he went?"]},
+        {"rule": "In reported questions, the tense often moves back one step.", "examples": ["'Where do you live?' → She asked me where I lived."]},
+        {"rule": "Indirect questions are more polite than direct ones, so they are common in emails and service conversations.", "examples": ["Would you mind telling me how much the ticket costs?", "I'd like to know whether there are any seats left."]}
+      ],
+      "confusions": [
+        {"wrong": "Do you know where is the library?", "right": "Do you know where the library is?", "why": "Inside another sentence, the subject (the library) comes before the verb (is)."},
+        {"wrong": "Can you tell me what time does the store open?", "right": "Can you tell me what time the store opens?", "why": "No does in an embedded question. The verb takes its normal -s form."},
+        {"wrong": "I wonder that she will come.", "right": "I wonder whether she will come.", "why": "For a yes/no question inside a sentence, use whether or if, not that."},
+        {"wrong": "She asked me where did I live.", "right": "She asked me where I lived.", "why": "Reported questions use statement order with no did."},
+        {"wrong": "I don't know when will the results be posted.", "right": "I don't know when the results will be posted.", "why": "Subject (the results) first, then the verb (will be posted)."}
+      ],
+      "remember": "Inside another sentence, a question turns into a statement: subject first, then verb."
+    }
+  ]
+}

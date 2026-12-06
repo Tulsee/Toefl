@@ -23,7 +23,7 @@ from typing import Annotated, Any, Literal, Union
 
 from pydantic import BaseModel, Field, TypeAdapter, ValidationError
 
-from . import config, db
+from . import config, db, study
 from .profile import load_profile
 
 log = logging.getLogger("bandwise.content")
@@ -690,6 +690,11 @@ def validate_everything() -> list[str]:
                 errors.append(f"group {gid} is reserved by both {reserved_by[gid]} and {fid}")
             reserved_by[gid] = fid
     errors.extend(family_errors(groups, reserved_by))
+    task_skills: dict[str, set[str]] = {}
+    for gid, (group, _) in groups.items():
+        if gid not in reserved_by:
+            task_skills.setdefault(group.task, set()).update(group_skills(group))
+    errors.extend(study.validate(task_skills))
     # Editorial review is a release gate, not a structural error: see inventory.gate_errors().
     return errors
 

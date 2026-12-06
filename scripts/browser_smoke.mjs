@@ -121,7 +121,29 @@ try {
   await evaluate(`document.querySelector('aside nav a[href="/vocabulary-grammar"]').click()`);
   await waitFor("vocabulary and grammar page from the sidebar", async () => (await evaluate(
     `document.querySelector('aside nav a[href="/vocabulary-grammar"]').getAttribute("aria-current") === "page"`,
-  )) && (await has("Start word completion")));
+  )) && (await has("Mark as known")) && (await has("brief and clear")));
+  await click("Mark as known");
+  const oneKnown = () => evaluate(String.raw`/\b1 of \d+ words marked as known/.test(document.body.innerText)`);
+  await waitFor("a word marked as known", oneKnown);
+  await cdp("Page.reload");
+  await waitFor("the known word after reload", async () => (await oneKnown()) && (await has("Mark as known")));
+  await click("Flashcards");
+  await waitFor("the first flashcard", () => has("Card 1 of"));
+  await evaluate(`document.querySelector('[aria-label^="Show the meaning"]').click()`);
+  await waitFor("the flashcard meaning", () => evaluate(`Boolean(document.querySelector('[aria-label^="Hide the meaning"]'))`));
+  await click("I know this");
+  await waitFor("the next flashcard", () => has("Card 2 of"));
+  console.log("Word list, known words and flashcards work");
+  await evaluate(`document.querySelector('nav[aria-label="Vocabulary and grammar"] a[href="/vocabulary-grammar/grammar"]').click()`);
+  await waitFor("the grammar rule book", () => has("Subject–verb agreement"));
+  await evaluate(`document.querySelector('a[href="/vocabulary-grammar/grammar/indirect-questions"]').click()`);
+  await waitFor("a grammar topic with its common mistakes", async () => (await has("Where learners get confused"))
+    && (await has("Do you know where the library is?")));
+  await click("Start practice");
+  await waitFor("a sentence drill for the grammar topic", () => evaluate(`Boolean(document.querySelector('[aria-label="Your sentence"]'))`));
+  console.log("Grammar rules open and start a matching drill");
+  await goto("/vocabulary-grammar/practice");
+  await waitFor("vocabulary drill shortcut", () => has("Start word completion"));
   await click("Start vocabulary");
   await waitFor("vocabulary question timers", async () => (await questionTimes()).length > 1);
   await waitFor("the first question timer to run", async () => (await questionTimes())[0] >= 1);
@@ -135,14 +157,14 @@ try {
     const times = await questionTimes();
     return times[0] === timesBeforeReload[0] && times[1] >= timesBeforeReload[1];
   });
-  await goto("/vocabulary-grammar");
+  await goto("/vocabulary-grammar/practice");
   await waitFor("grammar shortcut", () => has("Start grammar"));
   await click("Start grammar");
   await waitFor("grammar question timer", async () => {
     const sentenceBuilder = await evaluate(`Boolean(document.querySelector('[aria-label="Your sentence"]'))`);
     return sentenceBuilder && (await questionTimes())[0] >= 1;
   });
-  await goto("/vocabulary-grammar");
+  await goto("/vocabulary-grammar/practice");
   await waitFor("the word completion shortcut", () => has("Start word completion"));
   await click("Test");
   await click("Start word completion");
@@ -179,7 +201,7 @@ try {
     } finally { stream.getTracks().forEach((track) => track.stop()); }
   })()`);
   assert.ok(bytes > 0, "Chromium should capture nonempty simulated microphone audio.");
-  console.log("Browser smoke passed: sidebar and Vocabulary & Grammar page, drills in both modes, question timers and reload, catalog, generated drill and feedback, official scores, simulated microphone.");
+  console.log("Browser smoke passed: sidebar and Vocabulary & Grammar page, word list and flashcards, grammar rules, drills in both modes, question timers and reload, catalog, generated drill and feedback, official scores, simulated microphone.");
 } finally {
   connection?.close();
   for (const child of processes.reverse()) child.kill();

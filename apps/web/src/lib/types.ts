@@ -325,3 +325,55 @@ export interface LessonMeta {
   task?: TaskId;
   section?: SectionId;
 }
+
+export type StudyLevel = "B1" | "B2" | "C1" | "C2";
+
+export interface StudyWord {
+  id: string;
+  word: string;
+  pos: string;
+  level: StudyLevel;
+  meaning: string;
+  example: string;
+  synonyms: string[];
+  antonyms: string[];
+  forms: string[];
+  note?: string;
+}
+
+export interface StudyTheme {
+  id: string;
+  title: string;
+  description: string;
+  words: StudyWord[];
+}
+
+export interface GrammarRule {
+  rule: string;
+  pattern?: string;
+  examples: string[];
+}
+
+export interface GrammarConfusion {
+  wrong: string;
+  right: string;
+  why: string;
+}
+
+export interface GrammarTopic {
+  id: string;
+  title: string;
+  level: StudyLevel;
+  summary: string;
+  practice?: { task: TaskId; skill?: string };
+  rules: GrammarRule[];
+  confusions: GrammarConfusion[];
+  remember: string;
+}
+
+export interface GrammarCategory {
+  id: string;
+  title: string;
+  description: string;
+  topics: GrammarTopic[];
+}

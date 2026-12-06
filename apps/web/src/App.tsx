@@ -12,7 +12,9 @@ import { Review } from "./pages/Review";
 import { SessionPlayer } from "./pages/SessionPlayer";
 import { Settings } from "./pages/Settings";
 import { Tests } from "./pages/Tests";
-import { VocabularyGrammar } from "./pages/VocabularyGrammar";
+import { GrammarRules, GrammarTopicPage } from "./pages/GrammarRules";
+import { PracticeDrills, VocabularyGrammar } from "./pages/VocabularyGrammar";
+import { WordList } from "./pages/WordList";
 import { Welcome } from "./pages/Welcome";
 
 export function App() {
@@ -38,7 +40,12 @@ export function App() {
       <Route element={<Layout />}>
         <Route index element={<Dashboard />} />
         <Route path="practice" element={<Practice />} />
-        <Route path="vocabulary-grammar" element={<VocabularyGrammar />} />
+        <Route path="vocabulary-grammar" element={<VocabularyGrammar />}>
+          <Route index element={<WordList />} />
+          <Route path="grammar" element={<GrammarRules />} />
+          <Route path="grammar/:topicId" element={<GrammarTopicPage />} />
+          <Route path="practice" element={<PracticeDrills />} />
+        </Route>
         <Route path="learn" element={<Learn />} />
         <Route path="learn/:slug" element={<Lesson />} />
         <Route path="learn/resources" element={<Resources />} />

@@ -16,7 +16,7 @@ from fastapi import BackgroundTasks, Depends, FastAPI, File, Form, HTTPException
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, Response
 from pydantic import BaseModel, Field
 
-from . import coaching, config, content, db, draft_jobs, progress, scoring, sessions
+from . import coaching, config, content, db, draft_jobs, progress, scoring, sessions, study
 from .profile import load_profile
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
@@ -204,6 +204,29 @@ def list_resources() -> dict[str, Any]:
     if not path.is_file():
         return {"reviewed": None, "entries": []}
     return json.loads(path.read_text(encoding="utf-8"))
+
+
+@app.get("/api/study/vocabulary")
+def study_vocabulary(conn: sqlite3.Connection = Depends(get_db)) -> dict[str, Any]:
+    return study.vocabulary_view(conn)
+
+
+class KnownWordIn(BaseModel):
+    word: str
+    known: bool
+
+
+@app.put("/api/study/vocabulary/known")
+def mark_known_word(body: KnownWordIn, conn: sqlite3.Connection = Depends(get_db)) -> dict[str, list[str]]:
+    try:
+        return {"known": study.set_known(conn, body.word, body.known)}
+    except KeyError:
+        raise HTTPException(404, {"code": "word_not_found", "message": "That word isn't in the word list."}) from None
+
+
+@app.get("/api/study/grammar")
+def study_grammar() -> dict[str, Any]:
+    return study.grammar_view()
 
 
 class DraftIn(BaseModel):
@@ -498,6 +521,7 @@ def reset_data(body: ResetIn, conn: sqlite3.Connection = Depends(get_db)) -> dic
         # Learning history only; profile settings (name, goal, exam date) are kept.
         for table in ("grade", "exposure", "recording", "response", "session_part", "session", "official_result"):
             conn.execute(f"DELETE FROM {table}")
+        study.forget_known(conn)
     folder = config.recordings_dir()
     if folder.exists():
         for f in folder.rglob("*"):

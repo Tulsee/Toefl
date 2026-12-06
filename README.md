@@ -86,6 +86,7 @@ For development, **`dev.bat`** runs the API with auto-reload and the web app wit
 |  📝  | **Feedback**   | Rubric self-marking, experimental writing checks that quote your own sentences, and optional offline speaking transcription                                  |
 |  📈  | **Progress**   | Accuracy by task and section, a study streak, recommendations, and readiness evidence from the diagnostic, timed sections and mocks                          |
 |  📚  | **Learn**      | A searchable handbook, a guide for each task that names the skills it tests, and a source catalog that works offline                                         |
+|  🔤  | **Vocabulary & Grammar** | A word list of 266 TOEFL words with meanings, examples, synonyms and word families, flashcards that remember the words you know, 35 grammar topics with rules and the mistakes learners make most, and vocabulary and grammar drills |
 |  🔁  | **Mistakes**   | Recent wrong answers with their evidence and explanations, plus new practice for the same skill                                                              |
 |  💾  | **Your data**  | JSON history export, full backup and restore including recordings, and progress reset                                                                        |
 
@@ -207,6 +208,7 @@ content/
   benchmarks/             Test forms: diagnostic-a, mock-a, mock-b, mock-c
   rubrics/                Practice rubrics (email, discussion, interview, listen and repeat)
   handbook/, lessons/     Learning content (Markdown)
+  study/                  Word list (vocabulary/) and grammar rule book (grammar/), in JSON
 scripts/                  Setup/start, validation, audio, drafting, transcription checks, packaging, backup
 docs/                     README banner and screenshots
 data/                     Your local database and recordings (git-ignored)
@@ -250,6 +252,8 @@ Each content pack is a folder in `content/packs/<id>/` with a `manifest.json` an
 - the order of Build a Sentence pieces and timing windows;
 - duplicate IDs;
 - subskill names (each task's vocabulary is in the exam profile).
+
+The word list and grammar rule book live in `content/study/`. Each vocabulary file is one topic list; each word needs a meaning and an example sentence that uses the word. Each grammar file is one category of topics, and each topic needs at least two rules and two common mistakes (wrong sentence, right sentence, why). A topic's optional `practice` names the drill its Practise button starts, and validation checks that the drill has content.
 
 An invalid update leaves the previously active groups in place. Run `validate_content.py` while writing content to see errors, review counts and missing distractor explanations.
 

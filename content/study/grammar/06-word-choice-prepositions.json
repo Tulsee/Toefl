@@ -1,0 +1,107 @@
+{
+  "id": "word-choice-prepositions",
+  "title": "Prepositions and word choice",
+  "description": "In, on and at, verbs and adjectives with fixed prepositions, and word pairs that even advanced learners mix up.",
+  "topics": [
+    {
+      "id": "prepositions-time-place",
+      "title": "Prepositions of time and place (in, on, at)",
+      "level": "B1",
+      "summary": "At for a point, on for a day or surface, in for a longer period or an enclosed space. Next, last and every take no preposition.",
+      "practice": {"task": "complete_words"},
+      "rules": [
+        {"rule": "Time: at for clock times and short points (at 3 p.m., at noon, at night); on for days and dates (on Monday, on 5 May, on my birthday); in for months, years, seasons, centuries and parts of the day (in July, in 2025, in summer, in the morning).", "examples": ["The lecture starts at nine on Tuesday.", "The building opened in 1998."]},
+        {"rule": "Place: at for a point or an event (at the bus stop, at the door, at the conference); on for surfaces, lines, floors and streets (on the table, on the third floor, on Main Street); in for enclosed spaces, cities and countries (in the room, in Tokyo, in Brazil).", "examples": ["Meet me at the entrance.", "The office is on the second floor.", "She lives in Nairobi."]},
+        {"rule": "Use no preposition before this, next, last, every, today, tomorrow and yesterday.", "examples": ["I'll see you next week.", "We met last Friday."]},
+        {"rule": "For a length of time use for; for an event use during; for a starting point use since. By means 'not later than'; until means 'up to that time'.", "examples": ["for two hours, during the lecture, since Monday", "Submit it by Friday. The library is closed until Friday."]},
+        {"rule": "Transport: on the bus, train or plane (you can stand up); in a car or taxi. By + transport with no article: by bus, by car.", "examples": ["I read on the train.", "She came by taxi."]},
+        {"rule": "Arrive in a city or country; arrive at a building or point. Never arrive to.", "examples": ["We arrived in London.", "We arrived at the airport."]}
+      ],
+      "confusions": [
+        {"wrong": "I was born on 2001.", "right": "I was born in 2001.", "why": "Years take in."},
+        {"wrong": "See you in Monday.", "right": "See you on Monday.", "why": "Days take on."},
+        {"wrong": "I'll call you in next week.", "right": "I'll call you next week.", "why": "No preposition before next, last or this."},
+        {"wrong": "We arrived to the station.", "right": "We arrived at the station.", "why": "Arrive at a place or arrive in a city. Never arrive to."},
+        {"wrong": "I have lived here since three years.", "right": "I have lived here for three years.", "why": "For + length of time; since + starting point."},
+        {"wrong": "Please submit the form until Friday.", "right": "Please submit the form by Friday.", "why": "A deadline takes by. Until means an action continues up to that time."},
+        {"wrong": "I'm in the bus.", "right": "I'm on the bus.", "why": "Use on with buses, trains and planes."}
+      ],
+      "remember": "AT a point, ON a surface or a day, IN a space or a longer period."
+    },
+    {
+      "id": "dependent-prepositions",
+      "title": "Verbs, adjectives and nouns with fixed prepositions",
+      "level": "B2",
+      "summary": "Many words always take the same preposition: depend on, interested in, the reason for. Some common verbs take no preposition at all.",
+      "practice": {"task": "complete_words"},
+      "rules": [
+        {"rule": "Verb + preposition: depend on, rely on, focus on, insist on, consist of, approve of, belong to, contribute to, respond to, apply for, wait for, pay for, succeed in, participate in, specialize in, agree with, deal with, cope with, recover from, suffer from, benefit from.", "examples": ["The result depends on the weather.", "The course consists of six modules."]},
+        {"rule": "Adjective + preposition: interested in, good at, responsible for, famous for, similar to, different from, aware of, capable of, afraid of, proud of, familiar with, satisfied with, keen on.", "examples": ["She is responsible for the budget.", "This method is similar to the old one."]},
+        {"rule": "Noun + preposition: reason for, increase / decrease in, effect on, impact on, solution to, access to, approach to, advantage of, cause of, demand for.", "examples": ["There was a sharp increase in prices.", "The policy had a big impact on families."]},
+        {"rule": "Some common verbs take a direct object with no preposition: discuss, enter, reach, contact, attend, approach, emphasize, mention, marry, answer, lack.", "examples": ["We discussed the problem.", "Please contact me by email.", "She entered the room."]},
+        {"rule": "After any preposition, use a noun or the -ing form.", "examples": ["She is good at solving problems.", "He apologized for being late."]}
+      ],
+      "confusions": [
+        {"wrong": "We discussed about the plan.", "right": "We discussed the plan.", "why": "Discuss takes a direct object. (The noun takes about: a discussion about the plan.)"},
+        {"wrong": "It depends of the weather.", "right": "It depends on the weather.", "why": "Depend always takes on."},
+        {"wrong": "She is married with a doctor.", "right": "She is married to a doctor.", "why": "Married to someone. The verb takes no preposition: she married a doctor."},
+        {"wrong": "I'm interested about history.", "right": "I'm interested in history.", "why": "Interested always takes in."},
+        {"wrong": "Please contact with me.", "right": "Please contact me.", "why": "Contact takes a direct object."},
+        {"wrong": "There was an increase of prices.", "right": "There was an increase in prices.", "why": "Use increase in + the thing that rose. Increase of is used for the amount: an increase of 5%."},
+        {"wrong": "He is good in math.", "right": "He is good at math.", "why": "Good at a skill or subject."}
+      ],
+      "remember": "Learn verbs together with their prepositions as one chunk: depend on, consist of, apply for."
+    },
+    {
+      "id": "confused-words",
+      "title": "Commonly confused words",
+      "level": "B2",
+      "summary": "Words that look or sound alike but mean different things. Spell-checkers won't catch them, so learners and native speakers alike get them wrong.",
+      "rules": [
+        {"rule": "affect is usually a verb (to influence); effect is usually a noun (a result).", "examples": ["Noise affects sleep.", "Noise has an effect on sleep."]},
+        {"rule": "then is about time or sequence; than is for comparisons.", "examples": ["First read the passage, then answer the questions.", "The train is faster than the bus."]},
+        {"rule": "their (belonging to them), there (a place, or there is / are), they're (they are). Also your / you're and whose / who's.", "examples": ["They're bringing their laptops over there.", "You're sure this is your bag?"]},
+        {"rule": "lose is a verb (opposite of find or win); loose is an adjective (not tight).", "examples": ["Don't lose your ID card.", "The screw is loose."]},
+        {"rule": "principle (a basic rule or belief) vs. principal (main; or the head of a school).", "examples": ["the principle of free speech", "The principal reason was cost."]},
+        {"rule": "economic (about the economy) vs. economical (saving money); historic (important in history) vs. historical (about the past).", "examples": ["economic growth, an economical car", "a historic victory, historical records"]},
+        {"rule": "accept (agree to take) vs. except (not including); advice (noun) vs. advise (verb).", "examples": ["She accepted the offer.", "Everyone came except Tom.", "He gave me good advice. He advised me to wait."]},
+        {"rule": "sensible (practical and reasonable) vs. sensitive (easily affected or upset). Actually means 'in fact', not 'now'; use currently or at the moment for 'now'.", "examples": ["a sensible plan, sensitive skin", "Currently, I live in Rome. Actually, I prefer the countryside."]},
+        {"rule": "among is used for a group of three or more; between for two (or for separate, named items).", "examples": ["The money was shared among the volunteers.", "The choice is between the bus and the train."]}
+      ],
+      "confusions": [
+        {"wrong": "The new rule will effect all students.", "right": "The new rule will affect all students.", "why": "You need a verb, so use affect."},
+        {"wrong": "The noise had a big affect on sleep.", "right": "The noise had a big effect on sleep.", "why": "After a big, you need a noun, so use effect."},
+        {"wrong": "My score was higher then yours.", "right": "My score was higher than yours.", "why": "Comparisons use than."},
+        {"wrong": "I don't want to loose the game.", "right": "I don't want to lose the game.", "why": "Lose is the verb; loose means not tight."},
+        {"wrong": "Actually, I am studying in Toronto. (meaning 'at the moment')", "right": "Currently, I am studying in Toronto.", "why": "In English, actually means 'in fact'. For 'now', use currently or at the moment."},
+        {"wrong": "Can you advice me on which course to take?", "right": "Can you advise me on which course to take?", "why": "Advise (with s) is the verb; advice (with c) is the noun."},
+        {"wrong": "It was a very sensible topic, so people got upset.", "right": "It was a very sensitive topic, so people got upset.", "why": "Sensitive means easily upset; sensible means reasonable."}
+      ],
+      "remember": "Affect = Action (verb). Effect = End result (noun)."
+    },
+    {
+      "id": "verb-pairs",
+      "title": "Verb pairs: make / do, say / tell, rise / raise, borrow / lend",
+      "level": "B1",
+      "summary": "Pairs of verbs with similar meanings but fixed uses. Many depend on whether the verb has an object.",
+      "rules": [
+        {"rule": "make is for creating or producing something: make a decision, make a mistake, make progress, make an effort, make money, make a plan, make a suggestion, make a phone call.", "examples": ["We need to make a decision by Friday."]},
+        {"rule": "do is for activities, tasks and work: do homework, do research, do an exercise, do your best, do business, do the dishes, do a course.", "examples": ["She is doing research on coral reefs."]},
+        {"rule": "say + words (say something, say that ...); tell + person (tell someone something). Fixed phrases: tell the truth, tell a story, tell a lie, tell the time, say hello, say sorry.", "examples": ["He said that he was tired.", "He told me that he was tired."]},
+        {"rule": "rise has no object (something rises by itself): rise, rose, risen. raise needs an object (you raise something): raise, raised, raised.", "examples": ["Prices rose last year.", "The shop raised its prices."]},
+        {"rule": "lie (be in a flat position) has no object: lie, lay, lain. lay (put something down) needs an object: lay, laid, laid. Lie meaning 'say something false' is regular: lie, lied, lied.", "examples": ["I lay on the sofa all afternoon.", "She laid the book on the desk."]},
+        {"rule": "borrow = take something for a time; lend = give something for a time.", "examples": ["Can I borrow your pen?", "Can you lend me your pen?"]},
+        {"rule": "listen to (pay attention) vs. hear (sound reaches you); look at / watch (pay attention) vs. see (notice).", "examples": ["I heard a noise, so I listened carefully.", "We watched the documentary and saw the results."]}
+      ],
+      "confusions": [
+        {"wrong": "I did a mistake on the test.", "right": "I made a mistake on the test.", "why": "Mistake goes with make."},
+        {"wrong": "I need to make my homework.", "right": "I need to do my homework.", "why": "Homework goes with do."},
+        {"wrong": "He said me the answer.", "right": "He told me the answer.", "why": "Tell + person. Say cannot be followed directly by a person."},
+        {"wrong": "The government will rise taxes.", "right": "The government will raise taxes.", "why": "Taxes is an object, so use raise."},
+        {"wrong": "Prices have raised a lot.", "right": "Prices have risen a lot.", "why": "Prices go up by themselves (no object), so use rise / risen."},
+        {"wrong": "Can you borrow me your notes?", "right": "Can you lend me your notes?", "why": "The person giving uses lend. The person receiving uses borrow."}
+      ],
+      "remember": "Make = create. Do = activity. Raise something; something rises."
+    }
+  ]
+}

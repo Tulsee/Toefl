@@ -1,0 +1,105 @@
+{
+  "id": "nouns-articles-pronouns",
+  "title": "Nouns, articles and pronouns",
+  "description": "A, an, the, countable and uncountable nouns, quantifiers, pronouns and apostrophes: small words that cause many mistakes.",
+  "topics": [
+    {
+      "id": "articles",
+      "title": "Articles: a, an, the and no article",
+      "level": "B1",
+      "summary": "A singular countable noun always needs a determiner. Use the when the listener knows which one, and no article for general plurals and uncountable nouns.",
+      "practice": {"task": "complete_words"},
+      "rules": [
+        {"rule": "Use a or an with a singular countable noun mentioned for the first time, or to mean 'one of many'. The choice depends on the sound, not the letter: a before a consonant sound, an before a vowel sound.", "examples": ["a university (sounds like 'you')", "an hour (silent h)", "an MBA (sounds like 'em')"]},
+        {"rule": "Use the when the listener knows which one: it was mentioned before, there is only one, a phrase makes it specific, or it is a superlative.", "examples": ["I bought a book. The book is about bees.", "the sun, the library on Main Street, the best answer"]},
+        {"rule": "Use no article with plural and uncountable nouns used in a general sense.", "examples": ["Students need sleep.", "Water is essential for life."]},
+        {"rule": "A singular countable noun can never stand alone. It needs a, an, the, my, this, every or another determiner.", "examples": ["She is a student.", "I left my phone at home."]},
+        {"rule": "Use the with rivers, oceans, seas, mountain ranges, deserts, plural country names and names with Republic, Kingdom or States. Use no article with most single countries, cities, continents, lakes, single mountains, languages, meals, sports and academic subjects.", "examples": ["the Nile, the Alps, the Sahara, the United States", "Japan, Lake Victoria, Mount Everest, biology, lunch, tennis"]},
+        {"rule": "Some fixed phrases have no article when we mean the usual purpose of the place.", "examples": ["go to school, go to bed, go to work, be at home, travel by bus", "She went to the school to collect her son. (the building, not studying)"]},
+        {"rule": "The + adjective can mean a group of people.", "examples": ["the elderly, the unemployed, the rich"]}
+      ],
+      "confusions": [
+        {"wrong": "She is engineer.", "right": "She is an engineer.", "why": "A singular job noun needs a or an."},
+        {"wrong": "The life is short.", "right": "Life is short.", "why": "An uncountable noun used in a general sense takes no article."},
+        {"wrong": "I study the economics.", "right": "I study economics.", "why": "Academic subjects take no article."},
+        {"wrong": "It takes a hour. / She goes to an university.", "right": "It takes an hour. / She goes to a university.", "why": "Choose by the first sound: hour starts with a vowel sound; university starts with a 'y' sound."},
+        {"wrong": "He is best student in the class.", "right": "He is the best student in the class.", "why": "Superlatives need the."},
+        {"wrong": "The most of students agree.", "right": "Most students agree.", "why": "Most + plural noun has no the. (You can also say most of the students.)"}
+      ],
+      "remember": "Singular countable noun? It needs a, an, the or another determiner. General plural or uncountable? Usually no article."
+    },
+    {
+      "id": "countable-uncountable",
+      "title": "Countable and uncountable nouns, and quantifiers",
+      "level": "B1",
+      "summary": "Some nouns can't be counted (advice, information, research). They take much, less and amount instead of many, fewer and number.",
+      "practice": {"task": "complete_words"},
+      "rules": [
+        {"rule": "Countable nouns have plural forms and can take a or an. Uncountable nouns have no plural and no a or an. Common uncountable nouns: information, advice, research, equipment, furniture, homework, knowledge, luggage, news, traffic, evidence, feedback, money, work.", "examples": ["She gave me some useful advice.", "We need more equipment."]},
+        {"rule": "To count an uncountable noun, use a unit.", "examples": ["a piece of advice, an item of news, a bottle of water, a piece of evidence"]},
+        {"rule": "With countable nouns use many, few, a few, fewer and the number of. With uncountable nouns use much, little, a little, less and the amount of. A lot of, lots of, some, any, plenty of and most work with both.", "examples": ["How many books? / How much time?", "fewer cars, less traffic", "the number of students, the amount of water"]},
+        {"rule": "Few and little are negative (not enough). A few and a little are positive (some).", "examples": ["Few students came. (Disappointing: almost nobody.)", "A few students came. (Some did.)"]},
+        {"rule": "Some nouns are countable with one meaning and uncountable with another.", "examples": ["I need some paper. / She wrote a paper on climate.", "She has experience in sales. / The trip was an amazing experience.", "I don't have time. / I've been there three times."]},
+        {"rule": "Much is used mainly in questions and negatives. In positive statements, a lot of is more natural.", "examples": ["I don't have much money.", "There is a lot of traffic today."]}
+      ],
+      "confusions": [
+        {"wrong": "She gave me many advices.", "right": "She gave me a lot of advice.", "why": "Advice is uncountable: no -s and not many."},
+        {"wrong": "I have less books than you.", "right": "I have fewer books than you.", "why": "Books are countable, so use fewer."},
+        {"wrong": "The amount of students has increased.", "right": "The number of students has increased.", "why": "Students can be counted, so use number."},
+        {"wrong": "We need more informations.", "right": "We need more information.", "why": "Information is uncountable."},
+        {"wrong": "Researches show that sleep helps memory.", "right": "Research shows that sleep helps memory.", "why": "Research is uncountable. To count, say studies or pieces of research."},
+        {"wrong": "I have a homework tonight.", "right": "I have some homework tonight. / I have an assignment tonight.", "why": "Homework is uncountable. Assignment is countable."}
+      ],
+      "remember": "Can you count it with a number? many / fewer / number. Can't? much / less / amount."
+    },
+    {
+      "id": "pronouns",
+      "title": "Pronouns and clear reference",
+      "level": "B1",
+      "summary": "Choose subject or object pronouns correctly, match them to the noun they replace, and make sure the reader knows what each one refers to.",
+      "rules": [
+        {"rule": "Use subject pronouns (I, he, she, we, they) before a verb, and object pronouns (me, him, her, us, them) after a verb or a preposition.", "examples": ["She and I wrote the report.", "The professor thanked him and me.", "This is between you and me."]},
+        {"rule": "A pronoun must agree in number with the noun it replaces.", "examples": ["The students submitted their essays.", "The company changed its policy."]},
+        {"rule": "They can refer to one person whose gender is unknown or not important, and to words like everyone or someone.", "examples": ["Each student must bring their ID.", "Someone left their umbrella."]},
+        {"rule": "Each pronoun should clearly refer to one noun. If it could refer to two, repeat the noun.", "examples": ["When the professor met the dean, the dean apologized."]},
+        {"rule": "Use reflexive pronouns (myself, yourself, themselves) when the subject and object are the same person, or for emphasis. Don't use them in place of I or me.", "examples": ["She taught herself to code.", "Please contact me with any questions."]},
+        {"rule": "This, that, these and those can refer back to a whole idea. In academic writing, add a noun to make the reference clear.", "examples": ["Prices rose sharply. This increase hurt small shops."]},
+        {"rule": "Use there is / there are to say something exists. Use it to refer to a thing already mentioned, or as an empty subject for weather, time and distance.", "examples": ["There is a café on campus. It opens at seven.", "It is two kilometers to the station."]},
+        {"rule": "Don't repeat the subject with a pronoun.", "examples": ["My brother lives in Toronto."]}
+      ],
+      "confusions": [
+        {"wrong": "Me and my friend went to the library.", "right": "My friend and I went to the library.", "why": "The subject needs I. Test it: you would say 'I went', not 'me went'."},
+        {"wrong": "My sister she studies law.", "right": "My sister studies law.", "why": "The subject is already my sister. Don't repeat it with she."},
+        {"wrong": "Please send it to John or myself.", "right": "Please send it to John or me.", "why": "After a preposition, use the object pronoun me. Myself is only reflexive or emphatic."},
+        {"wrong": "The students handed in his essays.", "right": "The students handed in their essays.", "why": "Students is plural, so the pronoun is their."},
+        {"wrong": "It has many restaurants in this city.", "right": "There are many restaurants in this city.", "why": "To say that something exists, use there is / there are, not it has."},
+        {"wrong": "This is between you and I.", "right": "This is between you and me.", "why": "Between is a preposition, so it takes the object pronoun me."}
+      ],
+      "remember": "Remove the other person to test it: 'I went' (not 'me went'), 'send it to me' (not 'to myself')."
+    },
+    {
+      "id": "possessives-apostrophes",
+      "title": "Possessives and apostrophes",
+      "level": "B1",
+      "summary": "Apostrophes show possession ('s) or missing letters (it's = it is). They never make a plural.",
+      "practice": {"task": "complete_words"},
+      "rules": [
+        {"rule": "Add 's to singular nouns and to plural nouns that don't end in s.", "examples": ["the student's book (one student)", "the children's toys", "women's rights"]},
+        {"rule": "Add only an apostrophe to plural nouns that end in s.", "examples": ["the students' books (many students)", "my parents' house"]},
+        {"rule": "Possessive pronouns never take an apostrophe: its, yours, hers, ours, theirs, whose.", "examples": ["The tree lost its leaves.", "Is this pen yours?"]},
+        {"rule": "An apostrophe also shows missing letters: it's = it is / it has; who's = who is / who has; they're = they are; you're = you are.", "examples": ["It's been a long day.", "Who's coming to the meeting?"]},
+        {"rule": "Never use an apostrophe to make a plural.", "examples": ["two laptops", "in the 1990s"]},
+        {"rule": "For things, of is common. Use 's mainly for people, animals, organizations and time expressions.", "examples": ["the end of the movie, the cause of the problem", "the university's policy, today's lecture, a week's holiday"]}
+      ],
+      "confusions": [
+        {"wrong": "The company changed it's logo.", "right": "The company changed its logo.", "why": "Its (no apostrophe) shows possession. It's always means it is or it has."},
+        {"wrong": "Its raining again.", "right": "It's raining again.", "why": "This means it is raining, so it needs the apostrophe."},
+        {"wrong": "I bought three book's.", "right": "I bought three books.", "why": "Plurals never take an apostrophe."},
+        {"wrong": "The students's opinions were mixed.", "right": "The students' opinions were mixed.", "why": "For a plural ending in s, add only an apostrophe."},
+        {"wrong": "Your welcome.", "right": "You're welcome.", "why": "You're = you are. Your shows possession (your book)."},
+        {"wrong": "Who's book is this?", "right": "Whose book is this?", "why": "Whose asks about possession. Who's = who is."}
+      ],
+      "remember": "If you can say 'it is', write it's. Otherwise write its."
+    }
+  ]
+}

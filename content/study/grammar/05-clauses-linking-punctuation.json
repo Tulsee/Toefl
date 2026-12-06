@@ -1,0 +1,128 @@
+{
+  "id": "clauses-linking-punctuation",
+  "title": "Clauses, linking and punctuation",
+  "description": "Joining ideas into longer sentences: relative and noun clauses, linking words, inversion and the punctuation that holds them together.",
+  "topics": [
+    {
+      "id": "relative-clauses",
+      "title": "Relative clauses (who, which, that, whose, where)",
+      "level": "B2",
+      "summary": "Relative clauses add information about a noun. Choose the right pronoun, decide whether you need commas, and don't repeat the noun inside the clause.",
+      "practice": {"task": "build_sentence", "skill": "clauses"},
+      "rules": [
+        {"rule": "Use who for people, which for things, that for people or things (in defining clauses), whose for possession, where for places and when for times.", "examples": ["The student who won the prize is from Kenya.", "The book that I borrowed is overdue.", "The scientist whose study we read is visiting.", "the city where I was born, the year when it opened"]},
+        {"rule": "A defining clause tells you which one we mean. It is essential, so it has no commas.", "examples": ["Students who live on campus get a discount. (only those students)"]},
+        {"rule": "A non-defining clause adds extra information. It goes between commas and never uses that.", "examples": ["My brother, who lives in Oslo, is a nurse.", "The library, which opened in 1990, is being renovated."]},
+        {"rule": "In a defining clause, you can leave out the pronoun when it is the object of the clause, but not when it is the subject.", "examples": ["The book (that) I borrowed is overdue.", "The man who called you is here. (who cannot be left out)"]},
+        {"rule": "The relative pronoun replaces the noun, so don't repeat the noun or add another pronoun inside the clause.", "examples": ["The book that I bought is great."]},
+        {"rule": "With prepositions: formal English puts the preposition before whom or which; informal English puts it at the end. Never use that or who directly after a preposition.", "examples": ["the person to whom I spoke (formal)", "the person (who) I spoke to (informal)"]},
+        {"rule": "Which after a comma can refer to the whole previous clause.", "examples": ["The bus was late, which made us miss the start."]},
+        {"rule": "Where already means 'in which' or 'at which', so don't add in or at at the end.", "examples": ["the house where I live / the house I live in"]}
+      ],
+      "confusions": [
+        {"wrong": "The book that I bought it is great.", "right": "The book that I bought is great.", "why": "That already stands for the book. Don't repeat it with it."},
+        {"wrong": "My father, that is a doctor, works nights.", "right": "My father, who is a doctor, works nights.", "why": "Non-defining clauses (with commas) can't use that."},
+        {"wrong": "The man which lives next door is a pilot.", "right": "The man who lives next door is a pilot.", "why": "Use who (or that) for people, not which."},
+        {"wrong": "The city where I live in is big.", "right": "The city where I live is big.", "why": "Where already includes the preposition. Say where I live or which I live in."},
+        {"wrong": "The professor who's course I took retired.", "right": "The professor whose course I took retired.", "why": "Whose shows possession; who's means who is."},
+        {"wrong": "Students, who study hard, pass the exam.", "right": "Students who study hard pass the exam.", "why": "If you mean only the students who study hard, the clause is defining, so leave out the commas."}
+      ],
+      "remember": "Extra information → commas + who/which. Essential information → no commas; who, which or that."
+    },
+    {
+      "id": "noun-clauses",
+      "title": "Noun clauses (that, what, whether)",
+      "level": "C1",
+      "summary": "A whole clause can act as a noun: the subject or object of a sentence. It uses statement word order.",
+      "practice": {"task": "build_sentence", "skill": "clauses"},
+      "rules": [
+        {"rule": "A noun clause can be a subject, object or complement. It starts with that, what, whether/if or another wh- word.", "examples": ["I think (that) the plan will work.", "What she said surprised me.", "The question is whether we can afford it."]},
+        {"rule": "That-clauses often follow verbs of thinking and saying: think, believe, suggest, argue, show, claim. That can be left out in informal English.", "examples": ["The data show that sleep improves memory."]},
+        {"rule": "What means 'the thing that' or 'the things that'. Don't use what and that together.", "examples": ["What I need is more time.", "I don't understand what you mean."]},
+        {"rule": "Noun clauses use statement word order: subject before verb.", "examples": ["I don't know why he left.", "Nobody knows where the treasure is."]},
+        {"rule": "A noun clause as subject takes a singular verb. Long subject clauses are often moved to the end with it.", "examples": ["What they discovered was surprising.", "It shocked everyone that the mayor resigned."]},
+        {"rule": "After suggest, recommend, insist, demand and it is essential/important that, formal English uses the base form of the verb for every subject.", "examples": ["The advisor recommended that she take a lighter course load.", "It is essential that every student register by Friday."]},
+        {"rule": "Use whether (not if) after a preposition, before to + verb, and at the start of a sentence.", "examples": ["It depends on whether it rains.", "I can't decide whether to go.", "Whether he comes is up to him."]}
+      ],
+      "confusions": [
+        {"wrong": "What that I need is coffee.", "right": "What I need is coffee.", "why": "What already means 'the thing that'."},
+        {"wrong": "I don't know what does he want.", "right": "I don't know what he wants.", "why": "Noun clauses use statement order, with no does."},
+        {"wrong": "The thing what I like most is the library.", "right": "What I like most is the library.", "why": "Use what on its own, or the thing that. Not the thing what."},
+        {"wrong": "It depends on if it rains.", "right": "It depends on whether it rains.", "why": "After a preposition, use whether."},
+        {"wrong": "I think that is a good idea to study abroad.", "right": "I think (that) it is a good idea to study abroad.", "why": "The clause needs its own subject: the empty subject it."}
+      ],
+      "remember": "Inside a noun clause, use normal statement order: subject + verb."
+    },
+    {
+      "id": "linking-ideas",
+      "title": "Linking ideas: contrast, reason and result",
+      "level": "B2",
+      "summary": "Although and because join clauses; despite and because of are followed by nouns; however and therefore join sentences. Mixing them up is very common.",
+      "practice": {"task": "build_sentence", "skill": "clauses"},
+      "rules": [
+        {"rule": "Conjunctions join two clauses in one sentence: because, since, as (reason); although, though, even though, while, whereas (contrast); so (result); so that (purpose).", "examples": ["I stayed home because I was sick.", "Although it was late, the library was busy."]},
+        {"rule": "Prepositions are followed by a noun or -ing, not a clause: because of, due to, owing to, despite, in spite of, instead of.", "examples": ["We stayed home because of the storm.", "Despite feeling tired, she finished the essay."]},
+        {"rule": "Linking adverbs connect two separate sentences: however, therefore, consequently, moreover, nevertheless, in addition, as a result. Put a full stop or semicolon before them and a comma after.", "examples": ["It was late. However, the library was still open.", "It was late; however, the library was still open."]},
+        {"rule": "Use one linker for one relationship. Don't use although with but, or because with so, in the same sentence.", "examples": ["Although it rained, we played.", "Because he was sick, he stayed home."]},
+        {"rule": "Result with so ... that and such ... that: so + adjective or adverb; such + (a/an) + adjective + noun.", "examples": ["The test was so hard that few people passed.", "It was such a hard test that few people passed."]},
+        {"rule": "Purpose: to + verb, in order to + verb, so that + clause.", "examples": ["She left early to catch the bus.", "She left early so that she could catch the bus."]}
+      ],
+      "confusions": [
+        {"wrong": "Although it was raining, but we went out.", "right": "Although it was raining, we went out.", "why": "Although already shows the contrast. Don't add but."},
+        {"wrong": "Despite it was raining, we went out.", "right": "Despite the rain, we went out.", "why": "Despite is followed by a noun or -ing. With a clause, use although."},
+        {"wrong": "Because of it was late, we left.", "right": "Because it was late, we left.", "why": "Because of + noun; because + clause."},
+        {"wrong": "The plan is cheap, however it is slow.", "right": "The plan is cheap; however, it is slow.", "why": "However is not a conjunction. Use a semicolon or full stop before it."},
+        {"wrong": "Because he was sick, so he stayed home.", "right": "Because he was sick, he stayed home.", "why": "Use because or so, not both."},
+        {"wrong": "It was so a good lecture.", "right": "It was such a good lecture.", "why": "Before a / an + adjective + noun, use such."}
+      ],
+      "remember": "because / although + subject + verb. because of / despite + noun or -ing."
+    },
+    {
+      "id": "inversion-emphasis",
+      "title": "Inversion and emphasis",
+      "level": "C1",
+      "summary": "After a negative word at the start of a sentence, English uses question word order. Cleft sentences put focus on one part.",
+      "practice": {"task": "build_sentence", "skill": "word_order"},
+      "rules": [
+        {"rule": "After negative or limiting expressions at the start of a sentence (never, rarely, seldom, hardly, not only, no sooner, only then, under no circumstances), use question word order: auxiliary + subject.", "examples": ["Rarely have we seen such results.", "Not only did she win, but she also broke the record."]},
+        {"rule": "To agree with someone, use so / neither / nor + auxiliary + subject.", "examples": ["'I like tea.' 'So do I.'", "'I can't swim.' 'Neither can I.'"]},
+        {"rule": "Formal conditionals can drop if and invert: Had I known = If I had known; Should you need = If you need; Were I = If I were.", "examples": ["Had we left earlier, we would have caught the train.", "Should you need help, call the office."]},
+        {"rule": "No sooner ... than and Hardly / Scarcely ... when show one thing happening immediately after another.", "examples": ["No sooner had I arrived than it started to rain.", "Hardly had we started when the alarm rang."]},
+        {"rule": "Cleft sentences add emphasis: It is / was ... that / who ..., or What ... is / was ....", "examples": ["It was the cost that worried us most.", "What surprised me was the size of the crowd."]}
+      ],
+      "confusions": [
+        {"wrong": "Never I have seen such a view.", "right": "Never have I seen such a view.", "why": "After a negative word at the start, put the auxiliary before the subject."},
+        {"wrong": "Not only she plays the piano, but she also sings.", "right": "Not only does she play the piano, but she also sings.", "why": "Not only at the start needs inversion: does + subject + base verb."},
+        {"wrong": "'I don't like coffee.' 'Neither I do.'", "right": "'I don't like coffee.' 'Neither do I.'", "why": "Neither / so + auxiliary + subject."},
+        {"wrong": "'I'm tired.' 'So I am.'", "right": "'I'm tired.' 'So am I.'", "why": "To mean 'me too', the auxiliary comes before the subject."},
+        {"wrong": "No sooner I had arrived than it rained.", "right": "No sooner had I arrived than it rained.", "why": "No sooner at the start needs inversion: had + subject."}
+      ],
+      "remember": "Negative word first → auxiliary before the subject, as in a question."
+    },
+    {
+      "id": "punctuation",
+      "title": "Punctuation: commas, semicolons and colons",
+      "level": "B2",
+      "summary": "Commas separate parts of a sentence, semicolons join two full sentences, and colons introduce a list or explanation after a full sentence.",
+      "practice": {"task": "build_sentence", "skill": "clauses"},
+      "rules": [
+        {"rule": "Use a comma before and, but, or, so or yet when it joins two full sentences.", "examples": ["The lab was closed, so we studied at home."]},
+        {"rule": "Use a comma after an introductory word, phrase or dependent clause.", "examples": ["However, the plan failed.", "After the lecture, we had lunch.", "If you finish early, you may leave."]},
+        {"rule": "When the dependent clause comes second, you usually don't need a comma.", "examples": ["You may leave if you finish early."]},
+        {"rule": "Put commas around non-essential information.", "examples": ["Dr. Lee, who teaches chemistry, is retiring."]},
+        {"rule": "Separate items in a list with commas. The comma before the final and (the serial or Oxford comma) is optional, but be consistent.", "examples": ["We need maps, guides and timetables.", "We need maps, guides, and timetables."]},
+        {"rule": "A semicolon joins two closely related full sentences, often before however or therefore.", "examples": ["The results were clear; the method worked.", "It was late; therefore, we took a taxi."]},
+        {"rule": "A colon introduces a list, an explanation or an example after a complete sentence.", "examples": ["You need three things: a pen, an ID card and a calculator."]},
+        {"rule": "Don't put a comma between a subject and its verb, or between a verb and its object or that-clause.", "examples": ["The students who arrived late missed the instructions.", "She said that she was busy."]}
+      ],
+      "confusions": [
+        {"wrong": "I was tired, I went to bed.", "right": "I was tired, so I went to bed. / I was tired; I went to bed.", "why": "A comma alone can't join two full sentences."},
+        {"wrong": "The man who lives next door, is a pilot.", "right": "The man who lives next door is a pilot.", "why": "Don't separate the subject (the man who lives next door) from its verb (is)."},
+        {"wrong": "She said, that she would come.", "right": "She said that she would come.", "why": "No comma between a verb and its that-clause."},
+        {"wrong": "The ingredients are: flour, eggs and milk.", "right": "The ingredients are flour, eggs and milk.", "why": "A colon needs a complete sentence before it. The ingredients are is not complete."},
+        {"wrong": "However the plan failed.", "right": "However, the plan failed.", "why": "Put a comma after an introductory linking word."}
+      ],
+      "remember": "Colons and semicolons both need a complete sentence before them."
+    }
+  ]
+}

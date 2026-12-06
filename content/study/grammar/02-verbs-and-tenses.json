@@ -1,0 +1,247 @@
+{
+  "id": "verbs-and-tenses",
+  "title": "Verbs and tenses",
+  "description": "Choosing the right tense, modal verb, voice and verb pattern. These choices carry most of the meaning in speaking and writing.",
+  "topics": [
+    {
+      "id": "present-simple-continuous",
+      "title": "Present simple and present continuous",
+      "level": "B1",
+      "summary": "Present simple for habits and facts; present continuous for actions happening now or for a limited time. Some verbs are almost never used in the continuous.",
+      "rules": [
+        {"rule": "Use the present simple for habits, routines, general truths and timetables. Add -s or -es after he, she, it.", "examples": ["Water boils at 100°C.", "The shuttle leaves every ten minutes.", "She studies in the library on Mondays."]},
+        {"rule": "Use the present continuous (am/is/are + -ing) for actions happening now, temporary situations and changing trends.", "examples": ["I'm writing an essay at the moment.", "She is staying with her aunt this term.", "More students are cycling to campus these days."]},
+        {"rule": "State verbs describe thoughts, feelings, senses and possession. They are normally not used in the continuous: know, believe, understand, want, need, prefer, like, belong, own, seem, contain, consist.", "examples": ["I know the answer.", "This box contains old letters."]},
+        {"rule": "Some verbs change meaning in the continuous: think (opinion vs. considering), have (own vs. eat or experience), see (understand vs. meet).", "examples": ["I think it's a good idea. / I'm thinking about changing my major.", "She has a car. / She's having lunch."]},
+        {"rule": "Spelling of the -s form: consonant + y → -ies (study → studies); after s, sh, ch, x and o add -es (watch → watches, go → goes).", "examples": ["He studies biology.", "She watches the news every night."]}
+      ],
+      "confusions": [
+        {"wrong": "I am knowing the answer.", "right": "I know the answer.", "why": "Know is a state verb, so it is not used in the continuous."},
+        {"wrong": "She study every night.", "right": "She studies every night.", "why": "He, she and it need the -s form in the present simple."},
+        {"wrong": "Look! It rains.", "right": "Look! It's raining.", "why": "Use the continuous for something happening right now."},
+        {"wrong": "I am agree with you.", "right": "I agree with you.", "why": "Agree is a verb, not an adjective, so it does not need be."},
+        {"wrong": "Water is boiling at 100 degrees.", "right": "Water boils at 100 degrees.", "why": "A general scientific fact takes the present simple."}
+      ],
+      "remember": "Habit or fact → simple. Now or temporary → continuous. Know, want, believe → never -ing."
+    },
+    {
+      "id": "past-simple-continuous",
+      "title": "Past simple and past continuous",
+      "level": "B1",
+      "summary": "Past simple for finished actions; past continuous for the background action that was in progress.",
+      "rules": [
+        {"rule": "Use the past simple for finished actions at a definite time in the past. Regular verbs add -ed; many common verbs are irregular.", "examples": ["We visited the museum last week.", "She wrote the report in 2024.", "They taught us how to use the microscope."]},
+        {"rule": "Use the past continuous (was/were + -ing) for an action in progress at a particular past moment.", "examples": ["At 8 p.m. I was studying.", "They were living in Seoul at the time."]},
+        {"rule": "Use the past continuous for a longer background action and the past simple for a shorter action that interrupts it. While usually goes with the longer action; when with the shorter one.", "examples": ["I was walking home when it started to rain.", "While I was reading, the power went out."]},
+        {"rule": "Negatives and questions use did + the base verb.", "examples": ["I didn't see the email.", "Did you go to the lecture?"]},
+        {"rule": "Two past continuous actions joined by while were happening at the same time.", "examples": ["While she was cooking, he was setting the table."]}
+      ],
+      "confusions": [
+        {"wrong": "I didn't went to class.", "right": "I didn't go to class.", "why": "After did or didn't, use the base form."},
+        {"wrong": "When I arrived, they ate dinner.", "right": "When I arrived, they were eating dinner.", "why": "If dinner was already in progress, use the past continuous. They ate dinner means they started after you arrived."},
+        {"wrong": "Yesterday I was go to the library.", "right": "Yesterday I went to the library.", "why": "A single finished action takes the past simple. Was + base verb is never correct."},
+        {"wrong": "She teached us chemistry.", "right": "She taught us chemistry.", "why": "Teach is irregular: teach, taught, taught."},
+        {"wrong": "I was wanting a new laptop.", "right": "I wanted a new laptop.", "why": "Want is a state verb, so use the simple form."}
+      ],
+      "remember": "Long background action → was/were + -ing. Short interrupting action → past simple."
+    },
+    {
+      "id": "present-perfect-past-simple",
+      "title": "Present perfect or past simple",
+      "level": "B1",
+      "summary": "The present perfect links the past to now; the past simple is for a finished time. Time words usually decide which one to use.",
+      "rules": [
+        {"rule": "Use the present perfect (have/has + past participle) for experiences, changes and past actions whose result matters now, when no finished time is given.", "examples": ["I have visited Canada twice.", "She has lost her ID card, so she can't get in."]},
+        {"rule": "Use the past simple with a finished time: yesterday, last year, in 2020, two days ago, when I was a child.", "examples": ["I visited Canada in 2022.", "She lost her card two days ago."]},
+        {"rule": "Use the present perfect with for (a length of time) and since (a starting point) for situations that continue up to now.", "examples": ["I have lived here for three years.", "I have lived here since 2023."]},
+        {"rule": "Already, yet, just, ever, never, so far and recently are common with the present perfect.", "examples": ["Have you finished yet?", "I've just submitted the form.", "So far, we have interviewed ten people."]},
+        {"rule": "Use the present perfect continuous (have been + -ing) to stress that an activity has continued up to now.", "examples": ["I've been studying for three hours."]},
+        {"rule": "Questions with When ...? ask about a finished time, so they take the past simple.", "examples": ["When did you arrive?"]}
+      ],
+      "confusions": [
+        {"wrong": "I have seen him yesterday.", "right": "I saw him yesterday.", "why": "Yesterday is a finished time, so use the past simple."},
+        {"wrong": "I live here since 2020.", "right": "I have lived here since 2020.", "why": "A situation from the past up to now needs the present perfect."},
+        {"wrong": "I have studied English since five years.", "right": "I have studied English for five years.", "why": "For + a length of time; since + a starting point (since 2021)."},
+        {"wrong": "When have you finished the project?", "right": "When did you finish the project?", "why": "When asks about a finished time, which needs the past simple."},
+        {"wrong": "I am here for two weeks.", "right": "I have been here for two weeks.", "why": "To say how long something has lasted until now, use the present perfect."}
+      ],
+      "remember": "Finished time word (yesterday, ago, in 2020) → past simple. Up to now (for, since, ever, yet) → present perfect."
+    },
+    {
+      "id": "past-perfect",
+      "title": "Past perfect",
+      "level": "B2",
+      "summary": "The past perfect shows which of two past events happened first.",
+      "rules": [
+        {"rule": "Use the past perfect (had + past participle) for an action that happened before another past action or time.", "examples": ["When I arrived, the lecture had already started.", "She had never seen snow before she moved to Toronto."]},
+        {"rule": "By the time, already, just, never ... before and after are common with the past perfect.", "examples": ["By the time we got there, the shop had closed."]},
+        {"rule": "If before or after already makes the order clear, the past simple is also correct.", "examples": ["After she finished the exam, she went home.", "After she had finished the exam, she went home."]},
+        {"rule": "Use the past perfect continuous (had been + -ing) for an activity that continued up to a moment in the past.", "examples": ["She was tired because she had been working all night."]},
+        {"rule": "The past perfect is also used in reported speech and the third conditional.", "examples": ["He said he had lost his key.", "If I had known, I would have helped."]}
+      ],
+      "confusions": [
+        {"wrong": "When I arrived, the lecture already started.", "right": "When I arrived, the lecture had already started.", "why": "The lecture started before you arrived, so the earlier event takes the past perfect."},
+        {"wrong": "I had gone to the library yesterday.", "right": "I went to the library yesterday.", "why": "With only one past event and no earlier one, use the past simple."},
+        {"wrong": "By the time we arrived, the shop closed.", "right": "By the time we arrived, the shop had closed.", "why": "By the time signals that the closing happened first."},
+        {"wrong": "She had went home.", "right": "She had gone home.", "why": "Had is followed by the past participle (gone), not the past simple (went)."}
+      ],
+      "remember": "Past perfect = the earlier of two past events."
+    },
+    {
+      "id": "future-forms",
+      "title": "Talking about the future",
+      "level": "B1",
+      "summary": "English has several futures: will, be going to, the present continuous and the present simple. After when and if, use the present tense.",
+      "rules": [
+        {"rule": "Use will for decisions made at the moment of speaking, predictions based on opinion, promises and offers.", "examples": ["I'll help you carry that.", "I think it will rain later."]},
+        {"rule": "Use be going to for plans already decided and for predictions based on present evidence.", "examples": ["I'm going to study biology next year.", "Look at those clouds. It's going to rain."]},
+        {"rule": "Use the present continuous for fixed arrangements with a time or place.", "examples": ["We're meeting the advisor at 3 p.m. tomorrow."]},
+        {"rule": "Use the present simple for timetables and schedules.", "examples": ["The train leaves at 7:15.", "The semester starts on 2 September."]},
+        {"rule": "In time clauses (when, after, before, until, as soon as) and if-clauses about the future, use the present tense, not will.", "examples": ["I'll call you when I arrive.", "If it rains, we'll stay inside."]},
+        {"rule": "Use will be + -ing for an action in progress at a future time, and will have + past participle for an action finished before a future time.", "examples": ["This time tomorrow, I'll be taking the test.", "By June, I'll have finished my degree."]}
+      ],
+      "confusions": [
+        {"wrong": "I will call you when I will arrive.", "right": "I will call you when I arrive.", "why": "After when (and if, before, until, as soon as), use the present tense for the future."},
+        {"wrong": "If it will rain, we will cancel the trip.", "right": "If it rains, we will cancel the trip.", "why": "No will in a normal if-clause."},
+        {"wrong": "Tomorrow I going to study.", "right": "Tomorrow I'm going to study.", "why": "Going to needs a form of be before it."},
+        {"wrong": "She will to start next week.", "right": "She will start next week.", "why": "Will is followed by the base verb with no to."}
+      ],
+      "remember": "After when, if, before, until and as soon as, use the present tense for the future."
+    },
+    {
+      "id": "modal-verbs",
+      "title": "Modal verbs",
+      "level": "B1",
+      "summary": "Can, could, may, might, must, should, will and would express ability, permission, obligation, advice and how sure you are.",
+      "rules": [
+        {"rule": "Modals are followed by the base verb without to, and they never add -s, -ed or -ing.", "pattern": "Modal + base verb", "examples": ["She can speak three languages.", "You should check the deadline."]},
+        {"rule": "Ability: can and could, or be able to for other tenses.", "examples": ["I couldn't attend yesterday.", "I'll be able to come next week."]},
+        {"rule": "Permission and requests: can, could, may. Could and may are more polite.", "examples": ["Could I borrow your notes?", "May I come in?"]},
+        {"rule": "Obligation and advice: must and have to mean it is necessary; should and ought to give advice. Don't have to means it is not necessary; mustn't means it is not allowed.", "examples": ["You don't have to bring a laptop; it's optional.", "You mustn't use phones during the exam; it's forbidden."]},
+        {"rule": "Degrees of certainty: might, may and could (possible); must (almost certainly true); can't (almost certainly not true).", "examples": ["She must be at home; her car is outside.", "He can't be in Paris; I saw him an hour ago."]},
+        {"rule": "For the past, use modal + have + past participle: should have (regret or criticism), might have / may have (possibility), must have (logical conclusion).", "examples": ["You should have told me.", "She might have missed the bus.", "They must have left early."]}
+      ],
+      "confusions": [
+        {"wrong": "You must to finish by Friday.", "right": "You must finish by Friday.", "why": "No to after a modal. (Have to does use to: You have to finish.)"},
+        {"wrong": "She cans swim.", "right": "She can swim.", "why": "Modals never take -s."},
+        {"wrong": "You mustn't bring food; it's optional.", "right": "You don't have to bring food; it's optional.", "why": "Mustn't means it is forbidden. Don't have to means it is not necessary."},
+        {"wrong": "I should of studied more.", "right": "I should have studied more.", "why": "Should've sounds like 'should of', but the correct form is should have."},
+        {"wrong": "He must be at work yesterday.", "right": "He must have been at work yesterday.", "why": "For a conclusion about the past, use must have + past participle."}
+      ],
+      "remember": "Modal + base verb: no to, no -s, no -ed."
+    },
+    {
+      "id": "passive-voice",
+      "title": "Passive voice",
+      "level": "B2",
+      "summary": "The passive (be + past participle) puts the focus on the action or result, not on who did it. Academic texts use it often.",
+      "rules": [
+        {"rule": "Form the passive with be in the right tense + the past participle.", "pattern": "Subject + be + past participle (+ by + agent)", "examples": ["The samples are stored in a freezer.", "The bridge was built in 1890.", "The results will be announced on Friday."]},
+        {"rule": "Use the passive when the action matters more than the person who did it, or when the doer is unknown or obvious.", "examples": ["The data were collected over five years.", "My bike was stolen."]},
+        {"rule": "Add by + the agent only when it gives useful information.", "examples": ["The novel was written by a teenager."]},
+        {"rule": "Only verbs with an object can be passive. Happen, occur, arrive, die, exist, seem and appear have no passive form.", "examples": ["The accident happened at night.", "The problem occurred twice."]},
+        {"rule": "With modals: modal + be + past participle. In continuous tenses: be + being + past participle.", "examples": ["Phones must be switched off.", "The road is being repaired this week."]},
+        {"rule": "Impersonal passives report general opinion: it is said / believed / thought that ....", "examples": ["It is believed that the site is 3,000 years old."]}
+      ],
+      "confusions": [
+        {"wrong": "The accident was happened yesterday.", "right": "The accident happened yesterday.", "why": "Happen has no object, so it cannot be passive."},
+        {"wrong": "The report was write by the team.", "right": "The report was written by the team.", "why": "The passive needs the past participle (written)."},
+        {"wrong": "The room is clean every day.", "right": "The room is cleaned every day.", "why": "Without -ed, clean is an adjective describing the room, not a passive action."},
+        {"wrong": "English is speaking in many countries.", "right": "English is spoken in many countries.", "why": "English doesn't speak; people speak it. Use the past participle for passive meaning."},
+        {"wrong": "The problem has been solve.", "right": "The problem has been solved.", "why": "Been is followed by the past participle."}
+      ],
+      "remember": "Passive = be + past participle. Happen, occur and arrive are never passive."
+    },
+    {
+      "id": "conditionals",
+      "title": "Conditionals (if-sentences)",
+      "level": "B2",
+      "summary": "Four main patterns for facts, real possibilities, imaginary situations and imaginary pasts. Will and would almost never go in the if-clause.",
+      "rules": [
+        {"rule": "Zero conditional, for facts and things that are always true: if + present, present.", "examples": ["If you heat ice, it melts."]},
+        {"rule": "First conditional, for real possibilities in the future: if + present, will + base verb.", "examples": ["If it rains tomorrow, the picnic will move indoors."]},
+        {"rule": "Second conditional, for imaginary or unlikely situations now or in the future: if + past simple, would + base verb. In formal English, use were for every person.", "examples": ["If I had more time, I would learn Japanese.", "If I were you, I would apply."]},
+        {"rule": "Third conditional, for imaginary situations in the past: if + past perfect, would have + past participle.", "examples": ["If I had studied harder, I would have passed."]},
+        {"rule": "Mixed conditional, a past condition with a present result: if + past perfect, would + base verb.", "examples": ["If I had taken the job, I would be living in Berlin now."]},
+        {"rule": "Unless means 'if not'. As long as, provided that and in case are also common.", "examples": ["You can't enter unless you have a card.", "Take an umbrella in case it rains."]},
+        {"rule": "The if-clause can come first (followed by a comma) or second (no comma).", "examples": ["If it rains, we'll stay home.", "We'll stay home if it rains."]}
+      ],
+      "confusions": [
+        {"wrong": "If I will see her, I will tell her.", "right": "If I see her, I will tell her.", "why": "Use the present tense in the if-clause of a first conditional."},
+        {"wrong": "If I would have money, I would travel.", "right": "If I had money, I would travel.", "why": "The if-clause takes the past simple; would goes only in the result clause."},
+        {"wrong": "If I had known, I would told you.", "right": "If I had known, I would have told you.", "why": "The third conditional result is would have + past participle."},
+        {"wrong": "Unless you don't hurry, you'll miss the bus.", "right": "Unless you hurry, you'll miss the bus.", "why": "Unless already means 'if not', so don't add another negative."},
+        {"wrong": "If I was you, I would talk to the professor.", "right": "If I were you, I would talk to the professor.", "why": "Was is common in speech, but use were in formal writing and in the fixed phrase If I were you."}
+      ],
+      "remember": "Never put will or would in the if-clause."
+    },
+    {
+      "id": "gerunds-infinitives",
+      "title": "Gerunds (-ing) and infinitives (to + verb)",
+      "level": "B2",
+      "summary": "Some verbs are followed by -ing, others by to + verb, and a few change meaning. After a preposition, always use -ing.",
+      "rules": [
+        {"rule": "Verbs followed by -ing: enjoy, avoid, finish, mind, suggest, consider, keep, practise, admit, deny, recommend, miss, risk, imagine.", "examples": ["I enjoy reading.", "She suggested taking the train."]},
+        {"rule": "Verbs followed by to + verb: want, decide, plan, hope, agree, refuse, promise, afford, manage, need, offer, expect, seem, learn, tend.", "examples": ["We decided to leave early.", "He refused to answer."]},
+        {"rule": "After a preposition, always use the -ing form. In look forward to, be used to and object to, to is a preposition.", "examples": ["She's interested in studying abroad.", "Thank you for helping.", "I'm looking forward to meeting you."]},
+        {"rule": "An -ing form can be the subject of a sentence.", "examples": ["Swimming is good exercise.", "Learning vocabulary takes time."]},
+        {"rule": "Stop, remember, forget and try change meaning. Remember/forget to do = a duty; remember/forget doing = a memory. Stop to do = stop in order to do; stop doing = no longer do.", "examples": ["Remember to lock the door. / I remember locking the door.", "I stopped to buy coffee. / I stopped drinking coffee."]},
+        {"rule": "Make and let + object + base verb (no to). Help + object + base verb or to + verb.", "examples": ["The teacher made us rewrite the essay.", "Let me explain.", "She helped me (to) move."]},
+        {"rule": "Verb + person + to + verb: want, ask, tell, allow, advise, encourage, expect, remind someone to do something.", "examples": ["She told me to wait.", "I want you to come."]},
+        {"rule": "Use to + verb after many adjectives and to show purpose.", "examples": ["It's easy to forget.", "I came here to study."]}
+      ],
+      "confusions": [
+        {"wrong": "I look forward to meet you.", "right": "I look forward to meeting you.", "why": "To in look forward to is a preposition, so it is followed by -ing."},
+        {"wrong": "She suggested to take the bus.", "right": "She suggested taking the bus.", "why": "Suggest is followed by -ing (or a that-clause)."},
+        {"wrong": "I enjoy to read.", "right": "I enjoy reading.", "why": "Enjoy is always followed by -ing."},
+        {"wrong": "He made me to wait.", "right": "He made me wait.", "why": "Make + person + base verb, with no to."},
+        {"wrong": "I want that you come.", "right": "I want you to come.", "why": "Want + person + to + verb. Want is not followed by a that-clause."},
+        {"wrong": "I went to the library for borrow a book.", "right": "I went to the library to borrow a book.", "why": "Use to + verb to show purpose, not for + verb."}
+      ],
+      "remember": "After a preposition → -ing. Learn the -ing verbs (enjoy, avoid, finish, suggest) and the to verbs (want, decide, plan, hope) as two lists."
+    },
+    {
+      "id": "reported-speech",
+      "title": "Reported speech",
+      "level": "B2",
+      "summary": "When you report what someone said, tenses often move back, pronouns and time words change, and questions become statements.",
+      "rules": [
+        {"rule": "When the reporting verb is in the past (said, told, asked), the tense usually moves back: present → past, past or present perfect → past perfect, will → would, can → could.", "examples": ["'I am tired.' → She said (that) she was tired.", "'I will call you.' → He said he would call me."]},
+        {"rule": "Pronouns, time words and place words change to fit the new situation: today → that day, tomorrow → the next day, yesterday → the day before, here → there, ago → before.", "examples": ["'I'll do it tomorrow.' → He said he would do it the next day."]},
+        {"rule": "Say vs tell: say (something) (to someone); tell + someone + (something). Tell always needs a person.", "examples": ["She said that she was ready.", "She told me that she was ready."]},
+        {"rule": "Reported questions use statement word order. Use if or whether for yes/no questions.", "examples": ["'Are you coming?' → She asked if I was coming.", "'Where is the station?' → He asked where the station was."]},
+        {"rule": "Reported commands and requests: tell / ask + person + (not) to + verb.", "examples": ["'Please sit down.' → He asked us to sit down.", "'Don't be late.' → She told us not to be late."]},
+        {"rule": "No backshift is needed if the fact is still true or the reporting verb is in the present.", "examples": ["He said the earth goes around the sun.", "She says she is busy."]}
+      ],
+      "confusions": [
+        {"wrong": "She said me that she was busy.", "right": "She told me that she was busy.", "why": "Say cannot be followed directly by a person. Use tell me or said to me."},
+        {"wrong": "He asked me where was the station.", "right": "He asked me where the station was.", "why": "Reported questions use statement order: subject, then verb."},
+        {"wrong": "She told to wait.", "right": "She told us to wait.", "why": "Tell needs a person as its object."},
+        {"wrong": "She asked me do I like coffee.", "right": "She asked me if I liked coffee.", "why": "Use if or whether for a reported yes/no question, with no do."}
+      ],
+      "remember": "Tell needs a person (tell me); say doesn't (say that ...)."
+    },
+    {
+      "id": "used-to",
+      "title": "used to, would, be used to and get used to",
+      "level": "B2",
+      "summary": "used to do is a past habit; be used to doing means you are accustomed to something. They look alike but mean different things.",
+      "rules": [
+        {"rule": "used to + base verb: past habits or states that are no longer true.", "examples": ["I used to live in Lima.", "There used to be a cinema here."]},
+        {"rule": "Negatives and questions use did + use to (no -d).", "examples": ["I didn't use to like coffee.", "Did you use to play sports?"]},
+        {"rule": "would + base verb can describe repeated past actions, but not past states.", "examples": ["Every summer we would visit our grandparents."]},
+        {"rule": "be used to + noun or -ing: be accustomed to something, so it no longer feels strange.", "examples": ["I'm used to waking up early.", "She is used to the cold."]},
+        {"rule": "get used to + noun or -ing: become accustomed to something over time.", "examples": ["It took me months to get used to driving on the left."]},
+        {"rule": "For present habits, use the present simple, not used to.", "examples": ["I usually walk to class."]}
+      ],
+      "confusions": [
+        {"wrong": "I am used to wake up early.", "right": "I am used to waking up early.", "why": "In be used to, to is a preposition, so it is followed by -ing."},
+        {"wrong": "I use to walk to school every day.", "right": "I usually walk to school every day.", "why": "Used to is only for the past. For present habits, use the present simple with usually."},
+        {"wrong": "Did you used to live here?", "right": "Did you use to live here?", "why": "After did, use the base form: use to."},
+        {"wrong": "When I was a child, I would have a dog.", "right": "When I was a child, I used to have a dog.", "why": "Would is for repeated actions, not states like having or being."},
+        {"wrong": "I can't get used to live here.", "right": "I can't get used to living here.", "why": "Get used to is followed by a noun or -ing."}
+      ],
+      "remember": "used to DO = past habit. be/get used to DOING = accustomed to."
+    }
+  ]
+}

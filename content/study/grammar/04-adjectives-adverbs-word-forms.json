@@ -1,0 +1,124 @@
+{
+  "id": "adjectives-adverbs-word-forms",
+  "title": "Adjectives, adverbs and word forms",
+  "description": "Describing words, comparisons, -ed and -ing adjectives, modifiers and suffixes. Complete the Words often depends on choosing the right word form.",
+  "topics": [
+    {
+      "id": "adjectives-adverbs",
+      "title": "Adjectives and adverbs",
+      "level": "B1",
+      "summary": "Adjectives describe nouns; adverbs describe verbs, adjectives and other adverbs. After verbs like be, seem and feel, use an adjective.",
+      "practice": {"task": "build_sentence", "skill": "modifiers"},
+      "rules": [
+        {"rule": "Adjectives describe nouns. Adverbs describe verbs, adjectives, other adverbs or whole sentences.", "examples": ["She is a careful driver. She drives carefully.", "The test was extremely difficult."]},
+        {"rule": "Most adverbs are adjective + -ly. Spelling: -y → -ily (easy → easily), -le → -ly (simple → simply), -ic → -ically (basic → basically).", "examples": ["quick → quickly, happy → happily, gentle → gently, scientific → scientifically"]},
+        {"rule": "After linking verbs (be, seem, look, feel, sound, smell, taste, become, appear, get), use an adjective, because it describes the subject.", "examples": ["The soup smells good.", "You look tired.", "I feel bad about the mistake."]},
+        {"rule": "Good is an adjective; well is its adverb. Well is also an adjective meaning 'healthy'.", "examples": ["She is a good writer. She writes well.", "I'm not well today."]},
+        {"rule": "Some words are both adjectives and adverbs: fast, hard, late, early, high, daily. Hardly (almost not) and lately (recently) have different meanings.", "examples": ["He works hard. / He hardly works. (almost not at all)", "The bus was late. / I've been busy lately."]},
+        {"rule": "Friendly, lovely, lonely, likely and costly end in -ly but are adjectives. To use them adverbially, say in a ... way.", "examples": ["She spoke in a friendly way."]},
+        {"rule": "Several adjectives before a noun usually follow this order: opinion, size, age, shape, colour, origin, material, purpose.", "examples": ["a beautiful large old wooden table", "a small black Italian coffee cup"]},
+        {"rule": "Adjectives never take a plural -s in English.", "examples": ["different ideas, important reasons"]}
+      ],
+      "confusions": [
+        {"wrong": "She speaks English very good.", "right": "She speaks English very well.", "why": "It describes how she speaks (a verb), so use the adverb well."},
+        {"wrong": "He drove careful.", "right": "He drove carefully.", "why": "It describes the verb drove, so use the adverb."},
+        {"wrong": "I feel badly about the mistake.", "right": "I feel bad about the mistake.", "why": "Feel is a linking verb here, so it takes an adjective."},
+        {"wrong": "I studied hardly for the exam.", "right": "I studied hard for the exam.", "why": "Hard is already an adverb. Hardly means 'almost not'."},
+        {"wrong": "They have differents opinions.", "right": "They have different opinions.", "why": "Adjectives never take -s."},
+        {"wrong": "a wooden old beautiful table", "right": "a beautiful old wooden table", "why": "Follow the order: opinion, age, material."}
+      ],
+      "remember": "How does someone do it? → adverb (-ly). What is it like? → adjective."
+    },
+    {
+      "id": "comparatives-superlatives",
+      "title": "Comparatives and superlatives",
+      "level": "B1",
+      "summary": "Short adjectives take -er and -est; longer ones take more and most. Never use both.",
+      "rules": [
+        {"rule": "One-syllable adjectives add -er / -est. Double a final consonant after a single short vowel (big → bigger). Two-syllable adjectives ending in -y change to -ier / -iest.", "examples": ["tall → taller → the tallest", "hot → hotter → the hottest", "easy → easier → the easiest"]},
+        {"rule": "Most adjectives with two or more syllables use more / most.", "examples": ["more expensive, the most important"]},
+        {"rule": "Irregular forms: good → better → best; bad → worse → worst; far → farther/further → farthest/furthest; much/many → more → most; little → less → least.", "examples": ["Her second essay was better than her first.", "That was the worst storm in years."]},
+        {"rule": "Comparatives use than. Superlatives usually use the and are often followed by in or of.", "examples": ["Paris is bigger than Lyon.", "It's the oldest building in the city."]},
+        {"rule": "For equal comparisons use as + adjective + as; for unequal ones, not as ... as.", "examples": ["The second test was as hard as the first.", "The bus isn't as fast as the train."]},
+        {"rule": "Make a comparative stronger or weaker with much, far, a lot, a bit or slightly, not very.", "examples": ["much cheaper, far more efficient, slightly older"]},
+        {"rule": "The + comparative ..., the + comparative ... shows two things changing together.", "examples": ["The more you practise, the more confident you become."]}
+      ],
+      "confusions": [
+        {"wrong": "This book is more easier.", "right": "This book is easier.", "why": "Use -er or more, never both."},
+        {"wrong": "It is the most fastest route.", "right": "It is the fastest route.", "why": "Use -est or most, never both."},
+        {"wrong": "He is taller then me.", "right": "He is taller than me.", "why": "Than is for comparisons; then is about time or sequence."},
+        {"wrong": "The bus is very cheaper.", "right": "The bus is much cheaper.", "why": "Very cannot modify a comparative. Use much, far or a lot."},
+        {"wrong": "She is the better student in the class.", "right": "She is the best student in the class.", "why": "Comparing one person with a whole group needs the superlative."},
+        {"wrong": "The train is as fast like the plane.", "right": "The train is as fast as the plane.", "why": "The pattern is as ... as."}
+      ],
+      "remember": "Short word → -er. Long word → more. Never both."
+    },
+    {
+      "id": "ed-ing-adjectives",
+      "title": "-ed and -ing adjectives (bored or boring?)",
+      "level": "B1",
+      "summary": "-ing adjectives describe what causes a feeling; -ed adjectives describe how a person feels. One of the most common mistakes in speaking.",
+      "rules": [
+        {"rule": "-ing adjectives describe the thing or person that causes the feeling.", "examples": ["The lecture was boring.", "The results were surprising."]},
+        {"rule": "-ed adjectives describe how a person feels.", "examples": ["I was bored during the lecture.", "We were surprised by the results."]},
+        {"rule": "Common pairs: bored/boring, interested/interesting, confused/confusing, tired/tiring, excited/exciting, embarrassed/embarrassing, satisfied/satisfying, frustrated/frustrating, overwhelmed/overwhelming, amazed/amazing.", "examples": ["The instructions were confusing, so I was confused."]},
+        {"rule": "-ed adjectives are often followed by a preposition: interested in, bored with, excited about, surprised at/by, confused about, satisfied with, tired of.", "examples": ["She is interested in marine biology.", "I'm tired of waiting."]},
+        {"rule": "A person can be described with -ing too, but it then means they cause the feeling in others.", "examples": ["He is boring. (Other people find him boring.)", "He is bored. (He feels bored.)"]}
+      ],
+      "confusions": [
+        {"wrong": "I am very interesting in history.", "right": "I am very interested in history.", "why": "You feel the interest, so use -ed. 'I am interesting' means other people find you interesting."},
+        {"wrong": "The movie was bored.", "right": "The movie was boring.", "why": "The movie causes the feeling, so use -ing."},
+        {"wrong": "I'm boring in this class.", "right": "I'm bored in this class.", "why": "To describe your feeling, use -ed. I'm boring means you make other people bored."},
+        {"wrong": "The instructions were confused.", "right": "The instructions were confusing.", "why": "The instructions cause the confusion."},
+        {"wrong": "I was exciting about the trip.", "right": "I was excited about the trip.", "why": "You feel the excitement, so use -ed."}
+      ],
+      "remember": "-ed = how I feel. -ing = what causes the feeling."
+    },
+    {
+      "id": "participle-phrases",
+      "title": "Participle phrases and dangling modifiers",
+      "level": "C1",
+      "summary": "An -ing or -ed phrase at the start of a sentence must describe the subject that follows the comma. Otherwise the modifier 'dangles'.",
+      "practice": {"task": "build_sentence", "skill": "modifiers"},
+      "rules": [
+        {"rule": "A participle phrase (-ing, -ed or having + past participle) can replace a clause.", "examples": ["Walking to class, I saw an old friend. (= While I was walking ...)", "Built in 1890, the theater needs repairs. (= It was built in 1890.)"]},
+        {"rule": "The subject of the main clause must be the person or thing doing the action in the participle phrase.", "examples": ["Having checked the data, the researchers published their results."]},
+        {"rule": "Present participles (-ing) have an active meaning; past participles (-ed/-en) have a passive meaning.", "examples": ["Students taking the test must arrive early. (Students take the test.)", "The essays written by first-year students were excellent. (The essays were written.)"]},
+        {"rule": "Having + past participle shows the action was completed first.", "examples": ["Having finished the exam, she left the room."]},
+        {"rule": "Reduced relative clauses drop who/which + be.", "examples": ["The man (who is) standing by the door is my professor."]},
+        {"rule": "Put limiting words such as only, almost, just, even and nearly directly before the word they modify. Moving them changes the meaning.", "examples": ["She ate only two cookies. (not more)", "Only she ate cookies. (nobody else did)"]}
+      ],
+      "confusions": [
+        {"wrong": "Walking into the room, the lights turned on.", "right": "Walking into the room, I turned on the lights.", "why": "The lights weren't walking. The subject after the comma must be the person walking."},
+        {"wrong": "Having finished the essay, the TV was turned on.", "right": "Having finished the essay, I turned on the TV.", "why": "The TV didn't finish the essay. Name the person who did."},
+        {"wrong": "The students took the test were nervous.", "right": "The students taking the test were nervous.", "why": "A clause can't have two main verbs. Use a participle (taking) or a relative clause (who took)."},
+        {"wrong": "The book writing in 1900 is still popular.", "right": "The book written in 1900 is still popular.", "why": "The book was written by someone, so the meaning is passive: use the past participle."},
+        {"wrong": "Born in Quebec, French was her first language.", "right": "Born in Quebec, she grew up speaking French.", "why": "French wasn't born in Quebec. She was, so she must be the subject."}
+      ],
+      "remember": "After the comma, name the person or thing that did the -ing or -ed action."
+    },
+    {
+      "id": "word-forms",
+      "title": "Word forms: suffixes and prefixes",
+      "level": "B2",
+      "summary": "Many words come in families: decide, decision, decisive, decisively. The position in the sentence tells you which form you need.",
+      "practice": {"task": "complete_words"},
+      "rules": [
+        {"rule": "Common noun suffixes: -tion/-sion, -ment, -ness, -ity, -ance/-ence, -er/-or/-ist (people), -ism, -ship.", "examples": ["information, decision, development, kindness, ability, performance, difference, scientist, tourism, friendship"]},
+        {"rule": "Common verb suffixes: -ize/-ise, -ify, -en, -ate.", "examples": ["organize, simplify, widen, strengthen, activate"]},
+        {"rule": "Common adjective suffixes: -ful, -less, -ous, -ive, -al, -able/-ible, -ic, -ent/-ant, -y.", "examples": ["useful, useless, dangerous, creative, cultural, reliable, visible, historic, different, important, cloudy"]},
+        {"rule": "Most adverbs end in -ly.", "examples": ["quickly, significantly, carefully"]},
+        {"rule": "Use the position to choose the form: after a/the or an adjective → noun; after the subject → verb; before a noun or after be → adjective; describing a verb or adjective → adverb.", "examples": ["The decision was difficult. They decided quickly. It was a quick decision."]},
+        {"rule": "Prefixes change meaning: un-, in-, im-, il-, ir- (not); dis- (opposite); re- (again); mis- (wrongly); pre- (before); over- / under- (too much / too little).", "examples": ["unusual, inaccurate, impossible, illegal, irregular, disagree, rewrite, misunderstand, preview, overestimate"]}
+      ],
+      "confusions": [
+        {"wrong": "The project was very success.", "right": "The project was very successful.", "why": "After very and be, you need the adjective, not the noun."},
+        {"wrong": "We need to analysis the data.", "right": "We need to analyze the data.", "why": "After to, you need the verb (analyze), not the noun (analysis)."},
+        {"wrong": "She gave a clearly explanation.", "right": "She gave a clear explanation.", "why": "Before a noun, use the adjective."},
+        {"wrong": "There is a big different between them.", "right": "There is a big difference between them.", "why": "After a big, you need a noun: difference."},
+        {"wrong": "It is unpossible to finish today.", "right": "It is impossible to finish today.", "why": "The opposite of possible is impossible. The prefix in- becomes im- before p, b and m, but whether a word takes un- or in-/im- has to be learned word by word."}
+      ],
+      "remember": "Look at the gap's neighbours: a/the before it → noun; a noun after it → adjective; it describes a verb → adverb."
+    }
+  ]
+}

@@ -1,0 +1,664 @@
+[
+ {
+  "id": "pe-wr-em-01",
+  "task": "email",
+  "title": "Asking for an extension",
+  "topic": "Academic life",
+  "level": "B2",
+  "subskills": [
+   "purpose",
+   "addressing_requirements",
+   "tone_register",
+   "clarity"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "scenario": "Your grandmother is having surgery next week, and you will travel home for four days to help your family. Your history essay is due while you are away.",
+   "recipient": "Professor Allen, your history instructor",
+   "subject": "Request for an extension on the history essay",
+   "requirements": [
+    "Explain why you need more time",
+    "Suggest a new deadline",
+    "Offer to send the work you have already done"
+   ]
+  },
+  "samples": [
+   {
+    "level": 5,
+    "text": "Dear Professor Allen,\n\nI am writing to ask whether I could have a short extension on the history essay that is due next Thursday. My grandmother is having surgery on Tuesday, and I will be at home from Monday to Thursday to help my family while she recovers.\n\nIf possible, I would like to submit the essay on the following Monday, four days after the original deadline. I have already finished my research and about half of the draft.\n\nI would be happy to send you my outline and the paragraphs I have written so far, so that you can see the work is under way.\n\nThank you very much for considering my request.\n\nKind regards,\nLeila Ahmadi",
+    "commentary": "States the request and the reason in the first paragraph, proposes an exact new date and makes a concrete offer. The tone is polite without over-apologizing, and each requirement is easy to find."
+   },
+   {
+    "level": 3,
+    "text": "Dear Professor,\n\nMy grandmother have surgery next week so I go home. I can't finish my essay. Can I give it later? Maybe Monday.\n\nI already write half. I can send it.\n\nThank you\nLeila",
+    "commentary": "All three requirements are there, but the reason and the new date are vague ('later', 'Maybe Monday'), and the greeting does not name the professor. Verb errors ('have surgery', 'I go', 'I already write') make it less clear."
+   }
+  ]
+ },
+ {
+  "id": "pe-wr-em-02",
+  "task": "email",
+  "title": "Charged twice",
+  "topic": "Campus services",
+  "level": "B2",
+  "subskills": [
+   "purpose",
+   "clarity",
+   "organization",
+   "addressing_requirements"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "scenario": "You checked your bank account and saw that the campus dining service charged you twice for your meal plan this month.",
+   "recipient": "Mr. Torres, manager of Campus Dining Services",
+   "subject": "Charged twice for my meal plan",
+   "requirements": [
+    "Describe the problem",
+    "Give the details the manager needs to check it",
+    "Ask how the money will be returned"
+   ]
+  },
+  "samples": [
+   {
+    "level": 5,
+    "text": "Dear Mr. Torres,\n\nI am writing because I was charged twice for my meal plan this month. When I checked my bank account yesterday, I saw two identical payments of $420 to Campus Dining Services, both made on October 1.\n\nMy name is Daniel Kim, my student ID is 3087215, and I have the Standard 14-meal plan. I have attached a screenshot of my bank statement showing both payments.\n\nCould you let me know how the extra payment will be returned? I would prefer a refund to my bank card, but if it is easier to add the amount to my dining account for next month, that would also be fine.\n\nThank you for your help.\n\nBest regards,\nDaniel Kim",
+    "commentary": "Opens with the problem, then gives everything the manager needs to find the payment: amount, date, student ID, plan and evidence. The question about the refund offers two acceptable options, which makes it easy to answer."
+   },
+   {
+    "level": 3,
+    "text": "Hello,\n\nYou take my money two times for meal plan. This is a big mistake and I need my money back now.\n\nI am Daniel Kim.\n\nHow you will give back the money?\n\nDaniel",
+    "commentary": "Describes the problem and asks about the refund, but leaves out the details the manager needs (amount, date, student ID). The tone is demanding ('I need my money back now'), the greeting does not name the recipient, and the question has a word order error."
+   }
+  ]
+ },
+ {
+  "id": "pe-wr-em-03",
+  "task": "email",
+  "title": "An invitation to a concert",
+  "topic": "Free time",
+  "level": "B1",
+  "subskills": [
+   "tone_register",
+   "purpose",
+   "addressing_requirements"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "scenario": "Your favorite band is playing a concert in your city next month. You have two tickets and want to invite your friend Sam.",
+   "recipient": "Sam, a close friend",
+   "subject": "Concert next month?",
+   "requirements": [
+    "Give details about the concert",
+    "Ask if Sam is free",
+    "Suggest a plan for the evening"
+   ]
+  },
+  "samples": [
+   {
+    "level": 5,
+    "text": "Hi Sam,\n\nGuess what? I managed to get two tickets to see Blue Harbor at the City Arena on Saturday, May 10! The show starts at 8, and I'd love it if you came with me.\n\nAre you free that night? I know you sometimes work on Saturdays, so let me know soon. If you can't make it, I'll ask someone else.\n\nIf you can come, how about meeting at the Italian place across from the arena at 6:30 for some pizza first? Then we'll have plenty of time to find our seats.\n\nHope you can make it!\n\nTalk soon,\nMaya",
+    "commentary": "A friendly, informal tone suits a close friend, with natural phrases like 'Guess what?' and 'Talk soon'. All the important details (band, place, date, time) are given, and the plan is specific."
+   },
+   {
+    "level": 3,
+    "text": "Dear Sam,\n\nI have two ticket for concert. It is next month. Do you want come?\n\nAre you free?\n\nWe can meet before.\n\nFrom Maya",
+    "commentary": "Answers each requirement, but the details are missing (which band, where, which day), and the plan is vague. 'Dear' and 'From' sound stiff for a close friend. Some errors ('two ticket', 'want come')."
+   }
+  ]
+ },
+ {
+  "id": "pe-wr-em-04",
+  "task": "email",
+  "title": "Volunteering at a science festival",
+  "topic": "Volunteering",
+  "level": "B2",
+  "subskills": [
+   "purpose",
+   "organization",
+   "addressing_requirements",
+   "tone_register"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "scenario": "A science festival for children will take place in your city. The organizers are looking for volunteers, and you would like to help.",
+   "recipient": "Ms. Okafor, volunteer coordinator for the City Science Festival",
+   "subject": "Volunteering at the Science Festival",
+   "requirements": [
+    "Explain why you are interested",
+    "Say when you are available",
+    "Ask about training for volunteers"
+   ]
+  },
+  "samples": [
+   {
+    "level": 5,
+    "text": "Dear Ms. Okafor,\n\nI saw your post on the festival website and would like to volunteer at this year's City Science Festival. I am a second-year biology student, and I spent last summer helping at a children's nature camp, so I know how much children enjoy hands-on activities. I would especially like to help at the experiment tables.\n\nI am available all day on Saturday, June 7, and on Sunday morning until 1 p.m. I could also help set up on Friday evening if needed.\n\nCould you tell me whether volunteers receive any training before the festival? If so, I would like to know when and where it takes place, so that I can plan around my exams.\n\nThank you, and I look forward to hearing from you.\n\nSincerely,\nTomas Rivera",
+    "commentary": "Explains the interest with relevant experience, gives precise availability, and asks a focused question about training with a reason. Clear paragraphs and a polite, confident tone."
+   },
+   {
+    "level": 3,
+    "text": "Dear Ms. Okafor,\n\nI want to be volunteer because I like science and children. It is fun.\n\nI can come on the weekend.\n\nIs there training?\n\nThank you,\nTomas",
+    "commentary": "Covers all three points, but the reason is general, the availability is vague ('the weekend'), and the question gives no detail. Short sentences with little linking, and an article error ('to be volunteer')."
+   }
+  ]
+ },
+ {
+  "id": "pe-wr-em-05",
+  "task": "email",
+  "title": "The wrong edition",
+  "topic": "Shopping",
+  "level": "B2",
+  "subskills": [
+   "clarity",
+   "purpose",
+   "addressing_requirements",
+   "organization"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "scenario": "You ordered a textbook from an online bookstore for your statistics class. The book that arrived is an older edition, not the one you ordered.",
+   "recipient": "Customer Service, Pageturner Books",
+   "subject": "Wrong edition received, order 55821",
+   "requirements": [
+    "Explain what went wrong",
+    "Say why the correct edition matters",
+    "Ask what you should do next"
+   ]
+  },
+  "samples": [
+   {
+    "level": 5,
+    "text": "Dear Customer Service Team,\n\nI am writing about order 55821, which arrived yesterday. I ordered the fifth edition of Statistics for the Social Sciences, but the book I received is the third edition.\n\nUnfortunately, the edition matters for my course. My instructor assigns homework problems by page and number from the fifth edition, and the chapters in the older edition are in a different order, so I cannot use it for my assignments.\n\nCould you please tell me how to return the third edition and how soon the correct book can be sent? My first homework assignment is due in ten days, so I would be grateful for a quick reply. If faster shipping is possible, please let me know.\n\nThank you for your help.\n\nKind regards,\nHana Sato",
+    "commentary": "Identifies the order and the exact mistake at once, explains with specific reasons why the edition matters, and asks clear next-step questions linked to a real deadline. Organized and polite."
+   },
+   {
+    "level": 3,
+    "text": "Hello,\n\nYou send me wrong book. I need fifth edition, not third.\n\nMy teacher use the new book so the old book is not good.\n\nWhat I do now? Please answer fast.\n\nHana",
+    "commentary": "The problem, the reason and the question are all there, but the order number is missing, the reason is not explained, and 'Please answer fast' sounds abrupt. Errors in verbs and questions ('You send', 'My teacher use', 'What I do now?')."
+   }
+  ]
+ },
+ {
+  "id": "pe-wr-em-06",
+  "task": "email",
+  "title": "A course that is always full",
+  "topic": "Academic life",
+  "level": "C1",
+  "subskills": [
+   "purpose",
+   "tone_register",
+   "organization",
+   "addressing_requirements"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "scenario": "A required course in your major, Research Methods, fills up within minutes every semester. You and several classmates have not been able to register, which may delay your graduation.",
+   "recipient": "Dr. Brennan, head of the Sociology Department",
+   "subject": "Access to Research Methods (SOC 301)",
+   "requirements": [
+    "Explain the problem",
+    "Describe how it affects students",
+    "Suggest a solution"
+   ]
+  },
+  "samples": [
+   {
+    "level": 5,
+    "text": "Dear Dr. Brennan,\n\nI am a third-year sociology major, and I am writing on behalf of several classmates about access to Research Methods (SOC 301). For the past two semesters, the course has filled within minutes of registration opening, and many of us have ended up on a waiting list of more than forty students.\n\nBecause SOC 301 is required before the senior thesis, students who cannot take it this year will not be able to start their thesis on time. At least six people I know now expect to graduate a semester late, which means extra tuition and delayed job offers.\n\nWould the department consider opening an additional section, perhaps in the evening or online? Alternatively, some seats could be reserved for students who need the course to graduate on time.\n\nThank you for taking the time to consider this. I would be glad to share a list of the affected students if that would help.\n\nRespectfully,\nAisha Bello",
+    "commentary": "Presents the problem with evidence, explains concrete consequences and offers two realistic solutions. The tone is respectful but persuasive, which suits a department head, and the offer at the end makes action easier."
+   },
+   {
+    "level": 3,
+    "text": "Dear Dr. Brennan,\n\nResearch Methods is always full and I can't register. Many students have this problem.\n\nThis is bad because we need it to graduate. Maybe we graduate late.\n\nPlease open more classes.\n\nThanks,\nAisha",
+    "commentary": "Covers the problem, the effect and a solution, but without supporting details (how full, how many students, which requirement). The solution reads as a demand, and 'Thanks' is too casual for a department head."
+   }
+  ]
+ },
+ {
+  "id": "pe-wr-em-07",
+  "task": "email",
+  "title": "News for a former teacher",
+  "topic": "Education",
+  "level": "B2",
+  "subskills": [
+   "tone_register",
+   "purpose",
+   "organization",
+   "clarity"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "scenario": "Your high school English teacher, Mr. Davies, encouraged you to apply to university. You have just finished your first semester and want to tell him how it went.",
+   "recipient": "Mr. Davies, your former English teacher",
+   "subject": "News from my first semester",
+   "requirements": [
+    "Thank him for his help",
+    "Tell him about your first semester",
+    "Ask for his advice about something"
+   ]
+  },
+  "samples": [
+   {
+    "level": 5,
+    "text": "Dear Mr. Davies,\n\nI hope you are well. I have just finished my first semester at Westbrook University, and I wanted to thank you again for encouraging me to apply. Without your help with my application essay, I don't think I would have had the confidence to try.\n\nThe semester went better than I expected. The workload was heavy at first, but I got an A in my writing seminar, and my professor even asked if she could share one of my essays with next year's class.\n\nI would also like to ask your advice. I am thinking about joining the student newspaper next semester, but I am worried it will take too much time from my studies. Since you used to edit a newspaper, do you think it is worth it in the first year?\n\nThank you again for everything.\n\nBest wishes,\nCarlos Mendes",
+    "commentary": "Warm and respectful, with a specific reason for thanking him. The update includes concrete details, and the request for advice explains the dilemma and why he is the right person to ask."
+   },
+   {
+    "level": 3,
+    "text": "Dear Mr. Davies,\n\nThank you for help me. University is good. I study a lot and my grades are okay.\n\nI want to join newspaper. What do you think?\n\nBye,\nCarlos",
+    "commentary": "All three parts are present, but each is very brief and general. The question lacks context, and 'Bye' is too casual for a former teacher. Grammar errors ('Thank you for help me', 'join newspaper')."
+   }
+  ]
+ },
+ {
+  "id": "pe-wr-em-08",
+  "task": "email",
+  "title": "A backpack left on the bus",
+  "topic": "Transportation",
+  "level": "B1",
+  "subskills": [
+   "clarity",
+   "addressing_requirements",
+   "purpose"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "scenario": "Yesterday you left your backpack on a city bus. It has your laptop and some textbooks in it.",
+   "recipient": "Lost Property Office, City Transit",
+   "subject": "Backpack left on a Route 12 bus",
+   "requirements": [
+    "Describe the backpack and what is inside",
+    "Say when and where you lost it",
+    "Ask how you can get it back"
+   ]
+  },
+  "samples": [
+   {
+    "level": 5,
+    "text": "Dear Lost Property Office,\n\nI am writing because I left my backpack on a city bus yesterday, and I hope it has been handed in.\n\nIt is a dark green backpack with a small red tag on the front pocket. Inside, there is a silver laptop in a black case, two chemistry textbooks and a notebook with my name, Elif Demir, on the cover.\n\nI was on the Route 12 bus from the train station to Park Avenue. I got on at about 5:15 p.m. and got off at the Park Avenue stop around 5:40. I think I left the bag on the seat behind the driver.\n\nIf you have found it, could you tell me how I can collect it and what I need to bring? I can bring my ID and the receipt for the laptop.\n\nThank you very much.\n\nBest regards,\nElif Demir\nPhone: 555-0193",
+    "commentary": "Gives a precise description that would let staff identify the bag, plus the exact route, times and seat. The request is clear and anticipates what proof might be needed."
+   },
+   {
+    "level": 3,
+    "text": "Hello,\n\nI lost my bag in bus yesterday. It is green. My laptop is in it and books.\n\nBus 12, afternoon.\n\nWhere I can get it?\n\nElif",
+    "commentary": "Covers the three requirements, but the description is too short for staff to identify the bag, and 'afternoon' is not specific. Question word order ('Where I can get it?') and missing articles."
+   }
+  ]
+ },
+ {
+  "id": "pe-wr-ad-01",
+  "task": "academic_discussion",
+  "title": "Back to the office?",
+  "topic": "Business",
+  "level": "C1",
+  "subskills": [
+   "clear_position",
+   "engaging_with_others",
+   "relevant_support",
+   "cohesion"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "course": "Organizational Behavior",
+   "professor": {
+    "name": "Dr. Rhodes",
+    "text": "Since the pandemic, many companies have allowed employees to work from home. Now some are asking employees to return to the office at least four days a week, arguing that in-person work leads to better teamwork and more new ideas. Others say remote work makes employees more productive and happier. Should companies require employees to work in the office most days? Why or why not?"
+   },
+   "posts": [
+    {
+     "name": "Lena",
+     "text": "I think they should. During my internship, I learned the most from overhearing conversations and asking quick questions at my desk. That just doesn't happen on video calls."
+    },
+    {
+     "name": "Marcus",
+     "text": "I disagree. My brother saves two hours a day by not commuting, and he uses that time for focused work. Requiring four office days would make him less productive, not more."
+    }
+   ]
+  },
+  "samples": [
+   {
+    "level": 5,
+    "text": "Both Lena and Marcus make valid points, but I think the answer depends on the stage of someone's career. Lena's experience shows why new employees benefit from being in the office: much of what you learn at the start is informal, and it comes from watching colleagues and asking small questions. However, Marcus's brother is an experienced worker who already knows how things are done, so the two hours he saves on commuting are probably worth more to him than casual conversations. For this reason, a single rule for everyone seems unwise. Companies could require more office days for employees in their first year and give experienced staff more flexibility. That way, firms would keep the learning benefits without losing productive workers.",
+    "commentary": "Takes a nuanced but clear position and builds it directly from both classmates' examples. The argument moves logically ('However', 'For this reason', 'That way') and ends with a specific proposal."
+   },
+   {
+    "level": 3,
+    "text": "I agree with Marcus. Working at home is better because you don't need to go to office. It save time and money. Lena say you learn in the office but you can also ask questions online. So companies should let people work at home.",
+    "commentary": "States a position and responds briefly to both classmates, but the support is general and the reply to Lena is not developed. Grammar errors ('It save', 'Lena say', 'go to office') and simple linking."
+   }
+  ]
+ },
+ {
+  "id": "pe-wr-ad-02",
+  "task": "academic_discussion",
+  "title": "Projects instead of final exams",
+  "topic": "Education",
+  "level": "C1",
+  "subskills": [
+   "clear_position",
+   "examples",
+   "engaging_with_others",
+   "relevant_support"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "course": "Educational Psychology",
+   "professor": {
+    "name": "Dr. Lindqvist",
+    "text": "Many universities still use a final exam to decide a large part of a student's grade. Some educators argue that projects, such as research papers or presentations, are a better way to measure what students have learned, because they are closer to real work. Others argue that exams are fairer, since everyone answers the same questions under the same conditions. Should universities replace final exams with projects? Explain your view."
+   },
+   "posts": [
+    {
+     "name": "Yuki",
+     "text": "Projects are much better. In my marketing class, we designed a real campaign for a local cafe, and I still remember everything I learned. I can't say the same for exams I crammed for."
+    },
+    {
+     "name": "Daniel",
+     "text": "Projects sound nice, but in group projects, some people do all the work while others get the same grade. An exam at least shows what each person knows."
+    }
+   ]
+  },
+  "samples": [
+   {
+    "level": 5,
+    "text": "I don't think universities should replace exams completely, but projects deserve a much larger role. Yuki's cafe campaign is a good example of how applying knowledge to a real problem makes it stick, whereas cramming for an exam often produces knowledge that disappears within weeks. On the other hand, Daniel is right that group projects can hide who actually did the work. The solution, in my view, is not to choose one method but to design projects more carefully. For instance, each group member could submit a short individual reflection, or the professor could ask each student a few questions about the project. This keeps the real-world benefits that Yuki describes while addressing Daniel's concern about fairness.",
+    "commentary": "A clear, balanced position supported by both classmates' points, with a concrete solution that answers the counterargument. Varied, accurate linking ('whereas', 'On the other hand', 'For instance')."
+   },
+   {
+    "level": 3,
+    "text": "In my opinion, projects are better than exam. Exam is very stressful and students forget after. Yuki say projects are useful for real life. I agree. Daniel talk about group project problem but I think it is not big problem. So we should use projects.",
+    "commentary": "Clear position and mentions both classmates, but dismisses Daniel's point without explaining why, and the support is thin. Frequent errors ('Exam is', 'Yuki say', 'Daniel talk')."
+   }
+  ]
+ },
+ {
+  "id": "pe-wr-ad-03",
+  "task": "academic_discussion",
+  "title": "Age checks on social media",
+  "topic": "Media and technology",
+  "level": "C1",
+  "subskills": [
+   "clear_position",
+   "engaging_with_others",
+   "relevant_support",
+   "cohesion"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "course": "Media Studies",
+   "professor": {
+    "name": "Dr. Fischer",
+    "text": "Most social media platforms say users must be at least thirteen, but they rarely check. Some governments now want platforms to verify every user's age, for example with an ID document or a face scan. Supporters say this would protect children. Critics worry about privacy and say teenagers will find ways around it. Should social media platforms be required to verify users' ages? Why or why not?"
+   },
+   "posts": [
+    {
+     "name": "Amara",
+     "text": "Yes. My little cousin joined three apps at age nine just by typing a fake birthday. Platforms clearly aren't going to fix this unless they're forced to."
+    },
+    {
+     "name": "Jonas",
+     "text": "I'm against it. Giving my ID or a photo of my face to a social media company sounds like a bigger risk than the problem it's trying to solve. Those companies get hacked all the time."
+    }
+   ]
+  },
+  "samples": [
+   {
+    "level": 5,
+    "text": "I believe platforms should be required to check ages, but not in the way the critics fear. Amara's cousin shows that the current system is basically an honor system that nine-year-olds can beat in seconds, so doing nothing is not a real option. At the same time, Jonas makes an important point: asking millions of people to hand over passports or face scans would create huge collections of sensitive data. A better approach would be for an independent service, such as a bank, to confirm that a user is over thirteen without sharing their identity with the platform. That way, children are protected, and adults do not have to trust social media companies with their most private information.",
+    "commentary": "Takes a clear position, uses Amara's example as evidence, and engages seriously with Jonas's concern by proposing a solution that addresses it. Precise vocabulary ('honor system', 'sensitive data') and well-connected ideas."
+   },
+   {
+    "level": 3,
+    "text": "I agree with Amara. Children are too young for social media and it is dangerous. Platform must check the age. Jonas is worried about hacking, but I think companies can protect data. So age check is good idea.",
+    "commentary": "Clear position and a brief response to Jonas, but the claims are not supported with reasons or examples. Missing articles ('Platform must', 'is good idea') and little variety in linking."
+   }
+  ]
+ },
+ {
+  "id": "pe-wr-ad-04",
+  "task": "academic_discussion",
+  "title": "Who should pay for space exploration?",
+  "topic": "Science policy",
+  "level": "C1",
+  "subskills": [
+   "clear_position",
+   "relevant_support",
+   "engaging_with_others",
+   "examples"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "course": "Science and Public Policy",
+   "professor": {
+    "name": "Dr. Mbeki",
+    "text": "For most of history, space exploration was paid for by governments. Today, private companies launch rockets, send supplies to space stations and even plan trips to Mars. Some people think governments should now leave space to private companies and spend public money on problems on Earth. Others think space exploration is too important to leave to businesses. What role should governments play in space exploration?"
+   },
+   "posts": [
+    {
+     "name": "Sofia",
+     "text": "Governments should step back. Private companies have made launches much cheaper because they have to compete. Taxpayers' money should go to schools and hospitals."
+    },
+    {
+     "name": "Kenji",
+     "text": "I don't trust companies to explore space for knowledge. They'll go where there's profit, like tourism or mining, not to study distant planets that won't make money."
+    }
+   ]
+  },
+  "samples": [
+   {
+    "level": 5,
+    "text": "In my view, governments should stop building rockets but continue paying for science. Sofia is right that competition has driven down launch costs, and it makes little sense for public agencies to compete with companies that can do the same job more cheaply. However, Kenji identifies the weakness of a purely private approach: a mission to study the ice on a distant moon may never earn a profit, yet it can answer basic questions about how life begins. The best model, therefore, is a division of labor. Governments can decide which scientific missions are worth funding and then pay private companies to launch them. This way, public money buys knowledge rather than hardware, and taxpayers get more science for the same budget.",
+    "commentary": "Defines a precise position and supports it by combining both classmates' arguments. The example of a mission that earns no profit strengthens the point, and the conclusion follows logically ('therefore', 'This way')."
+   },
+   {
+    "level": 3,
+    "text": "I think governments should pay for space. Space is important for science. Kenji say companies want only money and I agree. Sofia think schools are more important but space is also important. Governments have more money than companies.",
+    "commentary": "States a position and mentions both classmates, but repeats 'important' without explaining why, and the last claim is unsupported. Agreement errors ('Kenji say', 'Sofia think')."
+   }
+  ]
+ },
+ {
+  "id": "pe-wr-ad-05",
+  "task": "academic_discussion",
+  "title": "Money lessons in high school",
+  "topic": "Education",
+  "level": "B2",
+  "subskills": [
+   "clear_position",
+   "relevant_support",
+   "engaging_with_others",
+   "cohesion"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "course": "Economics Education",
+   "professor": {
+    "name": "Dr. Park",
+    "text": "Many young adults leave school without knowing how to make a budget, understand a loan or save for the future. Some people believe high schools should require a course in personal finance. Others say families should teach these skills, and that schools already have too many required subjects. Should personal finance be a required course in high school? Why or why not?"
+   },
+   "posts": [
+    {
+     "name": "Grace",
+     "text": "Absolutely. I got my first credit card at university and had no idea how interest worked. I spent a year paying off a debt that a single class could have helped me avoid."
+    },
+    {
+     "name": "Omar",
+     "text": "I'm not convinced. My parents taught me everything about money, and I think that's where it belongs. Adding another required course would mean less time for subjects like science or art."
+    }
+   ]
+  },
+  "samples": [
+   {
+    "level": 5,
+    "text": "I think personal finance should be required, mainly because not every family can teach it. Omar was lucky to have parents who explained money to him, but many parents never learned these skills themselves, and they cannot pass on what they do not know. Grace's story shows what happens then: a basic misunderstanding of interest turned into a year of debt. As for Omar's concern about time, the course would not need to be long. A single semester on budgeting, loans and saving could replace part of an existing math course, since calculating interest is a perfect example of applied math. In short, school is the only place where every student can learn these skills.",
+    "commentary": "Clear position with a strong reason that directly answers Omar's argument, uses Grace's experience as evidence, and offers a practical answer to the time problem. Well organized, with effective linking ('As for', 'In short')."
+   },
+   {
+    "level": 3,
+    "text": "I agree with Grace. Money is very important for life. Many students don't know about money and they have problem later. Omar parents teach him but other parents don't teach. So school should teach it.",
+    "commentary": "Clear position and a relevant point about other parents, but the ideas are general and not developed with examples. Errors ('have problem', 'Omar parents teach him')."
+   }
+  ]
+ },
+ {
+  "id": "pe-wr-ad-06",
+  "task": "academic_discussion",
+  "title": "Do zoos still have a purpose?",
+  "topic": "Conservation",
+  "level": "C1",
+  "subskills": [
+   "clear_position",
+   "examples",
+   "engaging_with_others",
+   "relevant_support"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "course": "Conservation Biology",
+   "professor": {
+    "name": "Dr. Alvarez",
+    "text": "Modern zoos describe themselves as centers for conservation and education. They run breeding programs for endangered species and teach millions of visitors about wildlife. However, critics argue that keeping wild animals in enclosures harms their well-being, especially large animals that travel long distances in the wild. Should zoos continue to exist? Explain your reasoning."
+   },
+   "posts": [
+    {
+     "name": "Priya",
+     "text": "Yes, because some species only survive today thanks to zoos. The California condor was nearly extinct before a breeding program saved it."
+    },
+    {
+     "name": "Liam",
+     "text": "I think zoos should close, at least for big animals. I watched an elephant at our local zoo walk in circles for an hour. Breeding programs don't justify that kind of stress."
+    }
+   ]
+  },
+  "samples": [
+   {
+    "level": 5,
+    "text": "I believe zoos should continue, but they should stop keeping animals that cannot live well in captivity. Priya's example of the California condor proves that zoos can do something no other institution can: when a species falls to a few dozen individuals, a carefully managed breeding program may be its only chance. Still, Liam's elephant walking in circles is a clear sign of stress, and elephants naturally travel many kilometers a day. The logical compromise is for zoos to focus on species they can truly care for, such as birds, reptiles and smaller mammals, and to move large, wide-ranging animals to sanctuaries with far more space. This would protect both conservation and animal welfare.",
+    "commentary": "Takes a qualified but clear position and builds it on both classmates' examples, explaining why each matters. The compromise is specific and logically connected ('Still', 'The logical compromise')."
+   },
+   {
+    "level": 3,
+    "text": "I think zoos are good. Priya say zoos save animals like condor. Liam is sad for the elephant but the zoo can make bigger place. Also children can learn about animals in zoo. So zoos should stay.",
+    "commentary": "States a position, engages with both posts and adds a new point about children, but each idea gets only one sentence. Errors ('Priya say', 'like condor', 'in zoo') and simple linking."
+   }
+  ]
+ },
+ {
+  "id": "pe-wr-ad-07",
+  "task": "academic_discussion",
+  "title": "Charging tourists to visit",
+  "topic": "Tourism",
+  "level": "C1",
+  "subskills": [
+   "clear_position",
+   "engaging_with_others",
+   "relevant_support",
+   "cohesion"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "course": "Tourism Management",
+   "professor": {
+    "name": "Dr. Rossi",
+    "text": "Some popular cities now charge day visitors an entry fee or add a tax to hotel bills. Officials say the money pays for cleaning and repairs, and that fees can reduce overcrowding. Others say fees make travel more expensive for ordinary people and do little to reduce crowds. Should popular tourist cities charge visitors a fee? Why or why not?"
+   },
+   "posts": [
+    {
+     "name": "Elena",
+     "text": "Yes. I grew up in a small historic town, and in summer the streets were so crowded that locals couldn't get to work. The town needs money to deal with all that."
+    },
+    {
+     "name": "Noah",
+     "text": "A small fee won't stop anyone who has already paid for flights and hotels. It just raises costs for families on a budget, while rich travelers won't even notice."
+    }
+   ]
+  },
+  "samples": [
+   {
+    "level": 5,
+    "text": "I support tourist fees, but I agree with Noah that they rarely reduce crowds on their own. Elena's hometown illustrates the real cost of tourism: streets, transport and cleaning services designed for residents end up serving thousands of extra people, and residents pay for it. A fee makes visitors share that cost, which seems fair. However, as Noah points out, a few dollars will not change the plans of someone who has already booked a flight. If the goal is also to reduce crowding, the fee should change with demand, so that it is higher on summer weekends and lower in quiet months. This would give flexible travelers a reason to visit at other times, while still raising money for the town.",
+    "commentary": "A clear position that accepts part of the opposing argument and refines the proposal in response. Both classmates' points are used precisely, and the reasoning leads to a specific solution."
+   },
+   {
+    "level": 3,
+    "text": "I agree with Elena. Tourists make the city dirty and crowded so they should pay. Noah say it is expensive for families, but it is only small money. The city can use money for cleaning. So fee is good.",
+    "commentary": "Clear position and a short reply to Noah, but the reply does not really answer his argument, and ideas are repeated rather than developed. Errors ('Noah say', 'small money', 'fee is good')."
+   }
+  ]
+ }
+]

@@ -1,0 +1,1022 @@
+[
+ {
+  "id": "pe-sp-lr-01",
+  "task": "listen_repeat",
+  "title": "First day at the bookstore",
+  "topic": "Campus jobs",
+  "level": "B1",
+  "subskills": [
+   "accurate_recall",
+   "function_words",
+   "intelligibility",
+   "phrasing"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "scenario": "You have a new job at the campus bookstore. Your manager is showing you around on your first day.",
+   "voice": "female",
+   "intro": "Listen and repeat each sentence exactly as you hear it."
+  },
+  "items": [
+   {
+    "id": "s1",
+    "text": "The store opens at eight every morning.",
+    "seconds": 8
+   },
+   {
+    "id": "s2",
+    "text": "Textbooks are on the second floor.",
+    "seconds": 8
+   },
+   {
+    "id": "s3",
+    "text": "Please wear your name badge at all times.",
+    "seconds": 8
+   },
+   {
+    "id": "s4",
+    "text": "Used books have a yellow sticker on the back.",
+    "seconds": 8
+   },
+   {
+    "id": "s5",
+    "text": "If a customer asks for a book we don't have, check the computer.",
+    "seconds": 10
+   },
+   {
+    "id": "s6",
+    "text": "We usually get very busy during the first two weeks of the semester.",
+    "seconds": 10
+   },
+   {
+    "id": "s7",
+    "text": "At the end of your shift, count the money in the register and sign the sheet.",
+    "seconds": 12
+   }
+  ]
+ },
+ {
+  "id": "pe-sp-lr-02",
+  "task": "listen_repeat",
+  "title": "Guiding at the history museum",
+  "topic": "Arts and culture",
+  "level": "B2",
+  "subskills": [
+   "inflections",
+   "function_words",
+   "phrasing",
+   "accurate_recall"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "scenario": "You are a new volunteer guide at a city history museum. The volunteer coordinator is explaining your duties.",
+   "voice": "male",
+   "intro": "Listen and repeat each sentence exactly as you hear it."
+  },
+  "items": [
+   {
+    "id": "s1",
+    "text": "Visitors must leave large bags at the front desk.",
+    "seconds": 8
+   },
+   {
+    "id": "s2",
+    "text": "Photos are allowed, but flash photography is not.",
+    "seconds": 8
+   },
+   {
+    "id": "s3",
+    "text": "The tour begins in the hall next to the gift shop.",
+    "seconds": 9
+   },
+   {
+    "id": "s4",
+    "text": "Most school groups arrive between nine and eleven in the morning.",
+    "seconds": 9
+   },
+   {
+    "id": "s5",
+    "text": "If a child touches a display, remind them politely not to.",
+    "seconds": 9
+   },
+   {
+    "id": "s6",
+    "text": "The oldest objects in the museum were found less than a mile from here.",
+    "seconds": 10
+   },
+   {
+    "id": "s7",
+    "text": "Before you give tours on your own, you'll follow an experienced guide for two weeks.",
+    "seconds": 11
+   }
+  ]
+ },
+ {
+  "id": "pe-sp-lr-03",
+  "task": "listen_repeat",
+  "title": "Rules in the dining hall kitchen",
+  "topic": "Campus jobs",
+  "level": "B1",
+  "subskills": [
+   "accurate_recall",
+   "function_words",
+   "inflections",
+   "intelligibility"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "scenario": "You are starting a job in a university dining hall. The kitchen supervisor is explaining the rules.",
+   "voice": "female",
+   "intro": "Listen and repeat each sentence exactly as you hear it."
+  },
+  "items": [
+   {
+    "id": "s1",
+    "text": "Wash your hands before you touch any food.",
+    "seconds": 8
+   },
+   {
+    "id": "s2",
+    "text": "Hair must be tied back in the kitchen.",
+    "seconds": 8
+   },
+   {
+    "id": "s3",
+    "text": "Clean plates are stored on the shelves by the door.",
+    "seconds": 8
+   },
+   {
+    "id": "s4",
+    "text": "We change the salad bar every two hours.",
+    "seconds": 8
+   },
+   {
+    "id": "s5",
+    "text": "Hot food has to stay above a certain temperature.",
+    "seconds": 8
+   },
+   {
+    "id": "s6",
+    "text": "If a student asks about allergies, show them the list next to the menu.",
+    "seconds": 10
+   },
+   {
+    "id": "s7",
+    "text": "When the dining hall closes, leftover food is labeled and put in the large fridge.",
+    "seconds": 11
+   }
+  ]
+ },
+ {
+  "id": "pe-sp-lr-04",
+  "task": "listen_repeat",
+  "title": "Joining the campus radio station",
+  "topic": "Media",
+  "level": "B2",
+  "subskills": [
+   "phrasing",
+   "function_words",
+   "inflections",
+   "accurate_recall"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "scenario": "You have joined the campus radio station. The station manager is giving new members a tour of the studio.",
+   "voice": "male",
+   "intro": "Listen and repeat each sentence exactly as you hear it."
+  },
+  "items": [
+   {
+    "id": "s1",
+    "text": "This is the room where we record our shows.",
+    "seconds": 8
+   },
+   {
+    "id": "s2",
+    "text": "The red light means the microphone is on.",
+    "seconds": 8
+   },
+   {
+    "id": "s3",
+    "text": "Never eat or drink near the equipment.",
+    "seconds": 8
+   },
+   {
+    "id": "s4",
+    "text": "Each show is recorded and saved on the station's computer.",
+    "seconds": 8
+   },
+   {
+    "id": "s5",
+    "text": "Music played on air has to be chosen from our approved list.",
+    "seconds": 9
+   },
+   {
+    "id": "s6",
+    "text": "If you're running late for your show, call the person who's on before you.",
+    "seconds": 10
+   },
+   {
+    "id": "s7",
+    "text": "New presenters usually start with a short night show before they're given a weekday slot.",
+    "seconds": 11
+   }
+  ]
+ },
+ {
+  "id": "pe-sp-lr-05",
+  "task": "listen_repeat",
+  "title": "Volunteering at the botanical garden",
+  "topic": "Nature",
+  "level": "B2",
+  "subskills": [
+   "accurate_recall",
+   "phrasing",
+   "inflections",
+   "intelligibility"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "scenario": "You are volunteering at a botanical garden. A gardener is explaining what volunteers do.",
+   "voice": "female",
+   "intro": "Listen and repeat each sentence exactly as you hear it."
+  },
+  "items": [
+   {
+    "id": "s1",
+    "text": "The garden opens to the public at ten.",
+    "seconds": 8
+   },
+   {
+    "id": "s2",
+    "text": "Volunteers should arrive about thirty minutes earlier.",
+    "seconds": 8
+   },
+   {
+    "id": "s3",
+    "text": "Gloves and tools are kept in the green shed.",
+    "seconds": 8
+   },
+   {
+    "id": "s4",
+    "text": "The tropical greenhouse is watered twice a day, even in winter.",
+    "seconds": 9
+   },
+   {
+    "id": "s5",
+    "text": "Some of the plants in the desert section have very sharp spines.",
+    "seconds": 9
+   },
+   {
+    "id": "s6",
+    "text": "Please don't pick any flowers, because many of them are being grown for seeds.",
+    "seconds": 10
+   },
+   {
+    "id": "s7",
+    "text": "If visitors ask about a plant, you'll find its name on the small sign beside it.",
+    "seconds": 12
+   }
+  ]
+ },
+ {
+  "id": "pe-sp-lr-06",
+  "task": "listen_repeat",
+  "title": "Assisting in the computer lab",
+  "topic": "Technology",
+  "level": "C1",
+  "subskills": [
+   "function_words",
+   "inflections",
+   "phrasing",
+   "accurate_recall"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "scenario": "You have been hired as an assistant in the university computer lab. The lab manager is explaining the job.",
+   "voice": "male",
+   "intro": "Listen and repeat each sentence exactly as you hear it."
+  },
+  "items": [
+   {
+    "id": "s1",
+    "text": "Students need to log in with their university account.",
+    "seconds": 8
+   },
+   {
+    "id": "s2",
+    "text": "The computers by the window have the design software installed.",
+    "seconds": 8
+   },
+   {
+    "id": "s3",
+    "text": "If a machine freezes, restart it before calling the technician.",
+    "seconds": 8
+   },
+   {
+    "id": "s4",
+    "text": "Printing in color costs more than printing in black and white.",
+    "seconds": 9
+   },
+   {
+    "id": "s5",
+    "text": "Food is allowed in the lounge but not anywhere near the keyboards.",
+    "seconds": 9
+   },
+   {
+    "id": "s6",
+    "text": "During final exams, the lab stays open until midnight, with two assistants on duty.",
+    "seconds": 10
+   },
+   {
+    "id": "s7",
+    "text": "Students who have forgotten their passwords should be sent to the help desk downstairs.",
+    "seconds": 10
+   }
+  ]
+ },
+ {
+  "id": "pe-sp-lr-07",
+  "task": "listen_repeat",
+  "title": "Lifeguard briefing at the pool",
+  "topic": "Recreation",
+  "level": "B2",
+  "subskills": [
+   "accurate_recall",
+   "intelligibility",
+   "function_words",
+   "inflections"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "scenario": "You are starting work as a lifeguard at the campus pool. The head lifeguard is giving you a briefing.",
+   "voice": "female",
+   "intro": "Listen and repeat each sentence exactly as you hear it."
+  },
+  "items": [
+   {
+    "id": "s1",
+    "text": "The pool is twenty-five meters long.",
+    "seconds": 8
+   },
+   {
+    "id": "s2",
+    "text": "The deep end is on the left side.",
+    "seconds": 8
+   },
+   {
+    "id": "s3",
+    "text": "Swimmers must take a shower before entering the water.",
+    "seconds": 8
+   },
+   {
+    "id": "s4",
+    "text": "Lifeguards change positions every twenty minutes.",
+    "seconds": 8
+   },
+   {
+    "id": "s5",
+    "text": "Children under ten have to be watched by an adult.",
+    "seconds": 8
+   },
+   {
+    "id": "s6",
+    "text": "If you hear thunder, everyone has to get out of the pool immediately.",
+    "seconds": 10
+   },
+   {
+    "id": "s7",
+    "text": "The first-aid kit and the emergency phone are kept in the office behind the lifeguard chair.",
+    "seconds": 12
+   }
+  ]
+ },
+ {
+  "id": "pe-sp-lr-08",
+  "task": "listen_repeat",
+  "title": "Welcome to the research lab",
+  "topic": "Research",
+  "level": "C1",
+  "subskills": [
+   "phrasing",
+   "inflections",
+   "function_words",
+   "accurate_recall"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "scenario": "You have joined a psychology research lab as an assistant. A graduate student is explaining how the lab works.",
+   "voice": "male",
+   "intro": "Listen and repeat each sentence exactly as you hear it."
+  },
+  "items": [
+   {
+    "id": "s1",
+    "text": "Participants check in at the desk outside the lab.",
+    "seconds": 8
+   },
+   {
+    "id": "s2",
+    "text": "Each session takes about forty-five minutes.",
+    "seconds": 8
+   },
+   {
+    "id": "s3",
+    "text": "Before we begin, every participant signs a consent form.",
+    "seconds": 8
+   },
+   {
+    "id": "s4",
+    "text": "Participants' names are never written on their answer sheets.",
+    "seconds": 8
+   },
+   {
+    "id": "s5",
+    "text": "The instructions have to be read word for word from the script.",
+    "seconds": 9
+   },
+   {
+    "id": "s6",
+    "text": "If a participant wants to stop early, they're allowed to leave without giving a reason.",
+    "seconds": 11
+   },
+   {
+    "id": "s7",
+    "text": "Once a session is finished, the data should be uploaded to the secure server the same day.",
+    "seconds": 12
+   }
+  ]
+ },
+ {
+  "id": "pe-sp-iv-01",
+  "task": "interview",
+  "title": "Food and cooking",
+  "topic": "Daily life",
+  "level": "B1",
+  "subskills": [
+   "direct_answers",
+   "elaboration",
+   "fluency",
+   "grammar_vocabulary"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "scenario": "You are taking part in a study about students' eating habits. An interviewer will ask you four questions.",
+   "voice": "female",
+   "intro": "Answer each question as fully as you can. You have 45 seconds for each answer."
+  },
+  "items": [
+   {
+    "id": "q1",
+    "text": "What kind of food do you usually eat on a busy day?",
+    "seconds": 45,
+    "tip": "Name the food and explain why it suits a busy day."
+   },
+   {
+    "id": "q2",
+    "text": "Tell me about a meal you remember well. What made it special?",
+    "seconds": 45,
+    "tip": "Describe the meal, who was there and why you remember it, using the past tense."
+   },
+   {
+    "id": "q3",
+    "text": "Do you think students should learn to cook before they leave home? Why or why not?",
+    "seconds": 45,
+    "tip": "Give your opinion first, then a reason and an example."
+   },
+   {
+    "id": "q4",
+    "text": "Some universities have stopped selling sugary drinks on campus. Is that a good idea?",
+    "seconds": 45,
+    "tip": "Take a position, explain one benefit or problem, and mention the other side briefly."
+   }
+  ],
+  "samples": [
+   {
+    "item_id": "q3",
+    "level": 5,
+    "text": "Yes, I think they should, at least the basics. When I moved into my first apartment, I could only make pasta, so I ended up spending a lot of money on takeout, and honestly, I didn't feel very healthy. If I'd learned a few simple meals at home, like soups or rice dishes, I would have saved money and eaten better. It also makes you more independent, which is a big part of going to university.",
+    "commentary": "Answers directly, supports the view with a personal example and a clear consequence, and uses a conditional accurately ('If I'd learned...'). Natural, fluent connectors."
+   },
+   {
+    "item_id": "q3",
+    "level": 3,
+    "text": "Yes, I think is good. Because cooking is important. When I come to university I don't know cooking. I buy food outside, it is expensive. So students should learn.",
+    "commentary": "Gives an opinion and a relevant example, but the sentences are short and disconnected. Errors ('I think is good', 'I don't know cooking', present tense for the past) and limited vocabulary."
+   },
+   {
+    "item_id": "q4",
+    "level": 5,
+    "text": "I think it's a reasonable idea, but it shouldn't go too far. Sugary drinks are one of the easiest ways to take in too much sugar without noticing, so making them harder to buy probably helps some students. On the other hand, adults should be able to make their own choices, and students can just buy soda at a shop across the street. So maybe a better approach would be to keep selling them but make water and healthier drinks cheaper.",
+    "commentary": "Takes a balanced position, explains a benefit and a limitation, and suggests an alternative. Well organized, with accurate, varied language."
+   },
+   {
+    "item_id": "q4",
+    "level": 3,
+    "text": "I think it is good idea. Sugar is bad for health. Students drink too much soda. But some students like it. So maybe it is okay.",
+    "commentary": "Relevant points, but the answer ends without a clear conclusion, and the reasons are not developed. Short, simple sentences with some errors ('it is good idea')."
+   }
+  ]
+ },
+ {
+  "id": "pe-sp-iv-02",
+  "task": "interview",
+  "title": "Travel and new places",
+  "topic": "Travel",
+  "level": "B2",
+  "subskills": [
+   "elaboration",
+   "reasoning",
+   "fluency",
+   "grammar_vocabulary"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "scenario": "You are taking part in a survey about travel. An interviewer will ask you four questions.",
+   "voice": "male",
+   "intro": "Answer each question as fully as you can. You have 45 seconds for each answer."
+  },
+  "items": [
+   {
+    "id": "q1",
+    "text": "Where is a place you've visited that you would like to go back to?",
+    "seconds": 45,
+    "tip": "Name the place and give one or two reasons you would return."
+   },
+   {
+    "id": "q2",
+    "text": "Tell me about a problem you had while traveling. How did you solve it?",
+    "seconds": 45,
+    "tip": "Tell a short story in the past: what went wrong, what you did and how it ended."
+   },
+   {
+    "id": "q3",
+    "text": "Do you prefer to plan every detail of a trip, or to decide things as you go?",
+    "seconds": 45,
+    "tip": "Choose one, explain why, and give an example from your own experience."
+   },
+   {
+    "id": "q4",
+    "text": "Some people say tourism does more harm than good to famous places. What do you think?",
+    "seconds": 45,
+    "tip": "Give a clear view, support it with a reason, and recognize the other side."
+   }
+  ],
+  "samples": [
+   {
+    "item_id": "q2",
+    "level": 5,
+    "text": "Last summer I was traveling by train in Portugal, and my train was cancelled because of a strike. I didn't speak much Portuguese, so at first I panicked a bit. But I asked another passenger, who explained that buses were replacing some trains. We ended up sharing a taxi to the bus station with two other travelers, and I arrived only an hour late. It taught me that asking people for help usually works.",
+    "commentary": "A clear story in the past tense with a problem, actions and a result, plus a short reflection. Accurate past forms and natural sequencing ('at first', 'ended up')."
+   },
+   {
+    "item_id": "q2",
+    "level": 3,
+    "text": "One time I go to Portugal and the train is cancel. I don't speak Portuguese. I ask one man and he help me. I take a bus. It was okay.",
+    "commentary": "Tells a relevant story, but most verbs are in the present ('I go', 'is cancel', 'he help'), and the details are thin. Short, list-like sentences."
+   },
+   {
+    "item_id": "q4",
+    "level": 5,
+    "text": "I'd say it depends on how tourism is managed. In some cities, huge crowds clearly damage daily life for residents, and rents go up because apartments are turned into holiday rentals. But tourism also pays for a lot of things, like museums and restoring old buildings. So I don't think the answer is fewer tourists everywhere. It's more about spreading visitors out, for example by encouraging people to travel outside the summer.",
+    "commentary": "Takes a nuanced position, supports both sides with specific points, and reaches a clear conclusion. Fluent and precise ('restoring', 'spreading visitors out')."
+   },
+   {
+    "item_id": "q4",
+    "level": 3,
+    "text": "I think tourism is good and bad. Tourists bring money. But too many people is bad for city. Some city have many tourists. So we need control.",
+    "commentary": "Mentions both sides, but the ideas are not explained, and the conclusion is vague. Agreement errors ('people is', 'Some city have')."
+   }
+  ]
+ },
+ {
+  "id": "pe-sp-iv-03",
+  "task": "interview",
+  "title": "Reading habits",
+  "topic": "Culture",
+  "level": "B2",
+  "subskills": [
+   "direct_answers",
+   "reasoning",
+   "elaboration",
+   "grammar_vocabulary"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "scenario": "You are taking part in a library study about reading habits. An interviewer will ask you four questions.",
+   "voice": "female",
+   "intro": "Answer each question as fully as you can. You have 45 seconds for each answer."
+  },
+  "items": [
+   {
+    "id": "q1",
+    "text": "What do you usually read in your free time?",
+    "seconds": 45,
+    "tip": "Say what you read and why you enjoy it."
+   },
+   {
+    "id": "q2",
+    "text": "Tell me about a book or an article that changed the way you think.",
+    "seconds": 45,
+    "tip": "Name it, summarize it briefly and explain what changed."
+   },
+   {
+    "id": "q3",
+    "text": "Do you prefer reading on paper or on a screen? Why?",
+    "seconds": 45,
+    "tip": "Choose one and give a clear reason, with an example."
+   },
+   {
+    "id": "q4",
+    "text": "Many young people read fewer books than in the past. Should we be worried about this?",
+    "seconds": 45,
+    "tip": "Give a clear view, explain why, and consider other kinds of reading."
+   }
+  ],
+  "samples": [
+   {
+    "item_id": "q3",
+    "level": 5,
+    "text": "For anything long, I definitely prefer paper. When I read a novel on my phone, I get distracted by notifications every few minutes, and I lose track of the story. With a printed book, I can focus for an hour without noticing the time. That said, for news or quick articles, a screen is much more practical, especially when I'm on the bus.",
+    "commentary": "Answers directly with a clear reason and a concrete contrast, then adds a sensible qualification ('That said'). Fluent and accurate."
+   },
+   {
+    "item_id": "q3",
+    "level": 3,
+    "text": "I like paper. Phone is not good for eyes. And I can't focus. Paper book is more nice.",
+    "commentary": "Gives a preference and two reasons, but they are very brief and not explained. Errors ('Phone is not good', 'more nice'), and the short answer would leave a lot of time unused."
+   },
+   {
+    "item_id": "q4",
+    "level": 5,
+    "text": "I'm not too worried, honestly. It's true that fewer young people read whole books, but most of us read a lot every day, just in different forms, like long articles or online discussions. The bigger concern, I think, is attention span. Books train you to follow a long argument, so schools should make sure students still read some full books, even if they also read a lot online.",
+    "commentary": "Takes a position, recognizes the concern, and identifies a more precise issue with reasoning. Varied vocabulary and natural organization."
+   },
+   {
+    "item_id": "q4",
+    "level": 3,
+    "text": "Yes, it is a problem. Young people use phone too much. They don't read book. Book is important for learning.",
+    "commentary": "A direct answer and a reason, but the support is general and repeated. Errors with articles and plurals ('use phone', 'read book')."
+   }
+  ]
+ },
+ {
+  "id": "pe-sp-iv-04",
+  "task": "interview",
+  "title": "Helping in your community",
+  "topic": "Community",
+  "level": "B2",
+  "subskills": [
+   "direct_answers",
+   "elaboration",
+   "reasoning",
+   "fluency"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "scenario": "You are taking part in a study about volunteering. An interviewer will ask you four questions.",
+   "voice": "male",
+   "intro": "Answer each question as fully as you can. You have 45 seconds for each answer."
+  },
+  "items": [
+   {
+    "id": "q1",
+    "text": "Have you ever done any volunteer work? What did you do?",
+    "seconds": 45,
+    "tip": "Describe the work briefly. If you have not volunteered, describe something you would like to do."
+   },
+   {
+    "id": "q2",
+    "text": "Tell me about a time someone in your community helped you.",
+    "seconds": 45,
+    "tip": "Describe what happened, who helped and what difference it made."
+   },
+   {
+    "id": "q3",
+    "text": "Should high school students be required to do volunteer work? Why or why not?",
+    "seconds": 45,
+    "tip": "State your view early, then support it with a reason and an example."
+   },
+   {
+    "id": "q4",
+    "text": "Some people say companies should give employees paid time off to volunteer. Is that a good idea?",
+    "seconds": 45,
+    "tip": "Explain a benefit for the employee or the company, and mention one possible problem."
+   }
+  ],
+  "samples": [
+   {
+    "item_id": "q3",
+    "level": 5,
+    "text": "I think a small requirement is a good idea. A lot of students never think about volunteering until someone makes them try it. At my school, we had to do twenty hours, and I chose an animal shelter just because it was close. I ended up staying for two more years because I enjoyed it so much. Of course, if it's forced, some students will just do the minimum, but even then, they learn something about their community.",
+    "commentary": "Gives a clear view, supports it with a specific personal example, and addresses a counterargument. Natural, fluent and accurate."
+   },
+   {
+    "item_id": "q3",
+    "level": 3,
+    "text": "Yes, students must do volunteer. It is good experience. I help in animal shelter before. It was fun. So it is good.",
+    "commentary": "Answers and gives an example, but the reasoning is thin and repetitive ('good'). Errors ('do volunteer', 'I help ... before')."
+   },
+   {
+    "item_id": "q4",
+    "level": 5,
+    "text": "Yes, I think it benefits everyone. Employees get to support causes they care about, which can make them happier and more loyal to the company. The company also builds a good reputation in the community. The main risk is that it could be hard to manage in busy periods, so companies might need to limit it, say to two days a year, and ask people to plan their volunteer days in advance.",
+    "commentary": "Explains benefits for both sides, identifies a realistic problem and proposes a solution, as the tip suggests. Well organized and accurate."
+   },
+   {
+    "item_id": "q4",
+    "level": 3,
+    "text": "Yes, it is good idea. Workers can help people. Company is happy also. But maybe work is busy.",
+    "commentary": "Mentions a benefit and a problem, but neither is explained. Very short sentences and missing articles."
+   }
+  ]
+ },
+ {
+  "id": "pe-sp-iv-05",
+  "task": "interview",
+  "title": "Sports and teamwork",
+  "topic": "Sports",
+  "level": "B2",
+  "subskills": [
+   "elaboration",
+   "grammar_vocabulary",
+   "direct_answers",
+   "fluency"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "scenario": "You are taking part in a study about sports and exercise. An interviewer will ask you four questions.",
+   "voice": "female",
+   "intro": "Answer each question as fully as you can. You have 45 seconds for each answer."
+  },
+  "items": [
+   {
+    "id": "q1",
+    "text": "What sport or physical activity do you enjoy most?",
+    "seconds": 45,
+    "tip": "Name the activity and explain what you like about it."
+   },
+   {
+    "id": "q2",
+    "text": "Tell me about a time you worked as part of a team. What was your role?",
+    "seconds": 45,
+    "tip": "Describe the situation, your role and the result."
+   },
+   {
+    "id": "q3",
+    "text": "Do you think team sports teach skills that are useful at work? Why or why not?",
+    "seconds": 45,
+    "tip": "Give your view and connect a specific sports skill to a work situation."
+   },
+   {
+    "id": "q4",
+    "text": "Should professional athletes be paid as much as they are? Explain your opinion.",
+    "seconds": 45,
+    "tip": "Take a position, give a reason, and consider why athletes are paid so much."
+   }
+  ],
+  "samples": [
+   {
+    "item_id": "q2",
+    "level": 5,
+    "text": "Last year, I was part of a team that organized a charity run for our university. My role was to find sponsors, so I contacted local businesses and explained how the event would help a children's hospital. It was harder than I expected, because many companies said no, but in the end we got eight sponsors and raised about three thousand dollars. I learned that being persistent really pays off.",
+    "commentary": "Describes the situation, the role and the result in a clear sequence, with accurate past tenses. The closing reflection adds depth."
+   },
+   {
+    "item_id": "q2",
+    "level": 3,
+    "text": "In university we make a charity run. I find sponsors. It was difficult. Many company say no. But finally we get money.",
+    "commentary": "Covers the role and the result, but the tenses are inconsistent ('we make', 'I find', 'we get'), and details are missing. Plural error ('Many company')."
+   },
+   {
+    "item_id": "q3",
+    "level": 5,
+    "text": "Definitely. In basketball, for example, you learn to communicate quickly and to trust your teammates, even when you're under pressure. That's exactly what happens at work when a project has a tight deadline. You also learn how to lose, which sounds negative, but handling failure without blaming others is really valuable in any job.",
+    "commentary": "A direct answer with two specific skills clearly linked to work situations. Fluent, with precise vocabulary ('under pressure', 'handling failure')."
+   },
+   {
+    "item_id": "q3",
+    "level": 3,
+    "text": "Yes. In team sports you learn work together. At work you need work together too. So it is useful.",
+    "commentary": "A relevant idea, but it is repeated rather than developed, and there is no example. Errors ('learn work together', 'need work together')."
+   }
+  ]
+ },
+ {
+  "id": "pe-sp-iv-06",
+  "task": "interview",
+  "title": "City or countryside",
+  "topic": "Lifestyle",
+  "level": "C1",
+  "subskills": [
+   "reasoning",
+   "elaboration",
+   "fluency",
+   "grammar_vocabulary"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "scenario": "You are taking part in a study about where young people want to live. An interviewer will ask you four questions.",
+   "voice": "male",
+   "intro": "Answer each question as fully as you can. You have 45 seconds for each answer."
+  },
+  "items": [
+   {
+    "id": "q1",
+    "text": "Do you live in a city, a town or the countryside? What do you like about it?",
+    "seconds": 45,
+    "tip": "Describe where you live and give one or two specific things you like."
+   },
+   {
+    "id": "q2",
+    "text": "Tell me about a time when you spent several days somewhere very different from your home.",
+    "seconds": 45,
+    "tip": "Describe the place and explain what surprised you or what you learned."
+   },
+   {
+    "id": "q3",
+    "text": "Many young people move to big cities for work. What are the disadvantages of this?",
+    "seconds": 45,
+    "tip": "Give two clear disadvantages and explain at least one in detail."
+   },
+   {
+    "id": "q4",
+    "text": "Some governments pay people to move to small towns that are losing people. Is this a good use of public money?",
+    "seconds": 45,
+    "tip": "Take a position, explain the likely effects, and suggest what would make such a policy work."
+   }
+  ],
+  "samples": [
+   {
+    "item_id": "q3",
+    "level": 5,
+    "text": "The most obvious disadvantage is the cost of living. Rent in big cities often takes half of a young person's salary, which makes it almost impossible to save money or buy a home. Another problem affects the places they leave behind: when young people move away, small towns lose schools and shops, and the people who stay, often older residents, end up with fewer services. So the move can be good for individuals in the short term but harmful for the country overall.",
+    "commentary": "Gives two well-chosen disadvantages, explains each with its consequences, and ends with an insightful conclusion. Sophisticated, accurate language."
+   },
+   {
+    "item_id": "q3",
+    "level": 3,
+    "text": "City is very expensive. The rent is high. Also city is noisy and stressful. Young people miss family. So it is not easy.",
+    "commentary": "Lists several relevant disadvantages but does not explain any of them. Missing articles ('City is very expensive') and simple sentences."
+   },
+   {
+    "item_id": "q4",
+    "level": 5,
+    "text": "I think it can be worthwhile, but only if it's combined with other measures. Paying people to move might bring in new residents for a while, but if there are no jobs or decent internet, they'll probably leave again within a couple of years. So the money would work better if part of it went into infrastructure, like fast internet, which would allow people to work remotely from those towns. In that case, the payments would just be the first step.",
+    "commentary": "Takes a clear, qualified position, reasons about likely effects, and proposes conditions for success. Fluent, with accurate conditionals."
+   },
+   {
+    "item_id": "q4",
+    "level": 3,
+    "text": "I think it is good. Small towns need people. Government give money, people come. But maybe they don't have job there.",
+    "commentary": "Gives a view and identifies a real problem, but the explanation is very brief. Agreement error ('Government give') and limited linking."
+   }
+  ]
+ },
+ {
+  "id": "pe-sp-iv-07",
+  "task": "interview",
+  "title": "Learning languages",
+  "topic": "Education",
+  "level": "C1",
+  "subskills": [
+   "direct_answers",
+   "reasoning",
+   "elaboration",
+   "grammar_vocabulary"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "scenario": "You are taking part in a study about how people learn languages. An interviewer will ask you four questions.",
+   "voice": "female",
+   "intro": "Answer each question as fully as you can. You have 45 seconds for each answer."
+  },
+  "items": [
+   {
+    "id": "q1",
+    "text": "Which languages do you speak, and how did you learn them?",
+    "seconds": 45,
+    "tip": "Name the languages and briefly describe how you learned each one."
+   },
+   {
+    "id": "q2",
+    "text": "Tell me about a moment when your English helped you, or when you wished it were better.",
+    "seconds": 45,
+    "tip": "Describe a specific moment in the past and what happened as a result."
+   },
+   {
+    "id": "q3",
+    "text": "Some people say the best way to learn a language is to live in a country where it is spoken. Do you agree?",
+    "seconds": 45,
+    "tip": "Give your view, a reason, and an example or an alternative."
+   },
+   {
+    "id": "q4",
+    "text": "Translation apps get better every year. Will people still need to learn foreign languages in the future?",
+    "seconds": 45,
+    "tip": "Take a position and consider what apps can and cannot do."
+   }
+  ],
+  "samples": [
+   {
+    "item_id": "q3",
+    "level": 5,
+    "text": "It certainly helps, but I don't think it's enough on its own. I know people who've lived abroad for years and still mostly speak their own language, because they spend their time with friends from home. What matters more is how much you actually use the language. You can create a lot of that at home, for example by joining online conversation groups or switching your phone to English. So living abroad is a great opportunity, but only if you take advantage of it.",
+    "commentary": "A nuanced answer with a clear reason, a supporting observation and practical alternatives. Fluent and accurate, with natural connectors."
+   },
+   {
+    "item_id": "q3",
+    "level": 3,
+    "text": "Yes, I agree. If you live there, you speak every day. You learn fast. My friend live in Canada and his English is very good.",
+    "commentary": "A direct answer with a reason and an example, but the ideas are short and not developed. Agreement error ('My friend live')."
+   },
+   {
+    "item_id": "q4",
+    "level": 5,
+    "text": "Yes, I'm convinced people will still need languages, although perhaps fewer people will learn them to a high level. Apps are great for ordering food or reading a sign, but they can't help you build real relationships. When you speak to someone in their own language, even imperfectly, you understand their humor and their culture in a way a translation can't give you. So I think apps will replace basic language learning, but not deeper communication.",
+    "commentary": "Takes a clear position, distinguishes what apps can and cannot do, and reaches a precise conclusion. Sophisticated vocabulary and accurate grammar."
+   },
+   {
+    "item_id": "q4",
+    "level": 3,
+    "text": "I think yes, people need learn languages. Apps are good but sometimes wrong. And talking with app is strange. So people need learn.",
+    "commentary": "Gives a view and two reasons, but neither is explained, and the conclusion repeats the opening. Errors ('need learn') and limited vocabulary."
+   }
+  ]
+ }
+]

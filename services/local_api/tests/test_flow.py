@@ -14,8 +14,9 @@ def test_targeted_mistake_review_and_fresh_practice(client):
     request = {"kind": "drill", "mode": "timed", "task": "daily_life", "skill": "purpose", "level": "B2"}
     sid = client.post("/api/sessions", json=request, headers=HEADERS).json()["id"]
     state = client.post(f"/api/sessions/{sid}/parts/0/start", headers=HEADERS).json()
-    assert [group["id"] for group in state["active"]["groups"]] == ["rd-dl-001"]
-    group = state["active"]["groups"][0]
+    served = state["active"]["groups"]
+    assert all(g["task"] == "daily_life" and g["level"] == "B2" for g in served)
+    group = next(g for g in served if g["id"] == "rd-dl-001")
     key = f"{group['id']}:q1"
     assert client.put(f"/api/sessions/{sid}/responses", json={"item_key": key, "value": "a"}, headers=HEADERS).is_success
     assert all(row["session_id"] != sid for row in client.get("/api/mistakes").json())

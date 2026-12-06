@@ -1,0 +1,906 @@
+[
+ {
+  "id": "pe-rd-dl-01",
+  "task": "daily_life",
+  "title": "Room for rent",
+  "topic": "Housing",
+  "level": "B1",
+  "subskills": [
+   "required_action",
+   "detail",
+   "implied_meaning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "format": "notice",
+   "heading": "Room Available Near Campus",
+   "text": "A furnished bedroom is available in a three-bedroom apartment on Maple Street, a ten-minute walk from the main campus. The rent is $650 per month, which includes water and internet. Electricity is shared equally among the three tenants.\n\nYou would share the kitchen and one bathroom with two graduate students who are quiet and usually study in the evenings. The apartment does not allow pets or smoking.\n\nThe room is free from August 15. A one-year lease is preferred, but a lease for one semester is possible. If you are interested, send a text to Daniel at 555-0148 to arrange a visit. Please do not call during the day, as he works in a lab until 6 p.m."
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What should someone who is interested in the room do?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Call Daniel during the day"
+     },
+     {
+      "id": "b",
+      "text": "Send Daniel a text message"
+     },
+     {
+      "id": "c",
+      "text": "Visit the apartment on August 15"
+     },
+     {
+      "id": "d",
+      "text": "Email the two graduate students"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Interested people should send a text to Daniel to arrange a visit.",
+    "option_notes": {
+     "a": "The notice asks people not to call during the day.",
+     "c": "August 15 is when the room becomes free, not a visiting day.",
+     "d": "No email is mentioned; the contact is a text to Daniel."
+    },
+    "evidence": [
+     "send a text to Daniel at 555-0148 to arrange a visit"
+    ],
+    "subskill": "required_action"
+   },
+   {
+    "id": "q2",
+    "prompt": "What is included in the rent?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Electricity"
+     },
+     {
+      "id": "b",
+      "text": "A parking space"
+     },
+     {
+      "id": "c",
+      "text": "Meals with the other tenants"
+     },
+     {
+      "id": "d",
+      "text": "Water and internet"
+     }
+    ],
+    "answer": "d",
+    "explanation": "The rent of $650 includes water and internet.",
+    "option_notes": {
+     "a": "Electricity is shared among the tenants, separately from the rent.",
+     "b": "Parking is not mentioned.",
+     "c": "Only the kitchen is shared; meals are not mentioned."
+    },
+    "evidence": [
+     "which includes water and internet"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "Who would probably NOT be able to rent the room?",
+    "options": [
+     {
+      "id": "a",
+      "text": "A student who only needs it for one semester"
+     },
+     {
+      "id": "b",
+      "text": "A student who cooks often"
+     },
+     {
+      "id": "c",
+      "text": "A student who studies in the evenings"
+     },
+     {
+      "id": "d",
+      "text": "A student who has a cat"
+     }
+    ],
+    "answer": "d",
+    "explanation": "The apartment does not allow pets, so a cat owner could not live there.",
+    "option_notes": {
+     "a": "A one-semester lease is possible.",
+     "b": "The kitchen is shared, and cooking is not limited.",
+     "c": "The current tenants also study in the evenings."
+    },
+    "evidence": [
+     "The apartment does not allow pets or smoking."
+    ],
+    "subskill": "implied_meaning"
+   }
+  ]
+ },
+ {
+  "id": "pe-rd-dl-02",
+  "task": "daily_life",
+  "title": "Rain on the hiking day",
+  "topic": "Free time",
+  "level": "B1",
+  "subskills": [
+   "purpose",
+   "detail",
+   "implied_meaning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "format": "messages",
+   "heading": "Group chat: Saturday hike",
+   "text": "Kenji (8:02 p.m.): Weather update: rain is expected on Saturday morning, so the trail by the lake will be muddy.\nSofia (8:05 p.m.): Should we cancel? I already bought the bus tickets.\nKenji (8:06 p.m.): No need. The forecast says it will clear up by noon. We could take the 12:30 bus instead of the 8:30 one.\nMateo (8:10 p.m.): Works for me. Sofia, can you change the tickets?\nSofia (8:14 p.m.): I just checked. Changes are free if you do them a day before. I'll do it tomorrow.\nMateo (8:15 p.m.): Great. I'll bring snacks, but someone else should bring a first-aid kit."
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Why does Kenji start the conversation?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To suggest a different hiking trail"
+     },
+     {
+      "id": "b",
+      "text": "To warn the group about bad weather"
+     },
+     {
+      "id": "c",
+      "text": "To ask Sofia to buy bus tickets"
+     },
+     {
+      "id": "d",
+      "text": "To cancel the trip"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Kenji's first message is a weather update: rain is expected on Saturday morning.",
+    "option_notes": {
+     "a": "He says the lake trail will be muddy but does not suggest another trail.",
+     "c": "Sofia has already bought them.",
+     "d": "He says there is no need to cancel."
+    },
+    "evidence": [
+     "rain is expected on Saturday morning"
+    ],
+    "subskill": "purpose"
+   },
+   {
+    "id": "q2",
+    "prompt": "What will Sofia do tomorrow?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Buy a first-aid kit"
+     },
+     {
+      "id": "b",
+      "text": "Check the weather forecast again"
+     },
+     {
+      "id": "c",
+      "text": "Pay a fee to change the tickets"
+     },
+     {
+      "id": "d",
+      "text": "Change the tickets to a later bus"
+     }
+    ],
+    "answer": "d",
+    "explanation": "The group agrees to take the 12:30 bus, and Sofia says she will change the tickets tomorrow.",
+    "option_notes": {
+     "a": "Mateo asks someone to bring one, but Sofia does not offer.",
+     "b": "Kenji is the one who reports the forecast.",
+     "c": "Changes are free if they are made a day before."
+    },
+    "evidence": [
+     "We could take the 12:30 bus instead of the 8:30 one.",
+     "I'll do it tomorrow."
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "What can be inferred about the bus tickets?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Changing them on Saturday morning might not be free."
+     },
+     {
+      "id": "b",
+      "text": "They were bought for the 12:30 bus"
+     },
+     {
+      "id": "c",
+      "text": "They cannot be changed"
+     },
+     {
+      "id": "d",
+      "text": "Mateo has not paid for his ticket"
+     }
+    ],
+    "answer": "a",
+    "explanation": "Changes are free only if they are made a day before, so a change on the day may cost money.",
+    "option_notes": {
+     "b": "Sofia bought them before the later bus was suggested.",
+     "c": "Changes are allowed.",
+     "d": "Payment between the friends is not mentioned."
+    },
+    "evidence": [
+     "Changes are free if you do them a day before."
+    ],
+    "subskill": "implied_meaning"
+   }
+  ]
+ },
+ {
+  "id": "pe-rd-dl-03",
+  "task": "daily_life",
+  "title": "Office hours and a quiz",
+  "topic": "Academic life",
+  "level": "B2",
+  "subskills": [
+   "detail",
+   "purpose"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "format": "email",
+   "heading": "Subject: Office hours this week and Friday's quiz",
+   "text": "Dear HIST 215 students,\n\nBecause I will be at a conference on Wednesday, my office hours this week will move from Wednesday afternoon to Thursday, 10 a.m. to noon, in the same room (Harper Hall 310).\n\nFriday's map quiz will go ahead as planned. It will cover only the regions we discussed in weeks five and six, not the whole unit. You may not use notes, but colored pencils are allowed.\n\nIf you cannot come on Thursday and have a question about the quiz, please post it on the course forum rather than emailing me, so that everyone can see the answer.\n\nBest,\nDr. Ruiz"
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "When will Dr. Ruiz hold office hours this week?",
+    "options": [
+     {
+      "id": "a",
+      "text": "On Thursday morning"
+     },
+     {
+      "id": "b",
+      "text": "On Wednesday afternoon"
+     },
+     {
+      "id": "c",
+      "text": "On Friday, before the quiz"
+     },
+     {
+      "id": "d",
+      "text": "On Thursday afternoon"
+     }
+    ],
+    "answer": "a",
+    "explanation": "Her office hours move to Thursday from 10 a.m. to noon.",
+    "option_notes": {
+     "b": "That was the usual time; she will be at a conference.",
+     "c": "No office hours are mentioned on Friday.",
+     "d": "They run from 10 a.m. to noon, which is the morning."
+    },
+    "evidence": [
+     "will move from Wednesday afternoon to Thursday, 10 a.m. to noon"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q2",
+    "prompt": "What is true about the quiz?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Students can bring their notes."
+     },
+     {
+      "id": "b",
+      "text": "It has been moved to Thursday."
+     },
+     {
+      "id": "c",
+      "text": "It covers only part of the unit."
+     },
+     {
+      "id": "d",
+      "text": "It covers the whole unit."
+     }
+    ],
+    "answer": "c",
+    "explanation": "The quiz covers only the regions from weeks five and six, not the whole unit.",
+    "option_notes": {
+     "a": "Notes are not allowed.",
+     "b": "It will go ahead on Friday as planned.",
+     "d": "It covers only the regions from weeks five and six."
+    },
+    "evidence": [
+     "It will cover only the regions we discussed in weeks five and six, not the whole unit."
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "Why does Dr. Ruiz ask students to post questions on the forum?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Because she cannot read email at the conference"
+     },
+     {
+      "id": "b",
+      "text": "So that all students can benefit from the answers"
+     },
+     {
+      "id": "c",
+      "text": "Because the forum is faster than office hours"
+     },
+     {
+      "id": "d",
+      "text": "So that she can grade the questions"
+     }
+    ],
+    "answer": "b",
+    "explanation": "She wants questions on the forum so that everyone can see the answer.",
+    "option_notes": {
+     "a": "She gives a different reason: so that everyone can see the answer.",
+     "c": "Speed is not mentioned.",
+     "d": "Grading questions is not mentioned."
+    },
+    "evidence": [
+     "so that everyone can see the answer"
+    ],
+    "subskill": "purpose"
+   }
+  ]
+ },
+ {
+  "id": "pe-rd-dl-04",
+  "task": "daily_life",
+  "title": "Campus shuttle times",
+  "topic": "Transportation",
+  "level": "B2",
+  "subskills": [
+   "scanning",
+   "detail",
+   "implied_meaning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "format": "schedule",
+   "heading": "Campus Shuttle: Weekday Service",
+   "text": "Route A (Main Campus to Medical Campus): every 15 minutes, 7:00 a.m. to 7:00 p.m.\nRoute B (Main Campus to Riverside Apartments): every 20 minutes, 7:30 a.m. to 11:00 p.m.\nRoute C (Main Campus to City Train Station): every 30 minutes, 6:30 a.m. to 9:00 p.m.\n\nAll routes leave from the stop in front of the Student Union. Show your student ID when you board; visitors pay $2 in cash.\n\nFrom March 3 to March 14, Route C will not stop at the City Library because of road work. Passengers for the library should use the temporary stop on Elm Avenue, a five-minute walk away.\n\nBikes are allowed on Routes B and C only."
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "A student has an event on Main Campus that ends at 10 p.m. and needs to get home to Riverside Apartments. What can the student do?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Take Route A"
+     },
+     {
+      "id": "b",
+      "text": "Take Route C"
+     },
+     {
+      "id": "c",
+      "text": "Nothing, because all routes stop before 10 p.m."
+     },
+     {
+      "id": "d",
+      "text": "Take Route B"
+     }
+    ],
+    "answer": "d",
+    "explanation": "Route B goes to Riverside Apartments and runs until 11 p.m.",
+    "option_notes": {
+     "a": "Route A goes to the Medical Campus and stops at 7 p.m.",
+     "b": "Route C goes to the train station and stops at 9 p.m.",
+     "c": "Route B runs until 11 p.m."
+    },
+    "evidence": [
+     "Route B (Main Campus to Riverside Apartments): every 20 minutes, 7:30 a.m. to 11:00 p.m."
+    ],
+    "subskill": "scanning"
+   },
+   {
+    "id": "q2",
+    "prompt": "What must a visitor do to ride the shuttle?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Show a student ID"
+     },
+     {
+      "id": "b",
+      "text": "Pay $2 in cash"
+     },
+     {
+      "id": "c",
+      "text": "Buy a ticket at the Student Union"
+     },
+     {
+      "id": "d",
+      "text": "Board at the stop on Elm Avenue"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Visitors pay $2 in cash.",
+    "option_notes": {
+     "a": "Only students show an ID.",
+     "c": "No ticket office is mentioned; the Student Union is where the shuttles leave.",
+     "d": "Elm Avenue is a temporary stop for the library."
+    },
+    "evidence": [
+     "visitors pay $2 in cash"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "What can be inferred about a student who wants to take a bike to the Medical Campus by shuttle?",
+    "options": [
+     {
+      "id": "a",
+      "text": "They must pay $2 for the bike."
+     },
+     {
+      "id": "b",
+      "text": "They should use the stop on Elm Avenue."
+     },
+     {
+      "id": "c",
+      "text": "They cannot take the bike on the shuttle."
+     },
+     {
+      "id": "d",
+      "text": "They can bring it only before 7 p.m."
+     }
+    ],
+    "answer": "c",
+    "explanation": "Only Route A goes to the Medical Campus, and bikes are allowed only on Routes B and C.",
+    "option_notes": {
+     "a": "No fee for bikes is mentioned.",
+     "b": "That stop is for library passengers on Route C.",
+     "d": "Bikes are not allowed on Route A at any time."
+    },
+    "evidence": [
+     "Route A (Main Campus to Medical Campus)",
+     "Bikes are allowed on Routes B and C only."
+    ],
+    "subskill": "implied_meaning"
+   }
+  ]
+ },
+ {
+  "id": "pe-rd-dl-05",
+  "task": "daily_life",
+  "title": "Returning textbooks",
+  "topic": "Campus services",
+  "level": "B2",
+  "subskills": [
+   "audience",
+   "vocabulary",
+   "implied_meaning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "format": "notice",
+   "heading": "Campus Bookstore: Textbook Returns",
+   "text": "Textbooks may be returned for a full refund within 14 days of the first day of classes, or within 3 days of purchase if you buy them later in the semester. You must bring your receipt and the card you paid with.\n\nBooks must be in the same condition as when you bought them. We cannot accept new books with writing or highlighting in them, or books whose plastic wrapping has been removed if they came with an online access code.\n\nRented books are not returned here. Please use the return boxes in the library lobby.\n\nDuring the first week of classes, returns are handled at the side counter, not the main checkout, to keep lines short."
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Who is this notice mainly for?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Students who want to rent textbooks"
+     },
+     {
+      "id": "b",
+      "text": "Students who want to return textbooks they bought"
+     },
+     {
+      "id": "c",
+      "text": "Staff who work at the main checkout"
+     },
+     {
+      "id": "d",
+      "text": "Library staff"
+     }
+    ],
+    "answer": "b",
+    "explanation": "The notice explains the rules for returning bought textbooks for a refund.",
+    "option_notes": {
+     "a": "Rented books are mentioned only to say they are returned elsewhere.",
+     "c": "It is written to customers, not staff.",
+     "d": "The library is mentioned only as the place for rented books."
+    },
+    "evidence": [
+     "Textbooks may be returned for a full refund"
+    ],
+    "subskill": "audience"
+   },
+   {
+    "id": "q2",
+    "prompt": "In the last paragraph, the word \"handled\" is closest in meaning to",
+    "options": [
+     {
+      "id": "a",
+      "text": "touched"
+     },
+     {
+      "id": "b",
+      "text": "refused"
+     },
+     {
+      "id": "c",
+      "text": "dealt with"
+     },
+     {
+      "id": "d",
+      "text": "delayed"
+     }
+    ],
+    "answer": "c",
+    "explanation": "Returns are dealt with, or processed, at the side counter.",
+    "option_notes": {
+     "a": "The word is about processing returns, not physically touching them.",
+     "b": "Returns are accepted at the side counter.",
+     "d": "Nothing suggests returns are slowed down."
+    },
+    "evidence": [
+     "returns are handled at the side counter"
+    ],
+    "subskill": "vocabulary"
+   },
+   {
+    "id": "q3",
+    "prompt": "A student bought a new book with an online access code and opened its plastic wrapping. What can be inferred?",
+    "options": [
+     {
+      "id": "a",
+      "text": "The bookstore will not take the book back."
+     },
+     {
+      "id": "b",
+      "text": "The student can return it at the library."
+     },
+     {
+      "id": "c",
+      "text": "The student can return it if they have the receipt."
+     },
+     {
+      "id": "d",
+      "text": "The student will get half of the price back."
+     }
+    ],
+    "answer": "a",
+    "explanation": "Books with an access code cannot be returned once the wrapping has been removed.",
+    "option_notes": {
+     "b": "The library boxes are for rented books.",
+     "c": "A receipt is needed, but an unwrapped access-code book is not accepted.",
+     "d": "Partial refunds are not mentioned."
+    },
+    "evidence": [
+     "or books whose plastic wrapping has been removed if they came with an online access code"
+    ],
+    "subskill": "implied_meaning"
+   }
+  ]
+ },
+ {
+  "id": "pe-rd-dl-06",
+  "task": "daily_life",
+  "title": "Parking permit changes",
+  "topic": "Campus services",
+  "level": "C1",
+  "subskills": [
+   "purpose",
+   "required_action",
+   "implied_meaning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "format": "email",
+   "heading": "Subject: Next year's parking permits: new prices and how to apply",
+   "text": "Dear permit holders,\n\nApplications for next year's parking permits open on June 1. Unlike in previous years, permits will no longer be renewed automatically, so you must submit a new application even if you already hold a permit.\n\nPrices for the North and West garages will rise by 8 percent. The price of the East lot will stay the same, as it is furthest from the main buildings. Employees who carpool with at least one other permit holder may share a single permit at no extra cost.\n\nApplications received after June 30 will be placed on a waiting list. Last year, the waiting list for the North garage was not cleared until November.\n\nTransportation Services"
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the main purpose of the email?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To announce that the North garage is closing"
+     },
+     {
+      "id": "b",
+      "text": "To advertise a carpool program to students"
+     },
+     {
+      "id": "c",
+      "text": "To remind permit holders that permits renew on June 1"
+     },
+     {
+      "id": "d",
+      "text": "To explain changes to how permits are priced and issued"
+     }
+    ],
+    "answer": "d",
+    "explanation": "The email explains the new application process and the price changes.",
+    "option_notes": {
+     "a": "No garage is closing; prices are changing.",
+     "b": "Carpooling is one detail, and the email is written to permit holders.",
+     "c": "Permits will no longer renew automatically."
+    },
+    "evidence": [
+     "permits will no longer be renewed automatically",
+     "Prices for the North and West garages will rise by 8 percent."
+    ],
+    "subskill": "purpose"
+   },
+   {
+    "id": "q2",
+    "prompt": "What must a current permit holder do to park on campus next year?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Submit a new application"
+     },
+     {
+      "id": "b",
+      "text": "Nothing, because permits renew automatically"
+     },
+     {
+      "id": "c",
+      "text": "Find a colleague to carpool with"
+     },
+     {
+      "id": "d",
+      "text": "Join the waiting list for the North garage"
+     }
+    ],
+    "answer": "a",
+    "explanation": "Every driver, including current permit holders, must submit a new application.",
+    "option_notes": {
+     "b": "Automatic renewal has ended.",
+     "c": "Carpooling is optional.",
+     "d": "The waiting list is for late applications."
+    },
+    "evidence": [
+     "you must submit a new application even if you already hold a permit"
+    ],
+    "subskill": "required_action"
+   },
+   {
+    "id": "q3",
+    "prompt": "What can be inferred about the East lot?",
+    "options": [
+     {
+      "id": "a",
+      "text": "It is less convenient than the garages."
+     },
+     {
+      "id": "b",
+      "text": "It will cost 8 percent more."
+     },
+     {
+      "id": "c",
+      "text": "It has the longest waiting list."
+     },
+     {
+      "id": "d",
+      "text": "It is only for employees who carpool."
+     }
+    ],
+    "answer": "a",
+    "explanation": "Its price stays the same because it is the furthest from the main buildings, so it is less convenient.",
+    "option_notes": {
+     "b": "Its price stays the same.",
+     "c": "The waiting list mentioned is for the North garage.",
+     "d": "Carpooling is not linked to any lot."
+    },
+    "evidence": [
+     "as it is furthest from the main buildings"
+    ],
+    "subskill": "implied_meaning"
+   },
+   {
+    "id": "q4",
+    "prompt": "Why does the writer mention last year's waiting list?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To show that the North garage will be cheaper in November"
+     },
+     {
+      "id": "b",
+      "text": "To suggest that late applicants may wait months for a permit"
+     },
+     {
+      "id": "c",
+      "text": "To explain that the waiting list will no longer be used"
+     },
+     {
+      "id": "d",
+      "text": "To show that most people applied late last year"
+     }
+    ],
+    "answer": "b",
+    "explanation": "The North garage list was not cleared until November, a warning that late applicants could be without a permit for months.",
+    "option_notes": {
+     "a": "Prices are not linked to the waiting list.",
+     "c": "Late applications still go on a waiting list.",
+     "d": "The email does not say how many people applied late."
+    },
+    "evidence": [
+     "Last year, the waiting list for the North garage was not cleared until November."
+    ],
+    "subskill": "implied_meaning"
+   }
+  ]
+ },
+ {
+  "id": "pe-rd-dl-07",
+  "task": "daily_life",
+  "title": "Peer tutors wanted",
+  "topic": "Campus jobs",
+  "level": "B2",
+  "subskills": [
+   "scanning",
+   "required_action",
+   "implied_meaning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "format": "notice",
+   "heading": "Become a Peer Tutor",
+   "text": "The Learning Center is hiring peer tutors in math, chemistry and economics for the spring semester. Tutors work four to eight hours a week and are paid $16 an hour.\n\nTo apply, you must have completed at least one year of study and earned an A or B in the course you want to tutor. No teaching experience is needed: all new tutors attend a two-day training before classes start.\n\nSend a short statement explaining why you want to tutor, along with the name of a professor who can recommend you, to tutoring@learningcenter.edu by November 20. Interviews will take place in the first week of December.\n\nTutors who continue for a second semester receive a raise of $1 an hour."
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Which student can apply to tutor chemistry?",
+    "options": [
+     {
+      "id": "a",
+      "text": "A first-semester student who got an A in chemistry"
+     },
+     {
+      "id": "b",
+      "text": "A third-year student who got a C in chemistry"
+     },
+     {
+      "id": "c",
+      "text": "A second-year student who got a B in chemistry"
+     },
+     {
+      "id": "d",
+      "text": "A student with teaching experience who never took chemistry"
+     }
+    ],
+    "answer": "c",
+    "explanation": "Applicants need at least one year of study and an A or B in the course.",
+    "option_notes": {
+     "a": "Tutors need at least one year of study.",
+     "b": "Tutors need an A or B in the course.",
+     "d": "Experience is not needed, but a grade in the course is."
+    },
+    "evidence": [
+     "you must have completed at least one year of study and earned an A or B in the course you want to tutor"
+    ],
+    "subskill": "scanning"
+   },
+   {
+    "id": "q2",
+    "prompt": "What must applicants send by November 20?",
+    "options": [
+     {
+      "id": "a",
+      "text": "A letter from a professor"
+     },
+     {
+      "id": "b",
+      "text": "Proof that they completed the training"
+     },
+     {
+      "id": "c",
+      "text": "A statement and the name of a professor"
+     },
+     {
+      "id": "d",
+      "text": "The times they are free for an interview"
+     }
+    ],
+    "answer": "c",
+    "explanation": "Applicants send a short statement and the name of a professor who can recommend them.",
+    "option_notes": {
+     "a": "Only the professor's name is needed, not a letter.",
+     "b": "The training happens after tutors are hired.",
+     "d": "Interview times are not requested."
+    },
+    "evidence": [
+     "Send a short statement explaining why you want to tutor, along with the name of a professor who can recommend you"
+    ],
+    "subskill": "required_action"
+   },
+   {
+    "id": "q3",
+    "prompt": "What can be inferred about a tutor in their second semester?",
+    "options": [
+     {
+      "id": "a",
+      "text": "They will earn $17 an hour."
+     },
+     {
+      "id": "b",
+      "text": "They must attend the training again."
+     },
+     {
+      "id": "c",
+      "text": "They will work more than eight hours a week."
+     },
+     {
+      "id": "d",
+      "text": "They can tutor any subject."
+     }
+    ],
+    "answer": "a",
+    "explanation": "New tutors earn $16 an hour, and second-semester tutors get a $1 raise.",
+    "option_notes": {
+     "b": "Repeating the training is not mentioned.",
+     "c": "Hours do not change in the second semester.",
+     "d": "Tutors still need an A or B in their course."
+    },
+    "evidence": [
+     "are paid $16 an hour",
+     "Tutors who continue for a second semester receive a raise of $1 an hour."
+    ],
+    "subskill": "implied_meaning"
+   }
+  ]
+ }
+]

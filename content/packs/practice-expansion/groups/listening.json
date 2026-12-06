@@ -1,0 +1,5013 @@
+[
+ {
+  "id": "pe-ls-cr-01",
+  "task": "choose_response",
+  "title": "Today's reading",
+  "topic": "Campus life",
+  "level": "B1",
+  "subskills": [
+   "intent"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Two classmates talk before a lecture.",
+   "lines": [
+    {
+     "speaker": "Classmate",
+     "voice": "female",
+     "text": "Did you finish the reading for today?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Most of it. I still have the last chapter left."
+     },
+     {
+      "id": "b",
+      "text": "Yes, today is Tuesday."
+     },
+     {
+      "id": "c",
+      "text": "The reading room is upstairs."
+     },
+     {
+      "id": "d",
+      "text": "I'll finish my coffee first."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The classmate asks whether you did the reading, so the reply says how much you finished.",
+    "option_notes": {
+     "b": "Answers about the day, not the reading.",
+     "c": "Takes 'reading' in a different meaning.",
+     "d": "Repeats 'finish' without answering."
+    },
+    "evidence": [
+     "Did you finish the reading for today?"
+    ],
+    "subskill": "intent"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-cr-02",
+  "task": "choose_response",
+  "title": "Borrowing a pen",
+  "topic": "Campus life",
+  "level": "B1",
+  "subskills": [
+   "indirect_requests"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Two classmates sit together before a lecture.",
+   "lines": [
+    {
+     "speaker": "Classmate",
+     "voice": "male",
+     "text": "Do you happen to have an extra pen?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Yes, it happened yesterday."
+     },
+     {
+      "id": "b",
+      "text": "My pen is blue."
+     },
+     {
+      "id": "c",
+      "text": "I'll write it down for you later."
+     },
+     {
+      "id": "d",
+      "text": "Sure, take this one. I have two."
+     }
+    ],
+    "answer": "d",
+    "explanation": "'Do you happen to have...?' is a polite way to ask to borrow something, so offering the pen answers it.",
+    "option_notes": {
+     "a": "Takes 'happen' literally.",
+     "b": "Describes your pen instead of lending one.",
+     "c": "Offers something that wasn't asked for."
+    },
+    "evidence": [
+     "Do you happen to have an extra pen?"
+    ],
+    "subskill": "indirect_requests"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-cr-03",
+  "task": "choose_response",
+  "title": "Leaving a message",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "register"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "A student visits the department office.",
+   "lines": [
+    {
+     "speaker": "Secretary",
+     "voice": "female",
+     "text": "The professor is in a meeting right now. Can I take a message?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Nah, whatever. I'll just text her."
+     },
+     {
+      "id": "b",
+      "text": "Yes, I'll take the message to her."
+     },
+     {
+      "id": "c",
+      "text": "Yes, please. Could you tell her that Ana Lopez came by about the reference letter?"
+     },
+     {
+      "id": "d",
+      "text": "No, the meeting is in Room 12."
+     }
+    ],
+    "answer": "c",
+    "explanation": "The reply accepts the offer politely and gives a clear message, which suits an office.",
+    "option_notes": {
+     "a": "Too casual for an office, and it ignores the offer.",
+     "b": "Confuses who is taking the message.",
+     "d": "Gives meeting information instead of answering."
+    },
+    "evidence": [
+     "The professor is in a meeting right now. Can I take a message?"
+    ],
+    "subskill": "register"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-cr-04",
+  "task": "choose_response",
+  "title": "A close game",
+  "topic": "Sports",
+  "level": "B2",
+  "subskills": [
+   "conversational_function"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Two friends talk after a basketball game.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "voice": "male",
+     "text": "I can't believe we lost by one point."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Yes, one point is the smallest score."
+     },
+     {
+      "id": "b",
+      "text": "I know. We were so close. We'll get them next time."
+     },
+     {
+      "id": "c",
+      "text": "Where did you lose it?"
+     },
+     {
+      "id": "d",
+      "text": "Congratulations on the win!"
+     }
+    ],
+    "answer": "b",
+    "explanation": "The friend is expressing disappointment, so a sympathetic reply fits.",
+    "option_notes": {
+     "a": "Treats the comment as a question about the rules.",
+     "c": "Takes 'lost' to mean losing an object.",
+     "d": "The friend's team lost."
+    },
+    "evidence": [
+     "I can't believe we lost by one point."
+    ],
+    "subskill": "conversational_function"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-cr-05",
+  "task": "choose_response",
+  "title": "At the café",
+  "topic": "Daily life",
+  "level": "B1",
+  "subskills": [
+   "intent"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "A student orders at a campus café.",
+   "lines": [
+    {
+     "speaker": "Cashier",
+     "voice": "female",
+     "text": "For here or to go?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "To go, please."
+     },
+     {
+      "id": "b",
+      "text": "I came here by bus."
+     },
+     {
+      "id": "c",
+      "text": "It's going very well, thanks."
+     },
+     {
+      "id": "d",
+      "text": "A large coffee, please."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The cashier asks whether you will eat in the café or take the order away.",
+    "option_notes": {
+     "b": "Takes 'here' as a question about travel.",
+     "c": "Takes 'to go' as 'How is it going?'",
+     "d": "Repeats the order instead of answering."
+    },
+    "evidence": [
+     "For here or to go?"
+    ],
+    "subskill": "intent"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-cr-06",
+  "task": "choose_response",
+  "title": "A difficult problem",
+  "topic": "Academic life",
+  "level": "B2",
+  "subskills": [
+   "indirect_requests"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Students work together in a study group.",
+   "lines": [
+    {
+     "speaker": "Student",
+     "voice": "male",
+     "text": "I was wondering if you could explain the last problem again. I didn't quite follow it."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "I wondered about that too, but I never asked."
+     },
+     {
+      "id": "b",
+      "text": "The last problem is on page 40."
+     },
+     {
+      "id": "c",
+      "text": "Yes, I followed you here."
+     },
+     {
+      "id": "d",
+      "text": "Sure. Let's go through it step by step."
+     }
+    ],
+    "answer": "d",
+    "explanation": "'I was wondering if you could...' is a polite request for help, so offering to explain answers it.",
+    "option_notes": {
+     "a": "Echoes 'wondering' without helping.",
+     "b": "Says where the problem is instead of explaining it.",
+     "c": "Takes 'follow' to mean walking behind someone."
+    },
+    "evidence": [
+     "I was wondering if you could explain the last problem again. I didn't quite follow it."
+    ],
+    "subskill": "indirect_requests"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-cr-07",
+  "task": "choose_response",
+  "title": "An offer in an interview",
+  "topic": "Campus jobs",
+  "level": "C1",
+  "subskills": [
+   "register"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "A student arrives for a job interview at the campus library.",
+   "lines": [
+    {
+     "speaker": "Interviewer",
+     "voice": "female",
+     "text": "Thank you for coming in today. Before we begin, can I get you some water?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Give me a coffee instead."
+     },
+     {
+      "id": "b",
+      "text": "That's very kind, thank you. A glass of water would be great."
+     },
+     {
+      "id": "c",
+      "text": "Yes, I came in at nine."
+     },
+     {
+      "id": "d",
+      "text": "We can begin, but you go first."
+     }
+    ],
+    "answer": "b",
+    "explanation": "In a formal interview, a polite thank-you that accepts or declines the offer is expected.",
+    "option_notes": {
+     "a": "Too direct and demanding for an interview.",
+     "c": "Answers when you arrived, not the offer.",
+     "d": "Confuses the interviewer's role."
+    },
+    "evidence": [
+     "Thank you for coming in today. Before we begin, can I get you some water?"
+    ],
+    "subskill": "register"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-cr-08",
+  "task": "choose_response",
+  "title": "Going over time",
+  "topic": "Academic life",
+  "level": "C1",
+  "subskills": [
+   "conversational_function"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Two classmates talk after a class presentation.",
+   "lines": [
+    {
+     "speaker": "Classmate",
+     "voice": "female",
+     "text": "Your presentation was great, but weren't we supposed to finish in ten minutes?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Thanks, it had ten slides."
+     },
+     {
+      "id": "b",
+      "text": "Yes, I was supposed to present."
+     },
+     {
+      "id": "c",
+      "text": "Great, see you in ten minutes."
+     },
+     {
+      "id": "d",
+      "text": "You're right, I went over. I'll cut a few slides next time."
+     }
+    ],
+    "answer": "d",
+    "explanation": "After the compliment, the classmate gently points out that you went over time, so admitting it fits.",
+    "option_notes": {
+     "a": "Answers with the number of slides instead of the time.",
+     "b": "Misses the point about time.",
+     "c": "Treats 'ten minutes' as a meeting time."
+    },
+    "evidence": [
+     "Your presentation was great, but weren't we supposed to finish in ten minutes?"
+    ],
+    "subskill": "conversational_function"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-cr-09",
+  "task": "choose_response",
+  "title": "The new schedule",
+  "topic": "Campus jobs",
+  "level": "B2",
+  "subskills": [
+   "intent"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Two coworkers talk at their campus job.",
+   "lines": [
+    {
+     "speaker": "Coworker",
+     "voice": "male",
+     "text": "Any idea when the new schedule comes out?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "I have a few ideas for the project."
+     },
+     {
+      "id": "b",
+      "text": "I heard it should be posted on Friday."
+     },
+     {
+      "id": "c",
+      "text": "It came out really well."
+     },
+     {
+      "id": "d",
+      "text": "The schedule was busy last week."
+     }
+    ],
+    "answer": "b",
+    "explanation": "The coworker wants to know when the schedule will be published, so the reply gives a day.",
+    "option_notes": {
+     "a": "Takes 'idea' to mean a suggestion.",
+     "c": "Takes 'comes out' to mean the result.",
+     "d": "Talks about the old schedule."
+    },
+    "evidence": [
+     "Any idea when the new schedule comes out?"
+    ],
+    "subskill": "intent"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-cr-10",
+  "task": "choose_response",
+  "title": "Calling the health center",
+  "topic": "Health",
+  "level": "B2",
+  "subskills": [
+   "register"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "A student calls the campus health center.",
+   "lines": [
+    {
+     "speaker": "Receptionist",
+     "voice": "female",
+     "text": "Health center, this is Maria speaking. How can I help you?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "I'm speaking too."
+     },
+     {
+      "id": "b",
+      "text": "Hi, I'd like to make an appointment with a doctor, please."
+     },
+     {
+      "id": "c",
+      "text": "Help me now. I'm sick."
+     },
+     {
+      "id": "d",
+      "text": "You can help me tomorrow."
+     }
+    ],
+    "answer": "b",
+    "explanation": "On the phone to an office, a polite greeting and a clear request are expected.",
+    "option_notes": {
+     "a": "Echoes 'speaking' without giving a reason for the call.",
+     "c": "Too abrupt, and it gives no useful details.",
+     "d": "Does not say what help is needed."
+    },
+    "evidence": [
+     "Health center, this is Maria speaking. How can I help you?"
+    ],
+    "subskill": "register"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-cr-11",
+  "task": "choose_response",
+  "title": "Watching a laptop",
+  "topic": "Campus life",
+  "level": "B1",
+  "subskills": [
+   "indirect_requests"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Two students share a table in the library.",
+   "lines": [
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "Could you keep an eye on my laptop while I get a coffee?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Of course. Take your time."
+     },
+     {
+      "id": "b",
+      "text": "My eyes are fine, thanks."
+     },
+     {
+      "id": "c",
+      "text": "I had a coffee this morning."
+     },
+     {
+      "id": "d",
+      "text": "My laptop is new, too."
+     }
+    ],
+    "answer": "a",
+    "explanation": "'Could you keep an eye on...?' asks you to watch the laptop for a while, so agreeing answers it.",
+    "option_notes": {
+     "b": "Takes 'keep an eye on' literally.",
+     "c": "Talks about coffee instead of the request.",
+     "d": "Talks about your own laptop."
+    },
+    "evidence": [
+     "Could you keep an eye on my laptop while I get a coffee?"
+    ],
+    "subskill": "indirect_requests"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-cr-12",
+  "task": "choose_response",
+  "title": "Checking sources",
+  "topic": "Academic life",
+  "level": "C1",
+  "subskills": [
+   "intent"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "A student talks to a teaching assistant about a paper.",
+   "lines": [
+    {
+     "speaker": "Teaching assistant",
+     "voice": "female",
+     "text": "You might want to double-check your sources before you submit."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "I already submitted it twice."
+     },
+     {
+      "id": "b",
+      "text": "I don't want to, thanks."
+     },
+     {
+      "id": "c",
+      "text": "My sources are double-spaced."
+     },
+     {
+      "id": "d",
+      "text": "Thanks. Did you notice a problem with any of them?"
+     }
+    ],
+    "answer": "d",
+    "explanation": "'You might want to...' is a polite warning that something may be wrong, so asking what the problem is fits.",
+    "option_notes": {
+     "a": "Takes 'double-check' as submitting twice.",
+     "b": "Takes 'might want' literally, as a question about wishes.",
+     "c": "Picks up 'double' in a different meaning."
+    },
+    "evidence": [
+     "You might want to double-check your sources before you submit."
+    ],
+    "subskill": "intent"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-cr-13",
+  "task": "choose_response",
+  "title": "Good news",
+  "topic": "Careers",
+  "level": "B2",
+  "subskills": [
+   "conversational_function"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Two friends meet on campus.",
+   "lines": [
+    {
+     "speaker": "Friend",
+     "voice": "female",
+     "text": "Guess what? I got the internship!"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Is it a guessing game?"
+     },
+     {
+      "id": "b",
+      "text": "I didn't apply for it."
+     },
+     {
+      "id": "c",
+      "text": "That's fantastic! Congratulations!"
+     },
+     {
+      "id": "d",
+      "text": "Where did you get it from?"
+     }
+    ],
+    "answer": "c",
+    "explanation": "The friend is sharing good news, so congratulations are the natural reply.",
+    "option_notes": {
+     "a": "Takes 'Guess what?' literally.",
+     "b": "Talks about yourself instead of reacting.",
+     "d": "Treats the internship like an object."
+    },
+    "evidence": [
+     "Guess what? I got the internship!"
+    ],
+    "subskill": "conversational_function"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-cr-14",
+  "task": "choose_response",
+  "title": "Meeting a professor",
+  "topic": "Research",
+  "level": "C1",
+  "subskills": [
+   "register"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "A student meets a professor at a department reception.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "So you're interested in joining our research group?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Yes, very much. I read your recent paper on water use, and I'd love to hear more about the project."
+     },
+     {
+      "id": "b",
+      "text": "Sure, why not? Sounds fun, I guess."
+     },
+     {
+      "id": "c",
+      "text": "Yes, you can join my group."
+     },
+     {
+      "id": "d",
+      "text": "I'm interested in the food here."
+     }
+    ],
+    "answer": "a",
+    "explanation": "A professor is asking about joining their group, so a polite, specific and enthusiastic reply fits.",
+    "option_notes": {
+     "b": "Too casual and unenthusiastic for this situation.",
+     "c": "Reverses the roles.",
+     "d": "Answers a different question."
+    },
+    "evidence": [
+     "So you're interested in joining our research group?"
+    ],
+    "subskill": "register"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-cr-15",
+  "task": "choose_response",
+  "title": "The airport bus",
+  "topic": "Transportation",
+  "level": "B1",
+  "subskills": [
+   "intent"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Two people wait at a bus stop.",
+   "lines": [
+    {
+     "speaker": "Traveler",
+     "voice": "male",
+     "text": "Excuse me, does this bus go to the airport?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "Yes, you're excused."
+     },
+     {
+      "id": "b",
+      "text": "The airport is very busy today."
+     },
+     {
+      "id": "c",
+      "text": "No, you need the number 7. It stops across the street."
+     },
+     {
+      "id": "d",
+      "text": "I'm going home by bus."
+     }
+    ],
+    "answer": "c",
+    "explanation": "The traveler wants to know which bus to take, so the reply gives the right bus and stop.",
+    "option_notes": {
+     "a": "Takes 'Excuse me' literally.",
+     "b": "Does not answer the question.",
+     "d": "Talks about your own trip."
+    },
+    "evidence": [
+     "Excuse me, does this bus go to the airport?"
+    ],
+    "subskill": "intent"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-cr-16",
+  "task": "choose_response",
+  "title": "A cold study room",
+  "topic": "Campus services",
+  "level": "B2",
+  "subskills": [
+   "indirect_requests"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "A student speaks to a worker at the library desk.",
+   "lines": [
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "It's freezing in the study room. Is there any way the heating could be turned up?"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Choose the best response.",
+    "options": [
+     {
+      "id": "a",
+      "text": "It's warmer outside today."
+     },
+     {
+      "id": "b",
+      "text": "Yes, there's a way to the study room."
+     },
+     {
+      "id": "c",
+      "text": "Let me call maintenance and ask them to check it."
+     },
+     {
+      "id": "d",
+      "text": "The heating bill is paid by the university."
+     }
+    ],
+    "answer": "c",
+    "explanation": "The student is asking for the heating to be turned up, so the worker offers to arrange it.",
+    "option_notes": {
+     "a": "Comments on the weather instead of the request.",
+     "b": "Takes 'way' as directions.",
+     "d": "Talks about payment, not the request."
+    },
+    "evidence": [
+     "It's freezing in the study room. Is there any way the heating could be turned up?"
+    ],
+    "subskill": "indirect_requests"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-cv-01",
+  "task": "conversation",
+  "title": "A broken heater",
+  "topic": "Campus housing",
+  "level": "B1",
+  "subskills": [
+   "speaker_goals",
+   "problem_solution",
+   "next_steps"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "A student talks to an employee at the housing office.",
+   "lines": [
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "Hi. The heater in my room stopped working on Sunday, and it's really cold at night."
+    },
+    {
+     "speaker": "Employee",
+     "voice": "male",
+     "text": "I'm sorry to hear that. Did you fill out a repair request online?"
+    },
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "Yes, on Sunday night, but nobody has come yet."
+    },
+    {
+     "speaker": "Employee",
+     "voice": "male",
+     "text": "Let me check. Ah, I see it. The repair team is very busy this week because a lot of heaters broke at the same time. They can come on Thursday morning."
+    },
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "Thursday? That's three more nights."
+    },
+    {
+     "speaker": "Employee",
+     "voice": "male",
+     "text": "I know. Until then, I can lend you a small electric heater. Just bring it back here after the repair."
+    },
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "That would really help. Thank you."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Why does the student go to the housing office?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To find out why her heater has not been fixed"
+     },
+     {
+      "id": "b",
+      "text": "To fill out a repair request"
+     },
+     {
+      "id": "c",
+      "text": "To ask for a different room"
+     },
+     {
+      "id": "d",
+      "text": "To return an electric heater"
+     }
+    ],
+    "answer": "a",
+    "explanation": "Her heater stopped working on Sunday, and nobody has come to repair it.",
+    "option_notes": {
+     "b": "She already filled one out on Sunday night.",
+     "c": "She does not ask to move.",
+     "d": "The employee lends her a heater; she is not returning one."
+    },
+    "evidence": [
+     "The heater in my room stopped working on Sunday",
+     "but nobody has come yet"
+    ],
+    "subskill": "speaker_goals"
+   },
+   {
+    "id": "q2",
+    "prompt": "Why can't the repair team come sooner?",
+    "options": [
+     {
+      "id": "a",
+      "text": "The student's request was lost."
+     },
+     {
+      "id": "b",
+      "text": "The repair team does not work on weekdays."
+     },
+     {
+      "id": "c",
+      "text": "The heater needs a part that has not arrived."
+     },
+     {
+      "id": "d",
+      "text": "Many heaters broke at the same time."
+     }
+    ],
+    "answer": "d",
+    "explanation": "The team is busy because a lot of heaters broke at once.",
+    "option_notes": {
+     "a": "The employee finds the request.",
+     "b": "They can come on Thursday, a weekday.",
+     "c": "No part is mentioned."
+    },
+    "evidence": [
+     "because a lot of heaters broke at the same time"
+    ],
+    "subskill": "problem_solution"
+   },
+   {
+    "id": "q3",
+    "prompt": "What will the student do after the repair?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Fill out another repair request"
+     },
+     {
+      "id": "b",
+      "text": "Return the electric heater to the office"
+     },
+     {
+      "id": "c",
+      "text": "Pay for the electric heater"
+     },
+     {
+      "id": "d",
+      "text": "Call the repair team"
+     }
+    ],
+    "answer": "b",
+    "explanation": "The employee asks her to bring the heater back after the repair.",
+    "option_notes": {
+     "a": "No new request is needed.",
+     "c": "The heater is lent, not sold.",
+     "d": "The repair is already scheduled."
+    },
+    "evidence": [
+     "Just bring it back here after the repair."
+    ],
+    "subskill": "next_steps"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-cv-02",
+  "task": "conversation",
+  "title": "A missing paycheck",
+  "topic": "Campus jobs",
+  "level": "B2",
+  "subskills": [
+   "problem_solution",
+   "inferred_meaning",
+   "detail"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "A student talks to an employee in the payroll office.",
+   "lines": [
+    {
+     "speaker": "Student",
+     "voice": "male",
+     "text": "Hi. I work at the campus recreation center, and I didn't get paid for the last two weeks."
+    },
+    {
+     "speaker": "Employee",
+     "voice": "female",
+     "text": "Let me look you up. Okay, I see the problem. Your timesheet was submitted, but your supervisor never approved it."
+    },
+    {
+     "speaker": "Student",
+     "voice": "male",
+     "text": "Oh. I didn't know she had to approve it. She's been away on a training course."
+    },
+    {
+     "speaker": "Employee",
+     "voice": "female",
+     "text": "That happens a lot. Another supervisor at the center can approve it instead. Ask whoever is in charge this week to log in and do it."
+    },
+    {
+     "speaker": "Student",
+     "voice": "male",
+     "text": "And then I'll get the money on the next payday?"
+    },
+    {
+     "speaker": "Employee",
+     "voice": "female",
+     "text": "Actually, if it's approved by Wednesday, we can send a separate payment on Friday. You won't have to wait two more weeks."
+    },
+    {
+     "speaker": "Student",
+     "voice": "male",
+     "text": "Great. I'll go over there right now."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Why didn't the student get paid?",
+    "options": [
+     {
+      "id": "a",
+      "text": "He forgot to submit his timesheet."
+     },
+     {
+      "id": "b",
+      "text": "The payroll office lost his timesheet."
+     },
+     {
+      "id": "c",
+      "text": "His supervisor reported the wrong hours."
+     },
+     {
+      "id": "d",
+      "text": "His timesheet was not approved."
+     }
+    ],
+    "answer": "d",
+    "explanation": "His timesheet was submitted, but his supervisor never approved it.",
+    "option_notes": {
+     "a": "The timesheet was submitted.",
+     "b": "The employee finds it.",
+     "c": "The supervisor did not approve the timesheet at all."
+    },
+    "evidence": [
+     "your supervisor never approved it"
+    ],
+    "subskill": "problem_solution"
+   },
+   {
+    "id": "q2",
+    "prompt": "What does the employee imply when she says, \"That happens a lot\"?",
+    "options": [
+     {
+      "id": "a",
+      "text": "The student's problem is common and can be solved."
+     },
+     {
+      "id": "b",
+      "text": "Supervisors often forget to pay students."
+     },
+     {
+      "id": "c",
+      "text": "The student should have known about approval."
+     },
+     {
+      "id": "d",
+      "text": "Many supervisors go on training courses."
+     }
+    ],
+    "answer": "a",
+    "explanation": "She treats the problem as routine and immediately explains how another supervisor can approve the timesheet.",
+    "option_notes": {
+     "b": "Supervisors approve timesheets; they do not pay students.",
+     "c": "She is reassuring him, not blaming him.",
+     "d": "She is talking about the approval problem, not about training."
+    },
+    "evidence": [
+     "That happens a lot.",
+     "Another supervisor at the center can approve it instead."
+    ],
+    "subskill": "inferred_meaning"
+   },
+   {
+    "id": "q3",
+    "prompt": "What will happen if the timesheet is approved by Wednesday?",
+    "options": [
+     {
+      "id": "a",
+      "text": "The student will be paid on Friday."
+     },
+     {
+      "id": "b",
+      "text": "The student will be paid in two weeks."
+     },
+     {
+      "id": "c",
+      "text": "His supervisor will come back from her training."
+     },
+     {
+      "id": "d",
+      "text": "He will get extra pay for the delay."
+     }
+    ],
+    "answer": "a",
+    "explanation": "If it is approved by Wednesday, payroll can send a separate payment on Friday.",
+    "option_notes": {
+     "b": "He will not have to wait until the next payday.",
+     "c": "Her return is not mentioned.",
+     "d": "Extra pay is not mentioned."
+    },
+    "evidence": [
+     "if it's approved by Wednesday, we can send a separate payment on Friday"
+    ],
+    "subskill": "detail"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-cv-03",
+  "task": "conversation",
+  "title": "Asking for a reference letter",
+  "topic": "Academic life",
+  "level": "B2",
+  "subskills": [
+   "speaker_goals",
+   "attitude",
+   "next_steps"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "A student talks to her professor during office hours.",
+   "lines": [
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "Professor Grant, I'm applying for a summer program in marine biology, and I was hoping you could write me a reference letter."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "I'd be happy to. When is it due?"
+    },
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "The deadline is March first."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "That's less than two weeks away. It's fine, but next time, ask a month ahead. I write a lot of these in the spring."
+    },
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "Sorry about that. I only found out about the program last week."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "No problem. To write a strong letter, I need more than your grade in my class. Could you email me your resume and a short paragraph about why you want to join the program?"
+    },
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "Of course. I'll send them tonight."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "Why does the student visit the professor?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To ask about a marine biology class"
+     },
+     {
+      "id": "b",
+      "text": "To ask for more time on an assignment"
+     },
+     {
+      "id": "c",
+      "text": "To ask him to write a reference letter"
+     },
+     {
+      "id": "d",
+      "text": "To find out her grade"
+     }
+    ],
+    "answer": "c",
+    "explanation": "She says she hopes he could write her a reference letter.",
+    "option_notes": {
+     "a": "She is applying for a summer program, not a class.",
+     "b": "No assignment is mentioned.",
+     "d": "Her grade is mentioned only as not being enough for a strong letter."
+    },
+    "evidence": [
+     "I was hoping you could write me a reference letter"
+    ],
+    "subskill": "speaker_goals"
+   },
+   {
+    "id": "q2",
+    "prompt": "What is the professor's attitude toward the request?",
+    "options": [
+     {
+      "id": "a",
+      "text": "He refuses because the deadline is too close."
+     },
+     {
+      "id": "b",
+      "text": "He agrees, but he would have liked more notice."
+     },
+     {
+      "id": "c",
+      "text": "He is unhappy with her work in his class."
+     },
+     {
+      "id": "d",
+      "text": "He thinks the program is not right for her."
+     }
+    ],
+    "answer": "b",
+    "explanation": "He agrees but asks her to request letters a month ahead next time.",
+    "option_notes": {
+     "a": "He says it's fine.",
+     "c": "He does not criticize her work.",
+     "d": "He does not comment on the program."
+    },
+    "evidence": [
+     "That's less than two weeks away. It's fine, but next time, ask a month ahead."
+    ],
+    "subskill": "attitude"
+   },
+   {
+    "id": "q3",
+    "prompt": "What will the student send the professor?",
+    "options": [
+     {
+      "id": "a",
+      "text": "A list of her grades"
+     },
+     {
+      "id": "b",
+      "text": "Her resume and a paragraph explaining her interest in the program"
+     },
+     {
+      "id": "c",
+      "text": "The program's application form"
+     },
+     {
+      "id": "d",
+      "text": "A draft of the reference letter"
+     }
+    ],
+    "answer": "b",
+    "explanation": "He asks for her resume and a short paragraph about why she wants to join, and she will send them tonight.",
+    "option_notes": {
+     "a": "He says he needs more than her grade.",
+     "c": "The form is not requested.",
+     "d": "He will write the letter himself."
+    },
+    "evidence": [
+     "Could you email me your resume and a short paragraph about why you want to join the program?"
+    ],
+    "subskill": "next_steps"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-cv-04",
+  "task": "conversation",
+  "title": "Credits from a semester abroad",
+  "topic": "Study abroad",
+  "level": "C1",
+  "subskills": [
+   "problem_solution",
+   "inferred_meaning",
+   "next_steps",
+   "attitude"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "A student talks to a study-abroad adviser.",
+   "lines": [
+    {
+     "speaker": "Student",
+     "voice": "male",
+     "text": "I just got back from my semester in Japan, and my transcript shows that only two of my four courses transferred."
+    },
+    {
+     "speaker": "Adviser",
+     "voice": "female",
+     "text": "Let me see. Your Japanese language course and the economics course were approved. The other two, Asian art and a business seminar, weren't on the pre-approved list."
+    },
+    {
+     "speaker": "Student",
+     "voice": "male",
+     "text": "But I asked my department about the business seminar before I left. They said it would probably count."
+    },
+    {
+     "speaker": "Adviser",
+     "voice": "female",
+     "text": "\"Probably\" isn't quite the same as approved, unfortunately. Do you have that in writing?"
+    },
+    {
+     "speaker": "Student",
+     "voice": "male",
+     "text": "I think it was in an email."
+    },
+    {
+     "speaker": "Adviser",
+     "voice": "female",
+     "text": "Good. Forward it to me along with the seminar syllabus. I can't promise anything, but with those, I can ask the business department to review it. The art course is harder, though. It might only count as a general elective."
+    },
+    {
+     "speaker": "Student",
+     "voice": "male",
+     "text": "Well, that's better than nothing."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What problem does the student have?",
+    "options": [
+     {
+      "id": "a",
+      "text": "He failed two courses in Japan."
+     },
+     {
+      "id": "b",
+      "text": "He lost his transcript from Japan."
+     },
+     {
+      "id": "c",
+      "text": "His department did not answer his question."
+     },
+     {
+      "id": "d",
+      "text": "Some of his courses from abroad did not transfer."
+     }
+    ],
+    "answer": "d",
+    "explanation": "Only two of his four courses transferred.",
+    "option_notes": {
+     "a": "His courses did not transfer; failing is not mentioned.",
+     "b": "He has his transcript.",
+     "c": "The department did answer him."
+    },
+    "evidence": [
+     "only two of my four courses transferred"
+    ],
+    "subskill": "problem_solution"
+   },
+   {
+    "id": "q2",
+    "prompt": "What does the adviser imply about the department's earlier answer?",
+    "options": [
+     {
+      "id": "a",
+      "text": "The student misunderstood which course it was about."
+     },
+     {
+      "id": "b",
+      "text": "It means the seminar will now be approved."
+     },
+     {
+      "id": "c",
+      "text": "The department made a mistake in its email."
+     },
+     {
+      "id": "d",
+      "text": "It did not guarantee that the course would count."
+     }
+    ],
+    "answer": "d",
+    "explanation": "By contrasting 'probably' with 'approved', she suggests the reply was not a firm approval.",
+    "option_notes": {
+     "a": "The issue is how certain the answer was, not which course.",
+     "b": "She says she can't promise anything.",
+     "c": "She does not blame the department."
+    },
+    "evidence": [
+     "isn't quite the same as approved"
+    ],
+    "subskill": "inferred_meaning"
+   },
+   {
+    "id": "q3",
+    "prompt": "What will the student most likely do next?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Retake the business seminar"
+     },
+     {
+      "id": "b",
+      "text": "Ask the art department to review his course"
+     },
+     {
+      "id": "c",
+      "text": "Send the adviser the email and the seminar syllabus"
+     },
+     {
+      "id": "d",
+      "text": "Apply to study in Japan again"
+     }
+    ],
+    "answer": "c",
+    "explanation": "The adviser asks him to forward the email along with the syllabus.",
+    "option_notes": {
+     "a": "Retaking a course is not mentioned.",
+     "b": "The adviser will ask the business department about the seminar.",
+     "d": "This is not mentioned."
+    },
+    "evidence": [
+     "Forward it to me along with the seminar syllabus."
+    ],
+    "subskill": "next_steps"
+   },
+   {
+    "id": "q4",
+    "prompt": "How does the student react to the news about the art course?",
+    "options": [
+     {
+      "id": "a",
+      "text": "He accepts that partial credit is better than none."
+     },
+     {
+      "id": "b",
+      "text": "He is angry and wants to complain."
+     },
+     {
+      "id": "c",
+      "text": "He is pleased that it will count for his major."
+     },
+     {
+      "id": "d",
+      "text": "He decides to remove it from his transcript."
+     }
+    ],
+    "answer": "a",
+    "explanation": "When told it may only count as a general elective, he says that is better than nothing.",
+    "option_notes": {
+     "b": "He calmly says it's better than nothing.",
+     "c": "It might count only as a general elective.",
+     "d": "This is not mentioned."
+    },
+    "evidence": [
+     "It might only count as a general elective.",
+     "Well, that's better than nothing."
+    ],
+    "subskill": "attitude"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-cv-05",
+  "task": "conversation",
+  "title": "Planning a group presentation",
+  "topic": "Academic life",
+  "level": "B2",
+  "subskills": [
+   "attitude",
+   "problem_solution",
+   "next_steps"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Two classmates talk about a presentation they are giving together.",
+   "lines": [
+    {
+     "speaker": "Priya",
+     "voice": "female",
+     "text": "So the presentation is next Thursday. I think we should each take two of the four topics and prepare our slides separately."
+    },
+    {
+     "speaker": "Lucas",
+     "voice": "male",
+     "text": "That's fast, but last time we did that, the slides looked completely different, and the professor said it felt like two separate talks."
+    },
+    {
+     "speaker": "Priya",
+     "voice": "female",
+     "text": "True. What if we agree on one template first? Then we can still work separately."
+    },
+    {
+     "speaker": "Lucas",
+     "voice": "male",
+     "text": "Okay. And I'd like to have at least one practice run together. Is Tuesday evening good for you?"
+    },
+    {
+     "speaker": "Priya",
+     "voice": "female",
+     "text": "I have work until seven. Could we do eight?"
+    },
+    {
+     "speaker": "Lucas",
+     "voice": "male",
+     "text": "Eight works. I'll book a room in the library."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What does the man think of the woman's first suggestion?",
+    "options": [
+     {
+      "id": "a",
+      "text": "It would take too much time."
+     },
+     {
+      "id": "b",
+      "text": "It could cause the same problem as last time."
+     },
+     {
+      "id": "c",
+      "text": "It gives him too many topics."
+     },
+     {
+      "id": "d",
+      "text": "It is exactly what the professor asked for."
+     }
+    ],
+    "answer": "b",
+    "explanation": "Working separately last time made the talk feel like two separate talks.",
+    "option_notes": {
+     "a": "He says it's fast.",
+     "c": "He does not complain about his share.",
+     "d": "The professor criticized their last talk for this."
+    },
+    "evidence": [
+     "it felt like two separate talks"
+    ],
+    "subskill": "attitude"
+   },
+   {
+    "id": "q2",
+    "prompt": "How do they solve the problem?",
+    "options": [
+     {
+      "id": "a",
+      "text": "They decide to prepare all the slides together."
+     },
+     {
+      "id": "b",
+      "text": "They agree on one template and plan to practice together."
+     },
+     {
+      "id": "c",
+      "text": "They ask the professor for advice."
+     },
+     {
+      "id": "d",
+      "text": "They reduce the number of topics."
+     }
+    ],
+    "answer": "b",
+    "explanation": "They will use one template and do at least one practice run together.",
+    "option_notes": {
+     "a": "They will still work separately.",
+     "c": "The professor is mentioned only about last time.",
+     "d": "There are still four topics."
+    },
+    "evidence": [
+     "What if we agree on one template first?",
+     "I'd like to have at least one practice run together."
+    ],
+    "subskill": "problem_solution"
+   },
+   {
+    "id": "q3",
+    "prompt": "What will the man do?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Choose the slide template"
+     },
+     {
+      "id": "b",
+      "text": "Book a room in the library"
+     },
+     {
+      "id": "c",
+      "text": "Change his work schedule"
+     },
+     {
+      "id": "d",
+      "text": "Email the professor"
+     }
+    ],
+    "answer": "b",
+    "explanation": "He says he will book a room in the library for their practice.",
+    "option_notes": {
+     "a": "Who makes the template is not decided.",
+     "c": "The woman is the one who has work.",
+     "d": "This is not mentioned."
+    },
+    "evidence": [
+     "I'll book a room in the library."
+    ],
+    "subskill": "next_steps"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-cv-06",
+  "task": "conversation",
+  "title": "Getting a flu shot",
+  "topic": "Health",
+  "level": "B1",
+  "subskills": [
+   "speaker_goals",
+   "detail",
+   "next_steps"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "A student talks to a receptionist at the campus health center.",
+   "lines": [
+    {
+     "speaker": "Student",
+     "voice": "male",
+     "text": "Hi. I'd like to get a flu shot. Do I need an appointment?"
+    },
+    {
+     "speaker": "Receptionist",
+     "voice": "female",
+     "text": "Not this month. We're running a walk-in clinic every weekday from one to four in the afternoon."
+    },
+    {
+     "speaker": "Student",
+     "voice": "male",
+     "text": "Great. Is it free?"
+    },
+    {
+     "speaker": "Receptionist",
+     "voice": "female",
+     "text": "It's free for students with the university health plan. If you have a different insurance plan, it costs twenty dollars, but your insurance company may pay you back."
+    },
+    {
+     "speaker": "Student",
+     "voice": "male",
+     "text": "I'm on the university plan. Do I need to bring anything?"
+    },
+    {
+     "speaker": "Receptionist",
+     "voice": "female",
+     "text": "Just your student ID. And wear a shirt with short sleeves if you can. It makes things faster."
+    },
+    {
+     "speaker": "Student",
+     "voice": "male",
+     "text": "Okay. I'll come back after my class at two."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What does the student want to do?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Get a flu shot"
+     },
+     {
+      "id": "b",
+      "text": "Make an appointment with a doctor"
+     },
+     {
+      "id": "c",
+      "text": "Change his health insurance"
+     },
+     {
+      "id": "d",
+      "text": "Ask about a job at the clinic"
+     }
+    ],
+    "answer": "a",
+    "explanation": "He says he would like to get a flu shot.",
+    "option_notes": {
+     "b": "He asks whether he needs an appointment, but he wants a flu shot.",
+     "c": "He is already on the university plan.",
+     "d": "This is not mentioned."
+    },
+    "evidence": [
+     "I'd like to get a flu shot."
+    ],
+    "subskill": "speaker_goals"
+   },
+   {
+    "id": "q2",
+    "prompt": "How much will the flu shot cost the student?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Twenty dollars"
+     },
+     {
+      "id": "b",
+      "text": "Twenty dollars, which his insurance will pay back"
+     },
+     {
+      "id": "c",
+      "text": "Nothing"
+     },
+     {
+      "id": "d",
+      "text": "It depends on the time of day"
+     }
+    ],
+    "answer": "c",
+    "explanation": "It is free on the university health plan, and he is on that plan.",
+    "option_notes": {
+     "a": "That is the price for students with a different insurance plan.",
+     "b": "This applies only to other insurance plans.",
+     "d": "Time does not change the price."
+    },
+    "evidence": [
+     "It's free for students with the university health plan.",
+     "I'm on the university plan."
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "When will the student probably come back?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Later that afternoon, after his class"
+     },
+     {
+      "id": "b",
+      "text": "Tomorrow morning"
+     },
+     {
+      "id": "c",
+      "text": "At one o'clock, when the clinic opens"
+     },
+     {
+      "id": "d",
+      "text": "Next month"
+     }
+    ],
+    "answer": "a",
+    "explanation": "He says he will come back after his class at two, while the clinic is still open.",
+    "option_notes": {
+     "b": "The clinic is open in the afternoon, and he plans to come after his class.",
+     "c": "He says he will come after his class at two.",
+     "d": "The walk-in clinic is running this month."
+    },
+    "evidence": [
+     "I'll come back after my class at two."
+    ],
+    "subskill": "next_steps"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-cv-07",
+  "task": "conversation",
+  "title": "Unexpected lab results",
+  "topic": "Research",
+  "level": "C1",
+  "subskills": [
+   "attitude",
+   "detail",
+   "next_steps"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "A student talks to her professor about a lab experiment.",
+   "lines": [
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "Dr. Mensah, my plant growth results don't make sense. The plants with extra fertilizer grew less than the ones without any."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Interesting. Don't assume something went wrong. Results like that are sometimes the most useful ones. How much fertilizer did you add?"
+    },
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "Double the amount on the package. I thought more would mean faster growth."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "That's a common assumption. Too much fertilizer can actually damage roots, because the salts pull water out of them. So your result might be real."
+    },
+    {
+     "speaker": "Student",
+     "voice": "female",
+     "text": "So should I write it up as it is?"
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Not yet. Run it again with a third group that gets the normal amount. If that group grows best, you'll have a much stronger paper."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the professor's attitude toward the student's results?",
+    "options": [
+     {
+      "id": "a",
+      "text": "He thinks she measured the plants wrongly."
+     },
+     {
+      "id": "b",
+      "text": "He is disappointed with her work."
+     },
+     {
+      "id": "c",
+      "text": "He thinks they may be valuable."
+     },
+     {
+      "id": "d",
+      "text": "He thinks they are too strange to report."
+     }
+    ],
+    "answer": "c",
+    "explanation": "He tells her results like these are sometimes the most useful ones.",
+    "option_notes": {
+     "a": "He tells her not to assume something went wrong.",
+     "b": "He finds the results interesting.",
+     "d": "He says they might be real and useful."
+    },
+    "evidence": [
+     "Results like that are sometimes the most useful ones."
+    ],
+    "subskill": "attitude"
+   },
+   {
+    "id": "q2",
+    "prompt": "According to the professor, why might the plants with extra fertilizer have grown less?",
+    "options": [
+     {
+      "id": "a",
+      "text": "They were given too much water."
+     },
+     {
+      "id": "b",
+      "text": "The fertilizer was too old."
+     },
+     {
+      "id": "c",
+      "text": "They needed more time to grow."
+     },
+     {
+      "id": "d",
+      "text": "The fertilizer damaged their roots."
+     }
+    ],
+    "answer": "d",
+    "explanation": "Too much fertilizer can damage roots because the salts pull water out of them.",
+    "option_notes": {
+     "a": "Water is mentioned only as being pulled out of the roots.",
+     "b": "The age of the fertilizer is not mentioned.",
+     "c": "This is not suggested."
+    },
+    "evidence": [
+     "Too much fertilizer can actually damage roots"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "What does the professor want the student to do next?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Write up her results as they are"
+     },
+     {
+      "id": "b",
+      "text": "Use less fertilizer on all the plants"
+     },
+     {
+      "id": "c",
+      "text": "Repeat the experiment with a group that gets the normal amount"
+     },
+     {
+      "id": "d",
+      "text": "Read more about fertilizer salts"
+     }
+    ],
+    "answer": "c",
+    "explanation": "He asks her to run the experiment again with a third group that gets the normal amount.",
+    "option_notes": {
+     "a": "He says not yet.",
+     "b": "He wants a third group, not less fertilizer for every plant.",
+     "d": "He does not ask her to read anything."
+    },
+    "evidence": [
+     "Run it again with a third group that gets the normal amount."
+    ],
+    "subskill": "next_steps"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-an-01",
+  "task": "announcement",
+  "title": "A new way to pay for printing",
+  "topic": "University library",
+  "level": "B1",
+  "subskills": [
+   "purpose",
+   "logistics",
+   "exceptions"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Listen to an announcement in the university library.",
+   "lines": [
+    {
+     "speaker": "Librarian",
+     "voice": "female",
+     "text": "Attention, please. This is an announcement about printing in the library."
+    },
+    {
+     "speaker": "Librarian",
+     "voice": "female",
+     "text": "Starting next Monday, the library will use a new printing system. You will pay for printing with your student ID card instead of the old printing cards."
+    },
+    {
+     "speaker": "Librarian",
+     "voice": "female",
+     "text": "You can add money to your ID card at the machine next to the main entrance. The old printing cards will stop working on Friday, so please use up any money left on them this week."
+    },
+    {
+     "speaker": "Librarian",
+     "voice": "female",
+     "text": "If you still have money on an old card after Friday, bring it to the front desk, and we will move the money to your ID card."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the announcement mainly about?",
+    "options": [
+     {
+      "id": "a",
+      "text": "New opening hours for the library"
+     },
+     {
+      "id": "b",
+      "text": "A change in how students pay for printing"
+     },
+     {
+      "id": "c",
+      "text": "A machine that sells student ID cards"
+     },
+     {
+      "id": "d",
+      "text": "The closing of the front desk"
+     }
+    ],
+    "answer": "b",
+    "explanation": "The library is switching to a new printing system paid with student ID cards.",
+    "option_notes": {
+     "a": "Opening hours are not mentioned.",
+     "c": "The machine adds money to ID cards; it does not sell them.",
+     "d": "The front desk is still open and will help with old cards."
+    },
+    "evidence": [
+     "the library will use a new printing system"
+    ],
+    "subskill": "purpose"
+   },
+   {
+    "id": "q2",
+    "prompt": "Where can students add money to their ID cards?",
+    "options": [
+     {
+      "id": "a",
+      "text": "At the front desk"
+     },
+     {
+      "id": "b",
+      "text": "Online"
+     },
+     {
+      "id": "c",
+      "text": "At any printer"
+     },
+     {
+      "id": "d",
+      "text": "At a machine near the main entrance"
+     }
+    ],
+    "answer": "d",
+    "explanation": "Money is added at the machine next to the main entrance.",
+    "option_notes": {
+     "a": "The front desk only moves money from old cards.",
+     "b": "Online payment is not mentioned.",
+     "c": "Printers are not mentioned as a place to add money."
+    },
+    "evidence": [
+     "You can add money to your ID card at the machine next to the main entrance."
+    ],
+    "subskill": "logistics"
+   },
+   {
+    "id": "q3",
+    "prompt": "What should students do if they still have money on an old card after Friday?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Use the card on Monday"
+     },
+     {
+      "id": "b",
+      "text": "Throw the card away"
+     },
+     {
+      "id": "c",
+      "text": "Buy a new printing card"
+     },
+     {
+      "id": "d",
+      "text": "Take the card to the front desk"
+     }
+    ],
+    "answer": "d",
+    "explanation": "Staff at the front desk will move the money to the student's ID card.",
+    "option_notes": {
+     "a": "Old cards stop working on Friday.",
+     "b": "The money can be moved to their ID card.",
+     "c": "Printing cards are being replaced by ID cards."
+    },
+    "evidence": [
+     "bring it to the front desk, and we will move the money to your ID card"
+    ],
+    "subskill": "exceptions"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-an-02",
+  "task": "announcement",
+  "title": "The midterm is moving",
+  "topic": "Academic life",
+  "level": "B1",
+  "subskills": [
+   "purpose",
+   "logistics",
+   "required_action"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Listen to a professor at the beginning of a class.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Before we start, I have two quick changes to tell you about."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "First, the midterm exam is moving from Tuesday to Thursday of next week, because the computer lab we need is being used for another exam on Tuesday."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Second, on Thursday we won't meet in this room. We'll be in Computer Lab 3 on the ground floor of the science building. Please arrive ten minutes early so you have time to log in."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "If you need extra time for exams, email me today, and I'll book a separate room for you."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the main purpose of the announcement?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To explain how to use the computer lab"
+     },
+     {
+      "id": "b",
+      "text": "To introduce a new science building"
+     },
+     {
+      "id": "c",
+      "text": "To tell students about changes to the midterm exam"
+     },
+     {
+      "id": "d",
+      "text": "To cancel next week's classes"
+     }
+    ],
+    "answer": "c",
+    "explanation": "The professor announces a new day and room for the midterm.",
+    "option_notes": {
+     "a": "Logging in is only mentioned briefly.",
+     "b": "The building is only the exam location.",
+     "d": "The exam is moved, not cancelled."
+    },
+    "evidence": [
+     "the midterm exam is moving from Tuesday to Thursday of next week"
+    ],
+    "subskill": "purpose"
+   },
+   {
+    "id": "q2",
+    "prompt": "Where will the exam take place?",
+    "options": [
+     {
+      "id": "a",
+      "text": "In the usual classroom"
+     },
+     {
+      "id": "b",
+      "text": "In the professor's office"
+     },
+     {
+      "id": "c",
+      "text": "On the top floor of the science building"
+     },
+     {
+      "id": "d",
+      "text": "In a computer lab in the science building"
+     }
+    ],
+    "answer": "d",
+    "explanation": "The exam will be in Computer Lab 3 on the ground floor of the science building.",
+    "option_notes": {
+     "a": "He says they won't meet in this room.",
+     "b": "His office is not mentioned.",
+     "c": "Lab 3 is on the ground floor."
+    },
+    "evidence": [
+     "We'll be in Computer Lab 3 on the ground floor of the science building."
+    ],
+    "subskill": "logistics"
+   },
+   {
+    "id": "q3",
+    "prompt": "What should students who need extra time do?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Arrive ten minutes early"
+     },
+     {
+      "id": "b",
+      "text": "Take the exam on Tuesday"
+     },
+     {
+      "id": "c",
+      "text": "Book a separate room themselves"
+     },
+     {
+      "id": "d",
+      "text": "Email the professor today"
+     }
+    ],
+    "answer": "d",
+    "explanation": "Students who need extra time should email him today so he can book a room.",
+    "option_notes": {
+     "a": "Everyone should arrive early; this is not about extra time.",
+     "b": "The exam is on Thursday for everyone.",
+     "c": "The professor will book the room."
+    },
+    "evidence": [
+     "If you need extra time for exams, email me today"
+    ],
+    "subskill": "required_action"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-an-03",
+  "task": "announcement",
+  "title": "Water shut-off in Oak Hall",
+  "topic": "Campus housing",
+  "level": "B2",
+  "subskills": [
+   "purpose",
+   "exceptions",
+   "required_action"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Listen to an announcement in a residence hall.",
+   "lines": [
+    {
+     "speaker": "Residence manager",
+     "voice": "female",
+     "text": "Good evening, residents. This is a reminder that the water in Oak Hall will be shut off this Wednesday from nine a.m. to three p.m. while a broken pipe is replaced."
+    },
+    {
+     "speaker": "Residence manager",
+     "voice": "female",
+     "text": "During that time, you won't be able to use the showers, the sinks or the toilets on any floor. We recommend that you fill a few bottles with drinking water on Tuesday night."
+    },
+    {
+     "speaker": "Residence manager",
+     "voice": "female",
+     "text": "The bathrooms in the Student Union, just across the street, will be open as usual."
+    },
+    {
+     "speaker": "Residence manager",
+     "voice": "female",
+     "text": "If the work finishes early, we'll send you a text message. Please don't turn on any taps before you get that message or before three o'clock, because the pipes need to be tested."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the main purpose of the announcement?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To ask residents to use less water"
+     },
+     {
+      "id": "b",
+      "text": "To announce that the Student Union is closing"
+     },
+     {
+      "id": "c",
+      "text": "To warn residents that the water will be off for several hours"
+     },
+     {
+      "id": "d",
+      "text": "To report a broken pipe in the Student Union"
+     }
+    ],
+    "answer": "c",
+    "explanation": "The water in Oak Hall will be off on Wednesday from nine to three.",
+    "option_notes": {
+     "a": "Saving water is not mentioned.",
+     "b": "Its bathrooms will be open as usual.",
+     "d": "The pipe is in Oak Hall."
+    },
+    "evidence": [
+     "the water in Oak Hall will be shut off this Wednesday from nine a.m. to three p.m."
+    ],
+    "subskill": "purpose"
+   },
+   {
+    "id": "q2",
+    "prompt": "Where can residents use a bathroom on Wednesday during the work?",
+    "options": [
+     {
+      "id": "a",
+      "text": "In the Student Union"
+     },
+     {
+      "id": "b",
+      "text": "On the ground floor of Oak Hall"
+     },
+     {
+      "id": "c",
+      "text": "In the residence manager's office"
+     },
+     {
+      "id": "d",
+      "text": "Nowhere until three p.m."
+     }
+    ],
+    "answer": "a",
+    "explanation": "The Student Union bathrooms across the street stay open.",
+    "option_notes": {
+     "b": "No floor of Oak Hall will have water.",
+     "c": "This is not mentioned.",
+     "d": "The Student Union bathrooms will be open."
+    },
+    "evidence": [
+     "The bathrooms in the Student Union, just across the street, will be open as usual."
+    ],
+    "subskill": "exceptions"
+   },
+   {
+    "id": "q3",
+    "prompt": "What are residents advised to do on Tuesday night?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Fill some bottles with drinking water"
+     },
+     {
+      "id": "b",
+      "text": "Sign up for text messages"
+     },
+     {
+      "id": "c",
+      "text": "Test the pipes in their rooms"
+     },
+     {
+      "id": "d",
+      "text": "Move to the Student Union"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The manager recommends filling bottles with drinking water the night before.",
+    "option_notes": {
+     "b": "Messages will be sent, but signing up is not mentioned.",
+     "c": "The pipes are tested by workers, and residents should not use water.",
+     "d": "Residents only use its bathrooms."
+    },
+    "evidence": [
+     "We recommend that you fill a few bottles with drinking water on Tuesday night."
+    ],
+    "subskill": "required_action"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-an-04",
+  "task": "announcement",
+  "title": "Student elections",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "purpose",
+   "logistics",
+   "exceptions"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Listen to an announcement on the campus radio station.",
+   "lines": [
+    {
+     "speaker": "Announcer",
+     "voice": "male",
+     "text": "Student government elections are coming up, and this year, for the first time, all voting will take place online."
+    },
+    {
+     "speaker": "Announcer",
+     "voice": "male",
+     "text": "Voting opens at eight a.m. on Monday, April 7, and closes at eight p.m. on Wednesday, April 9. You'll receive a link by email on Monday morning. You can only vote once, so check your choices before you submit."
+    },
+    {
+     "speaker": "Announcer",
+     "voice": "male",
+     "text": "Before you vote, come and hear the candidates for president answer your questions at a debate on Thursday, April 3, at six p.m. in the main theater."
+    },
+    {
+     "speaker": "Announcer",
+     "voice": "male",
+     "text": "If you can't make it, the debate will be streamed live on the student government website."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the main purpose of the announcement?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To tell students how and when they can vote"
+     },
+     {
+      "id": "b",
+      "text": "To announce the results of an election"
+     },
+     {
+      "id": "c",
+      "text": "To ask students to run for president"
+     },
+     {
+      "id": "d",
+      "text": "To advertise a play in the main theater"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The announcer explains online voting, the voting dates and a debate before the vote.",
+    "option_notes": {
+     "b": "The election has not happened yet.",
+     "c": "The candidates have already been chosen.",
+     "d": "The theater is where the debate takes place."
+    },
+    "evidence": [
+     "all voting will take place online"
+    ],
+    "subskill": "purpose"
+   },
+   {
+    "id": "q2",
+    "prompt": "When does voting close?",
+    "options": [
+     {
+      "id": "a",
+      "text": "On Monday morning"
+     },
+     {
+      "id": "b",
+      "text": "On Thursday at six p.m."
+     },
+     {
+      "id": "c",
+      "text": "On Wednesday evening"
+     },
+     {
+      "id": "d",
+      "text": "On Wednesday morning"
+     }
+    ],
+    "answer": "c",
+    "explanation": "Voting closes at eight p.m. on Wednesday, April 9.",
+    "option_notes": {
+     "a": "That is when voting opens.",
+     "b": "That is when the debate takes place.",
+     "d": "Voting closes at eight p.m."
+    },
+    "evidence": [
+     "closes at eight p.m. on Wednesday, April 9"
+    ],
+    "subskill": "logistics"
+   },
+   {
+    "id": "q3",
+    "prompt": "What can students do if they cannot attend the debate?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Send their questions by email"
+     },
+     {
+      "id": "b",
+      "text": "Watch it online"
+     },
+     {
+      "id": "c",
+      "text": "Vote before the debate"
+     },
+     {
+      "id": "d",
+      "text": "Go to a second debate"
+     }
+    ],
+    "answer": "b",
+    "explanation": "The debate will be streamed live on the student government website.",
+    "option_notes": {
+     "a": "Emailing questions is not mentioned.",
+     "c": "Voting opens after the debate.",
+     "d": "Only one debate is mentioned."
+    },
+    "evidence": [
+     "the debate will be streamed live on the student government website"
+    ],
+    "subskill": "exceptions"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-an-05",
+  "task": "announcement",
+  "title": "Registering for courses",
+  "topic": "University administration",
+  "level": "B2",
+  "subskills": [
+   "logistics",
+   "exceptions",
+   "required_action"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Listen to an announcement from the registrar's office.",
+   "lines": [
+    {
+     "speaker": "Registrar",
+     "voice": "female",
+     "text": "This is a message from the registrar's office about registration for the spring semester."
+    },
+    {
+     "speaker": "Registrar",
+     "voice": "female",
+     "text": "Registration opens on different days depending on how many credits you have already earned. Students with ninety or more credits can register from Monday, November 3. Students with sixty to eighty-nine credits can register from Wednesday, and all other students from the following Monday."
+    },
+    {
+     "speaker": "Registrar",
+     "voice": "female",
+     "text": "Before you register, check your student account for holds. A hold, for example for an unpaid library fine, will block your registration until it's cleared."
+    },
+    {
+     "speaker": "Registrar",
+     "voice": "female",
+     "text": "And if a course is full, add yourself to the waiting list. Please don't email the instructor, since instructors can't add students to full courses."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "When can a student with seventy credits start registering?",
+    "options": [
+     {
+      "id": "a",
+      "text": "On Monday, November 3"
+     },
+     {
+      "id": "b",
+      "text": "On the following Monday"
+     },
+     {
+      "id": "c",
+      "text": "Whenever their holds are cleared"
+     },
+     {
+      "id": "d",
+      "text": "On Wednesday of the first week"
+     }
+    ],
+    "answer": "d",
+    "explanation": "Students with sixty to eighty-nine credits can register from Wednesday.",
+    "option_notes": {
+     "a": "That day is for students with ninety or more credits.",
+     "b": "That day is for students with fewer than sixty credits.",
+     "c": "Holds can block registration, but they do not set the start day."
+    },
+    "evidence": [
+     "Students with sixty to eighty-nine credits can register from Wednesday"
+    ],
+    "subskill": "logistics"
+   },
+   {
+    "id": "q2",
+    "prompt": "What could stop a student from registering?",
+    "options": [
+     {
+      "id": "a",
+      "text": "An unpaid library fine"
+     },
+     {
+      "id": "b",
+      "text": "Having more than ninety credits"
+     },
+     {
+      "id": "c",
+      "text": "Joining a waiting list"
+     },
+     {
+      "id": "d",
+      "text": "Not emailing the instructor"
+     }
+    ],
+    "answer": "a",
+    "explanation": "A hold, such as one for an unpaid library fine, blocks registration until it is cleared.",
+    "option_notes": {
+     "b": "Those students register first.",
+     "c": "Waiting lists are encouraged.",
+     "d": "Students are told not to email instructors."
+    },
+    "evidence": [
+     "A hold, for example for an unpaid library fine, will block your registration until it's cleared."
+    ],
+    "subskill": "exceptions"
+   },
+   {
+    "id": "q3",
+    "prompt": "What should students do if a course is full?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Email the instructor"
+     },
+     {
+      "id": "b",
+      "text": "Visit the registrar's office"
+     },
+     {
+      "id": "c",
+      "text": "Wait until the next semester"
+     },
+     {
+      "id": "d",
+      "text": "Add themselves to the waiting list"
+     }
+    ],
+    "answer": "d",
+    "explanation": "Students should join the waiting list for a full course.",
+    "option_notes": {
+     "a": "Instructors cannot add students to full courses.",
+     "b": "This is not mentioned.",
+     "c": "This is not suggested."
+    },
+    "evidence": [
+     "if a course is full, add yourself to the waiting list"
+    ],
+    "subskill": "required_action"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-an-06",
+  "task": "announcement",
+  "title": "A guest lecture replaces class",
+  "topic": "Academic life",
+  "level": "C1",
+  "subskills": [
+   "purpose",
+   "logistics",
+   "exceptions"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Listen to a professor at the end of a class.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "Before you go, there's a change to next week's plan. Instead of our usual Wednesday class, we'll be attending a guest lecture by Dr. Amal Haddad, who has spent twenty years studying water management in desert cities."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "The lecture is at four p.m. in the Rowe Auditorium, not in our usual room. It replaces Wednesday's class, and attendance counts toward your participation grade."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "Your response paper, which was due Friday, will now be a response to the lecture instead of the reading. The length stays the same, five hundred words, but the deadline moves to Monday so that you have the weekend."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "If you have another class at four on Wednesday, the lecture will be recorded. Watch the recording and add a short paragraph explaining why you couldn't attend."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the main purpose of the announcement?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To introduce a new course on water management"
+     },
+     {
+      "id": "b",
+      "text": "To explain how a guest lecture changes next week's class and assignment"
+     },
+     {
+      "id": "c",
+      "text": "To cancel Wednesday's class with nothing in its place"
+     },
+     {
+      "id": "d",
+      "text": "To remind students that their paper is due Friday"
+     }
+    ],
+    "answer": "b",
+    "explanation": "The professor explains that a guest lecture replaces Wednesday's class and changes the response paper.",
+    "option_notes": {
+     "a": "The lecture is a single event.",
+     "c": "The lecture replaces the class.",
+     "d": "The deadline moves to Monday."
+    },
+    "evidence": [
+     "Instead of our usual Wednesday class, we'll be attending a guest lecture"
+    ],
+    "subskill": "purpose"
+   },
+   {
+    "id": "q2",
+    "prompt": "What will change about the response paper?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Its topic and its deadline"
+     },
+     {
+      "id": "b",
+      "text": "Its length and its topic"
+     },
+     {
+      "id": "c",
+      "text": "Only its deadline"
+     },
+     {
+      "id": "d",
+      "text": "Only its length"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The paper will respond to the lecture instead of the reading, and it is now due on Monday.",
+    "option_notes": {
+     "b": "The length stays the same.",
+     "c": "The topic also changes, from the reading to the lecture.",
+     "d": "The length does not change."
+    },
+    "evidence": [
+     "will now be a response to the lecture instead of the reading",
+     "but the deadline moves to Monday"
+    ],
+    "subskill": "logistics"
+   },
+   {
+    "id": "q3",
+    "prompt": "What must a student who has another class at four o'clock do?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Write a longer response paper"
+     },
+     {
+      "id": "b",
+      "text": "Come to the usual room on Wednesday"
+     },
+     {
+      "id": "c",
+      "text": "Watch a recording and explain why they missed the lecture"
+     },
+     {
+      "id": "d",
+      "text": "Ask Dr. Haddad for her notes"
+     }
+    ],
+    "answer": "c",
+    "explanation": "They watch the recording and add a short paragraph explaining why they couldn't attend.",
+    "option_notes": {
+     "a": "The length is the same for everyone.",
+     "b": "There is no class in the usual room that week.",
+     "d": "This is not mentioned."
+    },
+    "evidence": [
+     "Watch the recording and add a short paragraph explaining why you couldn't attend."
+    ],
+    "subskill": "exceptions"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-an-07",
+  "task": "announcement",
+  "title": "A snow delay",
+  "topic": "Campus life",
+  "level": "B2",
+  "subskills": [
+   "purpose",
+   "logistics",
+   "exceptions"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Listen to a recorded message on the university information line.",
+   "lines": [
+    {
+     "speaker": "Announcer",
+     "voice": "male",
+     "text": "Because of heavy snow overnight, the university will open late today, Tuesday. All classes that begin before noon are cancelled. Classes that start at noon or later will meet as usual."
+    },
+    {
+     "speaker": "Announcer",
+     "voice": "male",
+     "text": "Campus offices will open at eleven. The dining halls and residence halls will operate normally, and the library will open at ten instead of seven."
+    },
+    {
+     "speaker": "Announcer",
+     "voice": "male",
+     "text": "Staff who care for laboratory animals and other essential staff should report at their normal times."
+    },
+    {
+     "speaker": "Announcer",
+     "voice": "male",
+     "text": "Please drive carefully, and use the parking garage if you can, because snow removal in the open lots will continue until early afternoon."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the main purpose of the message?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To explain how the snow changes today's schedule"
+     },
+     {
+      "id": "b",
+      "text": "To announce that the university is closed all day"
+     },
+     {
+      "id": "c",
+      "text": "To ask volunteers to help remove snow"
+     },
+     {
+      "id": "d",
+      "text": "To announce new library hours for the semester"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The message explains which classes and services are affected by the late opening.",
+    "option_notes": {
+     "b": "Classes from noon will meet.",
+     "c": "No volunteers are requested.",
+     "d": "The library change is for today only."
+    },
+    "evidence": [
+     "the university will open late today"
+    ],
+    "subskill": "purpose"
+   },
+   {
+    "id": "q2",
+    "prompt": "A student has one class at 10:30 a.m. and another at 1:00 p.m. What will happen?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Both classes are cancelled."
+     },
+     {
+      "id": "b",
+      "text": "Only the 1:00 p.m. class will meet."
+     },
+     {
+      "id": "c",
+      "text": "Both classes will meet."
+     },
+     {
+      "id": "d",
+      "text": "The 10:30 class will start at eleven."
+     }
+    ],
+    "answer": "b",
+    "explanation": "Classes before noon are cancelled, and classes from noon meet as usual.",
+    "option_notes": {
+     "a": "Classes at noon or later meet as usual.",
+     "c": "Classes that begin before noon are cancelled.",
+     "d": "Offices open at eleven; morning classes are cancelled."
+    },
+    "evidence": [
+     "All classes that begin before noon are cancelled. Classes that start at noon or later will meet as usual."
+    ],
+    "subskill": "logistics"
+   },
+   {
+    "id": "q3",
+    "prompt": "Who should come to work at the usual time?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Office staff"
+     },
+     {
+      "id": "b",
+      "text": "Library staff"
+     },
+     {
+      "id": "c",
+      "text": "Staff who care for laboratory animals"
+     },
+     {
+      "id": "d",
+      "text": "Instructors with morning classes"
+     }
+    ],
+    "answer": "c",
+    "explanation": "Animal care staff and other essential staff report at their normal times.",
+    "option_notes": {
+     "a": "Offices open at eleven.",
+     "b": "The library opens late, at ten.",
+     "d": "Morning classes are cancelled."
+    },
+    "evidence": [
+     "Staff who care for laboratory animals and other essential staff should report at their normal times."
+    ],
+    "subskill": "exceptions"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-an-08",
+  "task": "announcement",
+  "title": "The research participation requirement",
+  "topic": "Psychology",
+  "level": "C1",
+  "subskills": [
+   "purpose",
+   "exceptions",
+   "required_action"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Listen to an announcement in an introductory psychology class.",
+   "lines": [
+    {
+     "speaker": "Teaching assistant",
+     "voice": "male",
+     "text": "I want to remind everyone about the research participation requirement for this course. To complete it, you need to take part in studies run by the psychology department for a total of four hours by December 5."
+    },
+    {
+     "speaker": "Teaching assistant",
+     "voice": "male",
+     "text": "You can find available studies and sign up through the department's online system. Each study lists how long it takes, and that's the credit you'll receive."
+    },
+    {
+     "speaker": "Teaching assistant",
+     "voice": "male",
+     "text": "Some of you may prefer not to take part in research, or you may not be eligible for the studies on offer. In that case, you can complete the alternative assignment instead: two short summaries of published studies. The instructions are on the course website."
+    },
+    {
+     "speaker": "Teaching assistant",
+     "voice": "male",
+     "text": "One more thing: if you sign up and can't attend, cancel at least a day ahead. Two missed sessions without cancelling, and you lose access to the system."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the main purpose of the announcement?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To recruit volunteers for the assistant's own study"
+     },
+     {
+      "id": "b",
+      "text": "To explain how students can meet a course requirement"
+     },
+     {
+      "id": "c",
+      "text": "To announce a new deadline for the summaries"
+     },
+     {
+      "id": "d",
+      "text": "To explain how to use the course website"
+     }
+    ],
+    "answer": "b",
+    "explanation": "The assistant reminds students about the research requirement and the ways to complete it.",
+    "option_notes": {
+     "a": "No particular study is described.",
+     "c": "The summaries are an alternative, with no new deadline.",
+     "d": "The website is mentioned only for instructions."
+    },
+    "evidence": [
+     "I want to remind everyone about the research participation requirement for this course."
+    ],
+    "subskill": "purpose"
+   },
+   {
+    "id": "q2",
+    "prompt": "What can students do if they prefer not to take part in studies?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Take part for only two hours"
+     },
+     {
+      "id": "b",
+      "text": "Write summaries of two published studies"
+     },
+     {
+      "id": "c",
+      "text": "Ask the assistant to excuse them"
+     },
+     {
+      "id": "d",
+      "text": "Run a small study of their own"
+     }
+    ],
+    "answer": "b",
+    "explanation": "The alternative assignment is two short summaries of published studies.",
+    "option_notes": {
+     "a": "Four hours are required; no reduction is mentioned.",
+     "c": "This is not mentioned.",
+     "d": "This is not mentioned."
+    },
+    "evidence": [
+     "two short summaries of published studies"
+    ],
+    "subskill": "exceptions"
+   },
+   {
+    "id": "q3",
+    "prompt": "What should students do if they cannot attend a study they signed up for?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Email the teaching assistant"
+     },
+     {
+      "id": "b",
+      "text": "Write a summary instead"
+     },
+     {
+      "id": "c",
+      "text": "Cancel at least one day before"
+     },
+     {
+      "id": "d",
+      "text": "Go to a different study that day"
+     }
+    ],
+    "answer": "c",
+    "explanation": "Students must cancel at least a day ahead, or they risk losing access to the system.",
+    "option_notes": {
+     "a": "Emailing the assistant is not mentioned.",
+     "b": "Summaries replace the whole requirement, not one session.",
+     "d": "This is not mentioned."
+    },
+    "evidence": [
+     "if you sign up and can't attend, cancel at least a day ahead"
+    ],
+    "subskill": "required_action"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-at-01",
+  "task": "academic_talk",
+  "title": "Plants that catch insects",
+  "topic": "Botany",
+  "level": "B2",
+  "subskills": [
+   "gist",
+   "detail",
+   "supporting_examples",
+   "implied_meaning",
+   "organization"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Listen to part of a lecture in a botany class.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "Most plants get the nutrients they need, like nitrogen, from the soil. So why would a plant bother to catch insects?"
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "The answer is where these plants live. Carnivorous plants usually grow in bogs and other wet, acidic places where the soil has very little nitrogen. Catching insects gives them the nitrogen the soil can't."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "Take the Venus flytrap. Its leaves form a trap lined with tiny trigger hairs. But one touch isn't enough to close it. The hairs have to be touched twice within about twenty seconds."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "Why two touches? Closing the trap and digesting a meal costs the plant a lot of energy. A single touch could be a raindrop or a piece of dust. Two touches in a short time are much more likely to mean a living insect is moving around inside."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "So the plant isn't just hungry. In a sense, it's checking before it spends its energy."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the lecture mainly about?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Why some plants catch insects and how one plant avoids wasting energy"
+     },
+     {
+      "id": "b",
+      "text": "How insects damage plants that grow in bogs"
+     },
+     {
+      "id": "c",
+      "text": "Why the soil in bogs has little nitrogen"
+     },
+     {
+      "id": "d",
+      "text": "How to grow a Venus flytrap at home"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The professor explains why carnivorous plants catch insects and how the flytrap avoids closing for nothing.",
+    "option_notes": {
+     "b": "Insects are the plants' food, not a threat.",
+     "c": "Poor soil is background to the main point.",
+     "d": "Growing the plant is not discussed."
+    },
+    "evidence": [
+     "So why would a plant bother to catch insects?",
+     "Closing the trap and digesting a meal costs the plant a lot of energy."
+    ],
+    "subskill": "gist"
+   },
+   {
+    "id": "q2",
+    "prompt": "According to the professor, why do carnivorous plants catch insects?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Because they cannot use sunlight"
+     },
+     {
+      "id": "b",
+      "text": "To protect themselves from being eaten"
+     },
+     {
+      "id": "c",
+      "text": "Because bogs are too dry for their roots"
+     },
+     {
+      "id": "d",
+      "text": "To get nitrogen that the soil does not provide"
+     }
+    ],
+    "answer": "d",
+    "explanation": "Insects supply the nitrogen that is missing from the soil where these plants grow.",
+    "option_notes": {
+     "a": "Sunlight is not mentioned.",
+     "b": "Defense is not mentioned.",
+     "c": "Bogs are wet."
+    },
+    "evidence": [
+     "Catching insects gives them the nitrogen the soil can't."
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "Why does the professor mention a raindrop?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To explain how the plant gets water"
+     },
+     {
+      "id": "b",
+      "text": "To give an example of a touch that is not food"
+     },
+     {
+      "id": "c",
+      "text": "To show that the trap closes when it rains"
+     },
+     {
+      "id": "d",
+      "text": "To describe the wet places where the plant lives"
+     }
+    ],
+    "answer": "b",
+    "explanation": "A raindrop or dust could touch a hair once, which is why one touch is not enough.",
+    "option_notes": {
+     "a": "The plant's water supply is not discussed.",
+     "c": "A raindrop is an example of a touch that should not close the trap.",
+     "d": "The habitat was discussed earlier; the raindrop is an example of a false alarm."
+    },
+    "evidence": [
+     "A single touch could be a raindrop or a piece of dust."
+    ],
+    "subskill": "supporting_examples"
+   },
+   {
+    "id": "q4",
+    "prompt": "What does the professor mean when she says the plant is \"checking before it spends its energy\"?",
+    "options": [
+     {
+      "id": "a",
+      "text": "The plant can count the insects in its trap."
+     },
+     {
+      "id": "b",
+      "text": "The plant stores energy in its trigger hairs."
+     },
+     {
+      "id": "c",
+      "text": "The two-touch rule stops the plant from closing the trap for nothing."
+     },
+     {
+      "id": "d",
+      "text": "The plant closes only when it is very hungry."
+     }
+    ],
+    "answer": "c",
+    "explanation": "Waiting for a second touch makes sure that the costly closing is worth it.",
+    "option_notes": {
+     "a": "'Checking' is a figure of speech, not real counting.",
+     "b": "Energy storage is not mentioned.",
+     "d": "She says the plant isn't just hungry."
+    },
+    "evidence": [
+     "it's checking before it spends its energy"
+    ],
+    "subskill": "implied_meaning"
+   },
+   {
+    "id": "q5",
+    "prompt": "How does the professor organize the lecture?",
+    "options": [
+     {
+      "id": "a",
+      "text": "She compares several kinds of carnivorous plants."
+     },
+     {
+      "id": "b",
+      "text": "She describes an experiment step by step."
+     },
+     {
+      "id": "c",
+      "text": "She asks a question, answers it, and then looks closely at one example."
+     },
+     {
+      "id": "d",
+      "text": "She lists the stages in a plant's life."
+     }
+    ],
+    "answer": "c",
+    "explanation": "She opens with a question, explains the answer, and then uses the Venus flytrap as a detailed example.",
+    "option_notes": {
+     "a": "Only the Venus flytrap is discussed in detail.",
+     "b": "No experiment is described.",
+     "d": "Life stages are not covered."
+    },
+    "evidence": [
+     "So why would a plant bother to catch insects?",
+     "Take the Venus flytrap."
+    ],
+    "subskill": "organization"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-at-02",
+  "task": "academic_talk",
+  "title": "How railroads changed time",
+  "topic": "History",
+  "level": "B2",
+  "subskills": [
+   "gist",
+   "detail",
+   "supporting_examples",
+   "implied_meaning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Listen to part of a lecture in a history class.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Today it's hard to imagine, but in the early 1800s, almost every town set its clocks by the sun. Noon was simply the moment when the sun was highest in that town's sky."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "That worked fine when people traveled by horse. A town a little to the west would be a few minutes behind, but nobody noticed."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Then came the railroads. A train could pass through dozens of towns in a day, each with its own time. In the United States, railroad companies used dozens of different times, and timetables became confusing and even dangerous, since two trains could be on the same track with different ideas of what time it was."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "So on November 18, 1883, the American and Canadian railroads switched to a small number of standard time zones. Some people called it \"the day of two noons,\" because in many towns the clocks were set back and noon happened twice."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Interestingly, the government didn't make standard time law in the United States until 1918. It was the railroads, not lawmakers, that changed how a whole continent told time."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the lecture mainly about?",
+    "options": [
+     {
+      "id": "a",
+      "text": "How railroads led to standard time zones"
+     },
+     {
+      "id": "b",
+      "text": "How clocks were invented"
+     },
+     {
+      "id": "c",
+      "text": "Why trains were dangerous in the 1800s"
+     },
+     {
+      "id": "d",
+      "text": "How the U.S. government created time zones"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The professor explains how the railroads' needs replaced local sun time with time zones.",
+    "option_notes": {
+     "b": "The invention of clocks is not discussed.",
+     "c": "Danger is one reason for the change, not the main topic.",
+     "d": "The government acted only later; the railroads made the change."
+    },
+    "evidence": [
+     "the American and Canadian railroads switched to a small number of standard time zones"
+    ],
+    "subskill": "gist"
+   },
+   {
+    "id": "q2",
+    "prompt": "How did towns decide what time it was before 1883?",
+    "options": [
+     {
+      "id": "a",
+      "text": "By railroad timetables"
+     },
+     {
+      "id": "b",
+      "text": "By a national clock in the capital"
+     },
+     {
+      "id": "c",
+      "text": "By the position of the sun"
+     },
+     {
+      "id": "d",
+      "text": "By agreement with nearby towns"
+     }
+    ],
+    "answer": "c",
+    "explanation": "Almost every town set its clocks by the sun, with noon when the sun was highest.",
+    "option_notes": {
+     "a": "Railroad times came later and were confusing.",
+     "b": "No national clock is mentioned.",
+     "d": "Each town had its own time."
+    },
+    "evidence": [
+     "almost every town set its clocks by the sun"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "Why does the professor mention two trains on the same track?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To describe an accident that happened in 1883"
+     },
+     {
+      "id": "b",
+      "text": "To show why many local times could be dangerous"
+     },
+     {
+      "id": "c",
+      "text": "To explain how trains were scheduled by the sun"
+     },
+     {
+      "id": "d",
+      "text": "To show that trains were faster than horses"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Trains on the same track with different times could be put in danger.",
+    "option_notes": {
+     "a": "No specific accident is described.",
+     "c": "The point is that the trains had different times.",
+     "d": "Speed is not the point of this example."
+    },
+    "evidence": [
+     "two trains could be on the same track with different ideas of what time it was"
+    ],
+    "subskill": "supporting_examples"
+   },
+   {
+    "id": "q4",
+    "prompt": "Why was November 18, 1883, called \"the day of two noons\"?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Trains ran on two different timetables that day."
+     },
+     {
+      "id": "b",
+      "text": "Clocks in many towns were set back, so noon happened twice."
+     },
+     {
+      "id": "c",
+      "text": "The sun was at its highest point twice that day."
+     },
+     {
+      "id": "d",
+      "text": "Exactly two time zones were created that day."
+     }
+    ],
+    "answer": "b",
+    "explanation": "Setting clocks back meant that many towns reached noon a second time.",
+    "option_notes": {
+     "a": "This is not given as the reason.",
+     "c": "The sun did not change; the clocks did.",
+     "d": "A small number of zones were created; that is not why the day got its name."
+    },
+    "evidence": [
+     "in many towns the clocks were set back and noon happened twice"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q5",
+    "prompt": "What does the professor suggest about the railroads?",
+    "options": [
+     {
+      "id": "a",
+      "text": "They opposed standard time at first."
+     },
+     {
+      "id": "b",
+      "text": "They made standard time law in 1918."
+     },
+     {
+      "id": "c",
+      "text": "They were run by the government."
+     },
+     {
+      "id": "d",
+      "text": "They changed daily life before the law did."
+     }
+    ],
+    "answer": "d",
+    "explanation": "The railroads changed how the continent told time 35 years before the law required it.",
+    "option_notes": {
+     "a": "They introduced standard time.",
+     "b": "The government made it law.",
+     "c": "He contrasts the railroads with lawmakers."
+    },
+    "evidence": [
+     "It was the railroads, not lawmakers, that changed how a whole continent told time."
+    ],
+    "subskill": "implied_meaning"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-at-03",
+  "task": "academic_talk",
+  "title": "What really causes the seasons",
+  "topic": "Earth science",
+  "level": "B1",
+  "subskills": [
+   "gist",
+   "organization",
+   "supporting_examples",
+   "detail",
+   "implied_meaning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Listen to part of a lecture in an earth science class.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "Many people think we have summer because the Earth is closer to the sun. It sounds logical, but it isn't the reason."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "In fact, the Earth is closest to the sun in early January, which is winter in the Northern Hemisphere. And when it's summer in the north, it's winter in the south. That couldn't happen if distance were the cause."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "The real reason is that the Earth is tilted, by about twenty-three and a half degrees. For part of the year, the northern half leans toward the sun. Sunlight hits it more directly, and the days are longer, so it gets more heat."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "Six months later, the northern half leans away. The sunlight arrives at a low angle, spreading the same energy over a larger area, and the days are shorter. That's winter."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "You can see the same idea with a flashlight. Point it straight down, and you get a small, bright circle. Tilt it, and the light spreads out and gets weaker."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the main topic of the lecture?",
+    "options": [
+     {
+      "id": "a",
+      "text": "The real cause of the seasons"
+     },
+     {
+      "id": "b",
+      "text": "How far the Earth is from the sun"
+     },
+     {
+      "id": "c",
+      "text": "How to use a flashlight in experiments"
+     },
+     {
+      "id": "d",
+      "text": "Why winters are colder in the south"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The professor corrects a common belief and explains that the tilt of the Earth causes the seasons.",
+    "option_notes": {
+     "b": "Distance is discussed only to show it is not the cause.",
+     "c": "The flashlight is only an example.",
+     "d": "Both halves of the Earth are discussed."
+    },
+    "evidence": [
+     "The real reason is that the Earth is tilted"
+    ],
+    "subskill": "gist"
+   },
+   {
+    "id": "q2",
+    "prompt": "How does the professor begin the lecture?",
+    "options": [
+     {
+      "id": "a",
+      "text": "By describing an experiment"
+     },
+     {
+      "id": "b",
+      "text": "By defining the word \"season\""
+     },
+     {
+      "id": "c",
+      "text": "By correcting a common belief"
+     },
+     {
+      "id": "d",
+      "text": "By telling a story about winter"
+     }
+    ],
+    "answer": "c",
+    "explanation": "She begins with the popular idea that distance causes summer and says it is wrong.",
+    "option_notes": {
+     "a": "The flashlight example comes at the end.",
+     "b": "No definition is given.",
+     "d": "She does not tell a story."
+    },
+    "evidence": [
+     "Many people think we have summer because the Earth is closer to the sun."
+    ],
+    "subskill": "organization"
+   },
+   {
+    "id": "q3",
+    "prompt": "Why does the professor mention early January?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To show that distance cannot explain the seasons"
+     },
+     {
+      "id": "b",
+      "text": "To explain when summer starts in the north"
+     },
+     {
+      "id": "c",
+      "text": "To give the date of the longest day"
+     },
+     {
+      "id": "d",
+      "text": "To show when the Earth is farthest from the sun"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The Earth is closest to the sun during the northern winter, so distance cannot be the cause.",
+    "option_notes": {
+     "b": "Early January is winter in the north.",
+     "c": "The longest day is not mentioned.",
+     "d": "The Earth is closest to the sun then."
+    },
+    "evidence": [
+     "the Earth is closest to the sun in early January, which is winter in the Northern Hemisphere"
+    ],
+    "subskill": "supporting_examples"
+   },
+   {
+    "id": "q4",
+    "prompt": "What happens when the northern half of the Earth leans toward the sun?",
+    "options": [
+     {
+      "id": "a",
+      "text": "The Earth moves closer to the sun."
+     },
+     {
+      "id": "b",
+      "text": "The southern half also has summer."
+     },
+     {
+      "id": "c",
+      "text": "The sunlight is more direct, and the days are longer."
+     },
+     {
+      "id": "d",
+      "text": "The sunlight spreads over a larger area."
+     }
+    ],
+    "answer": "c",
+    "explanation": "Leaning toward the sun gives more direct sunlight and longer days.",
+    "option_notes": {
+     "a": "Distance is not the cause.",
+     "b": "It is winter in the south then.",
+     "d": "That happens when the northern half leans away."
+    },
+    "evidence": [
+     "Sunlight hits it more directly, and the days are longer"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q5",
+    "prompt": "What can be inferred about a place where the sun stays low in the sky at midday?",
+    "options": [
+     {
+      "id": "a",
+      "text": "It is closer to the sun."
+     },
+     {
+      "id": "b",
+      "text": "It gets less heat from the sunlight."
+     },
+     {
+      "id": "c",
+      "text": "It has longer days."
+     },
+     {
+      "id": "d",
+      "text": "It is having summer."
+     }
+    ],
+    "answer": "b",
+    "explanation": "Low-angle sunlight spreads the same energy over a larger area, so each place gets less heat.",
+    "option_notes": {
+     "a": "Distance is not the cause.",
+     "c": "Low sunlight goes with the shorter days of winter.",
+     "d": "Sunlight at a low angle is described as winter."
+    },
+    "evidence": [
+     "The sunlight arrives at a low angle, spreading the same energy over a larger area"
+    ],
+    "subskill": "implied_meaning"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-at-04",
+  "task": "academic_talk",
+  "title": "Network effects",
+  "topic": "Economics",
+  "level": "C1",
+  "subskills": [
+   "gist",
+   "supporting_examples",
+   "detail",
+   "implied_meaning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Listen to part of a lecture in an economics class.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Some products become more valuable simply because more people use them. Economists call this a network effect."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "The classic example is the telephone. One telephone on its own is useless. Two telephones let one pair of people talk. But every new user adds a connection to everyone already on the network, so the value grows much faster than the number of users."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Network effects help explain why markets like messaging apps often end up with one or two giant companies. Once most of your friends use one app, a new app has to be dramatically better to persuade you to switch, and even then, it's only useful if your friends switch too."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "That creates a problem for anyone launching a new network, sometimes called the chicken-and-egg problem. Nobody wants to join an empty network, but a network stays empty until people join."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "This is why new platforms often start small, with one campus or one city, where they can quickly get enough users close together for the network to feel useful."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the lecture mainly about?",
+    "options": [
+     {
+      "id": "a",
+      "text": "How a product's value can depend on how many people use it"
+     },
+     {
+      "id": "b",
+      "text": "The history of the telephone"
+     },
+     {
+      "id": "c",
+      "text": "How to design a messaging app"
+     },
+     {
+      "id": "d",
+      "text": "Why large companies charge higher prices"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The professor defines network effects and explains their consequences.",
+    "option_notes": {
+     "b": "The telephone is only an example.",
+     "c": "App design is not discussed.",
+     "d": "Prices are not discussed."
+    },
+    "evidence": [
+     "Some products become more valuable simply because more people use them."
+    ],
+    "subskill": "gist"
+   },
+   {
+    "id": "q2",
+    "prompt": "Why does the professor mention the telephone?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To show how each new user adds value for everyone"
+     },
+     {
+      "id": "b",
+      "text": "To show that old technologies have no network effects"
+     },
+     {
+      "id": "c",
+      "text": "To compare the prices of phones and apps"
+     },
+     {
+      "id": "d",
+      "text": "To explain why one telephone is enough"
+     }
+    ],
+    "answer": "a",
+    "explanation": "Each new telephone user adds a connection to every existing user.",
+    "option_notes": {
+     "b": "It is the classic example of a network effect.",
+     "c": "Prices are not mentioned.",
+     "d": "He says one telephone on its own is useless."
+    },
+    "evidence": [
+     "every new user adds a connection to everyone already on the network"
+    ],
+    "subskill": "supporting_examples"
+   },
+   {
+    "id": "q3",
+    "prompt": "According to the professor, why is it hard for a new messaging app to succeed?",
+    "options": [
+     {
+      "id": "a",
+      "text": "New apps are usually worse than old ones."
+     },
+     {
+      "id": "b",
+      "text": "Governments limit the number of apps."
+     },
+     {
+      "id": "c",
+      "text": "Users must pay to change apps."
+     },
+     {
+      "id": "d",
+      "text": "It is only useful if a person's friends also switch."
+     }
+    ],
+    "answer": "d",
+    "explanation": "Even a better app is useful only if your friends switch to it too.",
+    "option_notes": {
+     "a": "He says a new app must be much better, not that new apps are worse.",
+     "b": "Government is not mentioned.",
+     "c": "Costs of switching are not mentioned."
+    },
+    "evidence": [
+     "it's only useful if your friends switch too"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q4",
+    "prompt": "What does the professor imply about the chicken-and-egg problem?",
+    "options": [
+     {
+      "id": "a",
+      "text": "It affects only very large networks."
+     },
+     {
+      "id": "b",
+      "text": "It is solved by growing as large as possible at once."
+     },
+     {
+      "id": "c",
+      "text": "It explains why the telephone was invented."
+     },
+     {
+      "id": "d",
+      "text": "A new network needs users before it can attract users."
+     }
+    ],
+    "answer": "d",
+    "explanation": "People will not join an empty network, but it stays empty until they join.",
+    "option_notes": {
+     "a": "It is a problem for new, empty networks.",
+     "b": "He suggests starting small.",
+     "c": "The telephone is a separate example."
+    },
+    "evidence": [
+     "Nobody wants to join an empty network, but a network stays empty until people join."
+    ],
+    "subskill": "implied_meaning"
+   },
+   {
+    "id": "q5",
+    "prompt": "Why do new platforms often start with one campus or one city?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Because they cannot afford advertising"
+     },
+     {
+      "id": "b",
+      "text": "Because laws limit them to one area"
+     },
+     {
+      "id": "c",
+      "text": "To test their prices before growing"
+     },
+     {
+      "id": "d",
+      "text": "To get enough users close together quickly"
+     }
+    ],
+    "answer": "d",
+    "explanation": "A small area lets a platform quickly gather enough nearby users for the network to feel useful.",
+    "option_notes": {
+     "a": "Money is not mentioned.",
+     "b": "Laws are not mentioned.",
+     "c": "Prices are not mentioned."
+    },
+    "evidence": [
+     "where they can quickly get enough users close together for the network to feel useful"
+    ],
+    "subskill": "detail"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-at-05",
+  "task": "academic_talk",
+  "title": "Dating wood with tree rings",
+  "topic": "Archaeology",
+  "level": "B2",
+  "subskills": [
+   "gist",
+   "supporting_examples",
+   "detail",
+   "organization",
+   "implied_meaning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Listen to part of a lecture in an archaeology class.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "How can archaeologists tell the exact year a wooden beam in an old building was cut? One answer is in the tree rings."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "Most trees in places with clear seasons add one ring each year. In wet years, the ring is wide. In dry years, it's narrow. So a series of rings forms a pattern, a bit like a barcode."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "In the early 1900s, an astronomer named A. E. Douglass started studying tree rings in Arizona. He was actually hoping to find a link between sunspots and the climate. But he noticed that trees across a whole region shared the same patterns of wide and narrow rings."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "That meant you could match the inner rings of a living tree with the outer rings of an older beam, then match that beam with an even older one, building a record that goes back centuries."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "For years, Douglass had two separate records with a gap between them. Then, in 1929, a single burned beam from a ruin in Arizona filled the gap, and suddenly dozens of ancient villages could be dated to the exact year."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the lecture mainly about?",
+    "options": [
+     {
+      "id": "a",
+      "text": "How sunspots affect the climate"
+     },
+     {
+      "id": "b",
+      "text": "How tree rings are used to date wood"
+     },
+     {
+      "id": "c",
+      "text": "Why trees grow faster in wet years"
+     },
+     {
+      "id": "d",
+      "text": "How ancient villages in Arizona were built"
+     }
+    ],
+    "answer": "b",
+    "explanation": "The professor explains how ring patterns let archaeologists find the year wood was cut.",
+    "option_notes": {
+     "a": "Sunspots were only Douglass's original interest.",
+     "c": "This is background information.",
+     "d": "The villages are mentioned only as places that could be dated."
+    },
+    "evidence": [
+     "One answer is in the tree rings."
+    ],
+    "subskill": "gist"
+   },
+   {
+    "id": "q2",
+    "prompt": "Why does the professor compare ring patterns to a barcode?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To explain how scientists scan wood with machines"
+     },
+     {
+      "id": "b",
+      "text": "To show that a series of rings can identify a period of time"
+     },
+     {
+      "id": "c",
+      "text": "To suggest that trees print their rings"
+     },
+     {
+      "id": "d",
+      "text": "To show that all trees have the same rings"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Like a barcode, the pattern of wide and narrow rings is a recognizable sequence.",
+    "option_notes": {
+     "a": "No scanning is mentioned.",
+     "c": "The comparison is not literal.",
+     "d": "Patterns are shared within a region and change from year to year."
+    },
+    "evidence": [
+     "a bit like a barcode"
+    ],
+    "subskill": "supporting_examples"
+   },
+   {
+    "id": "q3",
+    "prompt": "What did Douglass notice about tree rings?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Sunspots cause rings to form."
+     },
+     {
+      "id": "b",
+      "text": "Every tree has a completely different pattern."
+     },
+     {
+      "id": "c",
+      "text": "Rings form only in dry years."
+     },
+     {
+      "id": "d",
+      "text": "Trees in the same region have similar ring patterns."
+     }
+    ],
+    "answer": "d",
+    "explanation": "He saw that trees across a whole region shared the same patterns.",
+    "option_notes": {
+     "a": "He hoped to find a sunspot link, but that is not what he noticed.",
+     "b": "The patterns are shared across a region.",
+     "c": "Trees add one ring every year."
+    },
+    "evidence": [
+     "trees across a whole region shared the same patterns of wide and narrow rings"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q4",
+    "prompt": "How does the professor present the information about Douglass?",
+    "options": [
+     {
+      "id": "a",
+      "text": "By comparing his work with a modern method"
+     },
+     {
+      "id": "b",
+      "text": "By listing problems with his method"
+     },
+     {
+      "id": "c",
+      "text": "In time order, from his first studies to a key discovery"
+     },
+     {
+      "id": "d",
+      "text": "By describing his life before he studied trees"
+     }
+    ],
+    "answer": "c",
+    "explanation": "She moves from the early 1900s, through his growing records, to the beam found in 1929.",
+    "option_notes": {
+     "a": "No modern method is discussed.",
+     "b": "She does not list problems.",
+     "d": "His earlier life is not described."
+    },
+    "evidence": [
+     "In the early 1900s, an astronomer named A. E. Douglass started studying tree rings in Arizona.",
+     "Then, in 1929, a single burned beam"
+    ],
+    "subskill": "organization"
+   },
+   {
+    "id": "q5",
+    "prompt": "What does the professor imply about the beam found in 1929?",
+    "options": [
+     {
+      "id": "a",
+      "text": "It was the oldest beam ever found."
+     },
+     {
+      "id": "b",
+      "text": "It made the method much more useful to archaeologists."
+     },
+     {
+      "id": "c",
+      "text": "It proved Douglass's idea about sunspots."
+     },
+     {
+      "id": "d",
+      "text": "It was used to date only one village."
+     }
+    ],
+    "answer": "b",
+    "explanation": "By joining the two records, the beam allowed dozens of villages to be dated exactly.",
+    "option_notes": {
+     "a": "Its age is not compared with other beams.",
+     "c": "Sunspots are not mentioned again.",
+     "d": "Dozens of villages could then be dated."
+    },
+    "evidence": [
+     "suddenly dozens of ancient villages could be dated to the exact year"
+    ],
+    "subskill": "implied_meaning"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-at-06",
+  "task": "academic_talk",
+  "title": "Why corals turn white",
+  "topic": "Marine biology",
+  "level": "B2",
+  "subskills": [
+   "gist",
+   "detail",
+   "implied_meaning",
+   "organization"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Listen to part of a lecture in a marine biology class.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Corals look like rocks or plants, but they're actually animals. And most reef-building corals depend on a partnership."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Inside their tissues live tiny algae. The algae use sunlight to make food, and they share most of it with the coral. In return, the coral gives them shelter and the nutrients they need. The algae also give many corals their color."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "When the water becomes too warm, even by one or two degrees for several weeks, this partnership breaks down. The coral pushes the algae out, and because the coral's own tissue is almost transparent, you see the white skeleton underneath. That's what we call bleaching."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Now, a bleached coral isn't dead. If the water cools down soon enough, the algae can return, and the coral can recover."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "But without the algae, the coral is starving. If the heat lasts too long, it dies, and other organisms, like seaweed, can take over the reef."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the lecture mainly about?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Why corals lose their color and what can happen next"
+     },
+     {
+      "id": "b",
+      "text": "How algae make food from sunlight"
+     },
+     {
+      "id": "c",
+      "text": "Why seaweed grows faster than coral"
+     },
+     {
+      "id": "d",
+      "text": "How to tell corals from rocks"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The professor explains bleaching and its possible results.",
+    "option_notes": {
+     "b": "This is a supporting detail.",
+     "c": "Seaweed is mentioned only at the end.",
+     "d": "This is not discussed."
+    },
+    "evidence": [
+     "That's what we call bleaching."
+    ],
+    "subskill": "gist"
+   },
+   {
+    "id": "q2",
+    "prompt": "What do the algae give the coral?",
+    "options": [
+     {
+      "id": "a",
+      "text": "Most of the food they make"
+     },
+     {
+      "id": "b",
+      "text": "Shelter"
+     },
+     {
+      "id": "c",
+      "text": "Its white skeleton"
+     },
+     {
+      "id": "d",
+      "text": "Protection from warm water"
+     }
+    ],
+    "answer": "a",
+    "explanation": "The algae share most of the food they make with the coral.",
+    "option_notes": {
+     "b": "The coral gives the algae shelter.",
+     "c": "The skeleton belongs to the coral.",
+     "d": "Warm water breaks the partnership."
+    },
+    "evidence": [
+     "they share most of it with the coral"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q3",
+    "prompt": "Why does a bleached coral look white?",
+    "options": [
+     {
+      "id": "a",
+      "text": "The algae turn white in warm water."
+     },
+     {
+      "id": "b",
+      "text": "Its skeleton shows through its clear tissue."
+     },
+     {
+      "id": "c",
+      "text": "Salt builds up on the coral."
+     },
+     {
+      "id": "d",
+      "text": "Seaweed covers the coral."
+     }
+    ],
+    "answer": "b",
+    "explanation": "The coral's tissue is almost transparent, so the white skeleton shows once the algae are gone.",
+    "option_notes": {
+     "a": "The algae leave the coral.",
+     "c": "Salt is not mentioned.",
+     "d": "Seaweed may take over only after corals die."
+    },
+    "evidence": [
+     "because the coral's own tissue is almost transparent, you see the white skeleton underneath"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q4",
+    "prompt": "What does the professor imply about a coral that has just bleached?",
+    "options": [
+     {
+      "id": "a",
+      "text": "It has already died."
+     },
+     {
+      "id": "b",
+      "text": "It will turn into seaweed."
+     },
+     {
+      "id": "c",
+      "text": "It no longer needs algae."
+     },
+     {
+      "id": "d",
+      "text": "It can still survive if the water cools quickly."
+     }
+    ],
+    "answer": "d",
+    "explanation": "If the water cools soon enough, the algae return and the coral recovers.",
+    "option_notes": {
+     "a": "He says a bleached coral isn't dead.",
+     "b": "Seaweed may grow on a reef after corals die.",
+     "c": "Without algae, it is starving."
+    },
+    "evidence": [
+     "If the water cools down soon enough, the algae can return, and the coral can recover."
+    ],
+    "subskill": "implied_meaning"
+   },
+   {
+    "id": "q5",
+    "prompt": "How does the professor organize the lecture?",
+    "options": [
+     {
+      "id": "a",
+      "text": "He compares reefs in different oceans."
+     },
+     {
+      "id": "b",
+      "text": "He lists ways to prevent bleaching."
+     },
+     {
+      "id": "c",
+      "text": "He gives a history of coral research."
+     },
+     {
+      "id": "d",
+      "text": "He describes a partnership and then explains what happens when it breaks down."
+     }
+    ],
+    "answer": "d",
+    "explanation": "He first explains the coral and algae partnership and then what warm water does to it.",
+    "option_notes": {
+     "a": "No other reefs are compared.",
+     "b": "Solutions are not discussed.",
+     "c": "The history of research is not covered."
+    },
+    "evidence": [
+     "most reef-building corals depend on a partnership",
+     "this partnership breaks down"
+    ],
+    "subskill": "organization"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-at-07",
+  "task": "academic_talk",
+  "title": "The bystander effect",
+  "topic": "Psychology",
+  "level": "C1",
+  "subskills": [
+   "gist",
+   "supporting_examples",
+   "detail",
+   "implied_meaning",
+   "organization"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Listen to part of a lecture in a social psychology class.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "In the 1960s, two psychologists, John Darley and Bibb Latane, asked a simple question: does having more people around make it more or less likely that someone will help in an emergency?"
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "In one experiment, students sat alone in small rooms and talked with other participants over an intercom. Some believed they were talking with just one other person. Others believed the group had six people. In reality, the other voices were recordings."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "During the conversation, one voice appeared to have a seizure and asked for help. Of the students who thought they were alone with him, about eighty-five percent left their room to help before the recording ended. Of those who believed four other people could also hear, only about thirty percent did."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "Darley and Latane called the explanation diffusion of responsibility. When many people are present, each person feels less personally responsible, and everyone assumes someone else will act."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "female",
+     "text": "Interestingly, the students who didn't help weren't uncaring. Many were nervous and asked about the victim afterward. They just hadn't been sure that it was their job to act."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the lecture mainly about?",
+    "options": [
+     {
+      "id": "a",
+      "text": "How to help someone who is having a seizure"
+     },
+     {
+      "id": "b",
+      "text": "Why psychologists use intercoms in research"
+     },
+     {
+      "id": "c",
+      "text": "Why some people do not care about others"
+     },
+     {
+      "id": "d",
+      "text": "How the number of people present affects helping"
+     }
+    ],
+    "answer": "d",
+    "explanation": "The lecture asks whether more people make helping more or less likely.",
+    "option_notes": {
+     "a": "The seizure is part of the experiment.",
+     "b": "The intercom is only a detail of the method.",
+     "c": "She says the students who didn't help weren't uncaring."
+    },
+    "evidence": [
+     "does having more people around make it more or less likely that someone will help in an emergency?"
+    ],
+    "subskill": "gist"
+   },
+   {
+    "id": "q2",
+    "prompt": "Why does the professor give the figures eighty-five percent and thirty percent?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To show how much more listeners reduced helping"
+     },
+     {
+      "id": "b",
+      "text": "To show that most people never help strangers"
+     },
+     {
+      "id": "c",
+      "text": "To compare students with older adults"
+     },
+     {
+      "id": "d",
+      "text": "To show how long the seizure lasted"
+     }
+    ],
+    "answer": "a",
+    "explanation": "Helping fell from about 85 percent to about 30 percent when students believed others could hear.",
+    "option_notes": {
+     "b": "Most students helped when they thought they were alone.",
+     "c": "Only students took part.",
+     "d": "The figures are percentages of students who helped."
+    },
+    "evidence": [
+     "about eighty-five percent left their room to help",
+     "only about thirty percent did"
+    ],
+    "subskill": "supporting_examples"
+   },
+   {
+    "id": "q3",
+    "prompt": "What does \"diffusion of responsibility\" mean, according to the professor?",
+    "options": [
+     {
+      "id": "a",
+      "text": "People copy what the first helper does."
+     },
+     {
+      "id": "b",
+      "text": "People are afraid of being blamed for helping."
+     },
+     {
+      "id": "c",
+      "text": "Each person feels less responsible when others are present."
+     },
+     {
+      "id": "d",
+      "text": "Responsibility passes to the person in charge."
+     }
+    ],
+    "answer": "c",
+    "explanation": "When many people are present, each feels less personally responsible.",
+    "option_notes": {
+     "a": "Copying is not described.",
+     "b": "Fear of blame is not mentioned.",
+     "d": "No one is in charge in the experiment."
+    },
+    "evidence": [
+     "each person feels less personally responsible"
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q4",
+    "prompt": "What does the professor imply about the students who did not help?",
+    "options": [
+     {
+      "id": "a",
+      "text": "They did not hear the request for help."
+     },
+     {
+      "id": "b",
+      "text": "They knew that the voice was a recording."
+     },
+     {
+      "id": "c",
+      "text": "They were unsure rather than indifferent."
+     },
+     {
+      "id": "d",
+      "text": "They were less kind than the others."
+     }
+    ],
+    "answer": "c",
+    "explanation": "They cared, but they were not sure that it was their job to act.",
+    "option_notes": {
+     "a": "They were nervous and asked about the victim afterward, so they heard it.",
+     "b": "Nothing suggests they knew.",
+     "d": "She says they weren't uncaring."
+    },
+    "evidence": [
+     "They just hadn't been sure that it was their job to act."
+    ],
+    "subskill": "implied_meaning"
+   },
+   {
+    "id": "q5",
+    "prompt": "How does the professor present the topic?",
+    "options": [
+     {
+      "id": "a",
+      "text": "She compares two competing theories."
+     },
+     {
+      "id": "b",
+      "text": "She gives a research question, an experiment, its results and an explanation."
+     },
+     {
+      "id": "c",
+      "text": "She tells a news story and then criticizes it."
+     },
+     {
+      "id": "d",
+      "text": "She lists advice for emergencies."
+     }
+    ],
+    "answer": "b",
+    "explanation": "She moves from the question, to the intercom experiment, to the results, to the explanation.",
+    "option_notes": {
+     "a": "Only one explanation is given.",
+     "c": "No news story is told.",
+     "d": "She gives no advice."
+    },
+    "evidence": [
+     "asked a simple question",
+     "Darley and Latane called the explanation diffusion of responsibility."
+    ],
+    "subskill": "organization"
+   }
+  ]
+ },
+ {
+  "id": "pe-ls-at-08",
+  "task": "academic_talk",
+  "title": "Urban heat islands",
+  "topic": "Environmental science",
+  "level": "B1",
+  "subskills": [
+   "gist",
+   "organization",
+   "supporting_examples",
+   "detail",
+   "implied_meaning"
+  ],
+  "review_state": "draft",
+  "provenance": {
+   "origin": "original",
+   "author": "Bandwise practice content (AI-assisted draft)",
+   "created": "2026-12-06"
+  },
+  "stimulus": {
+   "setting": "Listen to part of a lecture in an environmental science class.",
+   "lines": [
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "If you've ever walked from a park into a busy city street on a summer afternoon, you've felt something scientists call the urban heat island effect. Cities are often warmer than the countryside around them."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "There are a few reasons. First, dark surfaces like roads and roofs absorb a lot of sunlight and turn it into heat. Second, cities have fewer trees and plants. Plants cool the air by releasing water from their leaves, a bit like sweating."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Third, cars, air conditioners and factories all give off heat of their own."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "The difference is often largest at night. Concrete and stone store heat during the day and slowly release it after dark, so cities don't cool down the way fields do."
+    },
+    {
+     "speaker": "Professor",
+     "voice": "male",
+     "text": "Some cities are fighting back by planting more trees and painting roofs white or light gray, so that they reflect sunlight instead of absorbing it."
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "q1",
+    "prompt": "What is the lecture mainly about?",
+    "options": [
+     {
+      "id": "a",
+      "text": "How plants release water"
+     },
+     {
+      "id": "b",
+      "text": "Why summer afternoons are hot"
+     },
+     {
+      "id": "c",
+      "text": "Why cities are often warmer than the countryside"
+     },
+     {
+      "id": "d",
+      "text": "How to design better air conditioners"
+     }
+    ],
+    "answer": "c",
+    "explanation": "The professor explains the urban heat island effect and its causes.",
+    "option_notes": {
+     "a": "This is one detail.",
+     "b": "General weather is not the focus.",
+     "d": "Air conditioners are mentioned only as a source of heat."
+    },
+    "evidence": [
+     "Cities are often warmer than the countryside around them."
+    ],
+    "subskill": "gist"
+   },
+   {
+    "id": "q2",
+    "prompt": "How does the professor organize the main part of the lecture?",
+    "options": [
+     {
+      "id": "a",
+      "text": "He compares two particular cities."
+     },
+     {
+      "id": "b",
+      "text": "He describes the effect month by month."
+     },
+     {
+      "id": "c",
+      "text": "He argues against a popular theory."
+     },
+     {
+      "id": "d",
+      "text": "He lists several causes of the effect."
+     }
+    ],
+    "answer": "d",
+    "explanation": "He gives the reasons one by one: first, second and third.",
+    "option_notes": {
+     "a": "No cities are named.",
+     "b": "There is no month-by-month description.",
+     "c": "He does not argue against any theory."
+    },
+    "evidence": [
+     "There are a few reasons."
+    ],
+    "subskill": "organization"
+   },
+   {
+    "id": "q3",
+    "prompt": "Why does the professor mention sweating?",
+    "options": [
+     {
+      "id": "a",
+      "text": "To describe how people feel in hot cities"
+     },
+     {
+      "id": "b",
+      "text": "To explain how plants cool the air"
+     },
+     {
+      "id": "c",
+      "text": "To show that people give off heat"
+     },
+     {
+      "id": "d",
+      "text": "To explain why roads absorb sunlight"
+     }
+    ],
+    "answer": "b",
+    "explanation": "Plants release water from their leaves, which cools the air, a bit like sweating.",
+    "option_notes": {
+     "a": "The comparison is about plants.",
+     "c": "Heat from people is not mentioned.",
+     "d": "Roads are a separate cause."
+    },
+    "evidence": [
+     "Plants cool the air by releasing water from their leaves, a bit like sweating."
+    ],
+    "subskill": "supporting_examples"
+   },
+   {
+    "id": "q4",
+    "prompt": "According to the professor, when is the difference in temperature often largest?",
+    "options": [
+     {
+      "id": "a",
+      "text": "In the early morning"
+     },
+     {
+      "id": "b",
+      "text": "At midday"
+     },
+     {
+      "id": "c",
+      "text": "At night"
+     },
+     {
+      "id": "d",
+      "text": "In winter"
+     }
+    ],
+    "answer": "c",
+    "explanation": "Concrete and stone release stored heat after dark, so the difference is largest at night.",
+    "option_notes": {
+     "a": "He says it is largest at night.",
+     "b": "Midday is not mentioned.",
+     "d": "Seasons are not compared."
+    },
+    "evidence": [
+     "The difference is often largest at night."
+    ],
+    "subskill": "detail"
+   },
+   {
+    "id": "q5",
+    "prompt": "What can be inferred about a city street with many trees?",
+    "options": [
+     {
+      "id": "a",
+      "text": "It is likely to be cooler than a street without trees."
+     },
+     {
+      "id": "b",
+      "text": "It will be warmer at night."
+     },
+     {
+      "id": "c",
+      "text": "It reflects more sunlight than a white roof."
+     },
+     {
+      "id": "d",
+      "text": "It has more heat from cars."
+     }
+    ],
+    "answer": "a",
+    "explanation": "Plants cool the air, which is why cities plant more trees to fight the effect.",
+    "option_notes": {
+     "b": "Trees cool the air.",
+     "c": "Trees and roofs are not compared.",
+     "d": "Trees do not change the heat from cars."
+    },
+    "evidence": [
+     "Plants cool the air",
+     "planting more trees"
+    ],
+    "subskill": "implied_meaning"
+   }
+  ]
+ }
+]

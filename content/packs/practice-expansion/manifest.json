@@ -1,0 +1,14 @@
+{
+ "id": "practice-expansion",
+ "title": "Practice expansion",
+ "version": "0.1.0",
+ "profile": "2026-01-21",
+ "description": "Original draft practice for the tasks with the smallest practice pools: Daily Life, the four Listening tasks, Email, Academic Discussion, Listen and Repeat and Interview. Editorial review pending.",
+ "license": "Original content. All rights reserved by the project owner.",
+ "files": [
+  "groups/reading.json",
+  "groups/listening.json",
+  "groups/writing.json",
+  "groups/speaking.json"
+ ]
+}

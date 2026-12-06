@@ -108,6 +108,12 @@ MIGRATIONS: list[str] = [
     );
     CREATE UNIQUE INDEX draft_job_single_active ON draft_job((1)) WHERE status='running';
     """,
+    """
+    CREATE TABLE daily_practice (
+        session_id TEXT PRIMARY KEY REFERENCES session(id) ON DELETE CASCADE,
+        skill TEXT NOT NULL
+    );
+    """,
 ]
 
 DEFAULT_SETTINGS: dict[str, Any] = {

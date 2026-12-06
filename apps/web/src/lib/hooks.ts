@@ -13,12 +13,18 @@ export function useTaskMap(): Record<string, TaskInfo> {
 }
 
 export function useDashboard() {
-  return useQuery({ queryKey: ["dashboard"], queryFn: () => api.get<Dashboard>("/dashboard"), staleTime: 0 });
+  return useQuery({
+    queryKey: ["dashboard"],
+    queryFn: () => api.get<Dashboard>("/dashboard"),
+    staleTime: 0,
+    refetchOnWindowFocus: true,
+  });
 }
 
 type StartArgs =
   | { kind: "drill"; task: TaskId; mode: Mode; skill?: string; level?: string; unseen_only?: boolean }
   | { kind: "generated" }
+  | { kind: "daily" }
   | { kind: "section"; section: SectionId }
   | { kind: "form" | "practice_form"; form_id: string };
 

@@ -16,7 +16,7 @@ from fastapi import BackgroundTasks, Depends, FastAPI, File, Form, HTTPException
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, Response
 from pydantic import BaseModel, Field
 
-from . import coaching, config, content, db, draft_jobs, progress, scoring, sessions, study
+from . import coaching, config, content, daily_practice, db, draft_jobs, progress, scoring, sessions, study
 from .profile import load_profile
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
@@ -79,7 +79,7 @@ class SettingsPatch(BaseModel):
 
 
 class NewSession(BaseModel):
-    kind: Literal["drill", "section", "form", "generated", "practice_form"]
+    kind: Literal["drill", "section", "form", "generated", "practice_form", "daily"]
     task: str | None = None
     section: str | None = None
     form_id: str | None = None
@@ -164,7 +164,7 @@ def write_settings(patch: SettingsPatch, conn: sqlite3.Connection = Depends(get_
 
 @app.get("/api/dashboard")
 def get_dashboard(conn: sqlite3.Connection = Depends(get_db)) -> dict[str, Any]:
-    return progress.dashboard(conn)
+    return {**progress.dashboard(conn), "daily_practice": daily_practice.dashboard_card(conn)}
 
 
 @app.get("/api/practice/filters")
@@ -371,6 +371,8 @@ def new_session(body: NewSession, conn: sqlite3.Connection = Depends(get_db)) ->
                                     level=body.level, unseen_only=body.unseen_only)
     elif body.kind == "generated":
         sid = sessions.create_generated_drill(conn)
+    elif body.kind == "daily":
+        sid = daily_practice.start(conn)
     elif body.kind == "section":
         if body.section not in SECTION_ORDER:
             raise HTTPException(422, {"code": "missing_section", "message": "Choose a section."})
@@ -503,7 +505,7 @@ def save_official_result(report: OfficialResultIn, conn: sqlite3.Connection = De
 @app.get("/api/data/export")
 def export_data(conn: sqlite3.Connection = Depends(get_db)) -> Response:
     tables = ["meta", "session", "session_part", "response", "recording", "exposure", "grade", "mistake_review",
-              "official_result"]
+              "official_result", "daily_practice"]
     payload = {
         "app": config.APP_NAME, "version": config.APP_VERSION, "exported_at": db.iso(db.utcnow()),
         "note": "Recordings are stored as files in the data/recordings folder and are not included here.",

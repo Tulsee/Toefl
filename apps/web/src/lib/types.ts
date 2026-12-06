@@ -129,10 +129,11 @@ export interface PartInfo {
 
 export interface SessionState {
   id: string;
-  kind: "drill" | "section" | "diagnostic" | "mock" | "practice_mock";
+  kind: "drill" | "section" | "diagnostic" | "mock" | "practice_mock" | "daily";
   mode: Mode;
   title: string;
   task: TaskId | null;
+  daily_skill?: string;
   section: SectionId | null;
   status: "active" | "submitted" | "abandoned";
   current_part: number;
@@ -272,8 +273,36 @@ export interface TaskStats {
   unseen: number;
 }
 
+interface DailyFocus {
+  task: TaskId;
+  section: "reading" | "listening";
+  skill: string;
+  label: string;
+}
+
+interface PracticeScore {
+  correct: number;
+  total: number;
+}
+
+export interface DailyPracticePlan {
+  status: "ready" | "active" | "completed" | "waiting" | "unavailable";
+  focus: DailyFocus | null;
+  check: boolean;
+  session_id: string | null;
+  next_due: string | null;
+  evidence: {
+    focus: DailyFocus;
+    latest: PracticeScore;
+    checks: PracticeScore[];
+    timed_sections: PracticeScore[];
+    next_due: string | null;
+  } | null;
+}
+
 export interface Dashboard {
   settings: Settings;
+  daily_practice: DailyPracticePlan;
   totals: {
     questions: number;
     accuracy: number | null;

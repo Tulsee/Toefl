@@ -5,6 +5,7 @@ import { useNavigate, useParams } from "react-router-dom";
 import { Button, ButtonLink, Card, cx, ErrorState, FullPageSpinner, Modal, Notice, SectionIcon } from "../components/ui";
 import { api, ApiError } from "../lib/api";
 import { sleep } from "../lib/audio";
+import { DAILY_TIPS } from "../lib/dailyTips";
 import { clock, minutes } from "../lib/format";
 import { SECTION, TASK_NAMES } from "../lib/sections";
 import type { PartInfo, PublicGroup, PublicItem, RecordingRef, ReviewData, SessionState, SubmitResult, TaskId } from "../lib/types";
@@ -263,7 +264,7 @@ function TopBar({ state, part, right, onExit }: { state: SessionState; part: Par
         <div className="min-w-0 flex-1">
           <div className="truncate text-sm font-semibold text-slate-900">{part.label}</div>
           <div className="truncate text-xs text-slate-500">
-            {state.kind === "drill"
+            {state.kind === "daily" ? state.title : state.kind === "drill"
               ? state.mode === "guided"
                 ? "Practice mode · answers explained after each set"
                 : "Test mode · timed"
@@ -280,7 +281,7 @@ function ExitModal({ open, onClose, state, sid }: { open: boolean; onClose: () =
   const navigate = useNavigate();
   const qc = useQueryClient();
   const [busy, setBusy] = useState(false);
-  const timed = state.mode === "timed";
+  const timed = state.mode === "timed" && state.kind !== "daily";
   return (
     <Modal
       open={open}
@@ -295,7 +296,7 @@ function ExitModal({ open, onClose, state, sid }: { open: boolean; onClose: () =
               setBusy(true);
               await api.post(`/sessions/${sid}/discard`).catch(() => undefined);
               void qc.invalidateQueries({ queryKey: ["dashboard"] });
-              navigate("/practice");
+              navigate(state.kind === "daily" ? "/" : "/practice");
             }}
           >
             Discard
@@ -554,7 +555,8 @@ function ActivePart({
   const Renderer = RENDERERS[group.task];
   const last = gi === groups.length - 1;
   const finalPart = state.current_part === state.parts.length - 1;
-  const submitLabel = guided ? "Check answers" : !finalPart ? "Submit part" : state.kind === "drill" ? "Finish" : "Finish test";
+  const dailyTip = guided && state.daily_skill ? DAILY_TIPS[state.daily_skill] : null;
+  const submitLabel = guided ? "Check answers" : !finalPart ? "Submit part" : state.kind === "daily" ? "Finish skill check" : state.kind === "drill" ? "Finish" : "Finish test";
 
   return (
     <div className="min-h-screen bg-slate-50 pb-28">
@@ -602,6 +604,7 @@ function ActivePart({
           )}
         </div>
 
+        {dailyTip && <Notice tone="info" className="mb-5">{dailyTip}</Notice>}
         <div key={group.id} className="animate-fade-in">
           <Renderer {...props(group)} />
         </div>

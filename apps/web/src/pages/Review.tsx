@@ -10,7 +10,7 @@ import { SECTION, TASK_NAMES } from "../lib/sections";
 import type { PartReview, ReviewData } from "../lib/types";
 import { ReviewGroup } from "../review/ReviewGroup";
 
-const KIND_LABEL = { drill: "Practice", section: "Section test", diagnostic: "Diagnostic", mock: "Reviewed benchmark", practice_mock: "Full practice mock" } as const;
+const KIND_LABEL = { daily: "Daily practice", drill: "Practice", section: "Section test", diagnostic: "Diagnostic", mock: "Reviewed benchmark", practice_mock: "Full practice mock" } as const;
 
 export function Review() {
   const { sid = "" } = useParams();
@@ -95,7 +95,13 @@ export function Review() {
         </Card>
 
         <Card className={cx("flex flex-col p-6", toMark > 0 && "border-indigo-200 bg-indigo-50/50")}>
-          {toMark > 0 ? (
+          {session.kind === "daily" ? (
+            <>
+              <div className="font-semibold text-slate-900">Your next session</div>
+              <p className="mt-1 flex-1 text-sm text-slate-600">Home shows when this skill is due again and how you did on fresh questions.</p>
+              <ButtonLink className="mt-4" to="/">Back to home</ButtonLink>
+            </>
+          ) : toMark > 0 ? (
             <>
               <ClipboardCheck className="size-6 text-indigo-600" />
               <div className="mt-3 font-semibold text-slate-900">

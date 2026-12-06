@@ -1,5 +1,6 @@
 import { ArrowRight, ArrowUpRight, CalendarDays, CircleCheck, ClipboardCheck, Flame, Play, Sparkles, Target, Trophy } from "lucide-react";
 import { Link } from "react-router-dom";
+import { DailyPractice } from "../components/DailyPractice";
 import { Button, ButtonLink, Card, cx, ErrorState, FullPageSpinner, ProgressBar, SectionBadge, SectionIcon, StatCard } from "../components/ui";
 import { daysUntil, greeting, pct, relativeDay } from "../lib/format";
 import { useDashboard, useStartSession } from "../lib/hooks";
@@ -14,6 +15,7 @@ export function Dashboard() {
   const d = q.data;
   const s = d.settings;
   const days = daysUntil(s.exam_date);
+  const otherActive = d.active_sessions.filter((session) => session.kind !== "daily");
   const noDiagnostic = !d.evidence.diagnostic && !d.active_sessions.some((a) => a.kind === "diagnostic");
 
   return (
@@ -39,7 +41,9 @@ export function Dashboard() {
         </ButtonLink>
       </div>
 
-      {d.active_sessions.length > 0 && <ContinueCard session={d.active_sessions[0]} more={d.active_sessions.length - 1} />}
+      <DailyPractice plan={d.daily_practice} />
+
+      {otherActive.length > 0 && <ContinueCard session={otherActive[0]} more={otherActive.length - 1} />}
 
       {noDiagnostic && <DiagnosticHero />}
 
@@ -261,7 +265,7 @@ function RecentCard({ sessions }: { sessions: SessionSummary[] }) {
 export function SessionRow({ s }: { s: SessionSummary }) {
   const section = s.sections[0] ?? "reading";
   const done = s.status === "submitted";
-  const kindLabel = { drill: s.mode === "guided" ? "Practice" : "Timed drill", section: "Section test", diagnostic: "Diagnostic", mock: "Reviewed benchmark", practice_mock: "Full practice mock" }[s.kind];
+  const kindLabel = { daily: s.mode === "guided" ? "Daily practice" : "Daily skill check", drill: s.mode === "guided" ? "Practice" : "Timed drill", section: "Section test", diagnostic: "Diagnostic", mock: "Reviewed benchmark", practice_mock: "Full practice mock" }[s.kind];
   return (
     <Link to={done ? `/review/${s.id}` : `/session/${s.id}`} className="-mx-2 flex items-center gap-4 rounded-xl px-2 py-3 transition hover:bg-slate-50">
       <SectionIcon section={section} size="sm" />

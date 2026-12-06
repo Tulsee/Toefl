@@ -180,6 +180,26 @@ def create_generated_drill(conn: sqlite3.Connection, seed: int | None = None) ->
         return _create_drill_from_groups(conn, task, "guided", load_profile()["tasks"][task], groups, seed)
 
 
+def create_daily_session(conn: sqlite3.Connection, task: str, skill: str, check: bool,
+                         groups: list[list[Any]]) -> str:
+    info = load_profile()["tasks"][task]
+    section = info["section"]
+    title = "Daily skill check" if check else "Daily practice"
+    label = info["subskills"][skill]
+    with db.tx(conn):
+        sid = _create(conn, kind="daily", mode="timed" if check else "guided", title=title,
+                      parts=[{"section": section, "label": label, "module": "drill", "groups": groups}],
+                      task=task, section=section, seed=new_seed())
+        conn.execute("INSERT INTO daily_practice VALUES (?, ?)", (sid, skill))
+        now = db.iso(_now())
+        conn.execute("UPDATE session_part SET status='active', started_at=? WHERE session_id=?", (now, sid))
+        conn.executemany(
+            "INSERT INTO exposure(group_id, session_id, seen_at, first_seen) VALUES (?, ?, ?, 1)",
+            [(gid, sid, now) for gid, _ in groups],
+        )
+    return sid
+
+
 def _create_drill_from_groups(conn: sqlite3.Connection, task: str, mode: str, info: dict[str, Any],
                               groups: list[list[Any]], seed: int) -> str:
     section = info["section"]
@@ -394,6 +414,10 @@ def session_state(conn: sqlite3.Connection, sid: str) -> dict[str, Any]:
         "parts": [_part_info(p, session) for p in parts],
         "active": None,
     }
+    if session["kind"] == "daily":
+        state["daily_skill"] = conn.execute(
+            "SELECT skill FROM daily_practice WHERE session_id=?", (sid,)
+        ).fetchone()["skill"]
     if session["status"] == "active" and session["current_part"] < len(parts):
         part = parts[session["current_part"]]
         if part["status"] == "active":
@@ -557,7 +581,8 @@ def submit_part(conn: sqlite3.Connection, sid: str, idx: int, expired: bool = Fa
         if part["status"] == "submitted":
             result = json.loads(part["result"])
         else:
-            if session["status"] != "active" or idx != session["current_part"]:
+            if (session["status"] != "active" or idx != session["current_part"]
+                    or (session["kind"] == "daily" and part["status"] != "active")):
                 _err(409, "not_current", "That part is not the current one.")
             now_s = db.iso(_now())
             assisted = 1 if session["mode"] == "guided" else 0
@@ -566,6 +591,11 @@ def submit_part(conn: sqlite3.Connection, sid: str, idx: int, expired: bool = Fa
             for gid, rev in _groups(part):
                 group, _ = content.get_group(conn, gid, rev)
                 first_seen = int((group.family or gid) not in earlier_families)
+                if session["kind"] == "daily":
+                    exposure = conn.execute(
+                        "SELECT first_seen FROM exposure WHERE session_id=? AND group_id=?", (sid, gid)
+                    ).fetchone()
+                    first_seen = exposure["first_seen"]
                 conn.execute(
                     "INSERT OR IGNORE INTO exposure(group_id, session_id, seen_at, first_seen) VALUES (?,?,?,?)",
                     (gid, sid, now_s, first_seen),

@@ -19,7 +19,7 @@ export function History() {
   if (q.isLoading) return <FullPageSpinner />;
   const all = q.data ?? [];
   const rows = all.filter((s) => {
-    const practice = s.kind === "drill" || s.kind === "practice_mock";
+    const practice = s.kind === "drill" || s.kind === "daily" || s.kind === "practice_mock";
     return filter === "all" || (filter === "practice" && practice) || (filter === "tests" && !practice)
       || (filter === "active" && s.status === "active");
   });

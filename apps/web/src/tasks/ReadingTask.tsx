@@ -1,15 +1,18 @@
 import { Card } from "../components/ui";
 import { paragraphs } from "../lib/format";
+import { useQuestionTimers } from "./questionTimers";
 import { ChoiceQuestion, DailyText, type TaskProps } from "./shared";
 
-export function ReadingTask({ group, get, set }: TaskProps) {
+export function ReadingTask(props: TaskProps) {
+  const { group, get, set } = props;
+  const timing = useQuestionTimers(props);
   const st = group.stimulus as { format: string; heading?: string; text: string };
   const academic = group.task === "academic_passage";
 
   const questions = (
     <div className="space-y-4">
       {group.items.map((item, i) => (
-        <ChoiceQuestion key={item.id} item={item} number={group.items.length > 1 ? i + 1 : undefined} value={get(item.id) as string | undefined} onChange={(v) => set(item.id, v)} />
+        <ChoiceQuestion key={item.id} item={item} number={group.items.length > 1 ? i + 1 : undefined} value={get(item.id) as string | undefined} onChange={(v) => set(item.id, v)} timing={timing(item.id)} />
       ))}
     </div>
   );

@@ -1,4 +1,4 @@
-import { BookOpen, ClipboardCheck, History, House, ListRestart, Settings, Target } from "lucide-react";
+import { BookOpen, ClipboardCheck, History, House, ListRestart, Settings, SpellCheck, Target } from "lucide-react";
 import { Link, NavLink, Outlet } from "react-router-dom";
 import { BRAND } from "../brand";
 import { cefr, daysUntil } from "../lib/format";
@@ -8,6 +8,7 @@ import { cx, Logo } from "./ui";
 const NAV = [
   { to: "/", label: "Home", icon: House, end: true },
   { to: "/practice", label: "Practice", icon: Target },
+  { to: "/vocabulary-grammar", label: "Vocabulary & Grammar", icon: SpellCheck },
   { to: "/learn", label: "Learn", icon: BookOpen },
   { to: "/tests", label: "Tests", icon: ClipboardCheck },
   { to: "/mistakes", label: "Mistakes", icon: ListRestart },

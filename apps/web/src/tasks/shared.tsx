@@ -2,11 +2,13 @@ import { CalendarDays, FileText, Mail, Megaphone, MessageSquare } from "lucide-r
 import { cx } from "../components/ui";
 import { LETTERS, paragraphs } from "../lib/format";
 import type { Mode, PublicGroup, PublicItem, RecordingRef } from "../lib/types";
+import type { QuestionTiming } from "./questionTimers";
 
 export interface TaskProps {
   sessionId: string;
   group: PublicGroup;
   mode: Mode;
+  pauseTimers: boolean;
   get: (itemId: string) => unknown;
   set: (itemId: string, value: unknown) => void;
   recordings: Record<string, RecordingRef>;
@@ -20,20 +22,25 @@ export function ChoiceQuestion({
   number,
   value,
   onChange,
+  timing,
 }: {
   item: PublicItem;
   number?: number;
   value: string | undefined;
   onChange: (v: string) => void;
+  timing: QuestionTiming;
 }) {
   const name = `q-${item.id}-${number ?? 0}`;
   return (
-    <fieldset className="rounded-2xl border border-slate-200/80 bg-white p-5 shadow-[0_1px_2px_rgb(15_23_42/0.04)]">
+    <fieldset {...timing.interaction} className="rounded-2xl border border-slate-200/80 bg-white p-5 shadow-[0_1px_2px_rgb(15_23_42/0.04)]">
       <legend className="sr-only">{item.prompt}</legend>
-      <p className="text-[15.5px] leading-7 font-medium text-slate-900" aria-hidden>
-        {number !== undefined && <span className="mr-2 text-slate-400 tabular-nums">{number}.</span>}
-        {item.prompt}
-      </p>
+      <div className="flex items-start justify-between gap-3">
+        <p className="text-[15.5px] leading-7 font-medium text-slate-900" aria-hidden>
+          {number !== undefined && <span className="mr-2 text-slate-400 tabular-nums">{number}.</span>}
+          {item.prompt}
+        </p>
+        {timing.timer}
+      </div>
       <div className="mt-4 space-y-2.5">
         {item.options?.map((o, i) => {
           const selected = value === o.id;

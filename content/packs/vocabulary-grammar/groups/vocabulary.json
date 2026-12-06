@@ -1,0 +1,3242 @@
+[
+  {
+    "id": "vg-campus-orientation",
+    "task": "academic_passage",
+    "title": "Campus orientation",
+    "topic": "Campus life",
+    "level": "B1",
+    "subskills": [
+      "vocabulary"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "format": "article",
+      "heading": "Campus orientation",
+      "text": "The orientation guide is concise: it explains the first week's events in just two pages. Attendance at the library tour is optional, so students may choose whether to go. The welcome desk is adjacent to the main entrance and can be reached without crossing the lobby. Staff will distribute campus maps by handing one to each visitor."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "As used in the passage, what does “concise” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "brief and clear"
+          },
+          {
+            "id": "b",
+            "text": "difficult to read"
+          },
+          {
+            "id": "c",
+            "text": "unusually formal"
+          },
+          {
+            "id": "d",
+            "text": "full of illustrations"
+          }
+        ],
+        "answer": "a",
+        "explanation": "“Concise” means “brief and clear” here. The guide covers the events in two pages.",
+        "evidence": [
+          "concise"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "prompt": "As used in the passage, what does “optional” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "required for everyone"
+          },
+          {
+            "id": "b",
+            "text": "left to personal choice"
+          },
+          {
+            "id": "c",
+            "text": "available for a fee"
+          },
+          {
+            "id": "d",
+            "text": "likely to be canceled"
+          }
+        ],
+        "answer": "b",
+        "explanation": "“Optional” means “left to personal choice” here. Students can decide whether to go.",
+        "evidence": [
+          "optional"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "As used in the passage, what does “adjacent” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "hidden from"
+          },
+          {
+            "id": "b",
+            "text": "a floor above"
+          },
+          {
+            "id": "c",
+            "text": "next to"
+          },
+          {
+            "id": "d",
+            "text": "far across from"
+          }
+        ],
+        "answer": "c",
+        "explanation": "“Adjacent” means “next to” here. Visitors do not need to cross the lobby to reach it.",
+        "evidence": [
+          "adjacent"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "As used in the passage, what does “distribute” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "collect again"
+          },
+          {
+            "id": "b",
+            "text": "display publicly"
+          },
+          {
+            "id": "c",
+            "text": "store safely"
+          },
+          {
+            "id": "d",
+            "text": "give out"
+          }
+        ],
+        "answer": "d",
+        "explanation": "“Distribute” means “give out” here. Each visitor will receive a map.",
+        "evidence": [
+          "distribute"
+        ],
+        "subskill": "vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "vg-a-museum-renovation",
+    "task": "academic_passage",
+    "title": "A museum renovation",
+    "topic": "Arts and culture",
+    "level": "B2",
+    "subskills": [
+      "vocabulary"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "format": "article",
+      "heading": "A museum renovation",
+      "text": "The museum postponed its reopening from May to July after a leak damaged several rooms. Conservators began by removing fragile objects that could break if they were moved quickly. They installed provisional walls that would remain in place only until repairs were complete. The museum also allocated part of its annual budget to repair the roof."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "As used in the passage, what does “postponed” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "announced for the first time"
+          },
+          {
+            "id": "b",
+            "text": "extended in duration"
+          },
+          {
+            "id": "c",
+            "text": "canceled completely"
+          },
+          {
+            "id": "d",
+            "text": "moved to a later date"
+          }
+        ],
+        "answer": "d",
+        "explanation": "“Postponed” means “moved to a later date” here. The reopening shifted from May to July.",
+        "evidence": [
+          "postponed"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "prompt": "As used in the passage, what does “fragile” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "easily damaged"
+          },
+          {
+            "id": "b",
+            "text": "rarely displayed"
+          },
+          {
+            "id": "c",
+            "text": "expensive to replace"
+          },
+          {
+            "id": "d",
+            "text": "difficult to identify"
+          }
+        ],
+        "answer": "a",
+        "explanation": "“Fragile” means “easily damaged” here. The objects might break during a quick move.",
+        "evidence": [
+          "fragile"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "As used in the passage, what does “provisional” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "decorative"
+          },
+          {
+            "id": "b",
+            "text": "temporary"
+          },
+          {
+            "id": "c",
+            "text": "waterproof"
+          },
+          {
+            "id": "d",
+            "text": "permanent"
+          }
+        ],
+        "answer": "b",
+        "explanation": "“Provisional” means “temporary” here. The walls will come down when repairs are complete.",
+        "evidence": [
+          "provisional"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "As used in the passage, what does “allocated” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "paid back"
+          },
+          {
+            "id": "b",
+            "text": "borrowed"
+          },
+          {
+            "id": "c",
+            "text": "set aside"
+          },
+          {
+            "id": "d",
+            "text": "calculated"
+          }
+        ],
+        "answer": "c",
+        "explanation": "“Allocated” means “set aside” here. Part of the budget was designated for roof repairs.",
+        "evidence": [
+          "allocated"
+        ],
+        "subskill": "vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "vg-studying-urban-noise",
+    "task": "academic_passage",
+    "title": "Studying urban noise",
+    "topic": "Environment",
+    "level": "B2",
+    "subskills": [
+      "vocabulary"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "format": "article",
+      "heading": "Studying urban noise",
+      "text": "Researchers installed sensors to gauge sound levels near a school. Readings fluctuated, climbing during morning deliveries and falling as traffic eased. A dense row of trees attenuated the noise at one location: the microphone behind the trees registered lower levels than a microphone in front. To verify this effect, the team repeated its measurements over three weeks."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "As used in the passage, what does “gauge” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "reduce"
+          },
+          {
+            "id": "b",
+            "text": "ignore"
+          },
+          {
+            "id": "c",
+            "text": "measure"
+          },
+          {
+            "id": "d",
+            "text": "predict far in advance"
+          }
+        ],
+        "answer": "c",
+        "explanation": "“Gauge” means “measure” here. Sensors record sound levels.",
+        "evidence": [
+          "gauge"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "prompt": "As used in the passage, what does “fluctuated” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "remained constant"
+          },
+          {
+            "id": "b",
+            "text": "rose steadily"
+          },
+          {
+            "id": "c",
+            "text": "stopped altogether"
+          },
+          {
+            "id": "d",
+            "text": "rose and fell"
+          }
+        ],
+        "answer": "d",
+        "explanation": "“Fluctuated” means “rose and fell” here. Levels went up during deliveries and fell later.",
+        "evidence": [
+          "fluctuated"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "As used in the passage, what does “attenuated” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "weakened"
+          },
+          {
+            "id": "b",
+            "text": "reflected back entirely"
+          },
+          {
+            "id": "c",
+            "text": "produced"
+          },
+          {
+            "id": "d",
+            "text": "prolonged"
+          }
+        ],
+        "answer": "a",
+        "explanation": "“Attenuated” means “weakened” here. The microphone behind the trees recorded less noise.",
+        "evidence": [
+          "attenuated"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "As used in the passage, what does “verify” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "explain away"
+          },
+          {
+            "id": "b",
+            "text": "confirm"
+          },
+          {
+            "id": "c",
+            "text": "make public"
+          },
+          {
+            "id": "d",
+            "text": "estimate roughly"
+          }
+        ],
+        "answer": "b",
+        "explanation": "“Verify” means “confirm” here. The team repeated the measurements to see whether the effect held.",
+        "evidence": [
+          "verify"
+        ],
+        "subskill": "vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "vg-seeds-in-dry-conditions",
+    "task": "academic_passage",
+    "title": "Seeds in dry conditions",
+    "topic": "Biology",
+    "level": "B2",
+    "subskills": [
+      "vocabulary"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "format": "article",
+      "heading": "Seeds in dry conditions",
+      "text": "Some species can endure long dry periods as seeds. The seeds remain dormant underground, showing no sign of growth until the soil is wet. When rain finally arrives, the moisture triggers germination. Small cracks in the outer coat are permeable enough for water to pass through."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "As used in the passage, what does “endure” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "bring about"
+          },
+          {
+            "id": "b",
+            "text": "survive"
+          },
+          {
+            "id": "c",
+            "text": "grow rapidly in"
+          },
+          {
+            "id": "d",
+            "text": "take advantage of"
+          }
+        ],
+        "answer": "b",
+        "explanation": "“Endure” means “survive” here. The seeds stay viable through the dry period.",
+        "evidence": [
+          "endure"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "prompt": "As used in the passage, what does “dormant” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "deeply rooted"
+          },
+          {
+            "id": "b",
+            "text": "fully developed"
+          },
+          {
+            "id": "c",
+            "text": "temporarily inactive"
+          },
+          {
+            "id": "d",
+            "text": "unable to absorb water"
+          }
+        ],
+        "answer": "c",
+        "explanation": "“Dormant” means “temporarily inactive” here. The seeds show no growth until rain arrives.",
+        "evidence": [
+          "dormant"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "As used in the passage, what does “triggers” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "measures"
+          },
+          {
+            "id": "b",
+            "text": "delays"
+          },
+          {
+            "id": "c",
+            "text": "prevents"
+          },
+          {
+            "id": "d",
+            "text": "starts"
+          }
+        ],
+        "answer": "d",
+        "explanation": "“Triggers” means “starts” here. Germination begins when moisture reaches the seeds.",
+        "evidence": [
+          "triggers"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "As used in the passage, what does “permeable” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "allowing liquid to pass through"
+          },
+          {
+            "id": "b",
+            "text": "resistant to heat"
+          },
+          {
+            "id": "c",
+            "text": "easy to remove"
+          },
+          {
+            "id": "d",
+            "text": "made from several layers"
+          }
+        ],
+        "answer": "a",
+        "explanation": "“Permeable” means “allowing liquid to pass through” here. Water can pass through the cracks.",
+        "evidence": [
+          "permeable"
+        ],
+        "subskill": "vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "vg-comparing-historical-maps",
+    "task": "academic_passage",
+    "title": "Comparing historical maps",
+    "topic": "History",
+    "level": "C1",
+    "subskills": [
+      "vocabulary"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "format": "article",
+      "heading": "Comparing historical maps",
+      "text": "Two maps of an early harbor appeared incompatible at first because they placed the main pier in different positions. An archivist found that one map was an approximation drawn for travelers and was never intended to show exact distances. The other used multiple landmarks to triangulate the pier's location. A shipping ledger corroborated the location shown on the more detailed map by recording its distance from the lighthouse."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "As used in the passage, what does “incompatible” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "difficult to reconcile"
+          },
+          {
+            "id": "b",
+            "text": "visually identical"
+          },
+          {
+            "id": "c",
+            "text": "equally precise"
+          },
+          {
+            "id": "d",
+            "text": "poorly preserved"
+          }
+        ],
+        "answer": "a",
+        "explanation": "“Incompatible” means “difficult to reconcile” here. The two maps appeared to contradict each other.",
+        "evidence": [
+          "incompatible"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "prompt": "As used in the passage, what does “approximation” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "precise reproduction"
+          },
+          {
+            "id": "b",
+            "text": "rough representation"
+          },
+          {
+            "id": "c",
+            "text": "verbal description"
+          },
+          {
+            "id": "d",
+            "text": "later correction"
+          }
+        ],
+        "answer": "b",
+        "explanation": "“Approximation” means “rough representation” here. The travelers' map omitted exact distances.",
+        "evidence": [
+          "approximation"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "As used in the passage, what does “triangulate” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "copy a location from an older map"
+          },
+          {
+            "id": "b",
+            "text": "calculate travel time to a point"
+          },
+          {
+            "id": "c",
+            "text": "determine a location using several reference points"
+          },
+          {
+            "id": "d",
+            "text": "choose a site by its elevation"
+          }
+        ],
+        "answer": "c",
+        "explanation": "“Triangulate” means “determine a location using several reference points” here. The cartographer used multiple landmarks to locate the pier.",
+        "evidence": [
+          "triangulate"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "As used in the passage, what does “corroborated” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "cast doubt on"
+          },
+          {
+            "id": "b",
+            "text": "replaced with a better drawing"
+          },
+          {
+            "id": "c",
+            "text": "did not mention"
+          },
+          {
+            "id": "d",
+            "text": "confirmed with independent evidence"
+          }
+        ],
+        "answer": "d",
+        "explanation": "“Corroborated” means “confirmed with independent evidence” here. The distance in the ledger supported the map's position.",
+        "evidence": [
+          "corroborated"
+        ],
+        "subskill": "vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "vg-a-tunnel-ventilation-study",
+    "task": "academic_passage",
+    "title": "A tunnel ventilation study",
+    "topic": "Engineering",
+    "level": "C1",
+    "subskills": [
+      "vocabulary"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "format": "article",
+      "heading": "A tunnel ventilation study",
+      "text": "Air in a long transit tunnel can stagnate if the fans are switched off. The city introduced an intermittent ventilation cycle, running the fans at intervals instead of continuously. During a trial, the system expelled hot air through a shaft near the station. Engineers found the new approach viable after it met every safety target and cut electricity use."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "As used in the passage, what does “stagnate” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "become much colder"
+          },
+          {
+            "id": "b",
+            "text": "rise toward street level"
+          },
+          {
+            "id": "c",
+            "text": "become chemically unstable"
+          },
+          {
+            "id": "d",
+            "text": "stop circulating"
+          }
+        ],
+        "answer": "d",
+        "explanation": "“Stagnate” means “stop circulating” here. Switching off the fans can leave the air still.",
+        "evidence": [
+          "stagnate"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "prompt": "As used in the passage, what does “intermittent” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "starting and stopping at intervals"
+          },
+          {
+            "id": "b",
+            "text": "running at all times"
+          },
+          {
+            "id": "c",
+            "text": "increasing steadily"
+          },
+          {
+            "id": "d",
+            "text": "controlled entirely by hand"
+          }
+        ],
+        "answer": "a",
+        "explanation": "“Intermittent” means “starting and stopping at intervals” here. The fans ran only at intervals.",
+        "evidence": [
+          "intermittent"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "As used in the passage, what does “expelled” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "drew in"
+          },
+          {
+            "id": "b",
+            "text": "forced out"
+          },
+          {
+            "id": "c",
+            "text": "warmed gradually"
+          },
+          {
+            "id": "d",
+            "text": "separated into layers"
+          }
+        ],
+        "answer": "b",
+        "explanation": "“Expelled” means “forced out” here. Hot air went out through a shaft.",
+        "evidence": [
+          "expelled"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "As used in the passage, what does “viable” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "still untested"
+          },
+          {
+            "id": "b",
+            "text": "more expensive than expected"
+          },
+          {
+            "id": "c",
+            "text": "practical enough to use"
+          },
+          {
+            "id": "d",
+            "text": "legally required"
+          }
+        ],
+        "answer": "c",
+        "explanation": "“Viable” means “practical enough to use” here. It met safety targets and saved energy.",
+        "evidence": [
+          "viable"
+        ],
+        "subskill": "vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "vg-a-community-seed-library",
+    "task": "academic_passage",
+    "title": "A community seed library",
+    "topic": "Community",
+    "level": "B1",
+    "subskills": [
+      "vocabulary"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "format": "article",
+      "heading": "A community seed library",
+      "text": "The neighborhood library lends packets of vegetable seeds to local gardeners. The initial collection had only four types of beans, though it now includes thirty varieties. Gardeners are encouraged to replenish the supply by returning seeds after their harvest. New packets are labeled so visitors can distinguish varieties with similar-looking seeds. Volunteers inspect the packets regularly and discard any that have become damp."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "As used in the passage, what does “initial” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "largest"
+          },
+          {
+            "id": "b",
+            "text": "best known"
+          },
+          {
+            "id": "c",
+            "text": "first"
+          },
+          {
+            "id": "d",
+            "text": "most expensive"
+          }
+        ],
+        "answer": "c",
+        "explanation": "“Initial” means “first” here. This was the collection at the start.",
+        "evidence": [
+          "initial"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "prompt": "As used in the passage, what does “replenish” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "use up quickly"
+          },
+          {
+            "id": "b",
+            "text": "sort by color"
+          },
+          {
+            "id": "c",
+            "text": "move to another building"
+          },
+          {
+            "id": "d",
+            "text": "fill up again"
+          }
+        ],
+        "answer": "d",
+        "explanation": "“Replenish” means “fill up again” here. Returning new seeds replaces seeds taken by gardeners.",
+        "evidence": [
+          "replenish"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "As used in the passage, what does “distinguish” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "tell apart"
+          },
+          {
+            "id": "b",
+            "text": "mix together"
+          },
+          {
+            "id": "c",
+            "text": "group by size"
+          },
+          {
+            "id": "d",
+            "text": "test for freshness"
+          }
+        ],
+        "answer": "a",
+        "explanation": "“Distinguish” means “tell apart” here. Labels help visitors identify seeds that look alike.",
+        "evidence": [
+          "distinguish"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "As used in the passage, what does “discard” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "write on"
+          },
+          {
+            "id": "b",
+            "text": "throw away"
+          },
+          {
+            "id": "c",
+            "text": "repair"
+          },
+          {
+            "id": "d",
+            "text": "hand out"
+          }
+        ],
+        "answer": "b",
+        "explanation": "“Discard” means “throw away” here. Damp packets are removed from the supply.",
+        "evidence": [
+          "discard"
+        ],
+        "subskill": "vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "vg-examining-a-survey",
+    "task": "academic_passage",
+    "title": "Examining a survey",
+    "topic": "Social science",
+    "level": "C1",
+    "subskills": [
+      "vocabulary"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "format": "article",
+      "heading": "Examining a survey",
+      "text": "An online survey about commuting attracted responses predominantly from cyclists, who accounted for three-quarters of the sample. This imbalance made it difficult to extrapolate the findings to residents who drove or took the bus. Researchers revised their recruitment to mitigate the bias, placing notices at parking garages and bus stops. With wider participation, the new data revealed a more nuanced picture of how people traveled."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "As used in the passage, what does “predominantly” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "at random"
+          },
+          {
+            "id": "b",
+            "text": "mainly"
+          },
+          {
+            "id": "c",
+            "text": "reluctantly"
+          },
+          {
+            "id": "d",
+            "text": "in equal proportions"
+          }
+        ],
+        "answer": "b",
+        "explanation": "“Predominantly” means “mainly” here. Cyclists made up a large majority of respondents.",
+        "evidence": [
+          "predominantly"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "prompt": "As used in the passage, what does “extrapolate” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "remove unusual observations"
+          },
+          {
+            "id": "b",
+            "text": "record responses in greater detail"
+          },
+          {
+            "id": "c",
+            "text": "extend conclusions beyond the observed group"
+          },
+          {
+            "id": "d",
+            "text": "verify a respondent's identity"
+          }
+        ],
+        "answer": "c",
+        "explanation": "“Extrapolate” means “extend conclusions beyond the observed group” here. Researchers wanted to apply the findings to groups that were underrepresented.",
+        "evidence": [
+          "extrapolate"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "As used in the passage, what does “mitigate” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "make more visible"
+          },
+          {
+            "id": "b",
+            "text": "measure more precisely"
+          },
+          {
+            "id": "c",
+            "text": "ignore completely"
+          },
+          {
+            "id": "d",
+            "text": "make less severe"
+          }
+        ],
+        "answer": "d",
+        "explanation": "“Mitigate” means “make less severe” here. Wider recruitment reduced the effect of the original sampling imbalance.",
+        "evidence": [
+          "mitigate"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "As used in the passage, what does “nuanced” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "showing finer differences"
+          },
+          {
+            "id": "b",
+            "text": "easy to summarize in one figure"
+          },
+          {
+            "id": "c",
+            "text": "based solely on opinions"
+          },
+          {
+            "id": "d",
+            "text": "limited to an extreme example"
+          }
+        ],
+        "answer": "a",
+        "explanation": "“Nuanced” means “showing finer differences” here. A wider range of participants revealed distinctions the first survey missed.",
+        "evidence": [
+          "nuanced"
+        ],
+        "subskill": "vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "vg-using-a-campus-workshop",
+    "task": "academic_passage",
+    "title": "Using a campus workshop",
+    "topic": "Campus life",
+    "level": "B1",
+    "subskills": [
+      "vocabulary"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "format": "article",
+      "heading": "Using a campus workshop",
+      "text": "A workshop reservation is valid for the two-hour period shown in the confirmation email. Students who arrive late may find their space has been reassigned to someone on the waiting list. It is advisable to read the safety guide before the visit because the instructions take time to learn. Anyone unfamiliar with a tool can ask a supervisor to demonstrate its use."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "As used in the passage, what does “valid” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "officially accepted"
+          },
+          {
+            "id": "b",
+            "text": "difficult to extend"
+          },
+          {
+            "id": "c",
+            "text": "automatically renewed"
+          },
+          {
+            "id": "d",
+            "text": "free of charge"
+          }
+        ],
+        "answer": "a",
+        "explanation": "“Valid” means “officially accepted” here. The booking is accepted for the period on the confirmation.",
+        "evidence": [
+          "valid"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "prompt": "As used in the passage, what does “reassigned” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "closed for repairs"
+          },
+          {
+            "id": "b",
+            "text": "given to a different person"
+          },
+          {
+            "id": "c",
+            "text": "reserved for a later date"
+          },
+          {
+            "id": "d",
+            "text": "made larger"
+          }
+        ],
+        "answer": "b",
+        "explanation": "“Reassigned” means “given to a different person” here. Someone on the waiting list can take the original booking.",
+        "evidence": [
+          "reassigned"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "As used in the passage, what does “advisable” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "unnecessary"
+          },
+          {
+            "id": "b",
+            "text": "forbidden"
+          },
+          {
+            "id": "c",
+            "text": "recommended"
+          },
+          {
+            "id": "d",
+            "text": "impossible"
+          }
+        ],
+        "answer": "c",
+        "explanation": "“Advisable” means “recommended” here. Reading ahead helps students learn the instructions.",
+        "evidence": [
+          "advisable"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "As used in the passage, what does “demonstrate” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "ask someone to describe"
+          },
+          {
+            "id": "b",
+            "text": "replace completely"
+          },
+          {
+            "id": "c",
+            "text": "inspect for damage"
+          },
+          {
+            "id": "d",
+            "text": "show how to do"
+          }
+        ],
+        "answer": "d",
+        "explanation": "“Demonstrate” means “show how to do” here. A supervisor can show a student how to use a tool.",
+        "evidence": [
+          "demonstrate"
+        ],
+        "subskill": "vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "vg-restoring-an-old-theater",
+    "task": "academic_passage",
+    "title": "Restoring an old theater",
+    "topic": "Arts and culture",
+    "level": "B2",
+    "subskills": [
+      "vocabulary"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "format": "article",
+      "heading": "Restoring an old theater",
+      "text": "The old theater's interior had deteriorated after years of neglect: paint had peeled away and water had weakened the ceiling. Workers salvaged original tiles that could still be removed intact. To retain the building's character, the team kept the curved balcony and the original shape of the entrance. New fixtures were discreet, tucked behind panels so visitors would scarcely notice them."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "As used in the passage, what does “deteriorated” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "gained value"
+          },
+          {
+            "id": "b",
+            "text": "been modernized"
+          },
+          {
+            "id": "c",
+            "text": "become more spacious"
+          },
+          {
+            "id": "d",
+            "text": "become worse"
+          }
+        ],
+        "answer": "d",
+        "explanation": "“Deteriorated” means “become worse” here. The interior suffered paint and water damage.",
+        "evidence": [
+          "deteriorated"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "prompt": "As used in the passage, what does “salvaged” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "rescued for reuse"
+          },
+          {
+            "id": "b",
+            "text": "recreated from scratch"
+          },
+          {
+            "id": "c",
+            "text": "painted over"
+          },
+          {
+            "id": "d",
+            "text": "photographed for a catalog"
+          }
+        ],
+        "answer": "a",
+        "explanation": "“Salvaged” means “rescued for reuse” here. Workers saved the original tiles that were still intact.",
+        "evidence": [
+          "salvaged"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "As used in the passage, what does “retain” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "change radically"
+          },
+          {
+            "id": "b",
+            "text": "preserve"
+          },
+          {
+            "id": "c",
+            "text": "hide from view"
+          },
+          {
+            "id": "d",
+            "text": "study in detail"
+          }
+        ],
+        "answer": "b",
+        "explanation": "“Retain” means “preserve” here. Keeping the balcony and entrance preserved original features.",
+        "evidence": [
+          "retain"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "As used in the passage, what does “discreet” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "elaborate"
+          },
+          {
+            "id": "b",
+            "text": "difficult to operate"
+          },
+          {
+            "id": "c",
+            "text": "unobtrusive"
+          },
+          {
+            "id": "d",
+            "text": "brightly lit"
+          }
+        ],
+        "answer": "c",
+        "explanation": "“Discreet” means “unobtrusive” here. Visitors would scarcely notice the hidden fixtures.",
+        "evidence": [
+          "discreet"
+        ],
+        "subskill": "vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "vg-a-shared-refrigerator",
+    "task": "academic_passage",
+    "title": "A shared refrigerator",
+    "topic": "Community",
+    "level": "B1",
+    "subskills": [
+      "vocabulary"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "format": "article",
+      "heading": "A shared refrigerator",
+      "text": "The community refrigerator accepts perishable food such as milk, which can spoil if it gets warm. Volunteers check the shelves frequently, making several rounds each day. They remove products immediately if a package has leaked. Donors must indicate the preparation date by writing it on the container."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "As used in the passage, what does “perishable” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "easy to carry"
+          },
+          {
+            "id": "b",
+            "text": "sold in large packages"
+          },
+          {
+            "id": "c",
+            "text": "likely to spoil"
+          },
+          {
+            "id": "d",
+            "text": "ready to serve"
+          }
+        ],
+        "answer": "c",
+        "explanation": "“Perishable” means “likely to spoil” here. Milk spoils if it gets warm.",
+        "evidence": [
+          "perishable"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "prompt": "As used in the passage, what does “frequently” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "unexpectedly"
+          },
+          {
+            "id": "b",
+            "text": "without speaking"
+          },
+          {
+            "id": "c",
+            "text": "only once"
+          },
+          {
+            "id": "d",
+            "text": "often"
+          }
+        ],
+        "answer": "d",
+        "explanation": "“Frequently” means “often” here. Volunteers make several rounds a day.",
+        "evidence": [
+          "frequently"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "As used in the passage, what does “immediately” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "without delay"
+          },
+          {
+            "id": "b",
+            "text": "at the end of each week"
+          },
+          {
+            "id": "c",
+            "text": "according to a schedule"
+          },
+          {
+            "id": "d",
+            "text": "after further inspection"
+          }
+        ],
+        "answer": "a",
+        "explanation": "“Immediately” means “without delay” here. Leaking items must be removed as soon as they are noticed.",
+        "evidence": [
+          "immediately"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "As used in the passage, what does “indicate” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "change"
+          },
+          {
+            "id": "b",
+            "text": "show"
+          },
+          {
+            "id": "c",
+            "text": "verify with a receipt"
+          },
+          {
+            "id": "d",
+            "text": "leave out"
+          }
+        ],
+        "answer": "b",
+        "explanation": "“Indicate” means “show” here. A date written on the container shows when the food was prepared.",
+        "evidence": [
+          "indicate"
+        ],
+        "subskill": "vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "vg-printed-materials-and-light",
+    "task": "academic_passage",
+    "title": "Printed materials and light",
+    "topic": "Conservation",
+    "level": "C1",
+    "subskills": [
+      "vocabulary"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "format": "article",
+      "heading": "Printed materials and light",
+      "text": "A librarian noticed that a blue ink became faint after prolonged exposure to sunlight. She suspected that the pigment was susceptible to a particular range of ultraviolet light. The team used an opaque shield that blocked all light from reaching half of each sample. The covered halves preserved their color, a divergence that was easy to see when each sheet was unfolded."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "As used in the passage, what does “prolonged” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "taking place by chance"
+          },
+          {
+            "id": "b",
+            "text": "lasting a long time"
+          },
+          {
+            "id": "c",
+            "text": "occurring in short bursts"
+          },
+          {
+            "id": "d",
+            "text": "starting early in the day"
+          }
+        ],
+        "answer": "b",
+        "explanation": "“Prolonged” means “lasting a long time” here. The paper had been exposed to sunlight for a long period.",
+        "evidence": [
+          "prolonged"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "prompt": "As used in the passage, what does “susceptible” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "completely immune"
+          },
+          {
+            "id": "b",
+            "text": "attractive"
+          },
+          {
+            "id": "c",
+            "text": "vulnerable"
+          },
+          {
+            "id": "d",
+            "text": "identical"
+          }
+        ],
+        "answer": "c",
+        "explanation": "“Susceptible” means “vulnerable” here. The pigment could be damaged by part of the ultraviolet spectrum.",
+        "evidence": [
+          "susceptible"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "As used in the passage, what does “opaque” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "allowing clear views through it"
+          },
+          {
+            "id": "b",
+            "text": "resistant to moisture"
+          },
+          {
+            "id": "c",
+            "text": "colored blue"
+          },
+          {
+            "id": "d",
+            "text": "preventing light from passing through"
+          }
+        ],
+        "answer": "d",
+        "explanation": "“Opaque” means “preventing light from passing through” here. The shield blocked all light.",
+        "evidence": [
+          "opaque"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "As used in the passage, what does “divergence” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "difference"
+          },
+          {
+            "id": "b",
+            "text": "steady decline"
+          },
+          {
+            "id": "c",
+            "text": "brief interruption"
+          },
+          {
+            "id": "d",
+            "text": "shared feature"
+          }
+        ],
+        "answer": "a",
+        "explanation": "“Divergence” means “difference” here. The covered and exposed halves ended up with different colors.",
+        "evidence": [
+          "divergence"
+        ],
+        "subskill": "vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "vg-making-a-timetable",
+    "task": "academic_passage",
+    "title": "Making a timetable",
+    "topic": "Education",
+    "level": "B1",
+    "subskills": [
+      "vocabulary"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "format": "article",
+      "heading": "Making a timetable",
+      "text": "This semester the language center consolidated two small evening classes into one large class. The center will accommodate students with work commitments by offering a later session. If the proposed time is unsuitable for most students, the coordinator can adjust it after a survey. Teachers will notify students of the final schedule by email."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "As used in the passage, what does “consolidated” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "combined"
+          },
+          {
+            "id": "b",
+            "text": "separated"
+          },
+          {
+            "id": "c",
+            "text": "lengthened"
+          },
+          {
+            "id": "d",
+            "text": "moved outdoors"
+          }
+        ],
+        "answer": "a",
+        "explanation": "“Consolidated” means “combined” here. Two classes became one.",
+        "evidence": [
+          "consolidated"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "prompt": "As used in the passage, what does “accommodate” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "grade more strictly"
+          },
+          {
+            "id": "b",
+            "text": "make arrangements for"
+          },
+          {
+            "id": "c",
+            "text": "train to teach"
+          },
+          {
+            "id": "d",
+            "text": "ask to withdraw"
+          }
+        ],
+        "answer": "b",
+        "explanation": "“Accommodate” means “make arrangements for” here. A later session makes attendance possible for students who work.",
+        "evidence": [
+          "accommodate"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "As used in the passage, what does “unsuitable” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "difficult to describe"
+          },
+          {
+            "id": "b",
+            "text": "confirmed in writing"
+          },
+          {
+            "id": "c",
+            "text": "inappropriate for the situation"
+          },
+          {
+            "id": "d",
+            "text": "unexpectedly popular"
+          }
+        ],
+        "answer": "c",
+        "explanation": "“Unsuitable” means “inappropriate for the situation” here. A time that most students cannot attend would need adjustment.",
+        "evidence": [
+          "unsuitable"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "As used in the passage, what does “notify” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "replace"
+          },
+          {
+            "id": "b",
+            "text": "interview"
+          },
+          {
+            "id": "c",
+            "text": "pay"
+          },
+          {
+            "id": "d",
+            "text": "inform"
+          }
+        ],
+        "answer": "d",
+        "explanation": "“Notify” means “inform” here. Students will receive an email with the final times.",
+        "evidence": [
+          "notify"
+        ],
+        "subskill": "vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "vg-estimating-flood-risk",
+    "task": "academic_passage",
+    "title": "Estimating flood risk",
+    "topic": "Geography",
+    "level": "C1",
+    "subskills": [
+      "vocabulary"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "format": "article",
+      "heading": "Estimating flood risk",
+      "text": "A map of past floods can obscure local differences when it averages data over large areas. Conversely, a map divided into tiny zones may exaggerate the importance of a single measurement. The planning office therefore uses complementary maps at several scales, since each reveals patterns the others miss. Engineers give precedence to recent field measurements when those readings conflict with older estimates."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "As used in the passage, what does “obscure” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "reproduce accurately"
+          },
+          {
+            "id": "b",
+            "text": "draw attention to"
+          },
+          {
+            "id": "c",
+            "text": "quantify precisely"
+          },
+          {
+            "id": "d",
+            "text": "make hard to see"
+          }
+        ],
+        "answer": "d",
+        "explanation": "“Obscure” means “make hard to see” here. A large average can hide local differences.",
+        "evidence": [
+          "obscure"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "prompt": "As used in the passage, what does “exaggerate” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "make seem more important than it is"
+          },
+          {
+            "id": "b",
+            "text": "explain the source of"
+          },
+          {
+            "id": "c",
+            "text": "reduce the effect of"
+          },
+          {
+            "id": "d",
+            "text": "repeat without error"
+          }
+        ],
+        "answer": "a",
+        "explanation": "“Exaggerate” means “make seem more important than it is” here. One result can appear overly important in a tiny zone.",
+        "evidence": [
+          "exaggerate"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "As used in the passage, what does “complementary” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "showing exactly the same information"
+          },
+          {
+            "id": "b",
+            "text": "working together to supply missing information"
+          },
+          {
+            "id": "c",
+            "text": "too complex for most readers"
+          },
+          {
+            "id": "d",
+            "text": "available at no charge"
+          }
+        ],
+        "answer": "b",
+        "explanation": "“Complementary” means “working together to supply missing information” here. Each map reveals gaps left by the others.",
+        "evidence": [
+          "complementary"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "As used in the passage, what does “precedence” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "a minor role"
+          },
+          {
+            "id": "b",
+            "text": "equal treatment"
+          },
+          {
+            "id": "c",
+            "text": "priority"
+          },
+          {
+            "id": "d",
+            "text": "public approval"
+          }
+        ],
+        "answer": "c",
+        "explanation": "“Precedence” means “priority” here. When the sources conflict, engineers favor recent observations.",
+        "evidence": [
+          "precedence"
+        ],
+        "subskill": "vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "vg-testing-a-bicycle-route",
+    "task": "academic_passage",
+    "title": "Testing a bicycle route",
+    "topic": "Transport",
+    "level": "B2",
+    "subskills": [
+      "vocabulary"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "format": "article",
+      "heading": "Testing a bicycle route",
+      "text": "A protected bike lane may divert riders from nearby roads by offering a safer alternative. To estimate the effect, researchers installed counters at strategic points where cyclists entered or left the area. Daily totals initially surged from 120 to nearly 300, then stabilized at around 250. The researchers attributed half of the increase to cyclists changing routes after comparing counts on nearby roads."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "As used in the passage, what does “divert” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "delay"
+          },
+          {
+            "id": "b",
+            "text": "charge"
+          },
+          {
+            "id": "c",
+            "text": "redirect"
+          },
+          {
+            "id": "d",
+            "text": "train"
+          }
+        ],
+        "answer": "c",
+        "explanation": "“Divert” means “redirect” here. Cyclists take a different route.",
+        "evidence": [
+          "divert"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "prompt": "As used in the passage, what does “strategic” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "selected by chance"
+          },
+          {
+            "id": "b",
+            "text": "difficult to reach"
+          },
+          {
+            "id": "c",
+            "text": "located at regular intervals"
+          },
+          {
+            "id": "d",
+            "text": "chosen to serve a purpose"
+          }
+        ],
+        "answer": "d",
+        "explanation": "“Strategic” means “chosen to serve a purpose” here. Entry and exit points help the team study movement into and out of the area.",
+        "evidence": [
+          "strategic"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "As used in the passage, what does “surged” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "rose sharply"
+          },
+          {
+            "id": "b",
+            "text": "changed little"
+          },
+          {
+            "id": "c",
+            "text": "fell gradually"
+          },
+          {
+            "id": "d",
+            "text": "varied by a small amount"
+          }
+        ],
+        "answer": "a",
+        "explanation": "“Surged” means “rose sharply” here. The count went from 120 to almost 300 at first.",
+        "evidence": [
+          "surged"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "As used in the passage, what does “stabilized” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "returned to exactly the original level"
+          },
+          {
+            "id": "b",
+            "text": "settled at a steady level"
+          },
+          {
+            "id": "c",
+            "text": "continued climbing faster"
+          },
+          {
+            "id": "d",
+            "text": "stopped being measured"
+          }
+        ],
+        "answer": "b",
+        "explanation": "“Stabilized” means “settled at a steady level” here. Counts remained near 250 after the initial increase.",
+        "evidence": [
+          "stabilized"
+        ],
+        "subskill": "vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "vg-evaluating-a-classroom-method",
+    "task": "academic_passage",
+    "title": "Evaluating a classroom method",
+    "topic": "Education",
+    "level": "C1",
+    "subskills": [
+      "vocabulary"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "format": "article",
+      "heading": "Evaluating a classroom method",
+      "text": "An instructor trialed a new note-taking method. The first pilot yielded promising results, but the group was too small to draw firm conclusions. A second trial replicated the procedure with four classes. An apparent advantage was confined to tests given immediately after class and disappeared one week later. As a result, the instructor offered only a tentative recommendation."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "As used in the passage, what does “yielded” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "concealed"
+          },
+          {
+            "id": "b",
+            "text": "produced"
+          },
+          {
+            "id": "c",
+            "text": "predicted"
+          },
+          {
+            "id": "d",
+            "text": "recorded by hand"
+          }
+        ],
+        "answer": "b",
+        "explanation": "“Yielded” means “produced” here. The results came from the first pilot.",
+        "evidence": [
+          "yielded"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "prompt": "As used in the passage, what does “replicated” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "shortened"
+          },
+          {
+            "id": "b",
+            "text": "criticized"
+          },
+          {
+            "id": "c",
+            "text": "repeated"
+          },
+          {
+            "id": "d",
+            "text": "made available online"
+          }
+        ],
+        "answer": "c",
+        "explanation": "“Replicated” means “repeated” here. The team followed the same procedure with more classes.",
+        "evidence": [
+          "replicated"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "As used in the passage, what does “confined” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "adapted"
+          },
+          {
+            "id": "b",
+            "text": "introduced"
+          },
+          {
+            "id": "c",
+            "text": "directly compared"
+          },
+          {
+            "id": "d",
+            "text": "limited"
+          }
+        ],
+        "answer": "d",
+        "explanation": "“Confined” means “limited” here. The benefit appeared only on the immediate tests.",
+        "evidence": [
+          "confined"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "As used in the passage, what does “tentative” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "provisional"
+          },
+          {
+            "id": "b",
+            "text": "unqualified"
+          },
+          {
+            "id": "c",
+            "text": "strongly worded"
+          },
+          {
+            "id": "d",
+            "text": "permanently binding"
+          }
+        ],
+        "answer": "a",
+        "explanation": "“Tentative” means “provisional” here. The evidence supported only a cautious recommendation.",
+        "evidence": [
+          "tentative"
+        ],
+        "subskill": "vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "vg-a-caf-s-returnable-cups",
+    "task": "academic_passage",
+    "title": "A café's returnable cups",
+    "topic": "Business",
+    "level": "B2",
+    "subskills": [
+      "vocabulary"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "format": "article",
+      "heading": "A café's returnable cups",
+      "text": "A café introduced a deposit on returnable cups, charging an extra dollar and refunding it when the cup came back. The small fee was an incentive for customers to return cups instead of keeping them. Because washing requires time, the café set up a designated collection point near the entrance. Staff found that returns were most consistent when the collection box was accessible from the sidewalk."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "As used in the passage, what does “deposit” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "a payment returned under certain conditions"
+          },
+          {
+            "id": "b",
+            "text": "a charge for delivery"
+          },
+          {
+            "id": "c",
+            "text": "a discounted total"
+          },
+          {
+            "id": "d",
+            "text": "a voluntary donation"
+          }
+        ],
+        "answer": "a",
+        "explanation": "“Deposit” means “a payment returned under certain conditions” here. Customers get the dollar back upon returning the cup.",
+        "evidence": [
+          "deposit"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "prompt": "As used in the passage, what does “incentive” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "a restriction on action"
+          },
+          {
+            "id": "b",
+            "text": "a reason to act"
+          },
+          {
+            "id": "c",
+            "text": "an instruction manual"
+          },
+          {
+            "id": "d",
+            "text": "a warning about damage"
+          }
+        ],
+        "answer": "b",
+        "explanation": "“Incentive” means “a reason to act” here. The refund encourages customers to bring back cups.",
+        "evidence": [
+          "incentive"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "As used in the passage, what does “designated” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "frequently moved"
+          },
+          {
+            "id": "b",
+            "text": "temporarily closed"
+          },
+          {
+            "id": "c",
+            "text": "set aside for a specific purpose"
+          },
+          {
+            "id": "d",
+            "text": "difficult to notice"
+          }
+        ],
+        "answer": "c",
+        "explanation": "“Designated” means “set aside for a specific purpose” here. The collection point was specifically chosen to receive cups.",
+        "evidence": [
+          "designated"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "As used in the passage, what does “accessible” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "unlikely to be seen"
+          },
+          {
+            "id": "b",
+            "text": "expensive to maintain"
+          },
+          {
+            "id": "c",
+            "text": "limited to staff"
+          },
+          {
+            "id": "d",
+            "text": "easy to reach"
+          }
+        ],
+        "answer": "d",
+        "explanation": "“Accessible” means “easy to reach” here. Customers could reach the box directly from the sidewalk.",
+        "evidence": [
+          "accessible"
+        ],
+        "subskill": "vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "vg-reading-ice-records",
+    "task": "academic_passage",
+    "title": "Reading ice records",
+    "topic": "Earth science",
+    "level": "C1",
+    "subskills": [
+      "vocabulary"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "format": "article",
+      "heading": "Reading ice records",
+      "text": "An extended warm spell left an anomaly in the ice record: one layer was thicker than the layers formed in similar years. A single sample can be misleading because local snowfall is variable. To test whether the difference was widespread, researchers compared cores from distant locations. The agreement among the cores lent credence to the conclusion that the unusual layer reflected a regional event."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "As used in the passage, what does “anomaly” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "repeated seasonal pattern"
+          },
+          {
+            "id": "b",
+            "text": "missing measurement"
+          },
+          {
+            "id": "c",
+            "text": "method of analysis"
+          },
+          {
+            "id": "d",
+            "text": "unusual departure from an expected pattern"
+          }
+        ],
+        "answer": "d",
+        "explanation": "“Anomaly” means “unusual departure from an expected pattern” here. The layer was unusually thick compared with similar years.",
+        "evidence": [
+          "anomaly"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "prompt": "As used in the passage, what does “variable” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "likely to differ"
+          },
+          {
+            "id": "b",
+            "text": "impossible to measure"
+          },
+          {
+            "id": "c",
+            "text": "generally increasing"
+          },
+          {
+            "id": "d",
+            "text": "equal in each location"
+          }
+        ],
+        "answer": "a",
+        "explanation": "“Variable” means “likely to differ” here. Snowfall can vary from site to site.",
+        "evidence": [
+          "variable"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "As used in the passage, what does “widespread” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "easy to recognize"
+          },
+          {
+            "id": "b",
+            "text": "occurring in many places"
+          },
+          {
+            "id": "c",
+            "text": "lasting a long time"
+          },
+          {
+            "id": "d",
+            "text": "visible on the surface"
+          }
+        ],
+        "answer": "b",
+        "explanation": "“Widespread” means “occurring in many places” here. The researchers checked whether the difference appeared at distant sites.",
+        "evidence": [
+          "widespread"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "As used in the passage, what does “credence” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "precision about dates"
+          },
+          {
+            "id": "b",
+            "text": "a new explanation"
+          },
+          {
+            "id": "c",
+            "text": "credibility"
+          },
+          {
+            "id": "d",
+            "text": "public attention"
+          }
+        ],
+        "answer": "c",
+        "explanation": "“Credence” means “credibility” here. Agreement among the samples made the regional conclusion more believable.",
+        "evidence": [
+          "credence"
+        ],
+        "subskill": "vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "vg-borrowing-a-camera",
+    "task": "academic_passage",
+    "title": "Borrowing a camera",
+    "topic": "Campus life",
+    "level": "B1",
+    "subskills": [
+      "vocabulary"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "format": "article",
+      "heading": "Borrowing a camera",
+      "text": "Students must submit a request before they can borrow a camera. The office assigns equipment according to availability, so someone may receive an older model when newer ones are already booked. To renew a loan, ask before the original return date. A staff member will confirm the extension by replying to the request."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "As used in the passage, what does “submit” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "withdraw completely"
+          },
+          {
+            "id": "b",
+            "text": "rewrite for practice"
+          },
+          {
+            "id": "c",
+            "text": "send for consideration"
+          },
+          {
+            "id": "d",
+            "text": "keep private"
+          }
+        ],
+        "answer": "c",
+        "explanation": "“Submit” means “send for consideration” here. The office needs to receive the request before it can lend a camera.",
+        "evidence": [
+          "submit"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "prompt": "As used in the passage, what does “availability” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "how much something costs"
+          },
+          {
+            "id": "b",
+            "text": "how often something needs repair"
+          },
+          {
+            "id": "c",
+            "text": "how clearly something is labeled"
+          },
+          {
+            "id": "d",
+            "text": "whether something can be obtained now"
+          }
+        ],
+        "answer": "d",
+        "explanation": "“Availability” means “whether something can be obtained now” here. Equipment already booked is unavailable.",
+        "evidence": [
+          "availability"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "As used in the passage, what does “renew” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "extend"
+          },
+          {
+            "id": "b",
+            "text": "cancel"
+          },
+          {
+            "id": "c",
+            "text": "review"
+          },
+          {
+            "id": "d",
+            "text": "repay"
+          }
+        ],
+        "answer": "a",
+        "explanation": "“Renew” means “extend” here. Renewing lets students keep the camera past the original return date.",
+        "evidence": [
+          "renew"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "As used in the passage, what does “confirm” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "mention that something was lost"
+          },
+          {
+            "id": "b",
+            "text": "state that something has been approved"
+          },
+          {
+            "id": "c",
+            "text": "reject something without explanation"
+          },
+          {
+            "id": "d",
+            "text": "create a different request"
+          }
+        ],
+        "answer": "b",
+        "explanation": "“Confirm” means “state that something has been approved” here. The reply tells the borrower whether the extension is approved.",
+        "evidence": [
+          "confirm"
+        ],
+        "subskill": "vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "vg-keeping-records-in-a-wet-climate",
+    "task": "academic_passage",
+    "title": "Keeping records in a wet climate",
+    "topic": "Conservation",
+    "level": "B2",
+    "subskills": [
+      "vocabulary"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "format": "article",
+      "heading": "Keeping records in a wet climate",
+      "text": "A small archive installed dehumidifiers to regulate moisture in rooms containing paper records. Sensors detect deviations from a target level and send alerts when air becomes much wetter or drier. Employees moved the most vulnerable documents to sealed containers and devised a routine for checking them each month. This monitoring helps them identify problems before the damage is irreversible."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "As used in the passage, what does “regulate” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "remove completely"
+          },
+          {
+            "id": "b",
+            "text": "control within limits"
+          },
+          {
+            "id": "c",
+            "text": "record once a year"
+          },
+          {
+            "id": "d",
+            "text": "increase as much as possible"
+          }
+        ],
+        "answer": "b",
+        "explanation": "“Regulate” means “control within limits” here. The archive tries to keep moisture near a target level.",
+        "evidence": [
+          "regulate"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "prompt": "As used in the passage, what does “deviations” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "records from the past"
+          },
+          {
+            "id": "b",
+            "text": "differences in room sizes"
+          },
+          {
+            "id": "c",
+            "text": "departures from a norm"
+          },
+          {
+            "id": "d",
+            "text": "warnings copied from a manual"
+          }
+        ],
+        "answer": "c",
+        "explanation": "“Deviations” means “departures from a norm” here. Readings that move away from the target trigger alerts.",
+        "evidence": [
+          "deviations"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "As used in the passage, what does “devised” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "abandoned"
+          },
+          {
+            "id": "b",
+            "text": "learned by accident"
+          },
+          {
+            "id": "c",
+            "text": "published word for word"
+          },
+          {
+            "id": "d",
+            "text": "invented or planned"
+          }
+        ],
+        "answer": "d",
+        "explanation": "“Devised” means “invented or planned” here. Employees created a monthly checking routine.",
+        "evidence": [
+          "devised"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "As used in the passage, what does “irreversible” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "impossible to undo"
+          },
+          {
+            "id": "b",
+            "text": "difficult to notice"
+          },
+          {
+            "id": "c",
+            "text": "expected to recur"
+          },
+          {
+            "id": "d",
+            "text": "slow to start"
+          }
+        ],
+        "answer": "a",
+        "explanation": "“Irreversible” means “impossible to undo” here. Early detection matters because later damage may be impossible to repair.",
+        "evidence": [
+          "irreversible"
+        ],
+        "subskill": "vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "vg-observing-a-market",
+    "task": "academic_passage",
+    "title": "Observing a market",
+    "topic": "Economics",
+    "level": "C1",
+    "subskills": [
+      "vocabulary"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "format": "article",
+      "heading": "Observing a market",
+      "text": "Independent stalls in a city market sell similar produce, so customers can substitute one seller's apples for another's with little difficulty. If one stall raises prices sharply, it may lose customers unless shoppers perceive a difference in quality. Discounts can offset extra travel costs for visitors who arrive from farther away. A substantial price gap may persist between neighborhoods when transit is infrequent."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "As used in the passage, what does “substitute” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "use in place of something else"
+          },
+          {
+            "id": "b",
+            "text": "compare without buying"
+          },
+          {
+            "id": "c",
+            "text": "reserve for later"
+          },
+          {
+            "id": "d",
+            "text": "remove from sale"
+          }
+        ],
+        "answer": "a",
+        "explanation": "“Substitute” means “use in place of something else” here. Shoppers can buy one seller's apples in place of another's.",
+        "evidence": [
+          "substitute"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "prompt": "As used in the passage, what does “perceive” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "create by changing prices"
+          },
+          {
+            "id": "b",
+            "text": "notice or recognize"
+          },
+          {
+            "id": "c",
+            "text": "hide from other shoppers"
+          },
+          {
+            "id": "d",
+            "text": "prove through a test"
+          }
+        ],
+        "answer": "b",
+        "explanation": "“Perceive” means “notice or recognize” here. Customers may accept a higher price if they recognize better quality.",
+        "evidence": [
+          "perceive"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "As used in the passage, what does “offset” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "add to"
+          },
+          {
+            "id": "b",
+            "text": "put off until later"
+          },
+          {
+            "id": "c",
+            "text": "make up for"
+          },
+          {
+            "id": "d",
+            "text": "make easier to calculate"
+          }
+        ],
+        "answer": "c",
+        "explanation": "“Offset” means “make up for” here. The savings can balance the extra cost of travel.",
+        "evidence": [
+          "offset"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "As used in the passage, what does “persist” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "disappear quickly"
+          },
+          {
+            "id": "b",
+            "text": "arise unexpectedly"
+          },
+          {
+            "id": "c",
+            "text": "change direction"
+          },
+          {
+            "id": "d",
+            "text": "continue to exist"
+          }
+        ],
+        "answer": "d",
+        "explanation": "“Persist” means “continue to exist” here. Poor transit can allow the price gap to remain.",
+        "evidence": [
+          "persist"
+        ],
+        "subskill": "vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "vg-reading-a-garden-notice",
+    "task": "academic_passage",
+    "title": "Reading a garden notice",
+    "topic": "Community",
+    "level": "B1",
+    "subskills": [
+      "vocabulary"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "format": "article",
+      "heading": "Reading a garden notice",
+      "text": "Plot holders must maintain the paths around their gardens by keeping them clear of tools and weeds. The committee has restricted water use to early mornings while the water supply is low. Volunteers will resume evening watering once repairs to the water tank are finished. Anyone who spots a leak should report it to the caretaker."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "As used in the passage, what does “maintain” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "fill completely"
+          },
+          {
+            "id": "b",
+            "text": "block off"
+          },
+          {
+            "id": "c",
+            "text": "decorate for visitors"
+          },
+          {
+            "id": "d",
+            "text": "keep in good condition"
+          }
+        ],
+        "answer": "d",
+        "explanation": "“Maintain” means “keep in good condition” here. Tools and weeds should be cleared away.",
+        "evidence": [
+          "maintain"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "prompt": "As used in the passage, what does “restricted” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "limited"
+          },
+          {
+            "id": "b",
+            "text": "increased"
+          },
+          {
+            "id": "c",
+            "text": "measured"
+          },
+          {
+            "id": "d",
+            "text": "recommended"
+          }
+        ],
+        "answer": "a",
+        "explanation": "“Restricted” means “limited” here. Watering is allowed only in early mornings.",
+        "evidence": [
+          "restricted"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "As used in the passage, what does “resume” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "finish ahead of schedule"
+          },
+          {
+            "id": "b",
+            "text": "start again after a break"
+          },
+          {
+            "id": "c",
+            "text": "stop permanently"
+          },
+          {
+            "id": "d",
+            "text": "avoid for the first time"
+          }
+        ],
+        "answer": "b",
+        "explanation": "“Resume” means “start again after a break” here. Evening watering will begin again after repairs.",
+        "evidence": [
+          "resume"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "As used in the passage, what does “report” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "repair on your own"
+          },
+          {
+            "id": "b",
+            "text": "pay for"
+          },
+          {
+            "id": "c",
+            "text": "tell someone about"
+          },
+          {
+            "id": "d",
+            "text": "write a story about"
+          }
+        ],
+        "answer": "c",
+        "explanation": "“Report” means “tell someone about” here. The caretaker needs to hear about any leaks.",
+        "evidence": [
+          "report"
+        ],
+        "subskill": "vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "vg-assessing-shoreline-changes",
+    "task": "academic_passage",
+    "title": "Assessing shoreline changes",
+    "topic": "Geography",
+    "level": "B2",
+    "subskills": [
+      "vocabulary"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "format": "article",
+      "heading": "Assessing shoreline changes",
+      "text": "A field team delineated the shoreline by tracing its boundary on a series of aerial images. The data revealed a gradual recession of the beach, which had moved inland several meters over a decade. To account for seasonal effects, the team compared images taken in the same month. They excluded two photographs because clouds made it difficult to identify the coast."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "As used in the passage, what does “delineated” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "measured the depth of"
+          },
+          {
+            "id": "b",
+            "text": "gave a new name to"
+          },
+          {
+            "id": "c",
+            "text": "marked the limits of"
+          },
+          {
+            "id": "d",
+            "text": "visited in person"
+          }
+        ],
+        "answer": "c",
+        "explanation": "“Delineated” means “marked the limits of” here. The team traced the shoreline boundary.",
+        "evidence": [
+          "delineated"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "prompt": "As used in the passage, what does “recession” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "brief pause"
+          },
+          {
+            "id": "b",
+            "text": "sharp increase in height"
+          },
+          {
+            "id": "c",
+            "text": "change in color"
+          },
+          {
+            "id": "d",
+            "text": "movement backward"
+          }
+        ],
+        "answer": "d",
+        "explanation": "“Recession” means “movement backward” here. The beach moved inland over time.",
+        "evidence": [
+          "recession"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "As used in the passage, what does “account for” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "take into consideration"
+          },
+          {
+            "id": "b",
+            "text": "publish"
+          },
+          {
+            "id": "c",
+            "text": "bring to an end"
+          },
+          {
+            "id": "d",
+            "text": "estimate randomly"
+          }
+        ],
+        "answer": "a",
+        "explanation": "“Account for” means “take into consideration” here. Matching the month reduces differences caused by seasons.",
+        "evidence": [
+          "account for"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "As used in the passage, what does “excluded” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "took again"
+          },
+          {
+            "id": "b",
+            "text": "left out"
+          },
+          {
+            "id": "c",
+            "text": "looked at first"
+          },
+          {
+            "id": "d",
+            "text": "made clearer"
+          }
+        ],
+        "answer": "b",
+        "explanation": "“Excluded” means “left out” here. The cloudy photos were omitted from the comparison.",
+        "evidence": [
+          "excluded"
+        ],
+        "subskill": "vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "vg-museum-labels-and-visitors",
+    "task": "academic_passage",
+    "title": "Museum labels and visitors",
+    "topic": "Arts and culture",
+    "level": "C1",
+    "subskills": [
+      "vocabulary"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "format": "article",
+      "heading": "Museum labels and visitors",
+      "text": "Researchers unobtrusively observed visitors reading exhibition labels from a distance. When labels were revised, the writers removed technical terms to make the information more accessible to people without a background in art history. The trial was limited in scope, since it examined one room on two afternoons. Its authors were reluctant to generalize the findings to crowded galleries with other types of displays."
+    },
+    "items": [
+      {
+        "id": "q1",
+        "prompt": "As used in the passage, what does “unobtrusively” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "with deliberate interference"
+          },
+          {
+            "id": "b",
+            "text": "without drawing attention"
+          },
+          {
+            "id": "c",
+            "text": "in a tightly controlled order"
+          },
+          {
+            "id": "d",
+            "text": "for an unusually long time"
+          }
+        ],
+        "answer": "b",
+        "explanation": "“Unobtrusively” means “without drawing attention” here. The observers stayed back so visitors would scarcely notice them.",
+        "evidence": [
+          "unobtrusively"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q2",
+        "prompt": "As used in the passage, what does “accessible” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "closer to the entrance"
+          },
+          {
+            "id": "b",
+            "text": "available at a lower price"
+          },
+          {
+            "id": "c",
+            "text": "easy to understand"
+          },
+          {
+            "id": "d",
+            "text": "more detailed for specialists"
+          }
+        ],
+        "answer": "c",
+        "explanation": "“Accessible” means “easy to understand” here. Plain language helped readers without specialist knowledge.",
+        "evidence": [
+          "accessible"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q3",
+        "prompt": "As used in the passage, what does “scope” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "cost of the materials"
+          },
+          {
+            "id": "b",
+            "text": "rate of publication"
+          },
+          {
+            "id": "c",
+            "text": "order of the displays"
+          },
+          {
+            "id": "d",
+            "text": "range of what was covered"
+          }
+        ],
+        "answer": "d",
+        "explanation": "“Scope” means “range of what was covered” here. The observations covered only one room and two afternoons.",
+        "evidence": [
+          "scope"
+        ],
+        "subskill": "vocabulary"
+      },
+      {
+        "id": "q4",
+        "prompt": "As used in the passage, what does “generalize” most nearly mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "apply a conclusion to other cases"
+          },
+          {
+            "id": "b",
+            "text": "reduce a finding to numbers"
+          },
+          {
+            "id": "c",
+            "text": "repeat a measurement"
+          },
+          {
+            "id": "d",
+            "text": "examine a single visitor"
+          }
+        ],
+        "answer": "a",
+        "explanation": "“Generalize” means “apply a conclusion to other cases” here. The authors were cautious about applying their findings to very different galleries.",
+        "evidence": [
+          "generalize"
+        ],
+        "subskill": "vocabulary"
+      }
+    ]
+  }
+]

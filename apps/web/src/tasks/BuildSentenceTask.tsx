@@ -3,14 +3,17 @@ import { useRef } from "react";
 import { Card, cx } from "../components/ui";
 import { capFirst } from "../lib/format";
 import type { PublicItem } from "../lib/types";
+import { useQuestionTimers, type QuestionTiming } from "./questionTimers";
 import type { TaskProps } from "./shared";
 
-export function BuildSentenceTask({ group, get, set }: TaskProps) {
+export function BuildSentenceTask(props: TaskProps) {
+  const { group, get, set } = props;
+  const timing = useQuestionTimers(props);
   const st = group.stimulus as { speaker: string; context: string; respondent: string };
   return (
     <div className="mx-auto max-w-3xl space-y-5">
       {group.items.map((item) => (
-        <SentenceBuilder key={item.id} item={item} speaker={st.speaker} context={st.context} respondent={st.respondent} value={(get(item.id) as string[] | undefined) ?? []} onChange={(v) => set(item.id, v)} />
+        <SentenceBuilder key={item.id} item={item} speaker={st.speaker} context={st.context} respondent={st.respondent} value={(get(item.id) as string[] | undefined) ?? []} onChange={(v) => set(item.id, v)} timing={timing(item.id)} />
       ))}
       <p className="text-center text-xs text-slate-500">
         Tip: use Tab to reach a word group and Enter to place it. On a placed group, use ← → to move it or Enter to remove it.
@@ -26,6 +29,7 @@ function SentenceBuilder({
   respondent,
   value,
   onChange,
+  timing,
 }: {
   item: PublicItem;
   speaker: string;
@@ -33,6 +37,7 @@ function SentenceBuilder({
   respondent: string;
   value: string[];
   onChange: (v: string[]) => void;
+  timing: QuestionTiming;
 }) {
   const chunks = item.chunks ?? [];
   const byId = Object.fromEntries(chunks.map((c) => [c.id, c]));
@@ -50,7 +55,7 @@ function SentenceBuilder({
   };
 
   return (
-    <Card className="p-5 sm:p-7">
+    <Card {...timing.interaction} className="p-5 sm:p-7">
       <div className="space-y-4">
         <div className="flex items-start gap-3">
           <span className="grid size-9 shrink-0 place-items-center rounded-full bg-slate-800 text-sm font-bold text-white">{speaker[0]}</span>
@@ -58,6 +63,7 @@ function SentenceBuilder({
             <div className="text-xs font-semibold text-slate-500">{speaker}</div>
             <div className="mt-0.5 text-[15.5px] text-slate-800">{context}</div>
           </div>
+          <div className="ml-auto">{timing.timer}</div>
         </div>
         <div className="flex items-start justify-end gap-3">
           <div className="min-w-0 flex-1 rounded-2xl rounded-tr-md bg-writing-50 px-4 py-3 ring-1 ring-writing-200 sm:flex-none sm:min-w-[70%]">

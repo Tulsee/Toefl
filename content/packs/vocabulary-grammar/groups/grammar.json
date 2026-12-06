@@ -1,0 +1,4941 @@
+[
+  {
+    "id": "vg-the-front-desk",
+    "task": "build_sentence",
+    "title": "The front desk",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "word_order"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Where is my parcel?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the courier"
+          },
+          {
+            "id": "c2",
+            "text": "left"
+          },
+          {
+            "id": "c3",
+            "text": "your parcel"
+          },
+          {
+            "id": "c4",
+            "text": "at the front desk"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          [
+            "c4",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The subject comes before the past-tense verb, followed by its object and the place."
+      }
+    ]
+  },
+  {
+    "id": "vg-campus-shuttle",
+    "task": "build_sentence",
+    "title": "Campus shuttle",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "word_order"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "How long is the ride?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the shuttle"
+          },
+          {
+            "id": "c2",
+            "text": "takes"
+          },
+          {
+            "id": "c3",
+            "text": "about ten minutes"
+          },
+          {
+            "id": "c4",
+            "text": "to reach campus"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          [
+            "c4",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The verb takes is followed by the duration and then the infinitive."
+      }
+    ]
+  },
+  {
+    "id": "vg-meeting-a-tutor",
+    "task": "build_sentence",
+    "title": "Meeting a tutor",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "word_order"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "What did you do after class?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "I"
+          },
+          {
+            "id": "c2",
+            "text": "asked"
+          },
+          {
+            "id": "c3",
+            "text": "my tutor"
+          },
+          {
+            "id": "c4",
+            "text": "to check my outline"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Ask takes the person as its object and then a to-infinitive."
+      }
+    ]
+  },
+  {
+    "id": "vg-study-room",
+    "task": "build_sentence",
+    "title": "Study room",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "word_order"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Is this room occupied?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "we"
+          },
+          {
+            "id": "c2",
+            "text": "have"
+          },
+          {
+            "id": "c3",
+            "text": "a group meeting"
+          },
+          {
+            "id": "c4",
+            "text": "in this room"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          [
+            "c4",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The object a group meeting follows have."
+      }
+    ]
+  },
+  {
+    "id": "vg-visitor-pass",
+    "task": "build_sentence",
+    "title": "Visitor pass",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "word_order"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "What should a guest bring?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "every guest"
+          },
+          {
+            "id": "c2",
+            "text": "must show"
+          },
+          {
+            "id": "c3",
+            "text": "a photo ID"
+          },
+          {
+            "id": "c4",
+            "text": "at the entrance"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          [
+            "c4",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The modal must precedes the base verb show."
+      }
+    ]
+  },
+  {
+    "id": "vg-cafe-menu",
+    "task": "build_sentence",
+    "title": "Cafe menu",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "word_order"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "How would you like your tea?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "I"
+          },
+          {
+            "id": "c2",
+            "text": "would like"
+          },
+          {
+            "id": "c3",
+            "text": "my tea"
+          },
+          {
+            "id": "c4",
+            "text": "without sugar"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Would like is followed by the object and the phrase describing how it should be served."
+      }
+    ]
+  },
+  {
+    "id": "vg-tool-checkout",
+    "task": "build_sentence",
+    "title": "Tool checkout",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "word_order"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "What did the technician hand you?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the technician"
+          },
+          {
+            "id": "c2",
+            "text": "gave"
+          },
+          {
+            "id": "c3",
+            "text": "me"
+          },
+          {
+            "id": "c4",
+            "text": "a spare cable"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "In this construction, the recipient me comes before the thing given."
+      }
+    ]
+  },
+  {
+    "id": "vg-campus-map",
+    "task": "build_sentence",
+    "title": "Campus map",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "word_order"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "What does the dotted line show?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the dotted line"
+          },
+          {
+            "id": "c2",
+            "text": "marks"
+          },
+          {
+            "id": "c3",
+            "text": "a path"
+          },
+          {
+            "id": "c4",
+            "text": "through the garden"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The object a path comes after marks, and through the garden describes that path."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-shared-document",
+    "task": "build_sentence",
+    "title": "A shared document",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "word_order"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "What should we do before the meeting?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "I"
+          },
+          {
+            "id": "c2",
+            "text": "suggest"
+          },
+          {
+            "id": "c3",
+            "text": "adding page numbers"
+          },
+          {
+            "id": "c4",
+            "text": "to the draft"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Suggest can take an -ing phrase. The destination of the additions follows page numbers."
+      }
+    ]
+  },
+  {
+    "id": "vg-volunteer-briefing",
+    "task": "build_sentence",
+    "title": "Volunteer briefing",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "word_order"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Why are we meeting on Friday?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "our coordinator"
+          },
+          {
+            "id": "c2",
+            "text": "wants"
+          },
+          {
+            "id": "c3",
+            "text": "us"
+          },
+          {
+            "id": "c4",
+            "text": "to review the safety guide"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Want takes an object followed by a to-infinitive when another person should act."
+      }
+    ]
+  },
+  {
+    "id": "vg-data-backup",
+    "task": "build_sentence",
+    "title": "Data backup",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "word_order"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "What have you already done?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "I"
+          },
+          {
+            "id": "c2",
+            "text": "have saved"
+          },
+          {
+            "id": "c3",
+            "text": "a copy of the spreadsheet"
+          },
+          {
+            "id": "c4",
+            "text": "to the shared drive"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The present perfect puts have before the past participle saved."
+      }
+    ]
+  },
+  {
+    "id": "vg-research-handout",
+    "task": "build_sentence",
+    "title": "Research handout",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "word_order"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "When will we receive the handout?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the handout"
+          },
+          {
+            "id": "c2",
+            "text": "will be sent"
+          },
+          {
+            "id": "c3",
+            "text": "to everyone"
+          },
+          {
+            "id": "c4",
+            "text": "by email"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          [
+            "c1",
+            "c2",
+            "c4",
+            "c3"
+          ],
+          [
+            "c4",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        ],
+        "end": ".",
+        "explanation": "In the future passive, will be comes before the past participle. The recipient and method follow."
+      }
+    ]
+  },
+  {
+    "id": "vg-building-access",
+    "task": "build_sentence",
+    "title": "Building access",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "word_order"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "What change did the notice announce?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the lab"
+          },
+          {
+            "id": "c2",
+            "text": "no longer accepts"
+          },
+          {
+            "id": "c3",
+            "text": "bookings"
+          },
+          {
+            "id": "c4",
+            "text": "by phone"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          [
+            "c4",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        ],
+        "end": ".",
+        "explanation": "No longer goes before the main verb and means the practice has ended."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-missed-lecture",
+    "task": "build_sentence",
+    "title": "A missed lecture",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "word_order"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Why couldn't you answer the quiz?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "I"
+          },
+          {
+            "id": "c2",
+            "text": "had missed"
+          },
+          {
+            "id": "c3",
+            "text": "the lecture"
+          },
+          {
+            "id": "c4",
+            "text": "on statistical bias"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The past perfect uses had plus the past participle missed."
+      }
+    ]
+  },
+  {
+    "id": "vg-invoice-correction",
+    "task": "build_sentence",
+    "title": "Invoice correction",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "word_order"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Did the supplier fix the amount?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the supplier"
+          },
+          {
+            "id": "c2",
+            "text": "had"
+          },
+          {
+            "id": "c3",
+            "text": "the invoice"
+          },
+          {
+            "id": "c4",
+            "text": "corrected"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Have plus an object and a past participle can mean arranging for someone to do the work."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-delayed-launch",
+    "task": "build_sentence",
+    "title": "A delayed launch",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "word_order"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "So did the project go ahead?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the project"
+          },
+          {
+            "id": "c2",
+            "text": "would have gone ahead"
+          },
+          {
+            "id": "c3",
+            "text": "without further delays"
+          },
+          {
+            "id": "c4",
+            "text": "under different conditions"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          [
+            "c4",
+            "c1",
+            "c2",
+            "c3"
+          ],
+          [
+            "c1",
+            "c2",
+            "c4",
+            "c3"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The hypothetical past uses would have plus the past participle gone. The final phrase states the conditions."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-survey-correction",
+    "task": "build_sentence",
+    "title": "A survey correction",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "word_order"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Why did you send a follow-up email?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "we"
+          },
+          {
+            "id": "c2",
+            "text": "wanted"
+          },
+          {
+            "id": "c3",
+            "text": "the earlier figures"
+          },
+          {
+            "id": "c4",
+            "text": "to be disregarded"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The object of wanted is followed by a passive infinitive, to be disregarded."
+      }
+    ]
+  },
+  {
+    "id": "vg-equipment-delivery",
+    "task": "build_sentence",
+    "title": "Equipment delivery",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "word_order"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "What did the facility manager promise about our arrival?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the equipment"
+          },
+          {
+            "id": "c2",
+            "text": "will have been installed"
+          },
+          {
+            "id": "c3",
+            "text": "by the time"
+          },
+          {
+            "id": "c4",
+            "text": "we arrive"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Will have been installed is a future perfect passive. The by-clause names the future reference point."
+      }
+    ]
+  },
+  {
+    "id": "vg-the-registrar",
+    "task": "build_sentence",
+    "title": "The registrar",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "questions"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Ask me where the forms are.",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "where"
+          },
+          {
+            "id": "c2",
+            "text": "can I"
+          },
+          {
+            "id": "c3",
+            "text": "find"
+          },
+          {
+            "id": "c4",
+            "text": "the registration forms"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": "?",
+        "explanation": "A direct wh-question puts where first, then can, the subject I, and the base verb."
+      }
+    ]
+  },
+  {
+    "id": "vg-library-cards",
+    "task": "build_sentence",
+    "title": "Library cards",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "questions"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Ask whether I have my card.",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "do"
+          },
+          {
+            "id": "c2",
+            "text": "you"
+          },
+          {
+            "id": "c3",
+            "text": "have"
+          },
+          {
+            "id": "c4",
+            "text": "your library card"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": "?",
+        "explanation": "A present-simple yes-or-no question uses do before the subject and have in its base form."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-closed-door",
+    "task": "build_sentence",
+    "title": "A closed door",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "questions"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Ask me what happened to the door.",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "who"
+          },
+          {
+            "id": "c2",
+            "text": "locked"
+          },
+          {
+            "id": "c3",
+            "text": "the back door"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3"
+          ]
+        ],
+        "end": "?",
+        "explanation": "Who is the subject, so the verb directly follows it."
+      }
+    ]
+  },
+  {
+    "id": "vg-office-hours",
+    "task": "build_sentence",
+    "title": "Office hours",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "questions"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Ask when the office closes.",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "what time"
+          },
+          {
+            "id": "c2",
+            "text": "does"
+          },
+          {
+            "id": "c3",
+            "text": "the office"
+          },
+          {
+            "id": "c4",
+            "text": "close"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": "?",
+        "explanation": "Does comes before the subject and close stays in its base form."
+      }
+    ]
+  },
+  {
+    "id": "vg-an-online-lecture",
+    "task": "build_sentence",
+    "title": "An online lecture",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "questions"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Ask whether the lecture has begun.",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "has"
+          },
+          {
+            "id": "c2",
+            "text": "the lecture"
+          },
+          {
+            "id": "c3",
+            "text": "started"
+          },
+          {
+            "id": "c4",
+            "text": "yet"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": "?",
+        "explanation": "The present perfect question places has before the subject and yet at the end."
+      }
+    ]
+  },
+  {
+    "id": "vg-an-extra-chair",
+    "task": "build_sentence",
+    "title": "An extra chair",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "questions"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Politely ask to borrow this chair.",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "may"
+          },
+          {
+            "id": "c2",
+            "text": "I"
+          },
+          {
+            "id": "c3",
+            "text": "borrow"
+          },
+          {
+            "id": "c4",
+            "text": "this chair"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": "?",
+        "explanation": "A question with may puts the modal before the subject, followed by the base verb."
+      }
+    ]
+  },
+  {
+    "id": "vg-science-building",
+    "task": "build_sentence",
+    "title": "Science building",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "questions"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Ask politely where the lab is.",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "could you tell me"
+          },
+          {
+            "id": "c2",
+            "text": "where"
+          },
+          {
+            "id": "c3",
+            "text": "the lab"
+          },
+          {
+            "id": "c4",
+            "text": "is"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": "?",
+        "explanation": "Inside an indirect question, the subject the lab comes before is."
+      }
+    ]
+  },
+  {
+    "id": "vg-assignment-details",
+    "task": "build_sentence",
+    "title": "Assignment details",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "questions"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Find out whether the deadline has changed.",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "do you know"
+          },
+          {
+            "id": "c2",
+            "text": "whether"
+          },
+          {
+            "id": "c3",
+            "text": "the deadline"
+          },
+          {
+            "id": "c4",
+            "text": "has changed"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": "?",
+        "explanation": "Whether introduces an indirect yes-or-no question, with statement word order inside it."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-checkout-error",
+    "task": "build_sentence",
+    "title": "A checkout error",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "questions"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Ask for an explanation of the extra fee.",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "could you explain"
+          },
+          {
+            "id": "c2",
+            "text": "why"
+          },
+          {
+            "id": "c3",
+            "text": "the system"
+          },
+          {
+            "id": "c4",
+            "text": "added a fee"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": "?",
+        "explanation": "The main question begins could you. The embedded why-clause uses statement order."
+      }
+    ]
+  },
+  {
+    "id": "vg-new-climbing-club",
+    "task": "build_sentence",
+    "title": "New climbing club",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "questions"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Ask your friend how often the club meets.",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "can you tell me"
+          },
+          {
+            "id": "c2",
+            "text": "how often"
+          },
+          {
+            "id": "c3",
+            "text": "the club"
+          },
+          {
+            "id": "c4",
+            "text": "meets"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": "?",
+        "explanation": "In the embedded question, the subject the club comes before the verb meets."
+      }
+    ]
+  },
+  {
+    "id": "vg-job-application",
+    "task": "build_sentence",
+    "title": "Job application",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "questions"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Ask what documents are needed.",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "would you mind telling me"
+          },
+          {
+            "id": "c2",
+            "text": "which documents"
+          },
+          {
+            "id": "c3",
+            "text": "I"
+          },
+          {
+            "id": "c4",
+            "text": "need to submit"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": "?",
+        "explanation": "Mind takes an -ing form. The embedded question has I before need to submit."
+      }
+    ]
+  },
+  {
+    "id": "vg-lost-property",
+    "task": "build_sentence",
+    "title": "Lost property",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "questions"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Ask who you should speak with.",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "do you know"
+          },
+          {
+            "id": "c2",
+            "text": "who"
+          },
+          {
+            "id": "c3",
+            "text": "I"
+          },
+          {
+            "id": "c4",
+            "text": "should contact"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": "?",
+        "explanation": "Who is the object of contact. The embedded clause keeps the order I should contact."
+      }
+    ]
+  },
+  {
+    "id": "vg-workshop-registration",
+    "task": "build_sentence",
+    "title": "Workshop registration",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "questions"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Ask whether a fee is included.",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "would you know"
+          },
+          {
+            "id": "c2",
+            "text": "if"
+          },
+          {
+            "id": "c3",
+            "text": "the registration fee"
+          },
+          {
+            "id": "c4",
+            "text": "is included"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": "?",
+        "explanation": "If introduces an indirect yes-or-no question and keeps the subject before is."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-bus-transfer",
+    "task": "build_sentence",
+    "title": "A bus transfer",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "questions"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Ask what would happen if the bus were late.",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "would"
+          },
+          {
+            "id": "c2",
+            "text": "we still be able"
+          },
+          {
+            "id": "c3",
+            "text": "to make the transfer"
+          },
+          {
+            "id": "c4",
+            "text": "if our bus were late"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          [
+            "c4",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        ],
+        "end": "?",
+        "explanation": "The modal comes before the subject in the main question. Were marks the hypothetical condition."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-budget-review",
+    "task": "build_sentence",
+    "title": "A budget review",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "questions"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Ask how the funds would be used if approved.",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "could you clarify"
+          },
+          {
+            "id": "c2",
+            "text": "how"
+          },
+          {
+            "id": "c3",
+            "text": "the funds"
+          },
+          {
+            "id": "c4",
+            "text": "would be spent"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": "?",
+        "explanation": "The indirect question places the funds before would be spent, a passive verb phrase."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-delayed-shipment",
+    "task": "build_sentence",
+    "title": "A delayed shipment",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "questions"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Ask for the original expected arrival date.",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "do you remember"
+          },
+          {
+            "id": "c2",
+            "text": "when"
+          },
+          {
+            "id": "c3",
+            "text": "the shipment"
+          },
+          {
+            "id": "c4",
+            "text": "was supposed to arrive"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": "?",
+        "explanation": "When starts the embedded question and the shipment comes before was supposed to arrive."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-timetable-change",
+    "task": "build_sentence",
+    "title": "A timetable change",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "questions"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Check what time the session would have ended.",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "could you tell me"
+          },
+          {
+            "id": "c2",
+            "text": "what time"
+          },
+          {
+            "id": "c3",
+            "text": "the session"
+          },
+          {
+            "id": "c4",
+            "text": "would have ended"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": "?",
+        "explanation": "The embedded question retains subject–verb order. Would have ended refers to the unreal finish."
+      }
+    ]
+  },
+  {
+    "id": "vg-research-procedures",
+    "task": "build_sentence",
+    "title": "Research procedures",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "questions"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Ask how two inconsistent records should be compared.",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "could you explain"
+          },
+          {
+            "id": "c2",
+            "text": "how"
+          },
+          {
+            "id": "c3",
+            "text": "the two records"
+          },
+          {
+            "id": "c4",
+            "text": "are to be compared"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": "?",
+        "explanation": "The embedded subject precedes are to be compared, which describes a required procedure."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-picnic",
+    "task": "build_sentence",
+    "title": "A picnic",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "clauses"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Why are you taking an umbrella?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "I am taking an umbrella"
+          },
+          {
+            "id": "c2",
+            "text": "because"
+          },
+          {
+            "id": "c3",
+            "text": "rain"
+          },
+          {
+            "id": "c4",
+            "text": "is likely"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Because introduces the reason clause, with rain as its subject."
+      }
+    ]
+  },
+  {
+    "id": "vg-finding-a-charger",
+    "task": "build_sentence",
+    "title": "Finding a charger",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "clauses"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "What do you need to buy?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "I need a charger"
+          },
+          {
+            "id": "c2",
+            "text": "that"
+          },
+          {
+            "id": "c3",
+            "text": "fits"
+          },
+          {
+            "id": "c4",
+            "text": "this tablet"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The relative clause begins with that and describes the charger."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-check-in-message",
+    "task": "build_sentence",
+    "title": "A check-in message",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "clauses"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "When will you text me?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "I will text you"
+          },
+          {
+            "id": "c2",
+            "text": "when"
+          },
+          {
+            "id": "c3",
+            "text": "I"
+          },
+          {
+            "id": "c4",
+            "text": "get home"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Use the simple present in a when-clause referring to the future."
+      }
+    ]
+  },
+  {
+    "id": "vg-room-setup",
+    "task": "build_sentence",
+    "title": "Room setup",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "clauses"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "What did the organizer say?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the organizer said"
+          },
+          {
+            "id": "c2",
+            "text": "that"
+          },
+          {
+            "id": "c3",
+            "text": "the chairs"
+          },
+          {
+            "id": "c4",
+            "text": "were ready"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "That introduces the reported statement. The chairs is its subject."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-coat-on-loan",
+    "task": "build_sentence",
+    "title": "A coat on loan",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "clauses"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Who owns this coat?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the coat"
+          },
+          {
+            "id": "c2",
+            "text": "belongs to"
+          },
+          {
+            "id": "c3",
+            "text": "the student"
+          },
+          {
+            "id": "c4",
+            "text": "who sat near the door"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Who sat near the door identifies the student."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-study-break",
+    "task": "build_sentence",
+    "title": "A study break",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "clauses"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "What will you do after the class?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "after the class ends,"
+          },
+          {
+            "id": "c2",
+            "text": "I"
+          },
+          {
+            "id": "c3",
+            "text": "will take"
+          },
+          {
+            "id": "c4",
+            "text": "a short break"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Once an introductory time clause ends, the main clause begins with its subject."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-noisy-project-room",
+    "task": "build_sentence",
+    "title": "A noisy project room",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "clauses"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Why did you close the door?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "I closed the door"
+          },
+          {
+            "id": "c2",
+            "text": "so that"
+          },
+          {
+            "id": "c3",
+            "text": "the group"
+          },
+          {
+            "id": "c4",
+            "text": "could concentrate"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "So that introduces a purpose clause. Its subject precedes the modal could."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-tight-deadline",
+    "task": "build_sentence",
+    "title": "A tight deadline",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "clauses"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Did the team finish?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "although there was little time,"
+          },
+          {
+            "id": "c2",
+            "text": "the team"
+          },
+          {
+            "id": "c3",
+            "text": "completed"
+          },
+          {
+            "id": "c4",
+            "text": "the report"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Although introduces the contrasting fact before the main clause."
+      }
+    ]
+  },
+  {
+    "id": "vg-booking-a-seat",
+    "task": "build_sentence",
+    "title": "Booking a seat",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "clauses"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "What happens if we book late?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "unless we book today,"
+          },
+          {
+            "id": "c2",
+            "text": "there"
+          },
+          {
+            "id": "c3",
+            "text": "may be"
+          },
+          {
+            "id": "c4",
+            "text": "no seats left"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Unless introduces the condition under which there may be no seats."
+      }
+    ]
+  },
+  {
+    "id": "vg-borrowing-equipment",
+    "task": "build_sentence",
+    "title": "Borrowing equipment",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "clauses"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "What do I need to sign?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "you must sign"
+          },
+          {
+            "id": "c2",
+            "text": "the form"
+          },
+          {
+            "id": "c3",
+            "text": "that"
+          },
+          {
+            "id": "c4",
+            "text": "lists the safety rules"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The relative clause that lists the safety rules identifies the form."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-coastal-visit",
+    "task": "build_sentence",
+    "title": "A coastal visit",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "clauses"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "When will you decide whether to leave?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "I will wait"
+          },
+          {
+            "id": "c2",
+            "text": "until"
+          },
+          {
+            "id": "c3",
+            "text": "the weather service"
+          },
+          {
+            "id": "c4",
+            "text": "issues the forecast"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Until introduces the event that ends the wait. Use the present inside the future time clause."
+      }
+    ]
+  },
+  {
+    "id": "vg-lecture-planning",
+    "task": "build_sentence",
+    "title": "Lecture planning",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "clauses"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "How do discussion sections differ?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "whereas lectures introduce new ideas,"
+          },
+          {
+            "id": "c2",
+            "text": "discussion sections"
+          },
+          {
+            "id": "c3",
+            "text": "give students"
+          },
+          {
+            "id": "c4",
+            "text": "a chance to test them"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Whereas contrasts the two settings. The main verb give takes both a recipient and an object."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-standing-appointment",
+    "task": "build_sentence",
+    "title": "A standing appointment",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "clauses"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Can I switch to Monday?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "as long as Monday works for you,"
+          },
+          {
+            "id": "c2",
+            "text": "we"
+          },
+          {
+            "id": "c3",
+            "text": "can move"
+          },
+          {
+            "id": "c4",
+            "text": "the appointment"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "As long as introduces the condition for switching."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-design-review",
+    "task": "build_sentence",
+    "title": "A design review",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "clauses"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Could the failure have been avoided?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "if the panel had noticed the defect,"
+          },
+          {
+            "id": "c2",
+            "text": "it"
+          },
+          {
+            "id": "c3",
+            "text": "could have requested"
+          },
+          {
+            "id": "c4",
+            "text": "a redesign"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "A past counterfactual uses had noticed in the if-clause and could have requested in the result."
+      }
+    ]
+  },
+  {
+    "id": "vg-longer-library-hours",
+    "task": "build_sentence",
+    "title": "Longer library hours",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "clauses"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "What is the board's recommendation?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the board recommends"
+          },
+          {
+            "id": "c2",
+            "text": "that"
+          },
+          {
+            "id": "c3",
+            "text": "the library"
+          },
+          {
+            "id": "c4",
+            "text": "stay open later"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "After recommends that, the formal mandative construction uses the base form stay."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-duplicate-experiment",
+    "task": "build_sentence",
+    "title": "A duplicate experiment",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "clauses"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Why did the instructor run the experiment again?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the instructor repeated the procedure"
+          },
+          {
+            "id": "c2",
+            "text": "lest"
+          },
+          {
+            "id": "c3",
+            "text": "the class"
+          },
+          {
+            "id": "c4",
+            "text": "draw the wrong conclusion"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Lest introduces a result the instructor wants to avoid and can take the base form draw."
+      }
+    ]
+  },
+  {
+    "id": "vg-the-final-chapter",
+    "task": "build_sentence",
+    "title": "The final chapter",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "clauses"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "What did the editor decide to preserve?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the editor kept"
+          },
+          {
+            "id": "c2",
+            "text": "what"
+          },
+          {
+            "id": "c3",
+            "text": "the author"
+          },
+          {
+            "id": "c4",
+            "text": "had written about housing"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The what-clause acts as the object of kept."
+      }
+    ]
+  },
+  {
+    "id": "vg-an-absent-colleague",
+    "task": "build_sentence",
+    "title": "An absent colleague",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "clauses"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "What would you do if the supervisor were here?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "were the supervisor available,"
+          },
+          {
+            "id": "c2",
+            "text": "we"
+          },
+          {
+            "id": "c3",
+            "text": "would ask"
+          },
+          {
+            "id": "c4",
+            "text": "for a decision"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Were the supervisor available is a formal conditional with inversion and no if."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-museum-loan",
+    "task": "build_sentence",
+    "title": "A museum loan",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "clauses"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "What condition did the director set?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the director approved the loan"
+          },
+          {
+            "id": "c2",
+            "text": "provided that"
+          },
+          {
+            "id": "c3",
+            "text": "the gallery"
+          },
+          {
+            "id": "c4",
+            "text": "insured the painting"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Provided that introduces a condition, with the gallery as the subject of insured."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-sweater",
+    "task": "build_sentence",
+    "title": "A sweater",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "modifiers"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Which sweater did you order?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "I"
+          },
+          {
+            "id": "c2",
+            "text": "ordered"
+          },
+          {
+            "id": "c3",
+            "text": "a dark green sweater"
+          },
+          {
+            "id": "c4",
+            "text": "from the club shop"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Dark modifies green, and the color phrase comes before sweater."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-basketball-schedule",
+    "task": "build_sentence",
+    "title": "A basketball schedule",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "modifiers"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Does the team skip warm-ups?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the team"
+          },
+          {
+            "id": "c2",
+            "text": "always"
+          },
+          {
+            "id": "c3",
+            "text": "warms up"
+          },
+          {
+            "id": "c4",
+            "text": "before practice"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          [
+            "c4",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The frequency adverb always usually comes before the main verb."
+      }
+    ]
+  },
+  {
+    "id": "vg-the-studio-entrance",
+    "task": "build_sentence",
+    "title": "The studio entrance",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "modifiers"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Where's the meeting room?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the meeting room"
+          },
+          {
+            "id": "c2",
+            "text": "is"
+          },
+          {
+            "id": "c3",
+            "text": "just"
+          },
+          {
+            "id": "c4",
+            "text": "beyond the studio"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Just modifies beyond the studio and shows it is close."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-phone-message",
+    "task": "build_sentence",
+    "title": "A phone message",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "modifiers"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "What did the caller do?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the caller"
+          },
+          {
+            "id": "c2",
+            "text": "spoke"
+          },
+          {
+            "id": "c3",
+            "text": "too softly"
+          },
+          {
+            "id": "c4",
+            "text": "for me to hear"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Too modifies softly and the for-phrase explains the result."
+      }
+    ]
+  },
+  {
+    "id": "vg-an-empty-classroom",
+    "task": "build_sentence",
+    "title": "An empty classroom",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "modifiers"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "When is the room available?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the room"
+          },
+          {
+            "id": "c2",
+            "text": "is"
+          },
+          {
+            "id": "c3",
+            "text": "usually"
+          },
+          {
+            "id": "c4",
+            "text": "empty after three"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          [
+            "c3",
+            "c1",
+            "c2",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The frequency adverb usually follows the verb be."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-field-trip",
+    "task": "build_sentence",
+    "title": "A field trip",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "modifiers"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Where is the person checking tickets?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the guide"
+          },
+          {
+            "id": "c2",
+            "text": "wearing the blue jacket"
+          },
+          {
+            "id": "c3",
+            "text": "is checking tickets"
+          },
+          {
+            "id": "c4",
+            "text": "beside the bus"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          [
+            "c4",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Wearing the blue jacket goes next to the noun it describes."
+      }
+    ]
+  },
+  {
+    "id": "vg-listening-to-a-recording",
+    "task": "build_sentence",
+    "title": "Listening to a recording",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "modifiers"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "How difficult was it to hear the dialogue?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the dialogue"
+          },
+          {
+            "id": "c2",
+            "text": "was"
+          },
+          {
+            "id": "c3",
+            "text": "clear enough"
+          },
+          {
+            "id": "c4",
+            "text": "for us to follow"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Enough follows an adjective, and the for-phrase identifies who could follow it."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-research-timeline",
+    "task": "build_sentence",
+    "title": "A research timeline",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "modifiers"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "How many weeks do we need?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "we"
+          },
+          {
+            "id": "c2",
+            "text": "need"
+          },
+          {
+            "id": "c3",
+            "text": "at least three weeks"
+          },
+          {
+            "id": "c4",
+            "text": "to complete the interviews"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "At least immediately precedes the minimum quantity it modifies."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-morning-run",
+    "task": "build_sentence",
+    "title": "A morning run",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "modifiers"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Did you take the wrong path?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "I"
+          },
+          {
+            "id": "c2",
+            "text": "almost"
+          },
+          {
+            "id": "c3",
+            "text": "took"
+          },
+          {
+            "id": "c4",
+            "text": "the wrong path"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Almost comes before took and means the action came close to happening."
+      }
+    ]
+  },
+  {
+    "id": "vg-delivering-a-package",
+    "task": "build_sentence",
+    "title": "Delivering a package",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "modifiers"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Which parcel should I pick up?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "please collect"
+          },
+          {
+            "id": "c2",
+            "text": "the parcel"
+          },
+          {
+            "id": "c3",
+            "text": "marked fragile"
+          },
+          {
+            "id": "c4",
+            "text": "from the reception desk"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          [
+            "c4",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Marked fragile modifies the parcel and goes immediately after it."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-new-study-space",
+    "task": "build_sentence",
+    "title": "A new study space",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "modifiers"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Does the room have enough outlets?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "it"
+          },
+          {
+            "id": "c2",
+            "text": "has"
+          },
+          {
+            "id": "c3",
+            "text": "more outlets"
+          },
+          {
+            "id": "c4",
+            "text": "than the old room"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The comparative uses more before the quantity and than before the point of comparison."
+      }
+    ]
+  },
+  {
+    "id": "vg-digitizing-the-archive",
+    "task": "build_sentence",
+    "title": "Digitizing the archive",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "modifiers"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "What did the gains look like?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the new system"
+          },
+          {
+            "id": "c2",
+            "text": "was"
+          },
+          {
+            "id": "c3",
+            "text": "considerably faster"
+          },
+          {
+            "id": "c4",
+            "text": "than the previous one"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Considerably modifies the comparative adjective faster."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-delayed-meeting",
+    "task": "build_sentence",
+    "title": "A delayed meeting",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "modifiers"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Which request did you send?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "having checked the calendar,"
+          },
+          {
+            "id": "c2",
+            "text": "I"
+          },
+          {
+            "id": "c3",
+            "text": "asked for"
+          },
+          {
+            "id": "c4",
+            "text": "a later start"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The participial phrase modifies I, the person who checked the calendar."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-water-study",
+    "task": "build_sentence",
+    "title": "A water study",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "modifiers"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Which samples did the analysts discard?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the analysts"
+          },
+          {
+            "id": "c2",
+            "text": "discarded"
+          },
+          {
+            "id": "c3",
+            "text": "the samples"
+          },
+          {
+            "id": "c4",
+            "text": "contaminated during transport"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The reduced relative clause follows the samples, the noun it describes."
+      }
+    ]
+  },
+  {
+    "id": "vg-searching-for-a-rare-book",
+    "task": "build_sentence",
+    "title": "Searching for a rare book",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "modifiers"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Did you locate the book after the catalog update?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "only after the update"
+          },
+          {
+            "id": "c2",
+            "text": "did"
+          },
+          {
+            "id": "c3",
+            "text": "we"
+          },
+          {
+            "id": "c4",
+            "text": "find the book"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "A restrictive introductory phrase beginning with only after triggers subject–auxiliary inversion."
+      }
+    ]
+  },
+  {
+    "id": "vg-budget-priorities",
+    "task": "build_sentence",
+    "title": "Budget priorities",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "modifiers"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "How was the funding distributed?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "nearly half"
+          },
+          {
+            "id": "c2",
+            "text": "of the remaining budget"
+          },
+          {
+            "id": "c3",
+            "text": "went"
+          },
+          {
+            "id": "c4",
+            "text": "to equipment repairs"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Nearly modifies half. Remaining describes budget."
+      }
+    ]
+  },
+  {
+    "id": "vg-revising-a-report",
+    "task": "build_sentence",
+    "title": "Revising a report",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "modifiers"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Did the reviewer change the overall conclusion?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "far from changing the conclusion,"
+          },
+          {
+            "id": "c2",
+            "text": "the reviewer"
+          },
+          {
+            "id": "c3",
+            "text": "strengthened it"
+          },
+          {
+            "id": "c4",
+            "text": "with new evidence"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The introductory phrase modifies the reviewer, the person who supplied new evidence."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-guest-list",
+    "task": "build_sentence",
+    "title": "A guest list",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "agreement"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Who receives a printed program?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "each guest"
+          },
+          {
+            "id": "c2",
+            "text": "receives"
+          },
+          {
+            "id": "c3",
+            "text": "a printed program"
+          },
+          {
+            "id": "c4",
+            "text": "at the entrance"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          [
+            "c4",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Each guest is singular, so the present-tense form is receives."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-workshop-calendar",
+    "task": "build_sentence",
+    "title": "A workshop calendar",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "agreement"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Are there openings on Friday?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "there"
+          },
+          {
+            "id": "c2",
+            "text": "are"
+          },
+          {
+            "id": "c3",
+            "text": "two openings"
+          },
+          {
+            "id": "c4",
+            "text": "on Friday"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          [
+            "c4",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        ],
+        "end": ".",
+        "explanation": "There are agrees with the following plural noun phrase, two openings."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-film-club",
+    "task": "build_sentence",
+    "title": "A film club",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "agreement"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Is your friend coming tonight?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "one of my classmates"
+          },
+          {
+            "id": "c2",
+            "text": "is"
+          },
+          {
+            "id": "c3",
+            "text": "coming"
+          },
+          {
+            "id": "c4",
+            "text": "to the screening"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The head of one of my classmates is singular one, so use is."
+      }
+    ]
+  },
+  {
+    "id": "vg-evening-buses",
+    "task": "build_sentence",
+    "title": "Evening buses",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "agreement"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Which buses go to campus?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "both buses"
+          },
+          {
+            "id": "c2",
+            "text": "stop"
+          },
+          {
+            "id": "c3",
+            "text": "at the main gate"
+          },
+          {
+            "id": "c4",
+            "text": "after six"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          [
+            "c4",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Both buses is plural and takes the present-tense form stop."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-bag-of-tools",
+    "task": "build_sentence",
+    "title": "A bag of tools",
+    "topic": "Grammar",
+    "level": "B1",
+    "subskills": [
+      "agreement"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Is the equipment ready?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the equipment"
+          },
+          {
+            "id": "c2",
+            "text": "is"
+          },
+          {
+            "id": "c3",
+            "text": "already"
+          },
+          {
+            "id": "c4",
+            "text": "in the van"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          [
+            "c1",
+            "c3",
+            "c2",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Equipment is an uncountable singular noun and takes is."
+      }
+    ]
+  },
+  {
+    "id": "vg-course-enrollment",
+    "task": "build_sentence",
+    "title": "Course enrollment",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "agreement"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Did many students sign up?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the number of applicants"
+          },
+          {
+            "id": "c2",
+            "text": "has"
+          },
+          {
+            "id": "c3",
+            "text": "increased"
+          },
+          {
+            "id": "c4",
+            "text": "this year"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          [
+            "c4",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The singular head the number takes has despite the following plural applicants."
+      }
+    ]
+  },
+  {
+    "id": "vg-booking-a-venue",
+    "task": "build_sentence",
+    "title": "Booking a venue",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "agreement"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Can we choose either room?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "neither of these rooms"
+          },
+          {
+            "id": "c2",
+            "text": "has"
+          },
+          {
+            "id": "c3",
+            "text": "enough seats"
+          },
+          {
+            "id": "c4",
+            "text": "for our group"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "In this formal construction neither is singular and takes has."
+      }
+    ]
+  },
+  {
+    "id": "vg-campus-navigation",
+    "task": "build_sentence",
+    "title": "Campus navigation",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "agreement"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "How far apart are the bus stations?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "three kilometers"
+          },
+          {
+            "id": "c2",
+            "text": "is"
+          },
+          {
+            "id": "c3",
+            "text": "the distance"
+          },
+          {
+            "id": "c4",
+            "text": "between the stations"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          [
+            "c3",
+            "c4",
+            "c2",
+            "c1"
+          ]
+        ],
+        "end": ".",
+        "explanation": "A measurement considered as one total can take a singular verb."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-scholarship-list",
+    "task": "build_sentence",
+    "title": "A scholarship list",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "agreement"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Who can apply for the grants?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "students who meet the criteria"
+          },
+          {
+            "id": "c2",
+            "text": "are"
+          },
+          {
+            "id": "c3",
+            "text": "eligible"
+          },
+          {
+            "id": "c4",
+            "text": "for the grants"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The main verb agrees with the plural students, and the clause identifies which students."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-surplus-of-supplies",
+    "task": "build_sentence",
+    "title": "A surplus of supplies",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "agreement"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "What happened to the paper?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "all of the paper"
+          },
+          {
+            "id": "c2",
+            "text": "was"
+          },
+          {
+            "id": "c3",
+            "text": "sent"
+          },
+          {
+            "id": "c4",
+            "text": "to the print shop"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          [
+            "c4",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Paper is uncountable here, so all of the paper takes the singular was."
+      }
+    ]
+  },
+  {
+    "id": "vg-workshops-for-beginners",
+    "task": "build_sentence",
+    "title": "Workshops for beginners",
+    "topic": "Grammar",
+    "level": "B2",
+    "subskills": [
+      "agreement"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Do any sessions suit new users?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "a number of sessions"
+          },
+          {
+            "id": "c2",
+            "text": "are"
+          },
+          {
+            "id": "c3",
+            "text": "designed"
+          },
+          {
+            "id": "c4",
+            "text": "for beginners"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "A number of before a plural noun means several and takes a plural verb."
+      }
+    ]
+  },
+  {
+    "id": "vg-an-access-audit",
+    "task": "build_sentence",
+    "title": "An access audit",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "agreement"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "What needs to be checked?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "every door and window"
+          },
+          {
+            "id": "c2",
+            "text": "has"
+          },
+          {
+            "id": "c3",
+            "text": "been checked"
+          },
+          {
+            "id": "c4",
+            "text": "for damage"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "Every makes the combined subject distributive and takes a singular verb."
+      }
+    ]
+  },
+  {
+    "id": "vg-delivery-of-materials",
+    "task": "build_sentence",
+    "title": "Delivery of materials",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "agreement"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "What had arrived by midday?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the carton of labeled samples"
+          },
+          {
+            "id": "c2",
+            "text": "had already arrived"
+          },
+          {
+            "id": "c3",
+            "text": "at the lab"
+          },
+          {
+            "id": "c4",
+            "text": "by midday"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          [
+            "c4",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The subject is the single carton. Had already arrived marks completion before the past reference point."
+      }
+    ]
+  },
+  {
+    "id": "vg-a-guide-to-writing",
+    "task": "build_sentence",
+    "title": "A guide to writing",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "agreement"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "What is the main advantage of the handbook?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "its list of practical examples"
+          },
+          {
+            "id": "c2",
+            "text": "makes"
+          },
+          {
+            "id": "c3",
+            "text": "the handbook"
+          },
+          {
+            "id": "c4",
+            "text": "easy to use"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The singular head list controls the verb makes."
+      }
+    ]
+  },
+  {
+    "id": "vg-final-exam-dates",
+    "task": "build_sentence",
+    "title": "Final exam dates",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "agreement"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Which detail was missing online?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "the dates of the oral exams"
+          },
+          {
+            "id": "c2",
+            "text": "were"
+          },
+          {
+            "id": "c3",
+            "text": "missing"
+          },
+          {
+            "id": "c4",
+            "text": "from the website"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The plural head dates controls were."
+      }
+    ]
+  },
+  {
+    "id": "vg-hiring-a-technician",
+    "task": "build_sentence",
+    "title": "Hiring a technician",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "agreement"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Which applicant meets the requirement?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "Maya is the only one"
+          },
+          {
+            "id": "c2",
+            "text": "of the applicants"
+          },
+          {
+            "id": "c3",
+            "text": "who"
+          },
+          {
+            "id": "c4",
+            "text": "has managed a lab"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        ],
+        "end": ".",
+        "explanation": "The relative clause refers to the only one, so its verb is singular has."
+      }
+    ]
+  },
+  {
+    "id": "vg-reporting-a-fault",
+    "task": "build_sentence",
+    "title": "Reporting a fault",
+    "topic": "Grammar",
+    "level": "C1",
+    "subskills": [
+      "agreement"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "speaker": "Partner",
+      "context": "Was either device damaged?",
+      "respondent": "You"
+    },
+    "items": [
+      {
+        "id": "q1",
+        "chunks": [
+          {
+            "id": "c1",
+            "text": "neither"
+          },
+          {
+            "id": "c2",
+            "text": "the two monitors nor the printer"
+          },
+          {
+            "id": "c3",
+            "text": "was damaged"
+          },
+          {
+            "id": "c4",
+            "text": "during transit"
+          }
+        ],
+        "answers": [
+          [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          [
+            "c4",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        ],
+        "end": ".",
+        "explanation": "In this neither–nor construction, was agrees with the nearer subject, the printer."
+      }
+    ]
+  }
+]

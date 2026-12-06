@@ -1,6 +1,7 @@
 import { CircleCheck } from "lucide-react";
 import { Card } from "../components/ui";
 import { countWords } from "../lib/format";
+import { useQuestionTimers } from "./questionTimers";
 import type { TaskProps } from "./shared";
 
 export function EmailPrompt({ st }: { st: { scenario: string; recipient: string; subject?: string; requirements: string[] } }) {
@@ -47,7 +48,9 @@ export function DiscussionPrompt({ st }: { st: { course: string; professor: { na
   );
 }
 
-export function WritingTask({ group, get, set }: TaskProps) {
+export function WritingTask(props: TaskProps) {
+  const { group, get, set } = props;
+  const timing = useQuestionTimers(props)("response");
   const text = String(get("response") ?? "");
   const words = countWords(text);
   const isEmail = group.task === "email";
@@ -83,7 +86,7 @@ export function WritingTask({ group, get, set }: TaskProps) {
           className="flex-1 resize-none px-5 py-4 text-[16px] leading-7 text-slate-900 placeholder:text-slate-400 focus:outline-none"
         />
         <div className="flex items-center justify-between border-t border-slate-200 bg-slate-50 px-5 py-2.5 text-[13px] text-slate-500">
-          <span className="font-medium tabular-nums text-slate-700">{words} words</span>
+          <span className="flex flex-wrap items-center gap-2 font-medium tabular-nums text-slate-700">{words} words {timing.timer}</span>
           <span>{isEmail ? "Cover every point in the list." : "Strong posts usually run 100+ words."} Spell check is off, as on test day.</span>
         </div>
       </Card>

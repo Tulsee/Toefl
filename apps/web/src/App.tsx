@@ -12,6 +12,7 @@ import { Review } from "./pages/Review";
 import { SessionPlayer } from "./pages/SessionPlayer";
 import { Settings } from "./pages/Settings";
 import { Tests } from "./pages/Tests";
+import { VocabularyGrammar } from "./pages/VocabularyGrammar";
 import { Welcome } from "./pages/Welcome";
 
 export function App() {
@@ -37,6 +38,7 @@ export function App() {
       <Route element={<Layout />}>
         <Route index element={<Dashboard />} />
         <Route path="practice" element={<Practice />} />
+        <Route path="vocabulary-grammar" element={<VocabularyGrammar />} />
         <Route path="learn" element={<Learn />} />
         <Route path="learn/:slug" element={<Lesson />} />
         <Route path="learn/resources" element={<Resources />} />

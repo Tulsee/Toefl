@@ -1,9 +1,10 @@
-import { BookOpen, Clock, GraduationCap, Play, Timer } from "lucide-react";
+import { BookOpen, Clock, Play } from "lucide-react";
 import { useQuery } from "@tanstack/react-query";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { DraftQueue } from "../components/DraftQueue";
-import { Button, Card, cx, FullPageSpinner, PageHeader, Pill, Segmented, SectionIcon } from "../components/ui";
+import { PracticeMode } from "../components/PracticeMode";
+import { Button, Card, cx, FullPageSpinner, PageHeader, Pill, SectionIcon } from "../components/ui";
 import { api } from "../lib/api";
 import { pct, relativeDay } from "../lib/format";
 import { useBootstrap, useDashboard, useStartSession } from "../lib/hooks";
@@ -56,15 +57,7 @@ export function Practice() {
             </button>
           ))}
         </div>
-        <Segmented
-          label="Practice mode"
-          value={mode}
-          onChange={setMode}
-          options={[
-            { value: "guided", label: <><GraduationCap className="size-4" /> Practice</> },
-            { value: "timed", label: <><Timer className="size-4" /> Test</> },
-          ]}
-        />
+        <PracticeMode mode={mode} onChange={setMode} />
       </div>
 
       {start.isError && <p className="mb-4 rounded-xl bg-rose-50 px-4 py-3 text-sm text-rose-700">{(start.error as Error).message}</p>}

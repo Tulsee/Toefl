@@ -110,13 +110,49 @@ try {
   const click = (text) => evaluate(`[...document.querySelectorAll("button")].findLast(
     (button) => button.textContent.trim().includes(${JSON.stringify(text)})
   )?.click()`);
+  const questionTimes = () => evaluate(`Array.from(document.querySelectorAll('[aria-label^="Question time elapsed"]'),
+    (timer) => timer.textContent.trim().split(":").reduce((time, part) => time * 60 + Number(part), 0))`);
 
   await waitFor("the home page", () => has("Browser Test"));
   console.log("Loaded local app");
   await goto("/learn/resources");
   await waitFor("the offline source catalog", () => has("Resource catalog"));
+  await cdp("Emulation.setDeviceMetricsOverride", { width: 1280, height: 800, deviceScaleFactor: 1, mobile: false });
+  await evaluate(`document.querySelector('aside nav a[href="/vocabulary-grammar"]').click()`);
+  await waitFor("vocabulary and grammar page from the sidebar", async () => (await evaluate(
+    `document.querySelector('aside nav a[href="/vocabulary-grammar"]').getAttribute("aria-current") === "page"`,
+  )) && (await has("Start word completion")));
+  await click("Start vocabulary");
+  await waitFor("vocabulary question timers", async () => (await questionTimes()).length > 1);
+  await waitFor("the first question timer to run", async () => (await questionTimes())[0] >= 1);
+  await evaluate(`document.querySelectorAll("fieldset")[1].querySelector("input").focus()`);
+  await waitFor("the second question timer to run", async () => (await questionTimes())[1] >= 1);
+  const timesBeforeReload = await questionTimes();
+  const originalTimeOrigin = await evaluate("performance.timeOrigin");
+  await cdp("Page.reload");
+  await waitFor("saved question timers after reload", async () => {
+    if (await evaluate("performance.timeOrigin") === originalTimeOrigin) return false;
+    const times = await questionTimes();
+    return times[0] === timesBeforeReload[0] && times[1] >= timesBeforeReload[1];
+  });
+  await goto("/vocabulary-grammar");
+  await waitFor("grammar shortcut", () => has("Start grammar"));
+  await click("Start grammar");
+  await waitFor("grammar question timer", async () => {
+    const sentenceBuilder = await evaluate(`Boolean(document.querySelector('[aria-label="Your sentence"]'))`);
+    return sentenceBuilder && (await questionTimes())[0] >= 1;
+  });
+  await goto("/vocabulary-grammar");
+  await waitFor("the word completion shortcut", () => has("Start word completion"));
+  await click("Test");
+  await click("Start word completion");
+  await waitFor("the timed word completion intro", () => has("Start Complete the Words"));
+  await click("Start Complete the Words");
+  await waitFor("individual word timers and a timed drill countdown", async () => (await questionTimes()).length > 1 && (await evaluate(
+    `Boolean(document.querySelector('[aria-label^="Part time remaining"]'))`,
+  )));
   await goto("/practice");
-  await waitFor("practice controls", () => has("Generate practice"));
+  await waitFor("generated practice controls", () => has("Generate practice"));
   await click("Generate practice");
   await waitFor("a generated sentence drill", () => has("Generated practice draft"));
   await click("Check answers");
@@ -143,7 +179,7 @@ try {
     } finally { stream.getTracks().forEach((track) => track.stop()); }
   })()`);
   assert.ok(bytes > 0, "Chromium should capture nonempty simulated microphone audio.");
-  console.log("Browser smoke passed: catalog, offline generated drill and feedback, official scores, simulated microphone.");
+  console.log("Browser smoke passed: sidebar and Vocabulary & Grammar page, drills in both modes, question timers and reload, catalog, generated drill and feedback, official scores, simulated microphone.");
 } finally {
   connection?.close();
   for (const child of processes.reverse()) child.kill();

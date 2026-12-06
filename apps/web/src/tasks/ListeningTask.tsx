@@ -2,6 +2,7 @@ import { Headphones } from "lucide-react";
 import { useState } from "react";
 import { AudioClip } from "../components/AudioClip";
 import { Card } from "../components/ui";
+import { useQuestionTimers } from "./questionTimers";
 import { ChoiceQuestion, type TaskProps } from "./shared";
 
 const LABEL: Record<string, string> = {
@@ -11,7 +12,8 @@ const LABEL: Record<string, string> = {
   academic_talk: "Academic talk",
 };
 
-export function ListeningTask({ sessionId, group, mode, get, set }: TaskProps) {
+export function ListeningTask(props: TaskProps) {
+  const { sessionId, group, mode, get, set } = props;
   const st = group.stimulus as {
     setting: string;
     speakers: { name: string; voice: string }[];
@@ -22,6 +24,7 @@ export function ListeningTask({ sessionId, group, mode, get, set }: TaskProps) {
   const [played, setPlayed] = useState(() => localStorage.getItem(playedKey) === "1");
   const [reveal, setReveal] = useState(false);
   const showQuestions = played || reveal;
+  const timing = useQuestionTimers(props, showQuestions);
   const single = group.task === "choose_response";
 
   const onEnded = () => {
@@ -53,7 +56,7 @@ export function ListeningTask({ sessionId, group, mode, get, set }: TaskProps) {
       {showQuestions ? (
         <div className="animate-fade-in space-y-4">
           {group.items.map((item, i) => (
-            <ChoiceQuestion key={item.id} item={item} number={single ? undefined : i + 1} value={get(item.id) as string | undefined} onChange={(v) => set(item.id, v)} />
+            <ChoiceQuestion key={item.id} item={item} number={single ? undefined : i + 1} value={get(item.id) as string | undefined} onChange={(v) => set(item.id, v)} timing={timing(item.id)} />
           ))}
         </div>
       ) : (

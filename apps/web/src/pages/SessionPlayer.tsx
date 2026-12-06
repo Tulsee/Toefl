@@ -440,7 +440,8 @@ function Timer({ ms }: { ms: number }) {
         critical ? "animate-pulse bg-rose-600 text-white" : low ? "bg-amber-100 text-amber-900" : "bg-slate-100 text-slate-900",
       )}
       role="timer"
-      aria-label={`Time remaining ${clock(ms)}`}
+      aria-label={`Part time remaining ${clock(ms)}`}
+      title="Part time remaining"
     >
       <Clock className="size-4" /> {clock(ms)}
     </div>
@@ -537,6 +538,7 @@ function ActivePart({
     sessionId: sid,
     group: g,
     mode: state.mode,
+    pauseTimers: confirm || exit || submitting,
     get: (itemId) => responses[`${g.id}:${itemId}`],
     set: (itemId, value) => {
       const key = `${g.id}:${itemId}`;

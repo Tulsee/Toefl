@@ -1,0 +1,13 @@
+{
+  "id": "vocabulary-grammar",
+  "title": "Vocabulary and grammar practice",
+  "version": "0.1.0",
+  "profile": "2026-01-21",
+  "description": "Original practice for vocabulary in context, word completion, and sentence grammar.",
+  "license": "Original content. All rights reserved by the project owner.",
+  "files": [
+    "groups/vocabulary.json",
+    "groups/complete-words.json",
+    "groups/grammar.json"
+  ]
+}

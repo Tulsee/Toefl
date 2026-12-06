@@ -1,0 +1,374 @@
+[
+  {
+    "id": "vg-preparing-a-poster",
+    "task": "complete_words",
+    "title": "Preparing a poster",
+    "topic": "Campus life",
+    "level": "B1",
+    "subskills": [
+      "word_forms",
+      "agreement",
+      "spelling"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "text": "The science club will present its work at a school fair. Each team pre[pares] a short poster and inc[ludes] one chart. Clear hea[dings] help visitors find the main points. Students should label their pho[tographs] and check the spe[lling] of names. A final rev[iew] often reveals small errors that were easy to miss during the first dra[ft]. Team members can then take turns expl[aining] the results."
+    },
+    "explanations": [
+      "Prepares agrees with the singular subject each team.",
+      "Includes is a second verb with the singular subject each team.",
+      "A heading is the title that introduces part of a poster.",
+      "Photographs show a subject visually, and the plural fits their.",
+      "Spelling concerns the letters used to write the names.",
+      "A review is a careful check of completed work.",
+      "A draft is an early version of a document.",
+      "Take turns is followed by an -ing form such as explaining."
+    ]
+  },
+  {
+    "id": "vg-at-the-campus-bike-shop",
+    "task": "complete_words",
+    "title": "At the campus bike shop",
+    "topic": "Campus life",
+    "level": "B1",
+    "subskills": [
+      "collocations",
+      "context_clues",
+      "agreement"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "text": "Students can bring their bicycles to a weekly repair workshop. A vol[unteer] first ins[pects] each bike to find loose parts. If a tire has a pun[cture], the owner learns how to patch the small hole. The shop pro[vides] basic tools and asks users to ret[urn] them before they leave. Most rep[airs] take less than an hour, but a broken wheel may req[uire] a replacement. The advice is avai[lable] to all students."
+    },
+    "explanations": [
+      "A volunteer helps without working as a paid employee.",
+      "Inspects means examines for problems. It agrees with a volunteer.",
+      "A puncture is a small hole made by a sharp object.",
+      "Provides means supplies. The singular subject shop takes the -s ending.",
+      "Return means give the tools back.",
+      "Repairs are actions that fix damage. Most signals more than one here.",
+      "Require means need, and may takes the base verb.",
+      "Available to all students means everyone can use the service."
+    ]
+  },
+  {
+    "id": "vg-keeping-bread-fresh",
+    "task": "complete_words",
+    "title": "Keeping bread fresh",
+    "topic": "Food science",
+    "level": "B1",
+    "subskills": [
+      "word_forms",
+      "context_clues",
+      "collocations"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "text": "A bakery tested different ways to store its bread. Loaves in paper bags stayed cri[sp] on the outside but dried out quic[kly]. Sealed containers held in moi[sture], which made the crust soft. The bakers rec[orded] the texture each morning and com[pared] the results. They rec[ommended] a paper bag for bread that would be eaten on the same day. For longer sto[rage], they advised customers to fre[eze] the bread."
+    },
+    "explanations": [
+      "Crisp describes a dry crust that breaks easily.",
+      "Quickly is the adverb modifying dried out.",
+      "Moisture is water in the air or food that can soften a crust.",
+      "Recorded is the past-tense verb for putting observations in writing.",
+      "Compared is the coordinated past-tense verb. It means they looked for differences.",
+      "Recommended means suggested as a good choice.",
+      "Storage is the noun for keeping something until it is needed.",
+      "After advised customers to, use the base form freeze."
+    ]
+  },
+  {
+    "id": "vg-water-in-public-parks",
+    "task": "complete_words",
+    "title": "Water in public parks",
+    "topic": "Environment",
+    "level": "B2",
+    "subskills": [
+      "collocations",
+      "agreement",
+      "context_clues"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "text": "City staff wanted to reduce the amount of water used in municipal parks. A survey rev[ealed] that turf near the paths required fre[quent] watering. The team rep[laced] some lawns with drought-tolerant plants. Unlike the old grass, these plants can sur[vive] long periods without rain. New signs exp[lain] how the design conserves water, and monthly readings sho[w] a decline in con[sumption]. The staff expect the savings to inc[rease] as the plants mature."
+    },
+    "explanations": [
+      "Revealed means made something known that staff had not recognized.",
+      "Frequent means happening often.",
+      "Replaced signals that the new plants took the place of lawn.",
+      "Can takes the base verb survive, meaning stay alive.",
+      "The plural subject signs takes explain without an -s ending.",
+      "The plural subject readings takes show.",
+      "Consumption means the amount used, here the amount of water.",
+      "Increase means become larger. Expect the savings to is followed by a base verb."
+    ]
+  },
+  {
+    "id": "vg-making-a-public-database",
+    "task": "complete_words",
+    "title": "Making a public database",
+    "topic": "Technology",
+    "level": "B2",
+    "subskills": [
+      "word_forms",
+      "spelling",
+      "collocations"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "text": "The university library released a searchable collection of local newspapers. Workers first dig[itized|itised] each page and checked the image qua[lity]. They then ass[igned] dates and titles to the files. A separate field ident[ifies] the newspaper where each article appeared. Readers can nar[row] a search by date and combine key[words] to locate related articles. The library plans to exp[and] the database as additional volumes become avai[lable]."
+    },
+    "explanations": [
+      "Digitized means converted a physical object into digital form.",
+      "Quality refers to how good or clear the images are.",
+      "Assigned means gave each file its date and title as labels.",
+      "Identifies takes an -ies ending and agrees with the singular field.",
+      "Narrow a search means limit the number of possible results.",
+      "Keywords are search terms. The plural fits combine.",
+      "Expand means make larger by adding material.",
+      "Available means ready or obtainable for use."
+    ]
+  },
+  {
+    "id": "vg-comparing-two-theater-reviews",
+    "task": "complete_words",
+    "title": "Comparing two theater reviews",
+    "topic": "Arts and culture",
+    "level": "B2",
+    "subskills": [
+      "word_forms",
+      "context_clues",
+      "collocations"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "text": "Two reviewers attended the same theater performance. The first pra[ised] the actors for making their characters bel[ievable], while the second crit[icized|icised] the pace of the opening scene. Yet both ack[nowledged] that the set was unusually ver[satile]: the same panels represented a street and an apartment. Their different judg[ments] reflected the crit[eria] each reviewer emphasized. Reading both reviews allowed readers to make a more inf[ormed] decision about buying tickets."
+    },
+    "explanations": [
+      "Praised means expressed approval of the actors' work.",
+      "Believable is an adjective describing convincing characters.",
+      "Criticized signals that the writer found a weakness in the pacing.",
+      "Acknowledged means recognized a point or accepted it as true.",
+      "Versatile means useful in several ways or settings.",
+      "Judgments are opinions reached after consideration.",
+      "Criteria are the standards used to judge the performance.",
+      "An informed decision is based on enough information to choose thoughtfully."
+    ]
+  },
+  {
+    "id": "vg-detecting-measurement-error",
+    "task": "complete_words",
+    "title": "Detecting measurement error",
+    "topic": "Research methods",
+    "level": "C1",
+    "subskills": [
+      "word_forms",
+      "context_clues",
+      "collocations"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "text": "A researcher noticed that one scale consistently gave higher readings than the others. To iso[late] the cause, she placed identical weights on all the instruments. The res[ults] confirmed a small but sys[tematic] error. Recalibrating the scale elim[inated] the difference, and repeated trials ind[icated] that its readings were now cons[istent] with the others. The team doc[umented] the adjustment so that future investigators could rep[licate] the procedure."
+    },
+    "explanations": [
+      "Isolate means identify the cause by separating it from other influences.",
+      "Results are the measurements or findings produced by the trials.",
+      "A systematic error recurs in a consistent way.",
+      "Eliminated means removed entirely.",
+      "Indicated means the trials provided evidence of an improvement.",
+      "Consistent with means in agreement with.",
+      "Documented means made a written record.",
+      "Replicate means repeat a procedure in the same way."
+    ]
+  },
+  {
+    "id": "vg-a-dispute-over-land",
+    "task": "complete_words",
+    "title": "A dispute over land",
+    "topic": "History",
+    "level": "C1",
+    "subskills": [
+      "word_forms",
+      "context_clues",
+      "spelling"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "text": "The estate boundary was disputed for much of the nineteenth century. A fam[ily] claimed that an early map was def[initive], but a handwritten note on the back called its pre[cision] into question. When an archivist loc[ated] the original field notes, their dist[ances] partly cor[roborated] the map. One point remained amb[iguous], however, because a landmark had disappeared. The court reached a com[promise] that relied on both the notes and more recent evidence."
+    },
+    "explanations": [
+      "Family is the singular noun for the group asserting a claim.",
+      "Definitive means conclusive or authoritative.",
+      "Precision is the exactness of the measurements.",
+      "Located means found after searching.",
+      "Distances are measurements between points.",
+      "Corroborated means supported with independent evidence.",
+      "Ambiguous means open to more than one interpretation.",
+      "A compromise is an agreement reached by balancing different claims."
+    ]
+  },
+  {
+    "id": "vg-choosing-a-building-material",
+    "task": "complete_words",
+    "title": "Choosing a building material",
+    "topic": "Architecture",
+    "level": "B2",
+    "subskills": [
+      "collocations",
+      "word_forms",
+      "agreement"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "text": "Architects compared three materials for a school extension. One option was rel[atively] cheap, but it prov[ided] little protection from summer heat. Another had greater thermal res[istance], yet its cost exc[eeded] the budget. The third mat[erial] balanced these concerns and was easy to ins[tall]. The architects sel[ected] it after obtaining quo[tes] from two suppliers."
+    },
+    "explanations": [
+      "Relatively modifies cheap and compares it with other choices.",
+      "Provided is the past-tense form of provide and means supplied.",
+      "Thermal resistance is the ability to resist heat transfer.",
+      "Exceeded means went beyond the budgeted amount.",
+      "Material is the noun for the substance being compared.",
+      "Install is the base verb after to and means put into position.",
+      "Selected means chose after considering the options.",
+      "Quotes are price estimates given by suppliers."
+    ]
+  },
+  {
+    "id": "vg-rehearsing-a-group-presentation",
+    "task": "complete_words",
+    "title": "Rehearsing a group presentation",
+    "topic": "Education",
+    "level": "B1",
+    "subskills": [
+      "collocations",
+      "agreement",
+      "spelling"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "text": "A group of students met to rehearse a presentation. One member int[roduced] the topic while another pre[pared] the slides. They used a timer to mea[sure] the length of each section. A friend lis[tened] and pointed out places where the speakers talked too fas[t]. The group adj[usted] its pace and removed a few unn[ecessary] details. By the end, everyone felt more con[fident] about presenting."
+    },
+    "explanations": [
+      "Introduced means presented the topic to listeners for the first time.",
+      "Prepared means got the slides ready.",
+      "Measure means determine how long each section lasts.",
+      "Listened is the past tense of listen.",
+      "Fast can be an adverb describing how someone talks.",
+      "Adjusted means changed their speed to fit the feedback.",
+      "Unnecessary means the details could be left out.",
+      "Confident is the adjective for feeling sure about one's ability."
+    ]
+  },
+  {
+    "id": "vg-monitoring-a-city-stream",
+    "task": "complete_words",
+    "title": "Monitoring a city stream",
+    "topic": "Environment",
+    "level": "C1",
+    "subskills": [
+      "word_forms",
+      "context_clues",
+      "collocations"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "text": "A restoration team measured conditions in a small stream before altering its banks. Early readings served as a bas[eline] for comparing later data. To avoid conf[ounding] the results, the team sampled at the same time of year, since seasonal rain can influence the flow. Three years later, turb[idity] had fallen, meaning that the water was less cloudy. The results were con[sistent] across most sites, though one trib[utary] showed little improvement. Follow-up work will assess whether the ch[anges] can be sus[tained] through episodes of ext[reme] rainfall."
+    },
+    "explanations": [
+      "A baseline is a starting point used for later comparison.",
+      "Confounding means mixing the intended effect with another influence, here seasonal rainfall.",
+      "Turbidity is cloudiness due to material suspended in water.",
+      "Consistent means broadly in agreement across sites.",
+      "A tributary is a smaller stream that flows into a larger one.",
+      "Changes refers to the differences observed since the starting measurements.",
+      "Sustained means maintained over time.",
+      "Extreme describes rainfall far above ordinary levels."
+    ]
+  },
+  {
+    "id": "vg-selecting-volunteers",
+    "task": "complete_words",
+    "title": "Selecting volunteers",
+    "topic": "Research methods",
+    "level": "B2",
+    "subskills": [
+      "word_forms",
+      "agreement",
+      "collocations"
+    ],
+    "review_state": "checked",
+    "provenance": {
+      "origin": "original",
+      "author": "Bandwise practice content (AI-assisted)",
+      "created": "2026-12-05"
+    },
+    "stimulus": {
+      "text": "A local research team invited residents to take part in an interview study. The invitation expl[ained] that participation was vol[untary] and that residents could with[draw] at any time. To reduce the risk of a biased sample, the team rec[ruited] people from several neighborhoods. The interviews were rec[orded] only with each participant's per[mission]. Identifying details were rem[oved] before the researchers ana[lyzed|lysed] the transcripts."
+    },
+    "explanations": [
+      "Explained is the past tense and means made the study terms clear.",
+      "Voluntary means freely chosen.",
+      "Withdraw means stop taking part, and could takes the base form.",
+      "Recruited means found and invited people to participate.",
+      "Recorded is the past participle in the passive were recorded.",
+      "Permission is consent to an action.",
+      "Removed is the past participle in were removed.",
+      "Analyzed means studied systematically."
+    ]
+  }
+]

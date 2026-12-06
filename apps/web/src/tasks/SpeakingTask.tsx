@@ -275,7 +275,7 @@ export function SpeakingTask({ sessionId, group, mode, recordings, onRecorded, m
                 <div className="mx-auto grid size-12 animate-pulse-ring place-items-center rounded-full bg-rose-600 text-white">
                   <Mic className="size-6" />
                 </div>
-                <div className="mt-1.5 text-lg font-bold text-slate-900 tabular-nums">{clock(step === "record" ? remaining : maxMs)}</div>
+                <div className="mt-1.5 text-lg font-bold text-slate-900 tabular-nums" role="timer" aria-label={`Recording time remaining ${clock(step === "record" ? remaining : maxMs)}`}>{clock(step === "record" ? remaining : maxMs)}</div>
               </Ring>
               <p className="mt-4 font-semibold text-rose-600">{step === "beep" ? "Get ready…" : "Recording: speak now"}</p>
               <div className="mt-2 w-56">

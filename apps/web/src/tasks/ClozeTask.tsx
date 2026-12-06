@@ -1,4 +1,5 @@
 import { Card } from "../components/ui";
+import { useQuestionTimers } from "./questionTimers";
 import type { TaskProps } from "./shared";
 
 interface Segment {
@@ -9,7 +10,9 @@ interface Segment {
   length?: number;
 }
 
-export function ClozeTask({ group, get, set }: TaskProps) {
+export function ClozeTask(props: TaskProps) {
+  const { group, get, set } = props;
+  const timing = useQuestionTimers(props);
   const segments: Segment[] = group.stimulus.segments;
   const blanks = segments.filter((s) => s.type === "blank");
   const filled = blanks.filter((b) => String(get(b.id!) ?? "").trim()).length;
@@ -18,11 +21,11 @@ export function ClozeTask({ group, get, set }: TaskProps) {
     <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_260px]">
       <Card className="p-6 sm:p-8">
         <p className="text-[17px] leading-[2.6] whitespace-pre-line text-slate-800">
-          {segments.map((seg, i) =>
-            seg.type === "text" ? (
-              <span key={i}>{seg.text}</span>
-            ) : (
-              <span key={i} className="inline-flex items-baseline whitespace-nowrap">
+          {segments.map((seg, i) => {
+            if (seg.type === "text") return <span key={i}>{seg.text}</span>;
+            const { interaction, timer } = timing(seg.id!);
+            return (
+              <span key={i} {...interaction} className="inline-flex items-baseline whitespace-nowrap">
                 <span className="font-medium text-slate-900">{seg.prefix}</span>
                 <input
                   value={String(get(seg.id!) ?? "")}
@@ -36,9 +39,10 @@ export function ClozeTask({ group, get, set }: TaskProps) {
                   style={{ width: `${Math.max(seg.length ?? 3, 2) * 0.72 + 1}em` }}
                   className="mx-0.5 rounded-md border-b-2 border-reading-300 bg-reading-50 px-1 font-mono text-[16px] font-semibold tracking-[0.12em] text-reading-700 placeholder:text-reading-300 focus:border-reading-600 focus:bg-white focus:outline-none"
                 />
+                {timer}
               </span>
-            ),
-          )}
+            );
+          })}
         </p>
       </Card>
       <aside className="space-y-4">
